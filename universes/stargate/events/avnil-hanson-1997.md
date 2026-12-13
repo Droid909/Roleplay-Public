@@ -1,0 +1,8 @@
+# Hanson's godhood on Avnil (1997)
+type: event | src: canon | last: s0000 | tags: avnil, hanson, sg-9, carter, goa-uld-tech, 1997
+one-line: Capt. Jonas Hanson of SG-9 lets the cave folk of P3X-513 worship him, murders the men who would warn Earth, and dies thrown into his own gate by the people he ruled
+
+date: 1997-3-27 to 1997-4-12   where: Avnil (P3X-513): a harsh-sun world of caves, a temple Hanson sets the natives building, the gate (laid flat by Hanson), the buried second half of a Goa'uld shield device across the valley   who: Capt. Jonas Hanson (Carter's former fiancé), his loyalist Baker; Lt Conner, Frakes; the boy Jamala; SG-1
+outcome: Frakes and the men of SG-9 who would not follow murdered; Baker shot by Jamala; Hanson thrown into the wormhole by the natives; Conner saved; the shield switches on and turns the sky orange, sparing Avnil its sun
+structure: 3-27 SG-9 is taken for gods; Hanson lets it stand → 3-30 he vanishes two days into the hills and comes back sure he is a god; the temple; refusers tied out to burn → 4-3 Conner and Frakes run for the gate; Hanson shoots Frakes and Baker burns the body; Conner sends his IDC but is driven off; SG-9 goes silent → 4-10 SG-1 arrives; the starving Conner ambushes Jackson; Carter tells the team who Hanson is → 4-11 Conner is staked in the sun; Carter, shielding Jamala, is taken and cannot shoot Hanson; Teal'c and Jackson find the device's other half underground → 4-12 O'Neill, disguised, frees Conner and is taken; Hanson tries to throw both into the closed iris; Jackson shows the people their god is a man; Jamala shoots Baker; the natives throw Hanson into the wormhole
+refs: S1E06; timeline_1997_sg1a.md

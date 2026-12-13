@@ -1,0 +1,10 @@
+# The fall of Last Hearth
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, last-hearth, north, umber, mors-umber, the-dead, others, long-night, dragonglass
+one-line: The dead come to Last Hearth in a noon as dark as night; Mors Umber holds the hall a night and a day and dies at its door, and the first great castle of the North falls to the Long Night
+
+date: 306-10-12 to 306-10-13 (canon: GoT 8.01)   where: Last Hearth, seat of House Umber, in the North below the Gift   who: Mors Crowfood Umber and two hundred men; the dead and the Others; earlier, Tormund, Val and the free folk, the Umber women and children and Hother Umber's grandsons
+outcome: Mors Umber dies with a dragonglass axe in his one hand; the hall burns and its dead rise to march with the host. Word reaches Winterfell on 306-10-15, and Jon orders Karhold emptied and Alys Karstark to bring her people to Winterfell. The dead come south castle by castle; Karhold and the Dreadfort's empty halls follow. Daenerys comes north to Winterfell on Drogon on 306-10-18.
+structure: The Wall fell at the Nightfort on 306-9-14, through the ward broken when Bran passed the Black Gate carrying the Night King's mark, and Stannis died holding Castle Black's rearguard on 306-9-20 so the last brothers and the free folk could get south (see fall-of-the-wall.md, fall-of-castle-black.md). The sun failed, and the Long Night began.
+Tormund's free folk, wintering at Last Hearth, left for Winterfell on 306-10-8, taking the Umber women and children and old Hother's grandsons. Mors Umber kept the hall with two hundred men. On 306-10-5 the dead had already been harrying Edd's column on the Kingsroad; on 306-10-10 Bran, riding a raven over Queenscrown, saw the dead standing by the hundred on its frozen lake, faced south.
+On 306-10-12 the dead came to Last Hearth in a snowstorm at noon as dark as night. Mors held the hall through the night and the next day, and died at its door; the hall burned behind him.
+refs: canon: GoT 8.01

@@ -1,0 +1,9 @@
+# The wedding of Tyrion and Sansa
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, wedding, kings-landing, great-sept-of-baelor, lannister, stark, tyrion, sansa, tywin, joffrey
+one-line: On Tywin's order Tyrion weds Sansa Stark in the Great Sept to secure the North; Joffrey humiliates them both and the bedding is refused
+
+date: 300-2-1 (canon: GoT 3.08)   where: the Great Sept of Baelor; the wedding feast in the Red Keep   who: Tyrion Lannister, Sansa Stark; Tywin, Cersei, Joffrey, Margaery Tyrell, Shae, the court
+outcome: Sansa is Lady Lannister, and Tywin means the North to come to her heirs once Robb is dead; the marriage is never consummated; Sansa flees King's Landing after the Purple Wedding (300-5-12) (see purple-wedding.md) (canon: GoT 3.08, 4.02).
+structure: Tywin had learned the Tyrells meant to marry Sansa to Loras and take the North; he forestalled them by giving Sansa to Tyrion and Loras to Cersei. Margaery consoled Sansa that Tyrion was the best of the Lannisters; Shae told Tyrion she would not be his once he married (canon: GoT 3.06, 3.07).
+On 300-2-1 Tyrion promised Sansa he would not mistreat her. In the Great Sept Joffrey gave the bride away in her father's place and took away the stool Tyrion needed to put the cloak on her shoulders, so Sansa had to kneel. At the feast Tyrion drank hard. Joffrey threatened to bed Sansa himself and called for the bedding ceremony; Tyrion drove his knife into the table and said he would see Joffrey's cock cut off if he tried. Tywin passed it off as drink and forbade the bedding. In their chamber Tyrion told Sansa he would not touch her until she wanted it, and slept on the couch drunk. Earlier Cersei had told Margaery the tale of the Rains of Castamere and promised to strangle her if she called her sister again. Next morning Shae saw the unstained sheets (canon: GoT 3.08).
+refs: canon: GoT 3.06, 3.07, 3.08, 4.02

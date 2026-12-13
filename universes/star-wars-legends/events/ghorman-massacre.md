@@ -1,0 +1,8 @@
+# Ghorman Massacre
+type: event | src: canon | last: s0000 | tags: empire, ghorman, tarkin, rebellion, dark-times
+one-line: Tarkin lands his warship on a sit-in over Imperial taxes; the outrage turns Bail Organa toward Mothma's rebellion
+
+date: -18-3-22 (canon: Timeline_of_galactic_history 18 BBY, GrS 17:3:1)   where: Ghorman, Sern sector, the Colonies: the capital square and the spaceport   who: Grand Moff Wilhuff Tarkin, his pilot and troopers; Ghormanian protesters; the Republic Group senators among the dead; Bail Organa, Mon Mothma, Palpatine
+outcome: Hundreds killed or wounded; the rebellion put down; Tarkin, Grand Moff since -19-11-1, given the Outer Rim Oversector for his Doctrine; Organa begins backing Mothma while opposing her in the Senate; "Ghorman" becomes the Rebellion's rallying word
+structure: After Palpatine's Declaration and a rise in Imperial taxes, Ghormanians stage a peaceful sit-in in the capital square and at the landing pads. Tarkin arrives to collect the taxes, refuses to yield, and orders his warship set down on the crowd at the spaceport; troopers then fire on the rest. Several Republic Group senators die. The Empire calls it order; the galaxy is horrified. Tarkin's report becomes the Tarkin Doctrine (rule by fear of force), which wins him the Outer Rim Oversector; the massacre quells early unrest and pleases the Emperor, but Organa, who had refused revolution, now uses his influence for Mothma. The Rebellion names the massacre and keeps its anniversary; anyone who commemorates it publicly risks vanishing (canon: Ghorman_Massacre/Legends; Wilhuff_Tarkin/Legends).
+refs: Ghorman_Massacre/Legends; Wilhuff_Tarkin/Legends; Timeline_of_galactic_history (18 BBY); fandom 18_BBY/Legends

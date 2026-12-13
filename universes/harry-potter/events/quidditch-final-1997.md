@@ -1,0 +1,8 @@
+# The Quidditch final of 1997
+type: event | src: canon | last: s0000 | tags: year-six, quidditch, quidditch-cup, ginny, harry
+one-line: with Harry in detention with Snape, Ginny plays Seeker and Gryffindor beat Ravenclaw 450–140 for the Cup; in the common room Harry kisses Ginny
+
+date: 1997-5-10, Saturday (canon: HBP 24)   where: the Quidditch pitch; Snape's office (Harry's detention); the Gryffindor common room   who: Gryffindor (Ginny Weasley at Seeker, Ron Weasley Keeper, Dean Thomas in Ginny's Chaser place, Katie Bell, Demelza Robins, Jimmy Peakes, Ritchie Coote); Ravenclaw (Cho Chang Seeker); Harry Potter; Severus Snape; Hermione Granger
+outcome: Gryffindor win the Quidditch Cup; Harry and Ginny are together; Ron, after a long look, approves.
+structure: Two days earlier Harry cut Draco open with Sectumsempra, and Snape set him detention every Saturday to the end of term, the final included. Harry spends the match in Snape's office copying out Filch's old punishment records, the cards of James and Sirius among them, hearing the distant roars and not knowing the score; Snape sees to it he is kept long. He runs back to the tower, dreading it. The common room explodes as he climbs through the hole: they won by four hundred and fifty to one hundred and forty. Ginny runs to him, and without thinking, before the whole house, he kisses her. When they break apart there is silence, then wolf whistles. Ron, stunned, gives a tiny jerk of the head toward the portrait hole that means as you must; Ginny takes Harry out walking in the grounds (canon: HBP 24).
+refs: HBP 24; people ginevra-weasley; events sectumsempra-1997; places gryffindor-tower; timeline_1996-97_2

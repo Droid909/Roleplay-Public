@@ -1,0 +1,8 @@
+# Return of Kahless (2369)
+type: event | src: canon | last: s0000 | tags: klingon-empire, boreth, kahless, clone, gowron, emperor, faith
+one-line: the clerics of Boreth present a clone of Kahless as the returned founder; Worf brokers his crowning as a figurehead Emperor
+
+date: 2369-11-7 to 2369-11-18 (TNG 6.23)   where: Boreth; the *Enterprise-D*; Qo'noS   who: Worf, Kahless, Koroth, Torin, Divok, Gowron, Picard
+outcome: Kahless, a clone, becomes Emperor of the Klingons, a spiritual figurehead without power, with Gowron's consent; the office of Emperor, empty for three centuries, is restored.
+structure: Shaken by what he taught the young of Carraya IV, Worf took leave on 2369-10-16 and reached Boreth's monastery, where the clerics under Koroth wait for Kahless to keep his promise to return. After ten days of fruitless prayer he saw Kahless appear in the shrine (2369-11-7). The newcomer told the story of the first bat'leth known only to the high priests and called for an end to the Empire's petty wars. The *Enterprise-D* carried him toward Qo'noS; Gowron intercepted it, sure the priests meant to seize power. The blood on the Knife of Kirom matched; but in single combat Gowron beat Kahless easily, and Koroth confessed that the clerics had grown the clone from that blood and taught him their scripture. Worf, seeing that the Empire still needed something to believe in, proposed the compromise: the clone would be crowned Emperor, a moral leader beside a ruling High Council, and Gowron would stand behind him. Kahless left with Gowron on 2369-11-11 and was crowned on Qo'noS.
+refs: TNG 6.23

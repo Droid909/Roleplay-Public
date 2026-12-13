@@ -1,0 +1,12 @@
+# The Goa'uld conquest of Earth (erased timeline)
+type: event | src: canon | last: s0000 | tags: erased timeline, ba'al, qetesh, system lords, earth, washington, antarctica, praxyon, teal'c, 2009
+one-line: in the timeline Ba'al made in 1939, his fleet reaches a gateless Earth; Qetesh kills him and burns the cities, and SG-1's survivors and Teal'c fight through to Praxyon so Mitchell can go back to 1929
+
+date: 2009-8-17 to 2009-8-20 (Cont), in the erased timeline   where: Ba'al's flagship in Earth orbit; Washington and its underground bunker; the Antarctic base at McMurdo; the skies over Alaska and Russia; a Russian research facility holding the Achilles's gate; Praxyon, the solar-flare outpost   who: Earth: Mitchell, Carter (killed), Jackson (killed), President Hayes, Lt Gen. Hammond; Russian MiG pilots; Goa'uld: Ba'al (killed), Qetesh, Cronus, Nirrti, Yu, Ra, Camulus; Teal'c, Ba'al's First Prime, and his Jaffa (Teal'c killed)
+outcome: Earth's cities bombarded and Washington burning; Ba'al dead at Qetesh's hand; Mitchell sent alone to 1929 on a flare; Teal'c destroys the outpost with Qetesh in it; all of it undone when Mitchell kills Ba'al in 1939 (continuum-2008)
+structure:
+- 2009-8-17: Ba'al, his rivals beaten by foreknowledge, executes the captured Apophis, Teal'c having brought him in on the promise of a free Jaffa nation; Cronus reports Earth crowded and defenceless.
+- 2009-8-18: an al'kesh appears over an American city. Mitchell, Carter and Jackson are summoned to Hayes and a Hammond who does not know them; the Navy never raised the Arctic gate, but a team at McMurdo has nearly drilled to the Ancient outpost.
+- 2009-8-19: Ba'al's fleet arrives with the System Lords; Ba'al calls Hayes and claims peace. Qetesh runs Ba'al through and takes his mind with a hand device, then orders the Antarctic base bombarded. Teal'c escapes her on a cloaked al'kesh. The three, flying north in F-15s for a ship to Taonas, are turned back.
+- 2009-8-20: the ha'taks bombard the cities; Hammond and Hayes are trapped in the bunker. The Russians admit they raised the Achilles's gate; the F-15s cross into Russia and MiGs save them from gliders. At the Russian facility Teal'c joins them. Through the gate, on a portable Goa'uld power source, they reach Praxyon; Carter finds a flare reaching 1929. Qetesh's Jaffa ring down in waves and kill Jackson, then Carter; Mitchell goes through; the dying Teal'c destroys the outpost with Qetesh in it.
+refs: Cont

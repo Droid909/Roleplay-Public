@@ -1,0 +1,10 @@
+# The skirmish in the street
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, kings-landing, crownlands, stark, lannister, eddard-stark, jaime-lannister, jory-cassel
+one-line: Jaime Lannister and twenty guardsmen stop Ned Stark in the rain outside Chataya's brothel to answer for Tyrion's seizure; Ned's guards are killed and his leg is shattered under his horse
+
+date: 301-7-22 (canon: AGOT Eddard IX)   where: a street below Visenya's Hill, King's Landing, outside Chataya's brothel   who: Eddard Stark, Jory Cassel, Heward, Wyl; Littlefinger; Jaime Lannister, Tregar and twenty Lannister guardsmen
+outcome: Jory, Heward and Wyl die; Tregar of the Lannister guard is mortally wounded (dies 301-7-30). Ned's leg is broken and he lies in milk of the poppy for days. Jaime rides out of the city that night for Casterly Rock, and the war in the Riverlands follows (canon: AGOT Eddard IX, X).
+structure: Word of Tyrion's seizure by Catelyn reached the city with Yoren on 301-7-21. On 301-7-22 Ned resigned the Handship over Robert's order to murder Daenerys, and in the evening Littlefinger took him in the rain to Chataya's brothel to see Robert's newborn bastard Barra and her fifteen-year-old mother (canon: AGOT Eddard VIII, IX).
+Riding back, Ned's party of three guardsmen found the street closed by Jaime and twenty men in Lannister crimson. Jaime demanded his brother. Ned owned that Catelyn had acted on his word; Littlefinger slipped away for the City Watch. Jaime ordered Ned's men killed, but not the Hand; Jory, Heward and Wyl were cut down, Jaime killing Jory with a thrust through the eye. Ned fought from the saddle and wounded Tregar; his horse slipped on the wet stones and fell on him, shattering his leg. Jaime rode off, saying he wanted his brother back (canon: AGOT Eddard IX).
+On 301-7-25 Robert struck Cersei for demanding Ned's punishment and gave Ned back the Hand's badge, with orders to keep the peace between Stark and Lannister while he hunted in the Kingswood (canon: AGOT Eddard X).
+refs: canon: AGOT Eddard VIII, IX, X; GoT 1.05

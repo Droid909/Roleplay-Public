@@ -1,0 +1,8 @@
+# Senate attack of 24 BBY
+type: event | src: canon | last: s0000 | tags: senate, coruscant, granta-omega, jenna-zan-arbor, sano-sauro, palpatine, jedi-quest, 24-bby
+one-line: Granta Omega and Jenna Zan Arbor hit the Senate with seeker droids under cover of a theft; 21 senators die; the anti-Jedi motion fails
+
+date: -24-3-25 (motion -24-3-10)   where: the Senate Building and the relief-fund ceremony across from Dexter's Diner, Coruscant   who: Palpatine; Obi-Wan Kenobi, Anakin Skywalker, Siri Tachi, Ferus Olin; Granta Omega, Jenna Zan Arbor, Valadon, the Slams; Senators Sano Sauro, Bog Divinian; King Roy Teda of Romin; Tyro Caladian
+outcome: 21 senators killed, Tyro Caladian and Roy Teda among the dead; Palpatine untouched and praised for his calm; the motion to cut the Jedi out of Senate affairs defeated; Omega and Zan Arbor escape to Korriban
+structure: After Falleen, Sauro moves through Bog Divinian, with Teda blaming the Jedi for Romin's coup, to strip the Order of Senate support. Palpatine invites Anakin to stand near him at Senate events. Tyro Caladian recalls Xanatos's formula, disruption, demoralisation and distraction; Kenobi reads Omega's aim as replacing Palpatine with Sauro. At Dexter's they learn Bog fed the fugitives and that Palpatine's planetary relief fund will receive Vertex at a ceremony; a water-network map shows a plan to drug the guards. The Jedi catch Slams dressed as guards stealing the Vertex, a distraction. Anakin, told to guard the Chancellor, hands the post to Ferus and goes off. Kenobi stops Zone gas going into the vents; Omega's seeker droids swarm the chamber and the Jedi cut them down (canon: Jedi Quest: The False Peace; jedipedia 24 VSY).
+refs: Jedi Quest: The False Peace; places/senate-district.md

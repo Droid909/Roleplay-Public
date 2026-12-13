@@ -1,0 +1,8 @@
+# Operation WARM BLANKET
+type: event | src: canon | last: s0000 | tags: warm-blanket, ascon, spartan-ii, booster-frame, resplendent-fervor, halsey, 2544
+one-line: Five Spartan-IIs on Booster Frames cut Halsey out of the Covenant flagship Resplendent Fervor; two of them die
+
+date: 2544-5-25 (canon: Halo Legends, The Package)   where: Ascon, among the Third Fleet of Glorious Consequence   who: John-117, Fred-104, Kelly-087, Solomon-069, Arthur-079 on OF92 Booster Frames; ONI prowler PRO-49776 under Captain Lucius R. Jiron; Supreme Commander Luro 'Taralumee aboard Resplendent Fervor; Major Thel 'Lodamee; Ket-pattern battlecruisers, Seraph squadrons
+outcome: Halsey rescued in her cryo pod; Solomon and Arthur killed; the fleet escapes into slipspace, leaving the carrier's severed lower section behind; had the Spartans failed, the UNSC meant to kill Halsey with the fleet.
+structure: Jiron's prowler catches the fleet held by a magnetic anomaly at Ascon, de-cloaks briefly and launches the five frames. Battlecruisers open up with pulse lasers and Seraphs scramble; the Spartans plant a scanner on a hull and find the pod's signal on the flagship. Solomon and Arthur are killed, Arthur crushed between two battlecruisers covering Kelly. John, Kelly and Fred board; 'Lodamee and two Minors ambush them; Fred holds them while John and Kelly go on. John finds the pod; 'Lodamee duels and disarms him. As the fleet clears the anomaly, 'Taralumee severs the carrier's lower section to rid himself of the humans and his shamed major; John and Kelly carry Halsey out of the falling wreck to the prowler.
+refs: Halo Legends, The Package; Halopedia Operation:_WARM_BLANKET

@@ -1,0 +1,13 @@
+# Battle of Azati Prime and Zero Hour
+type: event | src: canon | last: s0000 | tags: xindi, delphic-expanse, azati-prime, enterprise-nx-01, sphere-builders, earth, war
+one-line: January–February 2154: *Enterprise* finds the Xindi weapon at Azati Prime and is crippled; the Council splits, the Reptilians launch the weapon, and Archer destroys it above Earth while *Enterprise* destroys the spheres
+
+date: 2154-01-17 to 2154-02-14 (canon: ENT 3.18–3.24)   where: Azati Prime; the Xindi Council's meeting place; the Expanse; Sphere 41; Earth orbit   who: *Enterprise* (Archer, T'Pol, Tucker, Reed, Sato, Hayes, MACOs); Xindi-Primates (Degra, Guralo), Arboreals (Jannar), Aquatics (Kiaphet Amman'sor); against them Xindi-Reptilians (Dolim) and Insectoids, the Sphere-Builders; Shran's Andorian ship
+outcome: weapon destroyed; Dolim dead; the sphere network collapsed and the Expanse's anomalies ending; eighteen *Enterprise* crew, Hawkins and Major Hayes dead; Degra murdered; Archer thrown into an altered 1944 and back.
+structure:
+- 2154-01-17, Azati Prime: Archer, Tucker and Mayweather slip through the grid in a captured Insectoid shuttle and find the weapon under the sea. Daniels shows Archer the future Federation and the Sphere-Builders' hand. Archer's one-way run fails; he is captured and shows Degra proof of the truth. Four Reptilian ships pound *Enterprise*; her warp coil is destroyed and eighteen crew die.
+- 2154-01-18 to 2154-02-08: on the Council's order the Aquatics return Archer to his ship (01-18); *Enterprise* steals a warp coil from the Illyrians (01-19); Degra meets Archer (01-21); Lorian's *Enterprise*, from an altered future, stays beside her from 02-05 to 02-08.
+- 2154-02-12: Archer pleads before the Council; quantum-dated evidence and a hologram of a trans-dimensional pilot convince the Primates, Arboreals and, slowly, the Aquatics. Hawkins dies on a sphere. Dolim murders Degra and admits it; Reptilians and Insectoids walk out with the weapon and take Hoshi Sato.
+- 2154-02-13: Dolim forces the Aquatic codes from Hoshi and launches the weapon into a vortex for Earth. Hayes's MACOs free Hoshi; Hayes dies. The Aquatics send six ships with Archer.
+- 2154-02-14, Zero Hour: T'Pol takes *Enterprise* through the distortion around Sphere 41 and collapses it; every sphere falls. Archer, Reed, Sato and the MACOs follow the weapon in Degra's ship to Earth orbit; Shran's cruiser destroys the Reptilian escort; Archer kills Dolim and blows the weapon's core. Archer is lost in the blast and wakes in 1944.
+refs: timeline_ent-s3_2153-2154_b.md; places/azati-prime.md; places/xindi-weapon.md; places/expanse-spheres.md; factions/xindi-council.md; factions/sphere-builders.md

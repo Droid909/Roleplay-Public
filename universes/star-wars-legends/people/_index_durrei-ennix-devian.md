@@ -1,0 +1,71 @@
+# Index — people, durrei to ennix-devian
+type: index | src: canon | last: s0000 | tags: star-wars-legends, people
+<!-- one line per entry: file | aliases | one-line summary | tags | last:sNNNN -->
+durrei.md | Durrei | dark-side adept who takes the Kashi Mer relic in the Corva sector, 9 ABY | dark-jedi, elrood, corva-sector, restored-empire | last:s0000
+dusque-mistflier.md | Dusque | Imperial xenobiologist who defects to the Alliance after her friend's execution | talus, imperial-bioengineer, xenobiologist, alliance, rebellion-era | last:s0000
+dust.md |  | Bounty hunter who took Leia and Princess Mi and was fooled with a Gungan cookbook | bounty-hunter, rebellion-era | last:s0000
+dustil-onasi.md | Dustil Onasi | Carth Onasi's son, taken by the Sith when Telos burned in 3958, a student at the Korriban academy until his father finds him in 3956 | old-republic, kotor, telos, sith, korriban, academy, 3958-bby, 3956-bby | last:s0000
+duttes-mer.md | Duttes Mer | colonial governor of the Rafa system who forced Lando to fetch the Mindharp and died playing it in 4 BBY | rafa, empire, governor, centrality, dark-times | last:s0000
+dv-9.md | Deevee | Mammon Hoole's fussy research droid, made the Arranda children's tutor against his will | droid, research-droid, galaxy-of-fear, rebellion-era | last:s0000
+dynba-tesc.md |  | student rebel of Garqi freed by Corran Horn (6 ABY) | garqi, resistance, student | last:s0000
+dyon-stadd.md | Dyon Stadd, Dyon Stad | Jedi washout and Dathomir guide who joins the Skywalkers, goes mad on Klatooine and is consumed by Abeloth, 43–44 ABY | dathomir, klatooine, maw, abeloth, guide | last:s0000
+dzym.md | Dzym | a droch grown to human size by feeding, Seti Ashgad's soft-spoken "secretary", who carries the Death Seed plague and rules Nam Chorios from behind; dies 13 ABY | nam-chorios, droch, death-seed, meridian-sector, new-republic-era | last:s0000
+eaden-vrill.md | Ead | Nautolan Teräs Käsi adept and Dash Rendar's navigator, killed taking the assassin Edge off a platform | nautolan, teras-kasi, smuggler, outrider, force-sensitive | last:s0000
+ebrihim.md |  | Drall scholar hired by Leia in 18 ABY as tutor to her children, who flees with them to his aunt Marcha on Drall and finds the planetary repulsor | drall, corellia, tutor, scholar, corellian-insurrection, centerpoint, vong-war, new-jedi-order | last:s0000
+echo.md | Echo | CT-1409 "Echo", by-the-book Domino Squad survivor, ARC trooper lost at the Citadel, found a Techno Union cyborg and freed to join the Bad Batch, 19 BBY | 501st, arc-trooper, domino-squad, clone-force-99, clone-wars, techno-union, skako-minor | last:s0000
+echuu-shen-jon.md | Echuu Shen-Jon | Jedi Master who hunted Sev'rance Tann across the Rim in 22 BBY, killed her on Krant and went into exile | jedi, master, decimator, sarapin, krant, exile | last:s0000
+eckla-shoolb.md | Eckla Shoolb | ambitious Yuuzhan Vong palace official executed through Ngaaluh's lies, 28 ABY | vong-war, new-jedi-order, yuuzhan-vong, official, yuuzhantar | last:s0000
+edda-gast.md | Dr. Edda Gast, Maharg Tulis (alias) | Zsinj's scientist of Project Chubar, captured on Saffalore, bought with immunity, then undone by her own greed 8 ABY | saffalore, binring-biomedical, project-chubar, project-minefield, zsinjs-empire, scientist, new-republic-era | last:s0000
+edge-assassin.md | Edge | Assassin who wiped out the Sälãi Käsi order for the Empire and hunted Javul Charn for Black Sun | assassin, bounty-hunter, black-sun, empire | last:s0000
+edo-strom.md |  | Bounty hunter who followed his brother Rolu to his death in the Reverie wreck | bounty-hunter, strom-brothers, rebellion-era | last:s0000
+edor-crespin.md |  | New Republic general commanding the training base on Folor, who flew A-wings with the Wraiths against Trigit (7 ABY) | new-republic, general, folor, a-wing, wraith-squadron | last:s0000
+edouard-fenel.md | Edouard Fenel, Admiral Fenel | Imperial captain of the Resolute at Caamas, later Fel's ruthless Bastion Second Fleet commander | fel-empire, empire-in-exile, imperial-navy, caamas | last:s0000
+edric-ordo.md | Edric Ordo | Canderous Ordo's clan brother in Clan Ordo on Rekkiad | old-republic, mandalorians, clan-ordo, rekkiad | last:s0000
+eedan.md |  | Alliance Ordnance and Supply captain charged with finding a new source of tibanna gas after Bespin fell to the Empire | alliance, ordnance-and-supply, taloraan, officer, rebellion-era | last:s0000
+eejee-vamm.md | Eejee Vamm | Arkoh Adasca's cyber-wired Duros aide aboard the *Arkanian Legacy* who hunted Camper | old-republic, kotor, duros, adascorp, arkanian-legacy | last:s0000
+eelysa.md |  | Coruscant-born Jedi Master of Luke's academy who taught Saba Sebatyne on Barab I; killed by a voxyn on Corellia in 27 ABY | human, jedi, jedi-master, coruscant, barab-i, wild-knights, corellia, voxyn, vong-war, new-jedi-order | last:s0000
+eeth-koth.md | Eeth Koth | Zabrak Jedi Master of the High Council, born on Nar Shaddaa and hardened there; Grievous's captive at Saleucami, 21 BBY | jedi-order, high-council, zabrak, iridonia, clone-wars | last:s0000
+egron.md |  | Imperial governor of Chibias who tries to sell a Star Destroyer's control codes; killed by Mara Jade in 4 ABY | chibias, galactic-empire, governor, traitor, rebellion-era | last:s0000
+eidolon.md | Eidolon | retired Zabrak assassin of the Hutt Cartel whose Eidolon Security steals the Cartel's clients, a Great Hunt mark | old-republic, tor, zabrak, assassin, nar-shaddaa | last:s0000
+eirtae.md | Eirtaé | Eirtaé, one of Queen Amidala's handmaidens, chosen for loyalty and skill, trained in defence and in standing in for the Queen | naboo, theed, handmaiden, royal-naboo-security-forces, amidala | last:s0000
+eisek.md | Eisek | Imperial captain of the dreadnought *Valor Prevails* who captures Theron Shan at Vesla in 3643 | old-republic, tor, sith-empire, imperial-navy, captain, vesla, sun-razer | last:s0000
+eisen-kerioth.md | Moff Kerioth | Moff of Doldur who seized the I'att armour works and had its owners shot | moff, galactic-empire, doldur, druckenwell | last:s0000
+ekhm-val.md | Ekh'm Val | Yuuzhan Vong commander whose force was destroyed at Mobus when Zonama Sekot was found; executed by Shimrra, 28 ABY | vong-war, new-jedi-order, yuuzhan-vong, commander, mobus, zonama-sekot | last:s0000
+ekhrikhor.md | Ekhrikhor | Noghri of clan Bakh'tor who guides Luke's party to Mount Tantiss, 9 ABY | noghri, wayland, clan-bakhtor | last:s0000
+ekria.md | Ekria | Barolian Padawan slicer in Secura's command who watched her murder through a clone helmet cam and survived the Purge | jedi-order, padawan, barolian, slicer, felucia | last:s0000
+el-les.md | El-Les | Arcona bounty hunter hired as a clone drill instructor on Kamino, the kind counterweight to Bric | bounty-hunter, arcona, drill-instructor, kamino, clone-wars | last:s0000
+elan.md |  | Yuuzhan Vong priestess, daughter of High Priest Jakan, who poses as a defector to kill the Jedi and dies of her own poison aboard the Falcon, 25 ABY | yuuzhan-vong, priests, assassin, bilbringi, meridian-sector, vong-war, new-jedi-order | last:s0000
+elara-dorne.md | Elara Dorne | Imperial-born field medic who defected to the Republic and joins Havoc Squad on Taris in 3643 BBY | old-republic, tor, republic, havoc-squad, medic, defector, taris | last:s0000
+elassar-targon.md | Elassar Targon, Elassar | Devaronian pilot who joins Wraith Squadron for the hunt for Zsinj | devaron, wraith-squadron, pilot, new-republic-era, vong-war, new-jedi-order | last:s0000
+elbo.md |  | crab king of the Coral Castle who rewards honesty | endor, endor-sea, king, coral-castle, rebellion-era | last:s0000
+eldo-davip.md | Eldo Davip | New Republic commander of the Lusankya at Borleias who rammed her into a Vong worldship and escaped, then major general, 27 ABY | vong-war, new-jedi-order, human, new-republic, commander, major-general, lusankya, borleias | last:s0000
+eldon-ax.md | Cinzia Xandret | Red-haired Sith apprentice, born Cinzia Xandret, who learns her past, kills her master Darth Chratis with her mother's droids, and rises to serve Darth Howl | old-republic, tor, sith-empire, sith-apprentice, dromund-kaas, hutta, sebaddon, 3643-bby | last:s0000
+eleena-daru.md | Eleena Daru | Twi'lek slave freed by Malgus on Geonosis in 3681 BBY who becomes his companion, fights at his side for twenty-eight years and dies by his blade in 3653 | old-republic, tor, twilek, sith-empire, malgus, geonosis, 3681-bby | last:s0000
+elegos-akla.md | Elegos A'Kla, Elegos | Caamasi envoy and senator, gentle peacemaker of the Caamas Document Crisis and the Bastion talks; killed by Shedao Shai seeking peace with the Vong, 25 ABY | caamas, coruscant, senate, pacifist, bastion-accords, new-republic-era, vong-war, new-jedi-order | last:s0000
+elglih.md |  | Aging Serp loyal to the Alliance who became king of Serphidi after Luke killed S'Shah in the Doom-Joust | serphidi, serp, king, rebellion-era | last:s0000
+eli-tarnis.md | Tarnis, Eli Tarnis | Darth Angral's son, posing as the Republic scientist Eli Tarnis, killed in the ruined Jedi Temple in 3643 BBY | old-republic, tor, sith, coruscant, planet-prison, angral | last:s0000
+elin-garza.md | Elin Garza | Republic Army officer who rises through the Great Galactic War and, as General Garza, commands the Republic's special forces in the cold war | old-republic, tor, republic-army, officer, havoc-squad | last:s0000
+elke-vetter.md | Elke Vetter | Imperial Knight, Princess Marasiah's teacher and guard, who dies holding Darth Talon on Socorro so the girl can run | imperial-knights, fel-empire, socorro, bodyguard, legacy, human | last:s0000
+ellak.md |  | Imperial spy who trailed the Rebel Heist cell and turned on his orders | Imperial spy, Bothan, rebellion-era | last:s0000
+elli-stark.md | Elli Stark | daughter of the Stark house on Etti IV who helps Jahan Cross break the Iron Eclipse plot in 3 BBY and leaves with him | corporate-sector, stark-family, etti-iv, dark-times | last:s0000
+elliah-fel.md | Elliah Fel, the Empress | Roan Fel's Hapan-born wife, Marasiah's mother, killed by Eshkar Niin (133 ABY) | fel-empire, fel-family, empress, hapes | last:s0000
+ellin-lah.md | Captain Lah | Togruta freighter captain killed by Plagueis 67 BBY | togruta, captain, woebegone, ord-mantell | last:s0000
+ellor.md | Ellor | Duros smuggler of Billey's outfit, Mazzic's partner in the Bilbringi raid of 9 ABY | duros, smugglers-alliance, bilbringi, trogan, smuggler | last:s0000
+ellu-viss.md | Ellu Viss | Jedi apprentice who fled Ossus with Tionne Solusar's history of the Force | jedi, ossus, jedi-in-hiding | last:s0000
+elora.md | Elora | Sunry's wife on Manaan, 3956 | old-republic, kotor, jedi-civil-war, manaan, ahto-city, republic | last:s0000
+elscol-loro.md |  | Cilpari resistance leader and onetime Rogue who, with Sixtus Quin, joined the Bacta War and took Fliry Vorru prisoner at Thyferra | cilpar, rogue-squadron, resistance, pilot, bacta-war, thyferra | last:s0000
+elscol-loro/0-3_4-14.md | Elscol Loro 0-3-29 to 4-14-3 | Cilpari resistance fighter, Rogue pilot, leader of Tatooine's liberation force | elscol-loro, cilpar, cilpari-resistance, rogue-squadron, mrlsst, tatooine, new-republic, period | last:s0000
+elyas-caran.md | Elyas Caran | Daala's emissary who finds Cha Niathal dead, 43 ABY | galactic-alliance, emissary, dac | last:s0000
+em-teedee.md | Em Teedee, M-TD | Lowbacca's egg-sized translator droid, built by Chewbacca with C-3PO's programming, who turns Lowie's rough Shyriiwook into florid Basic | droid, translator, lowbacca, young-jedi-knights, myrkr, vong-war, new-jedi-order | last:s0000
+ember-chankeli.md | Ember | owner of Ember's Fire in Noua who hires and betrays Dass Jennir, then becomes his lover | telerath, noua, uhumele | last:s0000
+embo.md | Embo | silent Kyuzo bounty hunter with a shield-hat, Sugi's partner; guarded Felucia's farmers and survived the Box | kyuzo, phatrong, bounty-hunter, felucia, serenno, clone-wars | last:s0000
+embra.md | Embra | Hutt leader of the Sisar Runners resistance at the Alliance's planning for Coruscant, 29 ABY | vong-war, new-jedi-order, hutt, sisar-runners, resistance, ralroost | last:s0000
+emesh-nar.md | Emesh Nar | aide to Ambassador Vorlin on Etti IV, the Starks' man inside the Imperial embassy, shot by Jahan Cross in 3 BBY | empire, diplomatic-service, etti-iv, corporate-sector, dark-times | last:s0000
+emkay.md | MK-09 | MK-09 repair droid of the Azzameen family who flies as Ace Azzameen's copilot | droid, twin-suns-transport, azzameen, copilot, rebellion-era | last:s0000
+emon-azzameen.md |  | Hot-headed middle Azzameen son, pilot of the Firespray Andrasta, who wages a private war on Viraxo Industries | twin-suns-transport, azzameen, smuggler, pilot, rebellion-era | last:s0000
+empatojayos-brand.md | Empatojayos Brand | Clone Wars Jedi rebuilt as a floating cyborg king of Ganath, who holds Palpatine's spirit inside himself and dies with it at Onderon, 11 ABY | ganath, onderon, jedi, cyborg | last:s0000
+empatojayos-brand/10-1_10-14.md | Empatojayos Brand — 10-1-1 to 10-14-3 | Brand through 10 ABY: the Jedi king of Ganath comes out of hiding to stand with Luke's new Order | empatojayos-brand, ganath, jedi, new-alderaan, dark-empire, period | last:s0000
+empires-wrath.md | Emperor's Wrath, Empire's Wrath, Lord Wrath, Baras's apprentice | Darth Baras's apprentice who hunts Nomen Karr's Padawan, carries out Plan Zero, survives Baras's betrayal and kills him before the Dark Council as the Emperor's Wrath | old-republic, tor, sith-empire, sith-warrior, korriban, dromund-kaas, dark-council, emperors-hand | last:s0000
+eniknar.md | Eniknar | Galactic Alliance officer at the Esfandia relay base, suspected of treachery and killed in the battle, 28 ABY | vong-war, new-jedi-order, galactic-alliance, officer, esfandia, relay | last:s0000
+ennen.md | Ennen, IC-4447 | Corellian-trained commando IC-4447 of Squad 40 who killed a thief he took for a Jedi and shot himself, 19 BBY | clone-commando, 501st-legion, squad-40, coruscant | last:s0000
+ennix-devian.md | Devian, the Kaarenth Impaler | Vader-trained assassin who leads the Restored Empire; killed by Kir Kanos at Orinda, 13 ABY | rz7-6113-23, orinda, restored-empire, imperial-assassin, new-republic-era | last:s0000

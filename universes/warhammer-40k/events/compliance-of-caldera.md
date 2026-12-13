@@ -1,0 +1,8 @@
+# Compliance of Caldera
+type: event | src: canon | last: s0000 | tags: caldera, one-five-four-four, ibsen, iron-hands, salamanders, death-guard, ferrus-manus, vulkan, mortarion, eldar, nocturne, 30002
+one-line: Three Legions take a jungle world sheltered by the Eldar; Ferrus is shown his own death, and Vulkan burns the world and names the ash Caldera
+
+date: 30002-8-5 to 30002-9-2 (canon: Promethean Sun; Feat of Iron)   where: One-Five-Four-Four (Ibsen), a jungle world: its open plains and the deep jungle where the Eldar keep their warp-nodes; afterwards Caldera   who: Ferrus Manus and the Iron Hands; Vulkan and the Salamanders; Mortarion and the Death Guard; the world's human people and their Eldar protectors, among them two seers
+outcome: The world burned clean and its people killed rather than accept the Imperial Truth; renamed Caldera for later colonists; Ferrus has seen his death and dismissed it as a xenos trick.
+structure: The three Legions land on 8-5. The Iron Hands and Death Guard take the plains while the Salamanders push into the deep jungle after the Eldar's warp-nodes, the gates through which their protectors come and go. On 8-20 Ferrus, cut off from his sons in the dark, is met by two Eldar seers who show him a vision of his own death; he calls it a lie, breaks free and marches to join Vulkan. On 9-2 Vulkan breaks the last node and learns who the people are: Nocturnean stock, taken by Dark Eldar slavers and freed by craftworld kin, who settled them here. They refuse the Imperial Truth to the last. Vulkan has the world burned and gives the ash its new name.
+refs: Promethean Sun; Feat of Iron; timeline_crusade_30002-30003.md

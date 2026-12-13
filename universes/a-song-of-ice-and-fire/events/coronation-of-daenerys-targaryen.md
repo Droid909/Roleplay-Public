@@ -1,0 +1,14 @@
+# The coronation of Daenerys Targaryen
+type: event | src: canon | last: s0000 | tags: kings-landing, red-keep, throne-room, iron-throne, coronation, daenerys, tyrion, barristan, hand, queensguard, north, empty-chair
+one-line: Daenerys is crowned with black iron and red gold in the half-burned throne room before the kneeling lords of the south; Tyrion is named Hand, and a chair is left empty for the King in the North, who sends no one, 306-8-8
+
+date: 306-8-8   where: the throne room of the Red Keep, its roof broken by the fall of King's Landing   who: Daenerys; Tyrion; Ser Barristan Selmy; Missandei, Grey Worm; Arianne Martell for Dorne, Garlan Tyrell for Highgarden, the stormlords, Lady Velaryon and Lord Celtigar, Lord Bronn of Stokeworth, Harry Strickland for the Golden Company
+outcome: Daenerys is Queen of the Andals, the Rhoynar and the First Men on the Iron Throne. Tyrion is her Hand and Barristan Lord Commander of her Queensguard. The North is not sworn.
+structure:
+- **After the fall.** King's Landing fell on 306-7-12 with forty thousand of its people dead and a quarter of it burned. On 306-7-19 Daenerys walked into the throne room as snow fell through the broken roof onto the Iron Throne, touched its arm and did not sit (canon: GoT 8.06). On 306-7-21, from the Red Keep's steps, she told her host the war for the throne was won and the war for the living came next, and did not ask the city's forgiveness (canon: GoT 8.06).
+- **The tale.** Ravens from the Citadel told every castle that the dragon queen had burned King's Landing as her father would have; Marwyn told her whose hands wrote them (306-7-22). On 306-7-30, over the burned quarter, she told Missandei the realm had decided what she was and she would be it if she must.
+- **Oaths.** Daven Lannister knelt for the west by raven (306-7-27) and Oldtown opened its gates (306-8-2). On 306-8-4 the southern lords came in to kneel before the crowning. Tyrion asked to be named Hand before them, and she said she had never had another (306-8-5).
+- **The crowning, 306-8-8.** Daenerys was crowned before the kneeling lords with a plain crown of black iron and red gold forged in the Street of Steel. Tyrion was named Hand and Barristan Lord Commander, and the lords swore.
+- **The empty chair.** No northern lord came. She had a chair left empty below the throne for the King in the North.
+aftermath: At the first council on 306-8-9 Tyrion laid out the move north: the Unsullied by sea to White Harbor first, the Dothraki in relays, the Golden Company last, and the Reach's grain by sea; on 306-8-10 she ordered a tenth of the Reach's 305 harvest shipped north. She flew north on 306-10-16, leaving Tyrion to govern with Barristan as castellan, and died in the Battle of the Long Night (307-4-9).
+refs: canon: GoT 8.06; —

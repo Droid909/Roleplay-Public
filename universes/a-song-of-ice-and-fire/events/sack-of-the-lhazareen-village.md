@@ -1,0 +1,11 @@
+# The sack of the Lhazareen village
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, lhazar, lhazareen, dothraki, drogo, ogo, daenerys, mirri-maz-duur, slaves
+one-line: Drogo's khalasar meets Khal Ogo's at a Lhazareen town and destroys it; Drogo kills Ogo and his son, Daenerys claims the town's women, and the cut Drogo takes there leads to his death
+
+date: 301-10-31 (AGOT Daenerys VII)   where: a town of the Lhazareen, the Lamb Men, in Lhazar south-east of the Dothraki sea, by a temple of the Great Shepherd   who: Khal Drogo, Daenerys, Jorah Mormont, Qotho, Mago; Khal Ogo and his son Fogo with their khalasar; the godswife Mirri Maz Duur, the girl Eroeh and the townsfolk
+outcome: Ogo and Fogo are dead and their khalasar broken; the town is burned and its people taken for the slave markets; Daenerys keeps the women she claimed; Drogo's chest wound festers until he falls from his horse 301-11-14, and Mirri's blood magic leaves him empty and kills Daenerys's son (see drogos-death-and-the-dragons-birth.md) (AGOT Daenerys VIII–IX).
+structure: After the attempt on Daenerys's life in Vaes Dothrak, Drogo swore to cross the poison water and win the Iron Throne for his son, and led the khalasar south-east to take slaves to sell for ships. It entered Lhazar 301-10-20 (AGOT Daenerys VII).
+On 301-10-31 it came to a Lhazareen town as Khal Ogo's khalasar was sacking it. The two hosts fought among the burning houses. Drogo killed Ogo in the press and then his son Fogo, who had taken up the whip, and took a cut across the chest. Ogo's riders were broken and the town's people became Drogo's spoils.
+As the riders raped the women, Daenerys claimed them as her own slaves to stop it, against custom; her bloodriders and Jorah enforced it, and she took the girl Eroeh under her protection. Mago, one of Drogo's kos, complained to the khal that a foreign woman was taking his spoils; Drogo told him the khaleesi's will stood. Daenerys had the godswife Mirri Maz Duur, a healer, dress the khal's wound (AGOT Daenerys VII).
+On 301-11-8 Drogo tore off Mirri's poultice and had his own healers pack the wound with mud. It rotted on the march (AGOT Daenerys VIII).
+refs: AGOT Daenerys VII, VIII, IX

@@ -1,0 +1,8 @@
+# Hirogen seizure of Voyager
+type: event | src: canon | last: s0000 | tags: hirogen, voyager, holodeck, delta-quadrant, hunt
+one-line: Hirogen hunters hold Voyager for twelve days and hunt its crew in holodeck programs until the crew breaks free and a truce gives the Hirogen holodeck technology (2374-9)
+
+date: 2374-9-7 to 2374-9-19 (canon: VOY 4.18–4.19)   where: USS Voyager, Hirogen space   who: Karr, Turanj, Hirogen hunters; Janeway, Seven of Nine, the Doctor, Kim, Chakotay, Paris, Torres, Tuvok, Neelix
+outcome: Karr and Turanj dead; heavy losses on both sides; the surviving Hirogen take an optronic data core to build holodecks of their own (canon: VOY 4.19).
+structure: The Hirogen take the ship, lock away half the crew, set others to running it, and fit the rest with neural interfaces that make them live as holodeck characters with the safeties off; the Doctor heals them to be hunted again. Karr, seeing his people hunting themselves to extinction, means to use the technology to gather them on one world. In a 1944 Sainte Claire program Janeway leads a Resistance cell; Kim and the Doctor, made to widen the holoemitters across the ship, use a jamming signal in Seven's implant to reach a holodeck control (2374-9-17). The American assault breaks the holodeck wall; Nazi and Allied holograms spill through the decks; Janeway bombs the sickbay console that runs the interfaces (2374-9-18). Karr offers a truce; Turanj, joining the holographic Nazis, kills him; Janeway kills Turanj. Neelix and the Doctor lead holographic Klingons against the Nazis until the grid overloads (2374-9-19).
+refs: VOY 4.18, VOY 4.19

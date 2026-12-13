@@ -1,0 +1,13 @@
+# Titles, ranks and address
+type: system | src: canon | last: s0000 | tags: king, hand, small council, lords paramount, knights, maesters, address
+one-line: who holds what rank and how each is addressed
+
+## How it works
+The Iron Throne: a king or queen; the heir is a prince or princess, Crown Prince. The Hand of the King rules in the king's name and holds the king's seal. The small council has six offices beyond the Hand: Master of Coin, Master of Laws, Master of Ships, Grand Maester, Lord Commander of the Kingsguard, and Master of Whisperers (the Spider); all sit by the king's choice. The Kingsguard is seven sworn knights in white who guard the king for life. Lords paramount rule the seven kingdoms under the crown: Stark (North), Arryn (Vale), Tully (Riverlands), Lannister (Westerlands), Tyrell (Reach), Baratheon (Stormlands), Martell (Dorne); the Greyjoys hold the Iron Islands, the Targaryens the Crownlands. A lord paramount has bannermen (lesser lords) who owe him levies, hospitality and counsel; a castle has a steward, a master-at-arms, a maester, and a septon or septa. Knights are made by a knight with a sword and the Seven's vows (Rise, Ser); a lord may knight a squire; squires serve a knight for years. A hedge knight serves no lord. Maesters wear a chain of linked metals at the neck, a link for each study; a maester swears to serve one house and to give up house and name; the Citadel at Oldtown trains them. A septon or septa serves the Seven; a High Septon leads the Faith; the Faith Militant, the Sparrows, the Warrior's Sons are its arms. The Night's Watch: Lord Commander, First Ranger, First Builder, First Steward. Essos: a magister or archon, the Sealord of Braavos, triarchs in Volantis, a khal among the Dothraki (a khalasar's riders, blood-riders), a Great Master in Slaver's Bay.
+
+## Rendering
+Titles come before the name and are capitalized: Lord Commander Snow, Hand of the King, Ser Barristan. First address: Your Grace for a king, queen or dowager queen; Your Highness for a prince or princess; my lord and my lady for lords, ladies, nobles; ser for any knight, Ser Davos in third person; Maester and Septa; Brother in the Watch and the Faith; Lord Commander; Magister for a magister, Khal and Khaleesi among the Dothraki, Master for a slaver, Sealord for Braavos' ruler. Titles are used at length in court, "Lord Tywin Lannister, Hand of the King", then "Lord Tywin", then "my lord". A servant says "m'lord" and "m'lady".
+
+## Tables
+- Order of rank: king or queen; prince; Hand; lord paramount; lord; knight; maester, septon; smallfolk; slaves in Essos.
+- Income a year: a great lord 5,000+gd; a minor lord 500–1,000gd; a landed knight 100gd; a hedge knight 20gd.

@@ -1,0 +1,8 @@
+# Fall of Tollana
+type: event | src: canon | last: s0000 | tags: tollan, tanith, narim, travell, omoc, 2001
+one-line: the Tollan Curia, coerced by Tanith, offers Earth ion cannons as cover for phase-shift bombs meant for Earth; Narim wrecks the plot and Tanith's ships destroy Tollana
+
+date: 2001-8-21 to 2001-8-25 (Omoc's death 2001-6-21)   where: Tollana: Omoc's funeral, the Curia, Narim's house, Travell's office, a weapons warehouse, an ion cannon; SGC   who: SG-1; Narim; High Chancellor Travell; Omoc (murdered before the deal); Tanith and his ships; Hammond, Harriman
+outcome: the bombs destroyed in the warehouse; Tollana destroyed, its gate gone and fleeing ships shot down; Narim and Travell die with it; the Tollan as a people end; no cannons reach Earth
+structure: 8-21 SG-1 attends Omoc's funeral at his request; Travell hints at a new policy; Narim slips Carter a hologram: Omoc warned Earth was in danger → 8-22 Travell offers a cannon for Earth's trinium; Carter reckons Earth needs thirty-eight → 8-23 Narim shows Omoc's medics took twice the legal time to reach him; the Curia agrees to all thirty-eight; at Narim's house SG-1 finds Omoc's protest and erased minutes; Carter tags the trinium → 8-24 night: O'Neill and Teal'c track it to a weapons warehouse; Carter, Jackson and Narim break into Travell's office on Omoc's code and find Tanith's terms and the bombs; Travell's guards take them → 8-25 Tanith orders a bomb sent to Earth within thirty minutes; Narim seizes a cannon and destroys the warehouse; Tanith's ships begin destroying Tollana; Narim stays and sends SG-1 home; his last message cuts off
+refs: S5E09; timeline_2001_sg1a.md

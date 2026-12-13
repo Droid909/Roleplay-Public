@@ -1,0 +1,8 @@
+# Mortis
+type: event | src: canon | last: s0000 | tags: clone-wars, force, mortis, skywalker, chosen-one
+one-line: the Father, Son and Daughter of a pocket realm of the Force test Anakin, the Daughter and Father die, Anakin kills the Son, and three Jedi come back with a moment lost
+
+date: -20-3-26 (canon: TCW order)   where: Mortis, a realm outside the Chrelythiumn system   who: Skywalker, Kenobi, Tano, the Father, Son and Daughter, Qui-Gon's spirit, Rex
+outcome: balance restored on Mortis; the Father calls Skywalker the Chosen One; Skywalker's memory of the future is erased
+structure: a stale Jedi distress call pulls Skywalker, Kenobi and Tano from their shuttle into a crystal; Mortis has shifting land, light without a star and storms by night; time inside passes in seconds outside. The Daughter (light) leads Anakin to the Father (balance) in a mountain monastery; the Son (dark) hunts them. The Daughter sends Kenobi to the Altar for the Dagger of Mortis; Ahsoka, under the Son's influence, seizes it, the Son takes it from her, and the Daughter dies in the struggle; the Father buries her. Qui-Gon's spirit warns Obi-Wan and sends Anakin to the Well of the Dark Side, where the Son shows him his future and wins him over. The Father wipes Anakin's memory of it, turns the Dagger on himself to strip the Son of power, and Anakin's lightsaber kills the Son as he repents. The Father vanishes after naming Anakin the Chosen One and warning him of his own heart. The crystal shatters; they wake in the shuttle seconds after contact was lost (canon: TCW "Overlords", "Altar of Mortis", "Ghosts of Mortis").
+refs: TCW 3.15-3.17

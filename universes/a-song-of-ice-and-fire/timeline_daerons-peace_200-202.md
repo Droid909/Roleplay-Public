@@ -1,0 +1,157 @@
+# Timeline — Game of Thrones: Daeron's peace, the last summer and the autumn (200–202 AC)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, blackfyre, daeron-ii, baelor, bloodraven, bittersteel, second-sons, autumn, winter, timeline
+Anchor: see timeline.md (years AC, Y-M-D). Covers 200-1 to 202-12: the last summer of the long peace and the first autumn years: Egg born at Summerhall (200), Daeron II old among his books, Baelor ruling as Hand, Bloodraven and Shiera Seastar in their tower, Bittersteel a captain among the Second Sons, Daemon's sons growing in Tyrosh, Maekar's sons at Summerhall, Arlan and Dunk on the hedge circuits. Every moon has at least two dated events besides the State lines, most weeks one; State lines at moons 1, 4, 7 and 10. The era opens in timeline_blackfyre.md (196); shared ground in systems/targaryen-age.md.
+Before: timeline_daerons-peace.md (197 to 199). After: timeline_daerons-peace_203-205.md (203 to 205).
+Seasons: summer to 200-12; autumn 201–203.
+Travel used here: King's Landing to Tyrosh 8 days by sea; Tyrosh to the Disputed Lands 3 days by sea; King's Landing to Summerhall 12 days for a noble party; King's Landing to Oldtown 30 days for a noble party; winter halves land speeds; ravens 250 miles a day.
+Format: `- Y-M-D | event | where | who | src`
+
+## 200 AC
+- 200-1-1 | State, King's Landing: Daeron's sixteenth year; the court at peace; the hostages half grown | the Red Keep | Daeron II | —
+- 200-1-1 | State, the Reach and the Marches: the long summer's last year; good harvests | the Reach | — | —
+- 200-1-1 | State, Dorne: Maron ages; the Dornish union stands | Dorne | Maron Martell | —
+- 200-1-1 | State, the exiles: Bittersteel a captain of the Second Sons; Rohanne in Tyrosh | the Disputed Lands; Tyrosh | Bittersteel, Rohanne | —
+- 200-1-10 | Bittersteel and the Second Sons' captain quarrel over a captured Lysene noble; Bittersteel's men keep the ransom | the Disputed Lands | Bittersteel | —
+- 200-1-24 | Lord Beron Stark writes to King's Landing that the Skagosi peace holds and asks for nothing | Winterfell | Beron Stark | —
+- 200-2-12 | Maekar's fourth son, Aegon, born at Summerhall; he is given a dragon's egg at his birth, and his brothers call him Egg | Summerhall | Maekar, Dyanna Dayne, Egg | TWOIAF; D&E: The Mystery Knight
+- 200-2-20 | Maekar holds a feast at Summerhall for Egg's naming; Daeron, ten, falls asleep at the high table with a cup in his hand | Summerhall | Maekar, Egg, Daeron the Drunken | —
+- 200-2-27 | Arlan and Dunk ride from Raventree to Maidenpool for the spring fairs | the Riverlands | Arlan, Dunk | —
+- 200-3-8 | Daeron II sends Egg a silver rattle in the shape of a dragon; Aerion breaks it within the year | Summerhall | Daeron II, Egg, Aerion | —
+- 200-3-14 | Bloodraven's men take a Blackfyre letter-carrier at Maidenpool; Lord Mooton hands him over | Maidenpool | Bloodraven | —
+- 200-3-27 | A Lysene ship carrying a Blackfyre banner is turned away at Gulltown; Lord Donnel Arryn writes that the Vale wants no part of it | Gulltown | Donnel Arryn | —
+- 200-4-1 | State, King's Landing: the queen's Dornish ladies and Shiera Seastar the stars of court | the Red Keep | Myriah, Shiera | —
+- 200-4-1 | State, the Reach and the Marches: spring planting; a sickness among sheep in the Marches | the Dornish Marches | — | —
+- 200-4-1 | State, Dorne: prosperous; Dornish ships in the Narrow Sea | Dorne | — | —
+- 200-4-1 | State, the exiles: the Second Sons fight for Myr in the Disputed Lands; Bittersteel leads their horse | the Disputed Lands | Bittersteel | —
+- 200-4-15 | Ser Gwayne Corbray rides with Baelor to Dragonstone; they talk late of the Redgrass Field and of Daemon's last charge | Dragonstone | Gwayne Corbray, Baelor | —
+- 200-4-26 | Arlan and Dunk guard a Myrish lace merchant from Maidenpool to Duskendale and are paid in lace; Arlan sells it to a septa | Duskendale | Arlan, Dunk | —
+- 200-5-6 | Shiera Seastar wins a wager at court by naming the colour of a lord's smallclothes; the lord leaves King's Landing | the Red Keep | Shiera Seastar | —
+- 200-5-18 | A tourney at Maidenpool; Valarr, eleven, a squire, carries Baelor's lances | Maidenpool | Baelor, Valarr | —
+- 200-5-27 | Lord Damon Lannister brings his heir to court; the West's lords are thanked again for the war in a long feast | the Red Keep | Damon Lannister | —
+- 200-6-4 | Dunk, fourteen, grows two inches in a summer and outgrows Arlan's old tunic | the Riverlands | Dunk | —
+- 200-6-15 | Daeron's council debates the Iron Bank loan; Baelor pays it from the forfeits | the Red Keep | Baelor | —
+- 200-6-23 | Bloodraven rides the river roads with twenty Raven's Teeth, staying a night at Raventree with his mother's kin | Raventree Hall | Bloodraven | —
+- 200-7-1 | State, King's Landing: summer heat; the king long at his books | the Red Keep | Daeron II | —
+- 200-7-1 | State, the Reach and the Marches: a heavy harvest | the Reach | — | —
+- 200-7-1 | State, Dorne: a summer of trade; Planky Town busy with Lysene and Tyroshi ships; Tyroshi agents asking after Yronwood | Planky Town | Yronwood | —
+- 200-7-1 | State, the exiles: Bittersteel takes Lord Strickland's sons as his squires; Daemon, seven, begs to go and is refused | the Disputed Lands | Daemon II, Bittersteel | —
+- 200-7-9 | Ser Eustace Osgrey's last daughter, Alysanne, takes vows as a silent sister | Standfast | Eustace Osgrey, Alysanne Osgrey | —
+- 200-7-24 | Prince Maron Martell rides to King's Landing for the first time since the war, with Princess Daenerys; the king meets them at the gate | King's Landing | Maron Martell, Daenerys, Daeron II | —
+- 200-8-5 | The king's Dornish feast: Dornish and Marcher lords at one table; Maekar walks out before the sweets | the Red Keep | Daeron II, Maron Martell, Maekar | —
+- 200-8-16 | Lord Hayford's grandson comes to court as a page of the Hand | the Red Keep | Hayford, Baelor | —
+- 200-8-25 | Arlan and Dunk ride the Roseroad toward the Reach's harvest tourneys | the Roseroad | Arlan, Dunk | —
+- 200-9-4 | Daemon's son Daemon, seven, plays the fiddle for his mother's guests in Tyrosh and is praised; Haegon breaks a sword-master's finger at six | Tyrosh | Daemon II, Haegon, Rohanne | —
+- 200-9-13 | A record harvest in the Reach; Daeron grants a festival | the Reach | Daeron II | —
+- 200-9-27 | Arlan rides in the lists at a Tyrell harvest tourney and is unhorsed by a young Fossoway; Dunk catches the horse | Highgarden | Arlan, Dunk | —
+- 200-10-1 | State, King's Landing: feasting; the last summer harvest | the Red Keep | — | —
+- 200-10-1 | State, the Reach and the Marches: barns full, the maesters muttering of autumn | the Reach | — | —
+- 200-10-1 | State, Dorne: Princess Daenerys sends the queen dates, wine and a Dornish singer for the king's harvest feast | Sunspear | Daenerys, Myriah | —
+- 200-10-1 | State, the exiles: the Second Sons winter in Myr; Bittersteel quarrels with their captain | Myr | Bittersteel | —
+- 200-10-12 | Bittersteel puts two of his own knights to the sword for raping a Myrish farm girl; the Second Sons call him a fool and fear him | the Disputed Lands | Bittersteel | —
+- 200-10-27 | Prince Maron and Daenerys sail home from King's Landing with Valyrian silk and three of the king's maesters | King's Landing | Maron Martell, Daenerys | —
+- 200-11-6 | Lord Beron Stark's first son, Donnor, is three and already in the yard at Winterfell | Winterfell | Beron Stark, Donnor Stark | —
+- 200-11-14 | Redgrass anniversary; Maekar comes to court for it | the Red Keep | Maekar | —
+- 200-11-25 | Arlan and Dunk winter at Bitterbridge, Arlan taking a sellsword's wage from Lord Caswell | Bitterbridge | Arlan, Dunk | —
+- 200-12-6 | Aerys, the scholar prince, is given his own seat on the council and falls asleep in it | the Red Keep | Aerys | —
+- 200-12-20 | The Citadel's conclave meets; the white raven will fly in the first moon | Oldtown | — | —
+
+## 201 AC: autumn
+- 201-1-1 | State, King's Landing: the Citadel's white ravens fly: autumn. Daeron, 48, greying, reads late by candle and leaves the realm to Baelor; Bloodraven's council seat is the one men fear; Lord Butterwell, Hand no more since 196, sulks at Whitewalls; the hostages of 196 are youths at their lessons in the Red Keep | the Red Keep | Daeron II, Baelor, Bloodraven | —
+- 201-1-1 | State, the Reach and the Marches: barns full from the long summer; lords lay in stores at the maesters' word; Peake at Starpike and Osgrey at Standfast poorer every year | the Reach | Peake, Osgrey | —
+- 201-1-1 | State, Dorne: Prince Maron Martell old and short of breath at Sunspear; Princess Daenerys sits his audiences beside him | Sunspear | Maron Martell, Daenerys | —
+- 201-1-1 | State, the exiles: Bittersteel a captain of horse among the Second Sons in the Disputed Lands; in Tyrosh, Daemon (8) sings and dreams and Haegon (7) lives in the training yard | the Disputed Lands; Tyrosh | Bittersteel, Daemon II, Haegon | —
+- 201-1-6 | The Citadel's white ravens fly: autumn has come | Oldtown | — | —
+- 201-1-13 | Baelor's council sets the crown's granaries to buy at harvest prices for the winter that must follow | the Red Keep | Baelor | —
+- 201-1-27 | Arlan and Dunk ride the Ocean Road from Bitterbridge to Oldtown with a Citadel archmaester's books in a cart | the Reach | Arlan, Dunk | —
+- 201-2-14 | Baelor names a new master of coin, a Lannisport banker's son, to find gold for the winter granaries; the old lords sneer at a merchant on the council | the Red Keep | Baelor, Daeron II | —
+- 201-2-21 | At Oldtown Dunk sees the Hightower for the first time and asks Arlan if dragons nested at its top | Oldtown | Dunk, Arlan | —
+- 201-2-28 | Bittersteel's company wins the Second Sons' vote to take a Volantene contract; Bittersteel leads the horse | the Disputed Lands | Bittersteel | —
+- 201-3-6 | Daemon II, eight, writes a letter in a child's hand to his uncle Daeron asking to come home; Rohanne burns it before it sails | Tyrosh | Daemon II, Rohanne | —
+- 201-3-12 | Valarr, twelve, becomes his father's squire and polishes Breakspear's black plate | the Red Keep | Valarr, Baelor | —
+- 201-3-27 | Ser Gwayne Corbray rides the Kingsguard's spring tourney at Rosby and breaks a lance on Lyonel Baratheon, fourteen, who laughs | Rosby | Gwayne Corbray, Lyonel Baratheon | —
+- 201-4-1 | State, King's Landing: autumn spring, mild; the court calls Valarr the Young Prince; Dornish lords at the queen's table, Marcher lords sour at it | the Red Keep | Valarr, Myriah | —
+- 201-4-1 | State, the Reach and the Marches: winter wheat in; the Roseroad busy with grain carts north to the city's granaries | the Reach | — | —
+- 201-4-1 | State, Dorne: Princess Daenerys's galleys hunt Stepstones pirates off the Broken Arm | Dorne | Daenerys | —
+- 201-4-1 | State, the exiles: the Second Sons fight for Myr against Lys; Bittersteel's charge breaks a Lysene camp near the Rhoyne's mouth | the Disputed Lands | Bittersteel | —
+- 201-4-12 | Arlan and Dunk ride north from Oldtown along the Honeywine and the Mander | the Reach | Arlan, Dunk | —
+- 201-4-26 | Lord Gormon Peake writes to the king asking leave to rebuild Starpike's broken gate; Bloodraven counsels no and Baelor grants it | the Red Keep | Gormon Peake, Bloodraven, Baelor | —
+- 201-5-8 | Bloodraven's spies report Daemon's widow ill in Tyrosh; Bloodraven tells Daeron, who sends a maester she does not receive | Tyrosh | Bloodraven, Daeron II, Rohanne | —
+- 201-5-17 | A tourney in King's Landing for the king's name day; Baelor rides down three of his father's Kingsguard in turn | King's Landing | Baelor | —
+- 201-5-29 | Arlan and Dunk serve Ser Eustace Osgrey a moon at Standfast; Dunk thinks the old man the saddest knight in the Reach | Standfast | Arlan, Dunk, Eustace Osgrey | —
+- 201-6-6 | Prince Maekar loses a horse in the Prince's Pass to a Dornish arrow and burns the archers' village in return; Maron writes to Daeron in anger | the Prince's Pass | Maekar, Maron Martell | —
+- 201-6-20 | Bloodraven's men stop a Tyroshi galley at Duskendale carrying Blackfyre gold for the river lords; Lord Bracken pays a heavy fine to keep his head | Duskendale | Bloodraven, Bracken | —
+- 201-6-27 | Daeron writes to Maekar to keep the peace with Dorne; Maekar sends back three words: as you command | Summerhall | Daeron II, Maekar | —
+- 201-7-1 | State, King's Landing: the hostages near grown and restless; two Oakheart boys caught dicing with gold cloaks for their freedom | the Red Keep | — | —
+- 201-7-1 | State, the Reach and the Marches: the first autumn harvest smaller than summer's but sound; hedge knights on the tourney roads | the Reach | — | —
+- 201-7-1 | State, Dorne: a quiet season; Yronwood marries a daughter into House Dayne | Dorne | Yronwood | —
+- 201-7-1 | State, the exiles: Daemon learns the fiddle from a Tyroshi singer and talks of dragons; Haegon fights the other boys with wooden swords | Tyrosh | Daemon II, Haegon | —
+- 201-7-8 | The Lord of Coldmoat, Wyman Webber, quarrels with Osgrey over the Chequy Water's fish; Arlan and Dunk are gone by then | Coldmoat | Wyman Webber, Eustace Osgrey | —
+- 201-7-22 | Baelor tilts at a tourney at Duskendale and gives his prize to the widow of a Kingsguard knight | Duskendale | Baelor | —
+- 201-8-5 | Arlan and Dunk ride north through the Reach to Bitterbridge and up the Roseroad | the Roseroad | Arlan, Dunk | —
+- 201-8-15 | Maekar's eldest son Daeron, eleven, goes to squire at Starfall among his mother's kin | Starfall | Daeron the Drunken, Dyanna Dayne | —
+- 201-8-26 | Aerion, ten, runs a page through the arm with a blunted sword in the Summerhall yard and laughs; Maekar takes his horse for a moon | Summerhall | Aerion, Maekar | —
+- 201-9-8 | Lord Beron Stark sends Winterfell's tithe of grain to the Night's Watch early, against the coming winter | Winterfell | Beron Stark | —
+- 201-9-22 | The harvest in; lords seal their granaries by the maesters' counsel | the Reach | — | —
+- 201-9-29 | Arlan and Dunk ride in the harvest mêlée at Maidenpool; Dunk, fifteen, takes his first blow from a knight and keeps his feet | Maidenpool | Arlan, Dunk | —
+- 201-10-1 | State, King's Landing: rains; Daeron writes on Dornish law and sends the treatise to the Citadel | the Red Keep | Daeron II | —
+- 201-10-1 | State, the Reach and the Marches: autumn rains; the Mander high; roads to mud | the Reach | — | —
+- 201-10-1 | State, Dorne: Maron Martell abed; Daenerys rules in his name | Sunspear | Maron Martell, Daenerys | —
+- 201-10-1 | State, the exiles: the Second Sons winter in Myr on Myrish coin | Myr | Bittersteel | —
+- 201-10-6 | Bloodraven names a new captain of the Raven's Teeth, a Blackwood cousin; the archers take the Red Keep's western towers | the Red Keep | Bloodraven | —
+- 201-10-20 | The king receives a Qartheen envoy with a gift of jade and a tale of dragons in the east; Aerys asks him a hundred questions | the Red Keep | Daeron II, Aerys | —
+- 201-11-5 | Arlan and Dunk winter at a lordling's hall on the Trident; Dunk learns to read a little from the lord's septon | the Riverlands | Arlan, Dunk | —
+- 201-11-14 | Fifth anniversary of the Redgrass Field: Baelor and Maekar hear the septons at the field's stone sept together | the Redgrass Field | Baelor, Maekar | —
+- 201-11-26 | Bittersteel winters in Volantis with the Second Sons and sees the Old Blood's elephants in the streets | Volantis | Bittersteel | —
+- 201-12-5 | Prince Rhaegel and Alys keep the year's end at the Eyrie; Rhaegel walks the high road barefoot and is carried back | the Eyrie | Rhaegel, Alys Arryn | —
+- 201-12-18 | At Summerhall Aerion, ten, sets a stable cat alight to see it burn like a dragon's foe; Maekar beats him | Summerhall | Aerion, Maekar | —
+- 201-12-27 | Daeron's year's-end council: the granaries a third full; Baelor says it is not enough | the Red Keep | Daeron II, Baelor | —
+
+## 202 AC
+- 202-1-1 | State, King's Landing: autumn; the court calm; Bloodraven's power quiet and wide, his spies said to be birds and beasts as well as men | the Red Keep | Bloodraven | TWOIAF
+- 202-1-1 | State, the Reach and the Marches: wet winter wheat; bread dearer by a penny | the Reach | — | —
+- 202-1-1 | State, Dorne: Maron up again; Sunspear's court lively | Sunspear | Maron Martell | —
+- 202-1-1 | State, the exiles: Daemon, nine, dreams a dragon hatching and tells Rohanne; she tells Bittersteel, who has no use for dreams | Tyrosh | Daemon II, Rohanne, Bittersteel | —
+- 202-1-10 | Bittersteel's company fights for Volantis against Lysene sellswords on the Rhoyne and is paid in elephants' ivory | the Rhoyne | Bittersteel | —
+- 202-1-24 | Arlan and Dunk ride from the Trident to King's Landing to see the year's first tourney | the Kingsroad | Arlan, Dunk | —
+- 202-2-3 | Ser Arlan shows Dunk the Flea Bottom street he was born in; Dunk will not get off his horse | King's Landing | Arlan, Dunk | —
+- 202-2-10 | Rhaegel's wife Alys bears a daughter, Daenora, at the Red Keep | the Red Keep | Rhaegel, Alys Arryn, Daenora | TWOIAF
+- 202-2-24 | Shiera Seastar falls ill and Bloodraven sits with her a week; the council goes without its master of whisperers | the Red Keep | Shiera Seastar, Bloodraven | —
+- 202-3-8 | Lord Leo Tyrell keeps Highgarden's granaries full and sells at a high price to the Marcher lords; Baelor writes to him sharply | Highgarden | Leo Tyrell, Baelor | —
+- 202-3-17 | A maid of Rohanne's house, in Bloodraven's pay, sends him word of the boy's dream | the Red Keep | Bloodraven, Daemon II | —
+- 202-3-29 | Arlan and Dunk ride with Lord Mooton's men against a Crackclaw Point robber knight and hang him at Maidenpool | Maidenpool | Arlan, Dunk | —
+- 202-4-1 | State, King's Landing: Valarr jousts at the quintain with his father every morning; Aerys reads Valyrian scrolls the Citadel lends him | the Red Keep | Valarr, Baelor, Aerys | —
+- 202-4-1 | State, the Reach and the Marches: spring sowing in an autumn year; peace on the roads | the Reach | — | —
+- 202-4-1 | State, Dorne: Dornish spice and wine up the Boneway to Summerhall and the Marches | Dorne | — | —
+- 202-4-1 | State, the exiles: Bittersteel sells the Second Sons' horse to Volantis for a war with Lys | the Disputed Lands | Bittersteel | —
+- 202-4-12 | Daemon II, nine, rides badly in Bittersteel's yard; Haegon, eight, rides well and takes his brother's horse | Tyrosh | Daemon II, Haegon, Bittersteel | —
+- 202-4-26 | Lord Beron Stark rides to White Harbor and feasts with Lord Manderly; they plan watch-ships for the Bite against the ironmen | White Harbor | Beron Stark | —
+- 202-5-6 | Arlan and Dunk ride the Highgarden tourney's road; Arlan gets a cracked rib in the mêlée and Dunk carries his armour | the Roseroad | Arlan, Dunk | —
+- 202-5-14 | A tourney at Highgarden for Lord Leo Tyrell's son's naming; Baelor wins the joust | Highgarden | Baelor, Leo Tyrell | —
+- 202-5-27 | Aerion, eleven, is sent to court as a page and bullies the hostage boys; Ser Gwayne beats him with the flat of a sword | the Red Keep | Aerion, Gwayne Corbray | —
+- 202-6-5 | Lord Gormon Peake marries his son Gareth to a Costayne girl; Bloodraven's man is at the wedding as a singer | Starpike | Gormon Peake, Gareth Peake, Bloodraven | —
+- 202-6-19 | Three Oldtown plotters of 198 die on the Wall; Daeron sends the Night's Watch wine and thanks | Castle Black | Daeron II | —
+- 202-6-26 | Bittersteel brings his share of the Volantene pay to Tyrosh and buys Rohanne's manse a new roof | Tyrosh | Bittersteel, Rohanne | —
+- 202-7-1 | State, King's Landing: a warm autumn summer; the king long at his books, the Hand long at his council | the Red Keep | Daeron II, Baelor | —
+- 202-7-1 | State, the Reach and the Marches: a middling harvest coming | the Reach | — | —
+- 202-7-1 | State, Dorne: quiet; Yronwood's heir home from Sunspear, a hostage no longer | Yronwood | Yronwood | —
+- 202-7-1 | State, the exiles: Haegon, eight, rides his first destrier in the yard of Rohanne's manse; Bittersteel, home on leave, praises him | Tyrosh | Haegon, Bittersteel | —
+- 202-7-10 | Prince Maekar rides the Marches against a Dornish raiding band and hangs them at Nightsong; Lord Caron feasts him | Nightsong | Maekar | —
+- 202-7-24 | Arlan and Dunk ride through the Kingswood to Storm's End; Lyonel Baratheon, fifteen, beats Dunk at wrestling and pays for his ale | Storm's End | Arlan, Dunk, Lyonel Baratheon | —
+- 202-8-7 | Baelor's Hand's court pardons a dozen hedge knights who rode for the Black Dragon and gives them back their spurs | the Red Keep | Baelor | —
+- 202-8-21 | Baelor lets the eldest hostages of 196 wed into loyal houses; Bloodraven objects at council | the Red Keep | Baelor, Bloodraven | —
+- 202-8-28 | Arlan and Dunk take service with Lord Penrose against Marcher bandits; Dunk, sixteen, is as tall as Arlan | Parchments | Arlan, Dunk | —
+- 202-9-4 | Queen Myriah's Dornish ladies hold a feast of the first fruits; the court eats peppers that bring tears to the Hand's eyes | the Red Keep | Myriah, Baelor | —
+- 202-9-18 | The second autumn harvest in; Lord Leo Tyrell sends a tithe of it to the crown's granaries in King's Landing | the Reach | Leo Tyrell | —
+- 202-9-25 | Bloodraven's spies report the Second Sons' captain dead of a flux; Bittersteel is not chosen in his place | the Disputed Lands | Bloodraven, Bittersteel | —
+- 202-10-1 | State, King's Landing: the king sides with Bloodraven: the hostages stay at court, wed or not | the Red Keep | Daeron II, Bloodraven, Baelor | —
+- 202-10-1 | State, the Reach and the Marches: cool; stores laid; Lord Ashford's granaries the best in the south Reach | Ashford | — | —
+- 202-10-1 | State, Dorne: Princess Daenerys holds a Dornish tourney at Sunspear for her son | Sunspear | Daenerys | —
+- 202-10-1 | State, the exiles: a hard season; Bittersteel loses a third of his horse to Lysene elephants | the Disputed Lands | Bittersteel | —
+- 202-10-8 | Arlan and Dunk ride north from Parchments to winter in the Riverlands | the Kingsroad | Arlan, Dunk | —
+- 202-10-22 | Prince Aerys keeps his wife's name-day by reading to her from a history of Valyria; she weeps, and the court laughs | the Red Keep | Aerys, Aelinor Penrose | —
+- 202-11-3 | Ser Eustace Osgrey and Lord Wyman Webber trade insults at a Goldengrove feast; Lord Rowan seats them at opposite ends | Goldengrove | Eustace Osgrey, Wyman Webber | —
+- 202-11-14 | Redgrass anniversary: old Black Dragon men drink to Daemon at Starpike; Bloodraven's man writes down their names | Starpike | Peake, Bloodraven | —
+- 202-11-24 | Arlan and Dunk winter at Fairmarket, Arlan selling his sword to a merchant guild | Fairmarket | Arlan, Dunk | —
+- 202-12-8 | Ser Gwayne Corbray loses two Kingsguard brothers to a winter fever; Daeron names Ser Roland Crakehall and Ser Donnel of Duskendale to the white | the Red Keep | Gwayne Corbray, Roland Crakehall, Donnel of Duskendale, Daeron II | —
+- 202-12-20 | Daeron falls ill with a chest fever and is up again by the year's turn | the Red Keep | Daeron II | —
+- 202-12-29 | Bittersteel winters in Tyrosh with Daemon's sons; Haegon asks him to tell the Redgrass Field again | Tyrosh | Bittersteel, Haegon | —

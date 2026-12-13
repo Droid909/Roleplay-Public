@@ -1,0 +1,8 @@
+# Ambush at Kestavel
+type: event | src: canon | last: s0000 | tags: kestavel, lucky-twilek, vader, kai-hudorra, beyghor-sahdett, uhumele, dark-times
+one-line: The Uhumele's trap for Vader at the Lucky Twi'lek kills his troops but costs Kai Hudorra his life while Dass Jennir is carried away drugged
+
+date: -19-13-17 to -19-13-18 (canon: A Spark Remains 1–5)   where: Kestavel, the Lucky Twi'lek casino and its access bridge   who: Dass Jennir, Kai Hudorra (dies), Beyghor Sahdett (dies), the Uhumele crew, Ko Vakier (dies), Mezgraf (maimed), Ember Chankeli, Vader, Gregg, Falco Sang, stormtroopers and walkers
+outcome: Hudorra and Sahdett dead and the casino destroyed; Vader survives and counts the two Jedi dead a success; Dass and the Uhumele escape; Palpatine's lesson to Vader is served.
+structure: Dass brings the crew and Sahdett to Hudorra, who sees through the Verpine at once; the two Masters beat and bind him after a running duel through the casino in which Ko Vakier dies and Mezgraf loses a hand, and Sahdett admits Vader is coming. Dass plans to fight alone with Hudorra and mind-calms the crew into leaving; Hudorra instead drugs Dass's tea and has him carried off. Vader's force crosses the only bridge; it has been soaked in fuel and is fired under troopers and walkers. Vader leaps to the cliff, kills Hudorra in the hall, takes the reactor trigger from him, finds the bound Sahdett calling Sidious master and kills him, and in doing so sets off the reactor. Gregg watches the blast from afar; Sang, chasing the Uhumele, turns back to drag Vader from the ruins. Aboard, Dass plays Hudorra's farewell.
+refs: Dark Times—A Spark Remains 1–5

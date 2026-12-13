@@ -1,0 +1,161 @@
+# Timeline — 301 AC: The King in the North (Ninth to Twelfth Moon)
+type: timeline | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, timeline, ac, north, the-wall, beyond-the-wall, riverlands, westerlands, crownlands, stormlands, reach, vale, iron-islands, dorne, essos
+
+Anchor: see timeline.md (years AC, Y-M-D). Joffrey sits the Iron Throne with Ned in the black cells and Sansa a hostage; Jaime's host has broken the river lords at the Golden Tooth and Gregor's raiders burn the Riverlands; the northern lords gather at Winterfell under Robb; Renly and Stannis have left the capital; and Drogo's khalasar rides south-east from Vaes Dothrak. This part covers Robb's march south, the Frey pact, the Green Fork, the Whispering Wood and the Camps, Ned's execution, Drogo's death and the birth of the dragons under the red comet, and Robb's proclamation as King in the North (AGOT, ACOK, GoT 1.08–1.10).
+Before: timeline_301_b.md
+After: timeline_302.md
+Format: `- Y-M-D | event | where | who | src`
+
+## Ninth Moon 301
+- 301-9-1 | State, the North: Robb's banners gather at Winterfell; the wolfswood and the barrowlands empty of fighting men | Winterfell | Robb, Bran | —
+- 301-9-1 | State, the Riverlands: Gregor burns the Red Fork's villages; Jaime's host comes down from the Golden Tooth on Riverrun; Edmure gathers the river lords beneath his walls; Walder Frey closes the Twins and waits | the Riverlands | Gregor Clegane, Jaime, Edmure Tully, Walder Frey | —
+- 301-9-1 | State, the Westerlands: Tywin's main host, twenty thousand, gathers at Lannisport to follow Jaime east | Lannisport | Tywin, Kevan Lannister | —
+- 301-9-1 | State, the Crownlands: Joffrey king and Cersei regent; Ned in the black cells; Tywin named Hand but in the field; Barristan and Arya hidden in the city; Sansa a hostage in Maegor's Holdfast | King's Landing | Joffrey, Cersei, Ned, Sansa, Arya, Barristan | —
+- 301-9-1 | State, the Stormlands: Renly, at Highgarden, calls the storm lords to him; Stannis gathers ships on Dragonstone and keeps silent | Highgarden; Dragonstone | Renly, Stannis | —
+- 301-9-1 | State, the Reach: Highgarden feasts Renly and talks of a queen | Highgarden | Mace Tyrell, Loras, Margaery, Olenna, Renly | —
+- 301-9-1 | State, the Vale: Lysa shuts the Bloody Gate to Stark and Lannister alike | the Eyrie | Lysa Arryn | —
+- 301-9-1 | State, the Iron Islands: Balon hears of Robert's death and orders his shipwrights to work | Pyke | Balon Greyjoy | —
+- 301-9-1 | State, Dorne: Doran hears of Robert's death and of Ned's fall, and keeps his spears at home | Sunspear | Doran Martell | —
+- 301-9-1 | State, the Wall: the dead have walked in Castle Black; Mormont plans a great ranging to find Benjen and learn what comes | Castle Black | Jeor Mormont, Jon, Sam | —
+- 301-9-1 | State, beyond the Wall: Benjen lost; Mance's host swells in the Frostfangs | beyond the Wall | Mance Rayder | —
+- 301-9-1 | State, Essos: Drogo's khalasar rides south-east across the grass toward Lhazar; Illyrio, home in Pentos, writes to Varys | the Dothraki Sea; Pentos | Drogo, Daenerys, Jorah, Illyrio | —
+- 301-9-2 | Catelyn, Rodrik and Brynden reach Gulltown and hire a ship north | Gulltown | Catelyn, Rodrik Cassel, Brynden Tully | AGOT Catelyn VIII
+- 301-9-3 | Jaime's host smashes Edmure's river lords beneath the walls of Riverrun and takes Edmure captive with many of his knights; Tytos Blackwood gets inside the castle with the remnant | Riverrun | Jaime, Edmure Tully (captured), Tytos Blackwood | AGOT Catelyn VIII
+- 301-9-4 | Jaime lays siege to Riverrun in three camps, north of the Tumblestone, between the rivers and across the Red Fork; the Tullys flood the moat and make the castle an island | Riverrun | Jaime, Tytos Blackwood, Hoster Tully, Andros Brax, Forley Prester | AGOT Catelyn IX
+- 301-9-4 | Lord Gregor Forrester answers Robb's call with the Glovers; Rodrik Forrester, told to stay and guard Ironrath, rides anyway and leads the Forrester horse | Ironrath | Gregor Forrester, Rodrik Forrester | GoT:TT 1
+- 301-9-4 | Catelyn's party sails from Gulltown north round the Fingers for White Harbor | Gulltown | Catelyn, Rodrik Cassel, Brynden Tully | —
+- 301-9-6 | Lords arrive at Winterfell by the day: Rickard Karstark with his sons, Roose Bolton from the Dreadfort, Maege Mormont from Bear Island with her daughter Dacey | Winterfell | Rickard Karstark, Roose Bolton, Maege Mormont, Dacey Mormont | AGOT Bran VI
+- 301-9-8 | Robb feasts his bannermen in Winterfell's hall; the Greatjon threatens to take his men home rather than march behind the Hornwoods and Cerwyns, draws steel, and Grey Wind takes two of his fingers; the Greatjon laughs and becomes Robb's man | Winterfell | Robb, Greatjon Umber, Galbart Glover, Rickard Karstark, Roose Bolton, Maege Mormont, Medger Cerwyn, Halys Hornwood, Helman Tallhart, Bran, Theon | AGOT Bran VI
+- 301-9-10 | Robb names Bran lord of Winterfell in his absence with Luwin to counsel him; Bran hears the lords' grievances and sees how little men expect of a cripple | Winterfell | Robb, Bran, Luwin | AGOT Bran VI
+- 301-9-10 | Gregor's riders burn the villages of the Gods Eye country and leave none living to carry word | the Riverlands | Gregor Clegane | —
+- 301-9-11 | Robb takes leave of Bran and Rickon, who screams that he will never come back; Osha, chained in the godswood, tells Bran the old gods hear him and that Robb should march north, not south | Winterfell | Robb, Bran, Rickon, Osha, Hodor | AGOT Bran VI
+- 301-9-12 | Robb marches south from Winterfell with the northern host, Theon and the Greatjon at his side, leaving Bran with Luwin and a thin garrison | Winterfell | Robb, Theon, Greatjon Umber, Roose Bolton, Rickard Karstark, Bran | AGOT Bran VI
+- 301-9-14 | Tywin's host crosses the Red Fork into the Riverlands below the Golden Tooth, foraging and burning as it marches east | the Riverlands | Tywin, Kevan Lannister, Gregor Clegane | AGOT Catelyn VIII
+- 301-9-15 | Ser Alliser Thorne lands at King's Landing with the dead man's hand in its jar; the queen's council keeps him waiting in the yards for an audience that does not come | King's Landing | Alliser Thorne | ACOK Tyrion II
+- 301-9-16 | A raven tells the Wall that Robb has called the North to war; Sam tells Jon; that night Aemon tells Jon he is a Targaryen, that he once stood aside while his house was butchered, and that the Watch's vows are tested only when they hurt | Castle Black | Sam, Jon, Aemon | AGOT Jon VIII
+- 301-9-16 | Catelyn lands at White Harbor; Lord Wyman Manderly feasts her and pledges his sons and his knights to Robb | White Harbor | Catelyn, Wyman Manderly, Wylis Manderly, Wendel Manderly, Brynden Tully, Rodrik Cassel | AGOT Catelyn VIII
+- 301-9-17 | Ser Rodrik rides from White Harbor for Winterfell to keep it for Bran | White Harbor | Rodrik Cassel | AGOT Catelyn VIII
+- 301-9-18 | Varys tells Cersei's council that Robb's host is marching; Cersei laughs that a boy of eighteen leads it | King's Landing | Varys, Cersei | —
+- 301-9-20 | Robb's host marches down the Kingsroad through the barrowlands, twelve leagues a day | the North | Robb, Greatjon Umber | —
+- 301-9-20 | Tyrion, Bronn and the Stone Crows go from clan to clan in the high valleys, winning Milk Snakes, Moon Brothers, Black Ears and Burned Men to the Lannister cause with promises of steel | the Mountains of the Moon | Tyrion, Bronn, Shagga, Timett, Chella, Conn | AGOT Tyrion VII
+- 301-9-22 | Ned lies in a black cell beneath the Red Keep, his leg festering, counting days by the gaoler's visits | King's Landing | Ned | AGOT Eddard XV
+- 301-9-24 | The khalasar crosses the grass far south-east of the Mother of Mountains toward Lhazar, raiding nothing yet | the Dothraki Sea | Drogo, Daenerys | —
+- 301-9-25 | Brynden rides from White Harbor ahead of Catelyn to scout the Neck and the Riverlands for Robb | White Harbor | Brynden Tully | AGOT Catelyn VIII
+- 301-9-28 | Sansa, a hostage in Maegor's Holdfast, keeps to her chambers and her prayers, waiting on Joffrey's word | King's Landing | Sansa | —
+- 301-9-29 | Ser Rodrik reaches Winterfell and takes up the castellan's office for Bran | Winterfell | Rodrik Cassel, Bran, Luwin | AGOT Bran VII
+- 301-9-30 | Illyrio's letter reaches Sunspear: Viserys is dead in Vaes Dothrak, and the pact that promised Arianne to him is void; Doran tells no one | Sunspear | Doran Martell | —
+
+## Tenth Moon 301
+- 301-10-1 | State, the North: Bran holds Winterfell with Rodrik as castellan and Luwin at his side; Osha serves in the kitchens in chains; the fighting men on the Kingsroad south with Robb | Winterfell | Bran, Rickon, Rodrik Cassel, Luwin, Osha | —
+- 301-10-1 | State, the Riverlands: Jaime besieges Riverrun with Edmure his captive; Gregor burns the villages; Tywin's host marches east across the riverlands toward the Kingsroad; Walder Frey sits at the Twins and waits | the Riverlands | Gregor Clegane, Jaime, Edmure Tully, Tywin, Walder Frey | —
+- 301-10-1 | State, the Westerlands: its strength in the field with Tywin and Jaime; Casterly Rock held by a small garrison | Casterly Rock | — | —
+- 301-10-1 | State, the Crownlands: Cersei rules through Joffrey; the small council the queen's; Arya loose in the city | King's Landing | Joffrey, Cersei, Ned, Sansa, Arya | —
+- 301-10-1 | State, the Stormlands: Storm's End holds for Renly; the storm lords ride to Highgarden | Storm's End | Renly | —
+- 301-10-1 | State, the Reach: Highgarden gathers its host for Renly | Highgarden | Mace Tyrell, Loras, Margaery, Renly | —
+- 301-10-1 | State, the Vale: Lysa refuses both the Starks and the throne | the Eyrie | Lysa Arryn | —
+- 301-10-1 | State, the Iron Islands: longships building on every shore of Pyke and Great Wyk | Pyke | Balon Greyjoy | —
+- 301-10-1 | State, Dorne: Doran waits | Sunspear | Doran Martell | —
+- 301-10-1 | State, the Wall: Mormont gathers horses, oil and arrows for a great ranging | Castle Black | Jeor Mormont, Jon, Sam | —
+- 301-10-1 | State, beyond the Wall: Mance's host gathering | beyond the Wall | Mance Rayder | —
+- 301-10-1 | State, Essos: the khalasar nears the Lhazareen hill towns | the Dothraki Sea | Drogo, Daenerys, Jorah | —
+- 301-10-3 | Beric's survivors, fewer than forty, strike at Gregor's foragers by night on the Red Fork | the Riverlands | Beric Dondarrion, Thoros, Harwin, Anguy | ASOS Arya VI
+- 301-10-5 | Renly weds Margaery Tyrell at Highgarden and is crowned king there before the lords of the Reach and the storm lords | Highgarden | Renly, Margaery, Loras, Mace Tyrell, Olenna | ACOK Catelyn II
+- 301-10-8 | Catelyn marches from White Harbor for the Neck with Ser Wylis and Ser Wendel Manderly and fifteen hundred men | White Harbor | Catelyn, Wylis Manderly, Wendel Manderly | AGOT Catelyn VIII
+- 301-10-8 | Tyrion, Bronn and three hundred clansmen come down out of the mountains into the riverlands | the Riverlands | Tyrion, Bronn, Shagga, Timett, Chella | AGOT Tyrion VII
+- 301-10-10 | Roose Bolton and the Greatjon lead the host's van along the Kingsroad's last northern leagues to the Neck | the North | Roose Bolton, Greatjon Umber | —
+- 301-10-12 | Cersei and Pycelle send Tywin the queen's letters; the gold cloaks swell on Lannister coin | King's Landing | Cersei, Pycelle, Janos Slynt | —
+- 301-10-14 | Tyrion, Bronn and the clans reach Tywin's host camped at the Inn at the Crossroads; Tywin shows no joy that his son lives, takes the clans, and orders that Tyrion fight with them | the Inn at the Crossroads | Tyrion, Tywin, Kevan Lannister, Bronn, Shagga | AGOT Tyrion VII
+- 301-10-15 | Mormont's brothers ready the Great Ranging, gathering horses, oil and arrows from every castle on the Wall | Castle Black | Jeor Mormont, Jon, Sam | AGOT Jon VIII
+- 301-10-17 | Jaime's siege works close round Riverrun; Hoster weakens within | Riverrun | Jaime, Hoster Tully | —
+- 301-10-18 | Robb's host reaches Moat Cailin, three towers standing of the old fortress | Moat Cailin | Robb, Theon, Greatjon Umber, Roose Bolton | AGOT Catelyn VIII
+- 301-10-20 | The khalasar enters Lhazar, the land of the lamb men | Lhazar | Drogo, Daenerys, Jorah | AGOT Daenerys VII
+- 301-10-22 | Catelyn reaches Moat Cailin with the Manderlys; Robb holds himself back before his lords and embraces her alone; she tells him he must win | Moat Cailin | Catelyn, Robb, Wylis Manderly, Wendel Manderly | AGOT Catelyn VIII
+- 301-10-24 | Brynden returns with word of Jaime's siege and Edmure's capture, and of Tywin's host at the Inn at the Crossroads; Robb's council decides to cross at the Twins and break the siege, and lets a captured Lannister scout go to tell Tywin of twenty thousand northmen | Moat Cailin | Robb, Catelyn, Brynden Tully, Theon, Greatjon Umber, Roose Bolton, Rickard Karstark | AGOT Catelyn VIII
+- 301-10-26 | Robb's host marches into the Neck along the causeway, crannogmen guiding its scouts | the Neck | Robb, Catelyn | —
+- 301-10-28 | Ned, fevered in his cell, hears nothing of the war; Varys's last visit is a moon old | King's Landing | Ned | —
+- 301-10-31 | Drogo's khalasar meets Khal Ogo's at a Lhazareen town; Drogo kills Ogo and Ogo's son Fogo and takes a cut across the chest; Daenerys claims the town's women to stop the rapes, Mago complains to Drogo and is told the khaleesi's will stands; the godswife Mirri Maz Duur dresses the khal's wound | Lhazar | Daenerys, Drogo, Ogo (dies), Fogo (dies), Mago, Eroeh, Mirri Maz Duur, Jorah, Qotho | AGOT Daenerys VII
+
+## Eleventh Moon 301
+- 301-11-1 | State, the North: the host gone south through the Neck; Bran rules Winterfell with Rodrik and Luwin; the first frosts whiten the godswood at dawn | Winterfell | Bran, Rodrik Cassel, Luwin | —
+- 301-11-1 | State, the Riverlands: Riverrun besieged; Tywin's host camped at the Inn at the Crossroads, Gregor's riders out across the Gods Eye country | the Riverlands | Jaime, Tywin, Gregor Clegane | —
+- 301-11-1 | State, the Westerlands: quiet; Ser Stafford Lannister raises fresh levies | the Westerlands | Stafford Lannister | —
+- 301-11-1 | State, the Crownlands: the city hungry for news; Cersei waits on Tywin's victory | King's Landing | Cersei, Joffrey | —
+- 301-11-1 | State, the Stormlands: Renly's banners fly at Storm's End | Storm's End | Renly | —
+- 301-11-1 | State, the Reach: Renly's host musters at Highgarden | Highgarden | Renly, Mace Tyrell | —
+- 301-11-1 | State, the Vale: closed | the Eyrie | Lysa Arryn | —
+- 301-11-1 | State, the Iron Islands: Balon's longships fill Lordsport | Pyke | Balon Greyjoy | —
+- 301-11-1 | State, Dorne: quiet | Sunspear | Doran Martell | —
+- 301-11-1 | State, the Wall: the ranging readied | Castle Black | Jeor Mormont | —
+- 301-11-1 | State, beyond the Wall: the wildling villages near the Wall stand empty | beyond the Wall | — | —
+- 301-11-1 | State, Essos: Drogo's wound festers under the mud his healers have packed on it | Lhazar | Drogo, Daenerys | —
+- 301-11-4 | Robb's host comes out of the Neck into the riverlands north of the Twins | the Riverlands | Robb, Catelyn | —
+- 301-11-8 | Drogo tears off Mirri's poultice and has his own healers pack the wound with mud | Lhazar | Drogo, Mirri Maz Duur | AGOT Daenerys VIII
+- 301-11-10 | Stannis calls his Narrow Sea bannermen to Dragonstone, saying nothing yet of his claim | Dragonstone | Stannis | —
+- 301-11-12 | Tywin's scouts report the northmen out of the Neck and coming south on the Kingsroad | the Inn at the Crossroads | Tywin, Kevan Lannister | AGOT Tyrion VIII
+- 301-11-14 | Drogo, burning with fever, falls from his horse; Daenerys halts the khalasar and has Mirri try blood magic; his red stallion is killed in the tent; Qotho kills Daenerys's rider Quaro and dies on Jorah's sword, Aggo's arrow kills Cohollo and Rakharo and Jhogo kill Haggo; Daenerys's labour comes and she is carried into the tent where Mirri sings | Lhazar | Drogo, Daenerys, Mirri Maz Duur, Jorah, Qotho (dies), Quaro (dies), Cohollo (dies), Haggo (dies), Aggo, Rakharo, Jhogo | AGOT Daenerys VIII
+- 301-11-15 | Daenerys's son Rhaego is born dead, scaled and winged; most of the khalasar rides off under Pono, Jhaqo and other kos, Mago taking the girl Eroeh with him | Lhazar | Daenerys, Rhaego (dies), Jorah, Jhaqo, Mago, Eroeh | AGOT Daenerys IX
+- 301-11-19 | Robb's host reaches the Twins; Brynden's archers shoot down the ravens; Catelyn goes in alone to Walder Frey | the Twins | Robb, Catelyn, Brynden Tully, Walder Frey | AGOT Catelyn IX
+- 301-11-20 | Catelyn bargains with Walder Frey: passage and his levies in return for Robb's marriage to one of his daughters or granddaughters, Arya's to his son Elmar, his son Olyvar as Robb's squire, and his grandsons Walder and Walder fostered at Winterfell; Robb agrees | the Twins | Catelyn, Walder Frey, Robb, Stevron Frey, Olyvar Frey, Elmar Frey | AGOT Catelyn IX
+- 301-11-20 | Tywin's host breaks camp at the Inn at the Crossroads and marches north up the Kingsroad to meet the northmen | the Inn at the Crossroads | Tywin, Tyrion, Kevan Lannister | AGOT Tyrion VIII
+- 301-11-21 | Robb crosses the Green Fork at the Twins with his horse and rides for Riverrun; Roose Bolton takes the foot, sixteen thousand, down the Kingsroad's east bank against Tywin; Catelyn rides with Robb | the Twins | Robb, Roose Bolton, Greatjon Umber, Catelyn | AGOT Catelyn IX
+- 301-11-23 | Brynden's outriders take the Lannister scouts screening Riverrun one by one, so Jaime never hears Robb coming | the Riverlands | Brynden Tully | AGOT Catelyn X
+- 301-11-24 | Tywin puts Tyrion and the clansmen in the van under Gregor; Bronn brings Tyrion the camp girl Shae, and Tyrion takes her to his tent the night before battle | the Green Fork | Tyrion, Tywin, Bronn, Shae | AGOT Tyrion VIII
+- 301-11-25 | Battle of the Green Fork: Roose's foot, marched through the night, falls on Tywin at dawn; the clans hold far better than Tywin meant them to; Tyrion kills a man and takes a knight's surrender; Halys Hornwood dies, Medger Cerwyn, Harrion Karstark and Wylis Manderly are taken, and Roose withdraws in good order to the Twins; the prisoners tell Tywin that Robb was never there | the Green Fork | Tywin, Tyrion, Shagga, Bronn, Gregor Clegane, Kevan Lannister, Roose Bolton, Halys Hornwood (dies), Medger Cerwyn (captured), Harrion Karstark (captured), Wylis Manderly (captured) | AGOT Tyrion VIII
+- 301-11-25 | Battle of the Whispering Wood: Brynden's raiders in Tully colours draw Jaime and part of his horse out of the siege lines; in the wood the northmen close the trap at night to Maege Mormont's horns; Jaime cuts toward Robb and kills Daryn Hornwood and Eddard and Torrhen Karstark before he is taken; Lord Westerling, Lord Banefort, Cleos Frey, Willem Lannister and Tion Frey are captured | the Whispering Wood | Robb, Jaime (captured), Catelyn, Brynden Tully, Greatjon Umber, Rickard Karstark, Maege Mormont, Daryn Hornwood (dies), Eddard Karstark (dies), Torrhen Karstark (dies), Gawen Westerling (captured), Cleos Frey (captured), Willem Lannister (captured) | AGOT Catelyn X
+- 301-11-25 | Forrester men fight in the Whispering Wood where the Kingslayer is taken | the Whispering Wood | Gregor Forrester, Rodrik Forrester | GoT:TT 1
+- 301-11-25 | Catelyn waits on a ridge above the Whispering Wood with thirty guards while the battle is fought below; Jaime is brought before Robb, and Robb takes no joy in it | the Whispering Wood | Catelyn, Robb, Jaime | AGOT Catelyn X
+- 301-11-26 | Battle of the Camps: Brynden falls on the leaderless camp north of the Tumblestone by night; Lord Andros Brax drowns trying to cross the river on rafts; Robb with the Umbers and Mallisters takes the camp between the rivers while Tytos Blackwood sallies from Riverrun; Forley Prester retreats from the third camp to the Golden Tooth in good order; Edmure is freed | Riverrun | Robb, Brynden Tully, Tytos Blackwood, Edmure Tully, Andros Brax (dies), Forley Prester, Greatjon Umber, Jason Mallister | AGOT Catelyn XI
+- 301-11-27 | Robb's host enters Riverrun; Catelyn sits with her dying father; Jaime is chained in the castle's cells | Riverrun | Robb, Catelyn, Hoster Tully, Edmure Tully, Jaime | AGOT Catelyn XI
+- 301-11-27 | Varys comes to Ned's cell again: he must confess at Baelor's Sept tomorrow, and he will be sent to the Wall | King's Landing | Varys, Ned | AGOT Eddard XV
+- 301-11-28 | Before the Great Sept of Baelor Ned confesses to treason and names Joffrey trueborn king; the High Septon and Varys plead for mercy, Cersei is silent, and Joffrey orders his head; Janos Slynt's men throw Ned down and Ilyn Payne beheads him with Ice; Yoren, finding Arya clinging to the base of Baelor's statue in the crowd, holds her so she does not see; Barristan, in a hedge knight's guise, watches | King's Landing | Ned (dies), Joffrey, Cersei, Sansa, Arya, Yoren, Ilyn Payne, Janos Slynt, High Septon, Varys, Barristan | AGOT Arya V; AGOT Sansa VI
+- 301-11-28 | Yoren drags Arya clear, cuts her hair, names her Arry and tells her he will take her north among his recruits and drop her at Winterfell | King's Landing | Yoren, Arya | AGOT Arya V
+- 301-11-28 | Daenerys wakes from her fever to learn her son is dead and Drogo lives but does not see or speak; Mirri says it was payment for her people, her temple and her god | Lhazar | Daenerys, Jorah, Mirri Maz Duur, Drogo | AGOT Daenerys IX
+- 301-11-29 | Joffrey takes Sansa up on the walls to see her father's head on a spike among the heads of his household, Septa Mordane's among them; she says Robb will give her his; Meryn Trant beats her at Joffrey's word; the Hound wipes her lip and tells her to give the king what he wants | King's Landing | Joffrey, Sansa, Meryn Trant, Sandor Clegane | AGOT Sansa VI
+- 301-11-29 | Daenerys smothers the empty Drogo with a pillow in the night | Lhazar | Daenerys, Drogo (dies) | AGOT Daenerys IX
+- 301-11-29 | Cersei, with Lancel in her bed, reads that Jaime is taken | King's Landing | Cersei, Lancel | GoT 1.10
+- 301-11-30 | Word of Ned's death reaches Riverrun; Catelyn walks out past the lords and grieves alone in the godswood | Riverrun | Catelyn, Robb | AGOT Catelyn XI
+- 301-11-30 | Daenerys builds Drogo's pyre with the khal's things and her three eggs, binds Mirri to it, frees the slaves left to her, sets it alight and walks into the fire | Lhazar | Daenerys, Jorah, Mirri Maz Duur (dies), Rakharo, Aggo, Jhogo, Irri, Jhiqui, Doreah | AGOT Daenerys X
+
+## Twelfth Moon 301
+- 301-12-1 | State, the North: Bran rules Winterfell under Rodrik; news of Ned's death on the road north; frost every dawn | Winterfell | Bran, Rickon, Rodrik Cassel, Luwin | —
+- 301-12-1 | State, the Riverlands: Riverrun free and Robb's host within it; Jaime in chains; Tywin's host back at the Inn at the Crossroads after the Green Fork; Roose at the Twins; Gregor's riders loose round the Gods Eye | the Riverlands | Robb, Jaime, Tywin, Roose Bolton, Gregor Clegane | —
+- 301-12-1 | State, the Westerlands: the Lannister field host beaten before Riverrun; Forley Prester holds the Golden Tooth; Stafford Lannister raises levies at Oxcross | the Westerlands | Forley Prester, Stafford Lannister | —
+- 301-12-1 | State, the Crownlands: Ned dead; the Faith outraged at blood on the Sept's steps; Sansa still Joffrey's betrothed and his prisoner | King's Landing | Joffrey, Cersei, Sansa | —
+- 301-12-1 | State, the Stormlands: Storm's End and the storm lords hold for Renly | Storm's End | Renly | —
+- 301-12-1 | State, the Reach: Renly crowned with Margaery his queen; the Reach's host the greatest in the realm | Highgarden | Renly, Margaery, Mace Tyrell, Loras | —
+- 301-12-1 | State, the Vale: Lysa holds the Vale apart from the war; Littlefinger's letters reach her by every ship | the Eyrie | Lysa Arryn, Littlefinger | —
+- 301-12-1 | State, the Iron Islands: Balon watches the mainland bleed | Pyke | Balon Greyjoy | —
+- 301-12-1 | State, Dorne: Doran waits; Oberyn chafes | Sunspear | Doran Martell, Oberyn | —
+- 301-12-1 | State, the Wall: the ranging ready to ride; word of Ned's death on its way | Castle Black | Jeor Mormont, Jon | —
+- 301-12-1 | State, beyond the Wall: the free folk gather to Mance; the dead walk the haunted forest | beyond the Wall | Mance Rayder | —
+- 301-12-1 | State, Essos: the khalasar broken into pieces; Daenerys's remnant camps by a burnt pyre in Lhazar | Lhazar | Daenerys, Jorah | —
+- 301-12-1 | At dawn Daenerys sits unburnt in the ashes with three hatchlings at her breast and shoulders, cream and gold, green and bronze, and black and red; Jorah and the last of the khalasar kneel to her | Lhazar | Daenerys, Jorah, Drogon, Rhaegal, Viserion, Rakharo, Aggo, Jhogo, Irri, Jhiqui, Doreah | AGOT Daenerys X
+- 301-12-1 | That night a red comet first shows in the sky, seen alike from Lhazar, the Wall and King's Landing; men argue over what it means | Lhazar; the Wall; King's Landing | — | ACOK Prologue
+- 301-12-2 | Bran dreams of the crypts and of his father; he goes down at night with Osha and Hodor and finds Rickon and Shaggydog there; Luwin meets them with the letter of Ned's death | Winterfell | Bran, Osha, Hodor, Rickon, Luwin | AGOT Bran VII
+- 301-12-2 | Bran asks Osha in the godswood whether the giants and the Others are real; she says the Others are coming, and the Wall must hold | Winterfell | Bran, Osha | AGOT Bran VII
+- 301-12-3 | Robb's lords argue at Riverrun over Stannis and Renly; the Greatjon says the North owes no southron king and proclaims Robb King in the North; the northern lords and the river lords kneel and cry the King in the North | Riverrun | Robb, Greatjon Umber, Rickard Karstark, Theon, Catelyn, Jonos Bracken, Tytos Blackwood, Edmure Tully | AGOT Catelyn XI
+- 301-12-3 | Jon hears of his father's death and rides south from Castle Black by night on his own horse; Sam, Grenn and Pyp ride after him and bring him back with the words of the oath | Castle Black; the Kingsroad | Jon, Sam, Grenn, Pyp, Halder, Toad | AGOT Jon IX
+- 301-12-4 | Mormont lets Jon's flight pass, tells him the Watch will range north in force to find Benjen, and that Jon will ride with him | Castle Black | Jeor Mormont, Jon | AGOT Jon IX
+- 301-12-4 | Littlefinger and Varys spar before the Iron Throne over who wants to sit it until Joffrey calls the council | King's Landing | Littlefinger, Varys, Joffrey | GoT 1.10
+- 301-12-5 | At the Inn at the Crossroads Tywin hears that Jaime is taken, Riverrun freed, Renly crowned and Stannis silent; he decides to fall back to Harrenhal and sends Tyrion to rule as Hand in his name at King's Landing, and forbids him the whore | the Inn at the Crossroads | Tywin, Tyrion, Kevan Lannister, Addam Marbrand, Harys Swyft, Leo Lefford | AGOT Tyrion IX
+- 301-12-5 | Tyrion bids Shae ride with him to the capital in secret despite his father | the Inn at the Crossroads | Tyrion, Shae, Bronn | AGOT Tyrion IX
+- 301-12-6 | The river lords swear fealty to Robb in Riverrun's hall as their king; Robb names Edmure to hold the Riverlands for him | Riverrun | Robb, Catelyn, Jason Mallister, Jonos Bracken, Tytos Blackwood, Edmure Tully | AGOT Catelyn XI
+- 301-12-8 | Tywin's host marches from the Inn at the Crossroads to Harrenhal | the Riverlands | Tywin, Tyrion, Kevan Lannister | AGOT Tyrion IX
+- 301-12-9 | Robb sits with Jaime in the dungeon and asks why Bran fell; Jaime only smiles | Riverrun | Robb, Jaime | —
+- 301-12-10 | Daenerys rests her people by the ashes and feeds the hatchlings charred meat chewed soft; she will not let them be sold or caged | Lhazar | Daenerys, Jorah | —
+- 301-12-12 | Joffrey's court sees Sansa smile and curtsey at the king's jests; she has learned to keep her face still and say what the king wants, and the Hound keeps an eye on her | King's Landing | Sansa, Joffrey, Sandor Clegane | —
+- 301-12-14 | Tywin's host reaches Harrenhal and makes it its seat; Gregor's riders hunt the lands round the Gods Eye | Harrenhal | Tywin, Tyrion, Gregor Clegane | AGOT Tyrion IX
+- 301-12-15 | Yoren's recruits gather in a city yard: Hot Pie and Lommy try to take Needle, Arya threatens them, and Gendry, turned off by Tobho Mott now that the Hand's money has stopped, takes her side | King's Landing | Yoren, Arya, Gendry, Hot Pie, Lommy Greenhands | ACOK Arya I; GoT 1.10
+- 301-12-16 | Barristan takes passage on a merchant galley for Pentos | King's Landing | Barristan | —
+- 301-12-18 | Mormont's Great Ranging, three hundred brothers, rides north from Castle Black through the Wall's gate | Castle Black | Jeor Mormont, Jon, Sam, Grenn, Pyp | ACOK Jon I
+- 301-12-20 | Daenerys, with three hatchlings, leads her remnant east into the Red Waste, following the comet | the Red Waste | Daenerys, Jorah, Irri, Doreah, Jhiqui, Rakharo, Aggo, Jhogo | ACOK Daenerys I
+- 301-12-20 | Tyrion rides from Harrenhal for the capital with Bronn, the clansmen and, against his father's order, Shae | Harrenhal | Tyrion, Bronn, Shae, Timett, Shagga | ACOK Tyrion I
+- 301-12-20 | Lysa receives Catelyn's last plea and keeps the Bloody Gate shut | the Eyrie | Lysa Arryn | —
+- 301-12-21 | Yoren's column leaves King's Landing north by the Kingsroad with its recruits and three chained prisoners in a cage, Jaqen H'ghar, Rorge and Biter | King's Landing | Yoren, Arya, Gendry, Hot Pie, Lommy Greenhands, Jaqen H'ghar, Rorge, Biter | ACOK Arya I
+- 301-12-22 | Robb's council at Riverrun weighs peace terms, a march on the west, and envoys to Renly and to Pyke | Riverrun | Robb, Catelyn, Edmure Tully, Brynden Tully, Theon | —
+- 301-12-24 | Balon learns that Robb is crowned and that he wants the Iron Islands' ships; he waits for Theon | Pyke | Balon Greyjoy | —
+- 301-12-26 | Barristan lands at Pentos and goes to Magister Illyrio, who hears his story and keeps him hidden in his manse | Pentos | Barristan, Illyrio | ASOS Daenerys VIII
+- 301-12-27 | Hoster Tully, dying, knows Catelyn some days and on others asks for Lysa and for his brother | Riverrun | Hoster Tully, Catelyn | —
+- 301-12-28 | Melisandre's fires burn nightly on Dragonstone; Maester Cressen fears for his lord | Dragonstone | Stannis, Melisandre, Cressen | ACOK Prologue
+- 301-12-28 | Asha Greyjoy brings her ship home to Pyke from the Free Cities' trade | Pyke | Asha Greyjoy | —
+- 301-12-30 | Renly's host marches from Highgarden up the Roseroad toward Bitterbridge, the greatest host in the realm | the Reach | Renly, Mace Tyrell, Loras | —

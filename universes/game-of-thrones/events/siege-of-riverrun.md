@@ -1,0 +1,9 @@
+# The siege of Riverrun (298)
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, siege, riverrun, riverlands, tully, lannister, jaime, edmure, war-of-the-five-kings
+one-line: Jaime Lannister routs the river lords before Riverrun, takes Edmure Tully and besieges the castle until Robb Stark's victory in the Whispering Wood breaks his host
+
+date: 298-9-3 to 298-11-26 (canon: GoT 1.09)   where: Riverrun, where the Tumblestone meets the Red Fork, and the fields before it   who: Jaime Lannister, Addam Marbrand and the western host; Edmure Tully and the river lords; Brynden Tully (the Blackfish) and the garrison; Hoster Tully, dying inside; Robb Stark (relief)
+outcome: Edmure is taken 298-9-3 and freed 298-11-26; the leaderless Lannister camps flee once Jaime is captured; Robb's host enters Riverrun 298-11-27, and the Riverlands go over to the Starks (canon: GoT 1.09, 1.10).
+structure: Tywin answered Tyrion's seizure by sending Gregor to burn the Riverlands (298-7-24) and Jaime with the western host toward Riverrun. Edmure gathered the river lords and met Jaime in the field before the castle; Jaime broke them on 298-9-3 and took Edmure captive. On 298-9-4 he laid siege in three camps on both sides of the rivers, which kept him strong in each but able to help none quickly; the Blackfish held the walls (canon: GoT 1.09).
+Through the autumn months the siege tied up the western host while Tywin marched east toward the kingsroad. Robb came south out of the Neck, crossed at the Twins after the Frey pact (298-11-20), sent two thousand foot down the kingsroad against Tywin as a decoy, and rode for Riverrun with his horse. On 298-11-25 he drew Jaime with a picked force into the Whispering Wood by night and captured him (see battle-of-the-whispering-wood.md). On 298-11-26 the three camps, with no commander and a northern host on them, broke and fled, and the siege was lifted (canon: GoT 1.09).
+refs: canon: GoT 1.09, 1.10

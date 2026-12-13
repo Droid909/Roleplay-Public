@@ -1,0 +1,34 @@
+{
+  "name": "Stewards' Reckoning (Gondor; header calendar for every age)",
+  "months": [
+    {"name": "Yestarë", "days": 1},
+    {"name": "Narvinyë", "days": 30},
+    {"name": "Nénimë", "days": 30},
+    {"name": "Súlimë", "days": 30},
+    {"name": "Tuilérë", "days": 1},
+    {"name": "Víressë", "days": 30},
+    {"name": "Lótessë", "days": 30},
+    {"name": "Nárië", "days": 30},
+    {"name": "Loëndë", "days": 1},
+    {"name": "Cermië", "days": 30},
+    {"name": "Úrimë", "days": 30},
+    {"name": "Yavannië", "days": 30},
+    {"name": "Yáviérë", "days": 1},
+    {"name": "Narquelië", "days": 30},
+    {"name": "Hísimë", "days": 30},
+    {"name": "Ringarë", "days": 30},
+    {"name": "Mettarë", "days": 1}
+  ],
+  "seasons": [
+    {"name": "Hrívë (winter)", "months": [16, 17, 1, 2]},
+    {"name": "Coirë (stirring)", "months": [3, 4]},
+    {"name": "Tuilë (spring)", "months": [5, 6, 7]},
+    {"name": "Lairë (summer)", "months": [8, 9, 10, 11]},
+    {"name": "Yávië (autumn)", "months": [12, 13]},
+    {"name": "Quellë (fading)", "months": [14, 15]}
+  ],
+  "weekdays": [],
+  "times_of_day": ["dawn", "morning", "noon", "afternoon", "evening", "dusk", "night", "midnight"],
+  "format": "{year}, {month} {day}",
+  "epoch_note": "Twelve months of 30 days plus five single days outside the months (yestarë, tuilérë, loëndë, yáviérë, mettarë), each encoded here as a one-day 'month' so that 365 days fit calendar.py; the writer drops the '1' for those five (write 'Loëndë', not 'Loëndë 1') (canon: LotR Appendix D, Stewards' Reckoning, via tolkiengateway Stewards'_Reckoning). Month numbers in Y-M-D are therefore 1=Yestarë, 2=Narvinyë, 3=Nénimë, 4=Súlimë, 5=Tuilérë, 6=Víressë, 7=Lótessë, 8=Nárië, 9=Loëndë, 10=Cermië, 11=Úrimë, 12=Yavannië, 13=Yáviérë, 14=Narquelië, 15=Hísimë, 16=Ringarë, 17=Mettarë. The year number is the age's own count and the age is written by hand before it: FA (Years of the Sun, FA 1 = first sunrise, ends FA 590), SA (1-3441), TA (1-3021), FoA; Years of the Trees are dated by year only as YT NNNN (canon: tolkiengateway Ages). No leap days; Stewards' Reckoning itself only added days by decree (TA 2059, 2360). Seasons are the Elvish six-season loa mapped onto months (tolkiengateway Reckoning_of_Rivendell). Weekdays are left empty: Gondor's seven-day week (Elenya, Anarya, Isilya, Aldëa, Menelya, Eärenya, Valanya) drifts against the 365-day year and no canon anchor fixes it (canon: Appendix D via tolkiengateway Kings'_Reckoning)."
+}

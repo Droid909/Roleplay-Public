@@ -1,0 +1,8 @@
+# Raid on Ivanoff Station
+type: event | src: canon | last: s0000 | tags: ivanoff-station, installation-03, composer, didact, halo-4, oni, 2557
+one-line: The Didact takes the Composer from ONI's Ivanoff Station and composes everyone aboard but John-117
+
+date: 2557-7-24, 0900 to 1230 hours (canon: Halo 4 "Composer")   where: Ivanoff Station, ONI research base built into a rock in Installation 03's asteroid field, Khaphrae system: the Harbor, Landing Bay 7, the control area, the Composer atrium, Hangar C-11   who: John-117, Cortana; Dr. Sandra Tillson (dies) and the station's ONI staff and 90 security guards; the Ur-Didact aboard Mantle's Approach; Jul 'Mdama's Covenant boarders, cloaked Zealots, Hunters
+outcome: The Didact tears the Composer out and fires it on the station; all aboard but John are composed, a handful who fled into the asteroids survive. John follows the Didact to Earth in a Broadsword armed with an excavation HAVOK.
+structure: John's stolen Lich crashes into the station when Cortana's rampancy flares. He clears Landing Bay 7 with the Harbor barrier; Tillson explains the Composer took Infinity three months to move; Cortana finds seven HAVOKs and Tillson primes them. The first evac shuttle is shot down; John kills two Zealots so Cortana can turn the sixteen Onager MAC turrets on Jul's ships. In a cargo-rigged Mantis he holds the atrium, then the Didact rips its roof off and lifts the Composer by tractor beam and fires it (1200). The illegal ONI black site inside the station loses its records to sanitation protocols. The next day Black Team, guarding a camp on the ring below, are the first to die when the Didact returns.
+refs: Halo 4; Halopedia Raid_on_Ivanoff_Station; Halopedia Ivanoff_Station

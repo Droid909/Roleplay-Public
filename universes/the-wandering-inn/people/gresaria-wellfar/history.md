@@ -1,0 +1,8 @@
+# Gresaria Wellfar — history
+type: dossier | src: canon | last: s0000 | tags: izril, first landing, wellfar, maviola el, regein, history
+one-line: Gresaria's life before 5621: rivalry with Maviola El, Regein, and her decades as Harbormistress of First Landing
+
+- youth — Maviola El's enemy, ally and rival in love and politics across Izril. She once rides eight days and nights to burn Maviola's dress at a ball, outdrinks a Minotaur, stabs Maviola in the shoulder and takes burns from her; Maviola tries to kill her in earnest at least twice and once beats her in a footrace. They brawl in the surf at dawn; join forces to attack Adeis; argue over who will hold the line against a Drake battalion; with Petra, Ulva and Cirike would have hanged assassins (Interlude – Meetings and Friendships; 7.57; 7.59; 10.02 Y; wiki).
+- youth — tries to throw Belavierr overboard when the Stitch Witch comes for her (Interlude – Meetings and Friendships).
+- youth — wins Regein's heart from Maviola, who loved him, and marries him; settles as Harbormistress of First Landing through House Wellfar; Lady Ieka Imarris steals horses from her (Interlude – Meetings and Friendships; 7.59).
+- later, to 5620 — sworn to die in the post rather than retire, she fights battles defending First Landing and the northern coast from sea raiders and is known for finding smuggled goods, Wailant's among them. She attends Fulviolo El's funeral; Maviola misses her father's, after he drops dead in public; an aunt goes senile. By 5620 Regein is bedridden and has forgotten their children. The Assassins' Guild has had its base in First Landing for as long as she has lived (Interlude – Meetings and Friendships; 7.59).

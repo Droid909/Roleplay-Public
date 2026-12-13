@@ -1,0 +1,8 @@
+# The anointing of Aegon
+type: event | src: canon | last: s0000 | tags: conquest, oldtown, starry-sept, faith, coronation, aegon
+one-line: The High Septon anoints and crowns Aegon in the Starry Sept at Oldtown; the reign and the count of years begin that day
+
+date: 1-1-1 (F&B: Aegon's Conquest)   where: the Starry Sept, Oldtown   who: Aegon, the High Septon, Visenya, Rhaenys, Orys Baratheon, Manfred Hightower, Harlan Tyrell, Loren Lannister, Edmyn Tully, the Reach lords
+outcome: Aegon is King of the Andals, the Rhoynar and the First Men, Lord of the Seven Kingdoms, anointed by the Faith; the Faith and Oldtown are his; every year after is counted from this day. Dorne alone stays outside.
+structure: The High Septon had kept a seven-day vigil when the landing was known (-2-3-22 to -2-3-29) and read the Crone's lamp as a warning that Oldtown would burn if it resisted; Lord Manfred kept the city out of the war and offered the gates for an anointing (-2-12-1, renewed -1-9-27). Aegon's court came by the Roseroad from the Aegonfort through Bitterbridge and Highgarden (-1-11-20 to -1-12-29), the three dragons flying ahead each day. Manfred rode out of the gate and laid down his sword and city (-1-12-29); Aegon lodged in the Hightower. On the third day, the New Year, the court filled the sept under its painted dome of crystal stars: the High Septon touched Aegon's brow with each of the seven oils, one for each face, set Aegon's Valyrian steel crown with its rubies on him and proclaimed his titles to the seven altars; the bell rang and the city's septs answered. Feast at the Hightower (1-1-3), the king at the Citadel (1-1-6); Aegon flew home 1-1-10.
+refs: F&B: Aegon's Conquest; timeline_conquest-dorne.md

@@ -1,0 +1,9 @@
+# The escape from Winterfell
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, winterfell, wolfswood, sansa, theon, reek, myranda, brienne, podrick, bolton
+one-line: Theon throws Myranda from Winterfell's walls and leaps with Sansa into the snow; next morning Brienne and Podrick save them from Ramsay's riders
+
+date: 301-10-8 to 301-10-9 (canon: GoT 5.10, 6.01)   where: the battlements of Winterfell; the wolfswood beyond, at a stream   who: Sansa Stark, Theon Greyjoy (Reek); Myranda; Ramsay Bolton and his hunters; Brienne of Tarth and Podrick Payne
+outcome: Myranda dies; Sansa accepts Brienne's oath of service on 301-10-9; the four ride north through the forest for Castle Black (301-10-10); Theon parts from Sansa to go home to the Iron Islands (301-10-14); Sansa reaches Jon at Castle Black 301-11-12 (canon: GoT 6.01, 6.02, 6.04).
+structure: On 301-10-8, while Ramsay rode out to destroy Stannis's host before the walls, Sansa picked her lock with a corkscrew she had pocketed and lit the candle in the Broken Tower, but Brienne, watching for it, had gone after Stannis. Back on the walls, Myranda caught her with a bow and Reek beside her, and told her Ramsay would keep her alive but crippled. Theon threw Myranda over the parapet into the yard. As the Bolton horse came back through the gates, he took Sansa's hand and they jumped from the outer wall into deep snow (canon: GoT 5.10).
+At dawn on 301-10-9 Ramsay's hounds tracked them through the snowy woods; they waded a stream and hid under a fallen tree, but the riders found them. Brienne and Podrick rode in and killed the hunters, Theon finishing one. Brienne knelt and offered her sword again, and Sansa accepted, Theon prompting her with the words. Ramsay had Myranda's body fed to the hounds (canon: GoT 6.01).
+refs: canon: GoT 5.10, 6.01, 6.02, 6.04

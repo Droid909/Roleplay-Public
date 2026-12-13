@@ -1,0 +1,8 @@
+# Gryffindor against Slytherin, November 1991
+type: event | src: canon | last: s0000 | tags: year-one, quidditch, quirrell, snape, harry
+one-line: Harry's first match: Quirrell jinxes his broom, Snape counters, Hermione sets Snape alight, and Harry catches the Snitch in his mouth
+
+date: 1991-11-9, Saturday, eleven in the morning (canon: PS 11)   where: the Quidditch pitch   who: Gryffindor (Oliver Wood, Harry Potter, Fred and George Weasley, Angelina Johnson, Alicia Spinnet, Katie Bell); Slytherin (Marcus Flint, Adrian Pucey, Terence Higgs, Miles Bletchley and others); Madam Hooch; Lee Jordan commentating beside McGonagall; Hermione Granger, Ron Weasley, Hagrid in the stands; Quirinus Quirrell, Severus Snape
+outcome: Gryffindor win 170–60; the trio are sure Snape tried to kill Harry; Hagrid lets slip Nicolas Flamel's name.
+structure: Harry, sick with nerves, has been kept secret as Seeker; the Nimbus Two Thousand McGonagall sent him is his only advantage. Slytherin play dirty, Flint blocking Harry outright; Lee's commentary is censored by McGonagall as it goes. Then Harry's broom starts to buck and roll, trying to throw him off. Hermione, watching through Hagrid's binoculars, sees Snape staring and muttering; she runs round the stands, knocks Quirrell over on her way and sets Snape's robes alight with bluebell flames. The broom steadies: the curse was Quirrell's, Snape's muttering the counter-curse. Harry dives, claps his hand to his mouth, and coughs up the Snitch. Over tea in the hut afterwards Hagrid insists Snape would never harm a student and lets slip that Fluffy is his and that the matter is between Dumbledore and Nicolas Flamel (canon: PS 11).
+refs: PS 11; places quidditch-pitch; timeline_1991-92

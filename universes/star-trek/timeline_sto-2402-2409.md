@@ -1,0 +1,235 @@
+# Timeline — Star Trek Online: the Klingon War returns, 2402–2409
+type: timeline | src: canon | last: s0000 | tags: star-trek, star-trek-online, klingon-war, gorn, undine, romulan-free-state, sela, jmpok, enterprise-g, timeline
+
+Anchor: see timeline.md. Dates are Earth dates; stardates run 1,000 units a year from 2323 (79000.0 = 1 January 2402, 82000.0 = 1 January 2405, 86000.0 = 1 January 2409). Continues timeline_pic-s3_2401.md; the next file, timeline_sto-vega_2409.md, opens in February 2409 with the sack of Virinat and the Borg attack on Vega. Three stretches: 2402–2404, the rebuilt fleet after Frontier Day, the *Titan-A* renamed *Enterprise-G* (16 April 2402), the Klingon–Gorn border war, the Romulan Free State's civil war and Sela's return as Praetor (12 November 2403), the first Undine unmasked (June 2403) and J'mpok's blow that the Empire takes for Martok's death (19 March 2404); 2405–2406, the Klingon invasion of the Gorn Hegemony (20 January 2405), the Klingon exit from the Khitomer Accords (2 February 2405), the Federation–Klingon war from Korvat (23 May 2405), the fall of Gornar (17 August 2406) and the Gorn sworn to the Empire; 2407–January 2409, the Archanis front, Cestus III, Sela crowned Empress (13 May 2408), the Undine inside the Federation and the first sign of the Borg (September 2408). Maps the close of *Picard* season 3 and Star Trek Online's history of these years. Continues in timeline_sto-vega_2409.md.
+Format: `- Y-M-D | event | where | who | src`
+
+## 2402
+- 2402-01-08 | Starfleet's rebuilding year begins: every ship whose young crew was seized on Frontier Day is refitted, its Fleet Formation links torn out; Utopia Planitia and the Sol yards work three shifts | Earth; Mars | Starfleet Command | —
+- 2402-01-15 | President Anton Chekov tells the Federation Council he will not stand in the autumn election | Paris | Anton Chekov | —
+- 2402-01-22 | Gorn raiders and Nausicaan hirelings hit Klingon outposts on the Gorn border; Chancellor Martok keeps the fleet on the defensive while new ships are built | Klingon–Gorn border | Martok, Slathis | game: STO
+- 2402-02-05 | Councillor J'mpok, son of Q'thoq, demands an invasion of the Gorn Hegemony in the Great Hall; Martok refuses | Qo'noS | J'mpok, Martok | game: STO
+- 2402-02-12 | The Federation's Romulan refugee programme is reopened: replicators and medical frigates go to Vashti and the border colonies | Vashti | Starfleet | —
+- 2402-02-18 | Praetor Taris rules the Romulan Free State from Nova Roma on Rator III; General Tebok, who commands the fleet, defies her over the Kevratas quarantine | Rator III | Taris, Tebok | game: STO
+- 2402-03-09 | The warbird *Alth'Indor* reports a computer fault, drops out of warp and explodes; General Tebok dies with all hands; Taris takes the fleets under her own hand | Romulan space | Tebok (dies), Taris | game: STO
+- 2402-03-20 | The Romulan Senate requires its consent for every high command and names General Velal, Tebok's deputy, to the fleet; several warbird captains declare they answer to no one | Nova Roma | Velal, Taris | game: STO
+- 2402-03-28 | Starfleet doubles its Romulan border patrols against rogue warbirds | Romulan Neutral Zone | Starfleet | game: STO
+- 2402-04-16 | First anniversary of Frontier Day: the *Titan-A* is rechristened *USS Enterprise* (NCC-1701-G) under Captain Seven of Nine, Raffi Musiker first officer, Ensign Jack Crusher special counselor to the captain | Earth orbit | Seven, Raffi, Jack Crusher | canon: PIC 3.10
+- 2402-04-17 | Picard's old crew share a last game of poker; Q, back from death, appears to Jack Crusher and tells him his trial has only begun | Earth | Picard, Riker, Troi, Beverly Crusher, La Forge, Worf, Data, Jack Crusher, Q | canon: PIC 3.10
+- 2402-04-25 | The *Enterprise-G* sails on her first mission, a long survey along the Klingon and Romulan borders | Beta Quadrant | Seven | —
+- 2402-05-06 | A Gorn and Nausicaan fleet strikes the Klingon world of Ogat; Ja'rod, son of Lursa and heir of the House of Torg, fights in its defence | Ogat | Ja'rod | game: STO
+- 2402-05-22 | After two weeks the KDF drives the Gorn out of Ogat; Martok calls the attack dishonourable and refuses further talks; Klingon and Gorn ships fire on sight | Ogat; Qo'noS | Martok | game: STO
+- 2402-06-03 | J'mpok calls Martok an old man hiding in his bed; the House of Torg, old allies of Duras, side with J'mpok | Qo'noS | J'mpok, Martok | game: STO
+- 2402-06-20 | The Federation offers to mediate; Klingons, Gorn and Nausicaans agree to meet on Deep Space K-7 | Paris | Anton Chekov | game: STO
+- 2402-07-14 | The K-7 peace conference opens under Starfleet guard | Deep Space K-7 | — | game: STO
+- 2402-07-16 | A bomb in a serving cart maims the Gorn ambassador Zogozin; Starfleet locks the station down and holds every delegation aboard | Deep Space K-7 | Zogozin | game: STO
+- 2402-07-18 | The bomber, J'dah, a Klingon foe of Martok, is found shot and pushed out of an airlock, his body snagged on the hull; his killer is never found; the talks die | Deep Space K-7 | J'dah (dies) | game: STO
+- 2402-08-05 | The Klingons push into Gorn border space; King Slathis pulls his ships back to guard Gornar and bids for Lethean mercenaries | Gorn Hegemony | Slathis | game: STO
+- 2402-08-20 | Starfleet Intelligence learns that Sela, exiled from Romulus in 2386, rules a colony on the world Makar beyond the Beta Quadrant frontier, its natives worked in her decalithium mines | Makar | Sela | game: STO
+- 2402-08-28 | The *Enterprise-G* escorts relief convoys through the Neutral Zone to the Romulan border colonies | Romulan Neutral Zone | Seven, Raffi | —
+- 2402-09-12 | General Velal meets Sela and her exiles in the Zeta Volantis system; they agree that Taris must go | Zeta Volantis | Velal, Sela | game: STO
+- 2402-09-24 | Martok's KDF launches its first new Negh'Var battleships since the Dominion War | Qo'noS | Martok | —
+- 2402-10-10 | The Federation presidential race narrows to the Saurian councillor Aennik Okeg, Jaed Maz of Trill and Shad Ona of Bajor; the Klingon border and the Romulan refugees dominate it | Federation | Aennik Okeg | game: STO
+- 2402-10-22 | Martok sends Worf, his envoy, to Earth: the Empire will settle with the Gorn without Federation help | Earth | Worf, Martok | —
+- 2402-11-08 | Aennik Okeg is elected President, the first Saurian to hold the office; he offers his rivals seats in his cabinet | Paris | Aennik Okeg | game: STO
+- 2402-11-20 | Gorn and Klingon fleets fight for the Gamma Orionis system; the Nausicaans fight for Gorn pay | Gamma Orionis | Slathis | game: STO
+- 2402-12-04 | Velal stands before the Romulan Senate and demands Taris resign; a vote of no confidence fails by a handful of votes | Nova Roma | Velal, Taris | game: STO
+- 2402-12-12 | The Starfleet Corps of Engineers completes modular construction standards: ships are fitted and repaired from common parts in half the time | Utopia Planitia | — | game: STO
+- 2402-12-18 | Taris orders loyal ships to engage Velal's; the first skirmishes of the Romulan civil war | Romulan space | Taris, Velal | game: STO
+
+## 2403
+- 2403-01-06 | Kevratas and Abraxas Prime declare for Velal and give his ships harbour | Kevratas; Abraxas Prime | Velal | game: STO
+- 2403-01-20 | Aennik Okeg is inaugurated President in Paris; Chekov retires | Paris | Aennik Okeg, Anton Chekov | —
+- 2403-01-27 | Okeg's first state journey is to Cestus III for new Klingon–Gorn talks; Alexander Rozhenko leads the Federation team | Cestus III | Aennik Okeg, Alexander Rozhenko | game: STO
+- 2403-02-10 | The Cestus III talks stall over the agenda; Worf's personal appeal to Martok fails | Cestus III | Worf, Martok | game: STO
+- 2403-02-24 | The talks collapse when a Starfleet ship trying to part Klingon and Gorn ships is badly damaged by Klingon fire | Gorn border | — | game: STO
+- 2403-03-08 | The Romulan civil war spreads to the colonies: loyalist and rebel warbirds fight over the Abraxas supply lanes | Abraxas | Taris, Velal | game: STO
+- 2403-03-22 | The Klingon advance into Gorn space stalls at Gamma Orionis; the KDF calls for more ships and lifts barriers to enlisted warriors winning commissions | Gamma Orionis | Martok | game: STO
+- 2403-04-05 | First Contact Day: Okeg leads the re-enactment of Cochrane's flight at Bozeman | Bozeman, Earth | Aennik Okeg | game: STO
+- 2403-04-19 | Starfleet Intelligence reports that the Gorn ruling council has become secretive, its envoys replaced and its war aims shifting | Gorn Hegemony | — | —
+- 2403-05-03 | Sela's exile fleet re-enters Romulan space to join Velal; the civil war becomes open war | Romulan space | Sela, Velal | game: STO
+- 2403-05-18 | Loyalist warbirds are beaten off Abraxas by Velal's Second Fleet and Sela's ships | Abraxas | Velal, Sela | —
+- 2403-06-10 | On shore leave on Rha'darus, Ja'rod of the *IKS Kang* is ambushed by three Klingons; he kills two and drags the third aboard, where the painstik breaks its form: a three-legged Undine, Species 8472, sent to replace him | Rha'darus | Ja'rod | game: STO
+- 2403-06-14 | Under questioning the Undine says its kind hide in every great power of the Alpha and Beta Quadrants | IKS Kang | Ja'rod | game: STO
+- 2403-06-28 | Ja'rod's captain Klor refuses to pursue the matter | IKS Kang | Klor, Ja'rod | game: STO
+- 2403-07-09 | Ja'rod leads the *Kang*'s crew against Klor; Klor and his first officer are executed; the crew acclaim Ja'rod captain, he sends a coded message to Qo'noS and the ship cloaks | Orelious system | Ja'rod, Klor (dies) | game: STO
+- 2403-07-20 | Martok declares the *Kang* a mutineer; J'mpok and the House of Torg defend Ja'rod in Council | Qo'noS | Martok, J'mpok | game: STO
+- 2403-08-07 | A Klingon cult that calls Cadet Miral Paris the kuvah'magh boards the training ship *USS Pike*; its security holds the raiders and no one is hurt | Federation space | Miral Paris | game: STO
+- 2403-08-21 | Nausicaans in Gorn pay destroy three Klingon outposts; General D'ald and the KDF Seventh Fleet wipe out their hidden base in the Orelious IX asteroid belt | Orelious system | D'ald | game: STO
+- 2403-09-04 | The *Enterprise-G* returns to Earth Spacedock for refit after her first cruise | Earth Spacedock | Seven | —
+- 2403-09-16 | Velal's and Sela's fleets close on the Rator system; Taris's loyalists fall back to the capital | Rator system | Velal, Sela, Taris | game: STO
+- 2403-10-05 | Emperor Kahless chooses a crew from the Order of the Bat'leth and leaves aboard the *IKS Batlh* to seek new battles, promising to return when he is most needed | Qo'noS | Kahless | game: STO
+- 2403-10-20 | Taris shuts herself in her rooms in the palace at Nova Roma and admits no one | Nova Roma | Taris | game: STO
+- 2403-11-10 | The Romulan Second Fleet enters orbit over Rator III; Taris's staff break down her door and find her gone; the Tal Shiar search the whole city for her in vain | Nova Roma | Taris, Velal | game: STO
+- 2403-11-12 | Sela and Velal land at Nova Roma; with dozens of warbirds overhead the Senate acclaims Sela Praetor of the Romulan Free State, which calls itself the Romulan Star Empire once more, and Velal commander of the fleet | Nova Roma | Sela, Velal | game: STO
+- 2403-12-02 | Sela names Colonel Hakeev, Taris's old science officer, chief of the Tal Shiar; Taris loyalists are purged | Nova Roma | Sela, Hakeev | game: STO
+- 2403-12-19 | Okeg welcomes the end of the Romulan war and sends envoys to Praetor Sela; Starfleet keeps its border patrols | Paris | Aennik Okeg, Sela | —
+
+## 2404
+- 2404-01-12 | J'mpok accuses Martok in Council of being the Federation's puppet through Worf and his talks with the Gorn | Qo'noS | J'mpok, Martok | game: STO
+- 2404-01-28 | In a debate over ships for the Gorn front, Martok expels J'mpok from the High Council, seizes his lands and titles and dissolves his house | Qo'noS | Martok, J'mpok | game: STO
+- 2404-02-09 | Fighting breaks out between Martok's and J'mpok's followers in the streets of the First City; ship crews split by house | Qo'noS | — | game: STO
+- 2404-02-25 | Mindful of the civil war after K'mpec's death, Martok resolves to settle with J'mpok himself | Qo'noS | Martok | game: STO
+- 2404-03-19 | Martok summons J'mpok to the Great Hall and posts his Yan-Isleth guard at the doors; two hours later J'mpok opens them alone and declares Martok dead and himself Chancellor; Martok lies dying, and the men of Torg, son of Kormog, carry him off in secret and leave a substitute body | Great Hall, Qo'noS | Martok, J'mpok, Torg | game: STO
+- 2404-03-24 | Drex, son of Martok, accuses J'mpok of dishonourable murder; the Arbiter of Succession, B'vat, rejects his claim; Drex fights J'mpok anyway, is badly wounded and spared; the Council ratifies J'mpok | Great Hall, Qo'noS | Drex, J'mpok, B'vat | game: STO
+- 2404-03-27 | J'mpok bars Worf from the Great Hall; Okeg invites the new Chancellor to Earth, and J'mpok answers that the homeworld will keep him busy | Qo'noS; Paris | J'mpok, Worf, Aennik Okeg | game: STO
+- 2404-04-08 | The body taken for Martok's is given to the fire on Qo'noS; the Empire believes him dead, and Sirella and the House of Martok swear to remember; Martok lives as Torg's prisoner | Qo'noS | Sirella, Drex, Worf, Torg | —
+- 2404-04-20 | Captain Va'Kel Shon, an Andorian tactical officer and former Romulan relief liaison, takes command of the *USS Belfast* | Earth Spacedock | Va'Kel Shon | —
+- 2404-05-06 | Praetor Sela opens a memorial to the Romulan dead at the ruins of Romulus in the Hobus nebula and settles old quarrels between the colony worlds | Hobus system | Sela | game: STO
+- 2404-05-22 | The Reman colony of Crateris names the guard captain Obisek its head of security; Remans in the Free State keep their own ships and their own counsel | Crateris | Obisek | —
+- 2404-06-05 | With his house small and poor, J'mpok opens talks with Melani D'ian, the Emerald Empress of the Orion Syndicate | Qo'noS | J'mpok, Melani D'ian | game: STO
+- 2404-06-18 | Starfleet Intelligence warns that the House of Martok would rise against J'mpok once Drex recovers | Qo'noS | Drex | game: STO
+- 2404-07-10 | On Ter'jas Mor J'mpok and Melani D'ian sign a non-aggression and mutual defence pact: Klingon ships and weapons for the Syndicate's network and a vassal world; 1,500 Orions go to serve in the Great Houses | Ter'jas Mor | J'mpok, Melani D'ian | game: STO
+- 2404-07-25 | The Federation Council condemns the Klingon alliance with criminals; Starfleet vows to keep closing Syndicate operations | Paris | Aennik Okeg | game: STO
+- 2404-08-12 | The Orions abandon their homeworld for Klingon space; Hassan the Undying runs the Syndicate's operations outside it | Orion; Ter'jas Mor | Melani D'ian, Hassan the Undying | game: STO
+- 2404-08-27 | Gul Madred's True Way is found to hold some of the Galor-class warships missing from Cardassia's postwar lists | Septimus system | Madred | game: STO
+- 2404-09-09 | The *IKS Kang* uncloaks long enough for Ja'rod to announce that the House of Duras stands with J'mpok; J'mpok wipes away the old rulings against Duras, and its debtors become his | Qo'noS | Ja'rod, J'mpok | game: STO
+- 2404-09-22 | The Great Houses split between Duras's allies and Martok's; the *Kang* is sighted near M'Char on the Gorn border, hunting Undine | M'Char | Ja'rod | game: STO
+- 2404-10-07 | A Federation transwarp hub opens in the Alpha Centauri system | Alpha Centauri | Aennik Okeg | game: STO
+- 2404-10-23 | Starfleet Intelligence intercepts Tal Shiar traffic: Sela's spies are still hunting the vanished Taris | Nova Roma | Sela, Hakeev | game: STO
+- 2404-11-06 | Lethean mercenaries ambush Councillor Konjah in the First City; their telepathic assault breaks his shape and shows an Undine; he is killed and his body laid in the Council chamber | Qo'noS | Konjah (dies) | game: STO
+- 2404-11-12 | J'mpok strips the House of Konjah of title and standing; its members are killed or driven into hiding | Qo'noS | J'mpok | game: STO
+- 2404-12-03 | Sela's peace holds: the Free State's colonies quiet, the Senate shaped to her will by blackmail and charm | Nova Roma | Sela | game: STO
+- 2404-12-19 | The *Kang* comes home to Qo'noS after eighteen months on the Gorn border | Qo'noS | Ja'rod | game: STO
+
+## 2405
+- 2405-01-05 | Okeg announces he will go to Qo'noS to seek a Klingon–Gorn peace | Paris | Aennik Okeg | game: STO
+- 2405-01-18 | Ja'rod spends seven hours in closed session with J'mpok and the High Council: the Undine hold the Gorn Hegemony from the throne room down | Great Hall, Qo'noS | Ja'rod, J'mpok | game: STO
+- 2405-01-19 | J'mpok, with the whole Council behind him, orders the invasion of the Gorn Hegemony against the qa'meH quv, the replacers of honour | Qo'noS | J'mpok | game: STO
+- 2405-01-20 | A Klingon and Orion fleet storms across the Gorn border; Gorn and Nausicaan forces meet it in a dozen systems | Gorn Hegemony | J'mpok, Slathis | game: STO
+- 2405-01-24 | J'mpok asks Okeg for Federation help as the Khitomer Accords require | Paris | J'mpok, Aennik Okeg | game: STO
+- 2405-01-29 | The Federation Council condemns the invasion and demands the Klingons withdraw and talk; Councillor Astoni-Yhard of Grazer asks why the Undine would be here at all | Paris | Astoni-Yhard | game: STO
+- 2405-02-02 | J'mpok withdraws the Klingon Empire from the Khitomer Accords and recalls every ambassador; Okeg calls it regrettable | Qo'noS; Paris | J'mpok, Aennik Okeg | game: STO
+- 2405-02-05 | Federation citizens are put out of the Empire; Worf alone may stay in the First City, because J'mpok needs Martok's house on the Gorn front | Qo'noS | Worf, Drex | game: STO
+- 2405-02-09 | The Khitomer Accords hall on Khitomer is shut and its Federation staff sent home | Khitomer | — | —
+- 2405-02-12 | Gorn and Nausicaan fleets throw back the first Klingon thrust at Gamma Orionis | Gamma Orionis | Slathis | game: STO
+- 2405-02-20 | J'mpok invokes ancient Klingon claims to the Hromi Cluster and its sectors, Federation ground for decades, and gives the Federation three months to remove its people | Qo'noS | J'mpok | game: STO
+- 2405-02-26 | Starfleet reinforces its outposts and colonies on the Klingon border, under orders not to seek a fight | Klingon border | Starfleet | game: STO
+- 2405-03-01 | Worf leaves Starfleet Intelligence and becomes gin'tak to Drex, taking the general's rank Martok once gave him; he commands Martok's ships against the Gorn and the Undine | Qo'noS | Worf, Drex | game: STO
+- 2405-03-10 | The Federation Council declares the Klingon–Gorn war unlawful under the Khitomer Accords and the Jankata Accord; Klingons and Gorn ignore it | Paris | — | game: STO
+- 2405-03-18 | Federation News polls show seven in ten citizens against leaving the Hromi Cluster | Earth | — | game: STO
+- 2405-03-27 | Captain Zachary MacAllister takes the *USS Lindberg* into Gorn space against orders, to help the Gorn before the Klingons turn on the Federation | Gorn Hegemony | Zachary MacAllister | game: STO
+- 2405-03-30 | A Klingon patrol stops the *Lindberg*; her first officer and doctor try to relieve MacAllister and a firefight runs through the ship; he escapes by shuttle and stays a fugitive | Gorn Hegemony | Zachary MacAllister | game: STO
+- 2405-04-08 | Worf, Admirals Janeway, Chakotay and Beverly Crusher, and Captains Tuvok and Ezri Dax urge the Federation Council to take the Undine seriously | Paris | Worf, Janeway, Chakotay, Beverly Crusher, Tuvok, Ezri Dax | game: STO
+- 2405-04-10 | Ambassador Sokketh of Vulcan leads the Council's answer that the Undine threat is overstated | Paris | Sokketh | game: STO
+- 2405-04-22 | The Korvat colonists, on the world where Kang and Curzon Dax once talked peace, refuse to leave; Starfleet sends a task force to the Hromi Cluster | Korvat | — | game: STO
+- 2405-05-05 | The Klingons fight their way to the Gorn border worlds; the Orions raid Gorn starbases and repair yards | Gorn Hegemony | Melani D'ian | game: STO
+- 2405-05-20 | Okeg tells the Klingon Empire the Federation will not leave the Hromi Cluster: settlers of decades will not be uprooted; the Federation wants no war but will defend itself | Paris | Aennik Okeg | game: STO
+- 2405-05-23 | A Klingon fleet invades the Korvat system to drive out its Federation people; a Starfleet fleet meets it; the *USS Montgomery Scott* is badly hit and towed away; the Federation–Klingon war begins | Korvat | J'mpok | game: STO
+- 2405-05-26 | Starfleet holds Korvat; the Klingon landing parties are pulled back to orbit | Korvat | — | game: STO
+- 2405-05-30 | Starfleet goes to a war footing; exploration missions are recalled | Earth | Starfleet Command | —
+- 2405-06-01 | Admiral Jorel Quinn, a Trill, takes command of Starfleet operations in the Beta Quadrant from Earth Spacedock | Earth Spacedock | Jorel Quinn | game: STO
+- 2405-06-09 | Klingon raiders hit Federation colonies across the Hromi sectors | Hromi Cluster | — | game: STO
+- 2405-06-15 | Captain Shir th'Talias puts Deep Space K-7 on alert as the nearest Federation station to the Klingon front | Deep Space K-7 | Shir th'Talias | game: STO
+- 2405-06-25 | A coalition of Nausicaan tribes signs a non-aggression pact with the Empire; sworn Nausicaans may join the KDF and hold Klingon land | Qo'noS | J'mpok | game: STO
+- 2405-07-04 | The Cardassian Detapa Council signs a science exchange pact with the Federation | Cardassia Prime | — | game: STO
+- 2405-07-15 | Grand Nagus Rom finances wider technology and information sharing with the Federation against his own Congress of Economic Advisors | Ferenginar | Rom | game: STO
+- 2405-07-26 | The Gorn hold the Klingons at Gamma Orionis; the KDF Fifth Fleet under General Klag is moved to the Gorn front | Gamma Orionis | Klag | game: STO
+- 2405-08-06 | Va'Kel Shon's *Belfast* escorts convoys between Earth and the Hromi Cluster | Hromi Cluster | Va'Kel Shon | —
+- 2405-08-18 | The Klingons raid the Federation side of Archanis; Starfleet answers with its first counterstrike into Klingon space | Archanis | — | —
+- 2405-08-29 | Sela keeps the Free State out of the war and takes Klingon and Federation envoys alike at Nova Roma | Nova Roma | Sela | —
+- 2405-09-07 | Hakeev's Tal Shiar takes the Reman colonies under watch; Obisek's guards at Crateris refuse Tal Shiar inspections | Crateris | Hakeev, Obisek | —
+- 2405-09-20 | Starfleet Intelligence finds Undine agents in Federation shipyards and convoys; the Council keeps the report closed | Earth | — | game: STO
+- 2405-10-02 | The *Enterprise-G* joins the Klingon front as the flagship of Quinn's Beta Quadrant fleets | Klingon border | Seven | —
+- 2405-10-16 | Klingon and Starfleet ships fight near Khitomer; Starfleet keeps clear of the colony itself | Khitomer sector | — | —
+- 2405-10-29 | Federation shipyards launch new Odyssey-class cruisers and Vesta-class explorers for the front | Utopia Planitia | — | —
+- 2405-11-09 | After ten months the Klingon and Orion fleets break the Gorn lines and drive toward Gornar | Gorn Hegemony | Klag | game: STO
+- 2405-11-21 | The Gorn ring their homeworld with transport inhibitors and cloaked self-replicating mines | Gornar | Slathis | game: STO
+- 2405-12-04 | The Klingons blockade Gornar and jam all subspace traffic, cutting the Gorn court off from its colonies and its fleet | Gornar | Klag | game: STO
+- 2405-12-17 | Orion raids burn the Gorn starbases that kept the blockaded fleet supplied | Gorn Hegemony | Melani D'ian | game: STO
+
+## 2406
+- 2406-01-11 | Nausicaans harry the blockade of Gornar without breaking it | Gornar | — | game: STO
+- 2406-01-25 | Starfleet and the KDF trade blows around Korvat and the Hromi outposts | Hromi Cluster | — | game: STO
+- 2406-02-08 | A virulent plague strikes the Federation colony on Carnegie, whose factories and replicator plants supply much of the Federation; Starfleet seals the system | Carnegie | — | game: STO
+- 2406-02-22 | Medical ships led by the *USS Pasteur* go to Carnegie; rumours run that the plague was made | Carnegie | — | game: STO
+- 2406-03-08 | Memory Alpha's research teams produce power cells small enough to carry personal shield generators | Memory Alpha | — | game: STO
+- 2406-03-22 | The first personal shield generators go to Starfleet ground teams on the Klingon front | Hromi Cluster | — | game: STO
+- 2406-04-05 | Okeg refuses to answer rumours that the Carnegie plague is a weapon | Paris | Aennik Okeg | game: STO
+- 2406-04-19 | Admiral Chakotay is named head of Starfleet Intelligence and promises an open service | Earth | Chakotay | game: STO
+- 2406-05-03 | Chakotay tells Starfleet Command that at least thirty Undine hold posts in Starfleet or the Federation government, and that no test yet finds them | Earth | Chakotay | game: STO
+- 2406-05-17 | Klingon raiders strike convoys near Deep Space K-7 and Sherman's Planet | Deep Space K-7 | Shir th'Talias | —
+- 2406-06-06 | Gornar's inhibitors still hold; the Klingons begin mapping the planet's power relay network | Gornar | Klag | game: STO
+- 2406-06-20 | The *Enterprise-G* breaks a Klingon raid on the Ajilon colonies | Ajilon | Seven | —
+- 2406-07-08 | Okeg opens his campaign for a second term on a promise to hold every Federation world | Paris | Aennik Okeg | game: STO
+- 2406-07-22 | Klingon surgical strikes begin against Gornar's power relays | Gornar | Klag | game: STO
+- 2406-08-15 | The inhibitor web over Gornar collapses; within the hour Klingon landing parties beam down; Gorn militias fight for their homes, and the Klingons pass them by for the capital | Gornar | Klag | game: STO
+- 2406-08-17 | Twenty-eight hours after the landing the Fifth Fleet's troops take the royal palace; King Slathis surrenders and Klag lifts martial law for most Gorn | Gornar | Klag, Slathis | game: STO
+- 2406-08-24 | J'mpok arrives on the *IKS Vo'quv* and broadcasts across Gorn space: the Gorn prime minister, the chief of military intelligence and other high Gorn are unmasked as Undine and executed | Gornar | J'mpok, Slathis | game: STO
+- 2406-09-05 | J'mpok overrules councillors who want the Gorn royal house killed: Slathis keeps his throne under the Empire and a non-voting seat on the High Council | Qo'noS | J'mpok, Slathis | game: STO
+- 2406-09-19 | Ja'rod refuses a seat on the High Council until he has proved himself, and returns to the *Kang* | Qo'noS | Ja'rod | game: STO
+- 2406-10-03 | The Fifth Fleet leaves Gorn space; the KDF turns its strength on the Federation front | Gorn Hegemony | Klag | game: STO
+- 2406-10-17 | The Gorn fleet, now under Klingon banners, gathers at the Federation border | Gorn Hegemony | Slathis | game: STO
+- 2406-11-02 | A Gorn fleet invades Sherman's Planet and is turned back by the Federation forces at Deep Space K-7 | Sherman's Planet | Shir th'Talias | game: STO
+- 2406-11-14 | Okeg is re-elected President on the strength of the early victories | Paris | Aennik Okeg | game: STO
+- 2406-12-05 | The Klingons gather fleets on the Archanis border | Archanis | — | game: STO
+- 2406-12-19 | Starfleet reinforces Archanis IV and its sector bases | Archanis | Jorel Quinn | —
+
+## 2407
+- 2407-01-08 | The Klingon fleets invade the Archanis sector, Federation since the 23rd century and claimed by the Empire again in 2372 | Archanis | J'mpok | game: STO
+- 2407-01-15 | Starfleet throws its Archanis squadrons against the Klingon spearheads; the sector bases hold | Archanis | — | game: STO
+- 2407-01-24 | Starfleet ground teams with personal shields hold the Archanis IV colony against KDF landings | Archanis IV | — | game: STO
+- 2407-02-05 | Vulcan strategists predict a long, even fight for Archanis | Vulcan | — | game: STO
+- 2407-02-14 | Okeg sends J'mpok a personal plea for a cease-fire and talks | Paris | Aennik Okeg | game: STO
+- 2407-02-21 | J'mpok tells the High Council that peace was the death of the Klingon Empire and that conflict makes Klingons strong; the plea goes unanswered | Qo'noS | J'mpok | game: STO
+- 2407-03-06 | The *Belfast* under Va'Kel Shon fights her first fleet action in the Archanis sector | Archanis | Va'Kel Shon | —
+- 2407-03-15 | Klingon and Gorn raiders cut the Archanis supply lanes; Starfleet starts convoys | Archanis | — | —
+- 2407-03-27 | Both sides report heavy losses in Archanis; on Earth protesters ask for a negotiated peace | Archanis; Earth | — | game: STO
+- 2407-04-05 | First Contact Day at Bozeman is held under a wartime alert | Bozeman, Earth | Aennik Okeg | game: STO
+- 2407-04-14 | The Vulcan Science Academy works to make transwarp faster and safer for the war | Vulcan | S'larin | game: STO
+- 2407-04-26 | The Phylosians fall ill with a sickness like Carnegie's; Starfleet Medical under Admiral Beverly Crusher sends teams | Phylos | Beverly Crusher | game: STO
+- 2407-05-09 | Sela's allies in the Romulan Senate float the restoration of a Romulan monarch | Nova Roma | Sela | game: STO
+- 2407-05-18 | Romulan agents quietly search for the Sword of S'task, thought lost with Romulus | Romulan space | Sela, Hakeev | game: STO
+- 2407-05-29 | Starfleet holds the Archanis line through the spring offensive | Archanis | Jorel Quinn | —
+- 2407-06-07 | Lethean envoys come to Qo'noS seeking entry to the Empire or a pact like the Nausicaans' | Qo'noS | J'mpok | game: STO
+- 2407-06-19 | The *Enterprise-G* fights a Klingon battle group at Archanis | Archanis | Seven | —
+- 2407-06-28 | Klingon raids on Korvat resume | Korvat | — | —
+- 2407-07-10 | Ships of the Houses of Martok and Duras fight over a resource-rich planetoid in the Ghomba system | Ghomba | Drex, Ja'rod | game: STO
+- 2407-07-22 | Worf keeps the House of Martok fighting on the Gorn and Undine fronts and out of the war on the Federation | Qo'noS | Worf, Drex | —
+- 2407-08-04 | A Starfleet frigate unmasks an Undine posing as one of its officers, who reverts to its true shape in sickbay | Hromi Cluster | — | game: STO
+- 2407-08-16 | Chakotay's Starfleet Intelligence begins blood and neural screening of flag officers | Earth | Chakotay | —
+- 2407-08-28 | The Gorn, now Klingon subjects, raid Federation colonies near Cestus III | Cestus III | Slathis | game: STO
+- 2407-09-08 | The Carnegie plague is contained; Carnegie's factories reopen under quarantine | Carnegie | — | game: STO
+- 2407-09-20 | Klingon and Federation fleets fight to a standstill in Archanis | Archanis | — | game: STO
+- 2407-10-03 | The Orions take over Nimbus III's black markets under Hassan the Undying | Nimbus III | Hassan the Undying | game: STO
+- 2407-10-15 | Obisek's Remans on Crateris store weapons against the Tal Shiar | Crateris | Obisek | —
+- 2407-10-27 | Starfleet launches more Odyssey-class cruisers; crews are short | Utopia Planitia | — | game: STO
+- 2407-11-06 | Klingon pressure shifts toward Cestus III and the Gorn border | Cestus III | J'mpok | game: STO
+- 2407-11-19 | The Free State sends a fleet to the Klingon border to guard its colonies from the war | Romulan border | Velal | —
+- 2407-12-04 | Starfleet Intelligence reports Sela's allies will crown her in the coming year | Nova Roma | Sela | game: STO
+- 2407-12-18 | The year ends with both sides dug in at Archanis and Korvat and the Gorn massing near Cestus III | Archanis; Korvat; Cestus III | — | game: STO
+
+## 2408
+- 2408-01-10 | The Klingon and Gorn fleets gather in Gorn space opposite Cestus III | Gorn Hegemony | Slathis | game: STO
+- 2408-01-24 | Starfleet presses Cestus III's colonists to evacuate; most of Pike City refuses | Cestus III | — | game: STO
+- 2408-02-07 | Deep Space K-7 is moved into orbit of Sherman's Planet for its defence | Sherman's Planet | Shir th'Talias | game: STO
+- 2408-02-21 | Klingon raiders strike the Hromi colonies again | Hromi Cluster | — | game: STO
+- 2408-03-06 | Starfleet puts a fleet over Cestus III | Cestus III | Jorel Quinn | game: STO
+- 2408-03-20 | The *Belfast* and *Enterprise-G* fight a Klingon force on the Archanis border | Archanis | Va'Kel Shon, Seven | —
+- 2408-04-05 | First Contact Day at Bozeman draws a record crowd in wartime | Bozeman, Earth | Aennik Okeg | game: STO
+- 2408-04-19 | Security clamps down on Nova Roma against a rumoured plot to kill Sela | Nova Roma | Sela, Hakeev | game: STO
+- 2408-05-13 | Sela is crowned Empress of the Romulan Star Empire, with no Praetor and the Senate serving at her pleasure; before taking the crown she cuts her palm with a jewelled blade and swears a blood oath on a white fur | Nova Roma | Sela | game: STO
+- 2408-05-27 | Empress Sela calls her people back to honour blades, blood oaths and the old ways | Nova Roma | Sela | game: STO
+- 2408-06-08 | The Klingons and Gorn invade Cestus III; Starfleet's fleet meets them in orbit | Cestus III | J'mpok, Slathis | game: STO
+- 2408-06-22 | Pike City's colonists vow to stay; Starfleet takes out the sick and the young | Cestus III | — | game: STO
+- 2408-07-06 | The Cestus III fighting moves to the ground; Starfleet holds the main colony | Cestus III | — | game: STO
+- 2408-07-20 | Hakeev's Tal Shiar runs ships through the Hobus nebula on missions it does not report to the Senate | Hobus system | Hakeev | game: STO
+- 2408-08-03 | Klingon raids on Archanis resume | Archanis | — | —
+- 2408-08-17 | The Klingons withdraw their landing forces from Cestus III; its space stays contested | Cestus III | — | game: STO
+- 2408-09-01 | Alexander Rozhenko, living in the Empire as K'mtar, uncovers a Great House's dealings with the Romulans and is thrown into Rura Penthe to silence him | Qo'noS; Rura Penthe | Alexander Rozhenko, Torg | canon: STO: Manhunt; Friend or Foe
+- 2408-09-04 | Vega colony, home of many Starfleet families, sends volunteers to the Klingon front | Vega IX | — | —
+- 2408-09-27 | Starfleet loses contact with Starbase 236 | Starbase 236 | — | game: STO
+- 2408-10-04 | The *Enterprise-G* finds Starbase 236 stripped and its crew gone; its systems carry Borg nanoprobes; Starfleet seals the report | Starbase 236 | Seven | —
+- 2408-10-18 | Starfleet Intelligence links Starbase 236 to Borg cubes cut off from the Collective on Frontier Day, now joined again without a Queen | Earth | Chakotay, Seven | —
+- 2408-11-06 | Admiral Quinn's committee finds Starfleet short of experienced captains; it recommends fast promotion and captains who lead their own away teams | Earth | Jorel Quinn | game: STO
+- 2408-11-20 | Seven of Nine is promoted to commodore to lead Starfleet's watch for the Borg | Earth Spacedock | Seven | —
+- 2408-12-01 | Captain Va'Kel Shon takes command of the *Enterprise-G* | Earth Spacedock | Va'Kel Shon | —
+- 2408-12-15 | Starfleet promotes its first fast-track captains from the war's junior officers | Earth | Jorel Quinn | game: STO
+- 2408-12-29 | Long-range sensors catch Borg signatures near the Federation's coreward frontier | Federation frontier | — | —
+
+## 2409 (January)
+- 2409-01-07 | Shon takes the *Enterprise-G* to the Archanis front | Archanis | Va'Kel Shon | —
+- 2409-01-15 | Gaul strikes a pact with the Iconians: the Vaadwaur receive weapons and ships far beyond their old technology, and through the Solanae the Iconians plant bluegill parasites in nearly all of the Supremacy's leaders; Gaul alone takes no parasite | Vaadwaur space | Gaul | canon: STO: What's Left Behind
+- 2409-01-16 | J'mpok's Empire claims Romulan and Federation space alike; the Klingons talk of the war preserving their culture and their allies' | Qo'noS | J'mpok | game: STO
+- 2409-01-23 | Admiral Quinn, under treatment for a heart ailment, keeps command at Earth Spacedock | Earth Spacedock | Jorel Quinn | game: STO
+- 2409-01-30 | The month ends with the war at a standstill on every front and Vega colony quiet | Vega IX | — | —

@@ -1,0 +1,8 @@
+# The Hexarchy's coup
+type: event | src: canon | last: s0000 | tags: terra, high-lords, hexarchy, officio-assassinorum, minotaurs, administratum, ecclesiarchy, m42
+one-line: Deposed and sitting High Lords who hate the Regent's reforms try to seize Terra in his absence; the Grand Master of Assassins, secretly loyal, kills them all
+
+date: 41036-11-20 (canon: Watchers of the Throne: The Regent's Shadow)   where: Terra: the Imperial Palace and the Senatorum Imperialis   who: Irthu Haemotalion (deposed Master of the Administratum), Baldo Slyst (deposed Ecclesiarch), the High Lords Aveliza Drachmar, Mar Av Ashariel and Merelda Pereth, Fadix (Grand Master of Assassins); the Minotaurs; the Custodes
+outcome: Every Hexarch dead; the Regent's reforms stand; the High Lords' seats refilled by Guilliman's choices.
+structure: Grievance (41034): Guilliman, on Terra, dismisses Haemotalion and Slyst and puts Eos Ritira in the Ecclesiarch's seat. Plot (41034–41036): the deposed men and three sitting High Lords form the Hexarchy, buy regiments and household troops, and recruit Fadix, who agrees. The Minotaurs, sent to Terra, are used to draw the plotters' forces into the open. Strike (41036-11-20): with the Regent gone to Ultima, the Hexarchy moves to take the Palace; on a signal, Fadix's Vindicares and Callidus operatives kill each Hexarch where they stand; the Minotaurs crush their troops. What Terra felt: a single night of gunfire in the Palace's outer wards, and next morning six empty chairs.
+refs: Watchers of the Throne: The Regent's Shadow (Chris Wraight); people/irthu-haemotalion.md; people/fadix.md

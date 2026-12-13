@@ -1,0 +1,17 @@
+# Winter Solstice 5620 — portrait
+type: dossier | src: canon | last: s0000 | tags: izril, solstice, wandering-inn, ryoka, erin, gods, portrait
+one-line: what the shortest day and longest night of 5620 were like, at Erin's hearth and at Ryoka's fire
+
+The Solstice brought the year's least daylight and its longest night, and it did not feel like a holiday to anyone who knew what it was. At Riverfarm the houses were still half under snow and the villagers were crowded several to a room; the day began with a breakfast eaten all together and a gift rewrapped in a hurry. For those who understood it, it was a day when the walls between the world and whatever lies beside it grow thin: a day when turning down a kindly meant gift brings ill luck, when a traveller should not go into a house without invitation or beg favours of strangers on the road, and should neither promise nor lie, and be safe within walls before the deepest part of the night (Interlude – Winter Solstice).
+
+On the road north the snow-light faded early. The trees closed in, the guide lost her way, and the same tree seemed to come round again. Dusk came fast. The only light left was a small fire struck from flint and steel in the lee of a fallen tree, and out beyond its edge something was watching (Interlude – Winter Solstice).
+
+The visitors at that fire looked like people while the flames were high: a young woman with scars and a warrior's bearing, a kindly old woman holding out her hand, and something else that would not hold still in the mind. Each asked to share the fire and each held out a hand: rest, battle, or knowing. When the fire died they were dead things still moving, and unseen things pressed in from the dark. Magic would not answer; there was nothing there but the fire (Interlude – Winter Solstice).
+
+Far to the south, the inn on its hill outside Liscor was quiet in a way it almost never was. Every guest was gone, from the basement to the second floor, and the innkeeper had the place to herself. When she woke at dusk and built up the fire, she found she was not alone. Three men sat at her hearth: one very tall with a beard and a timeless air, one even taller but thin and stooped like a scholar, holding an ancient book, and one who moved with a dancer's grace. It had been a long time since they had eaten, they said, and they ate whatever she brought them. They were courteous, and old in a way she could feel more than see (Interlude – Winter Solstice).
+
+They bargained gently. Each held out something marvellous: sunlight to carry under an umbrella, a way to hang as if dead and vanish from one's enemies, a horn whose call would bring every friend she had from anywhere in the world. The price was her soul. She tried all three, and wanted every one of them. Then she gave them all back and said she was just an innkeeper. They seemed, if anything, pleased (Interlude – Winter Solstice).
+
+Somewhere in the forest a lost Runner heard a horn that no one else could hear, and lit her fire again (Interlude – Winter Solstice).
+
+The night ended differently in each place. In the north it ended with a woman of light and a sword running at Ryoka's back, an army of shining figures pouring past into the dark, and a scream as she burned what had been given her. In the south it ended with a kitchen eaten bare, a coin that should not have been there, a sky scrubbed clean of cloud, stars, and two moons, one a thin crescent (Interlude – Winter Solstice).

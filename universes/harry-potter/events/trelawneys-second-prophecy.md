@@ -1,0 +1,8 @@
+# Trelawney's second prophecy
+type: event | src: canon | last: s0000 | tags: year-three, prophecy, trelawney, pettigrew, divination
+one-line: at the end of Harry's Divination exam Trelawney falls into a true trance and foretells that the Dark Lord's servant will break free that night and rejoin him
+
+date: 1994-6-9, afternoon (canon: PoA 16)   where: the Divination room at the top of the North Tower   who: Sybill Trelawney, Harry Potter
+outcome: that night Pettigrew escapes on the grounds and sets out to find Voldemort; Dumbledore tells Harry it makes two real prophecies Trelawney has given, and that he must think of raising her pay.
+structure: The third-years climb one by one to the stuffy, perfumed room to gaze into a crystal ball; Harry, seeing nothing, invents a hippogriff. As he gets up to leave, Trelawney goes rigid, her eyes rolling, and speaks in a harsh voice not her own: the Dark Lord lies alone and friendless, abandoned by his followers; his servant has been chained these twelve years; tonight, before midnight, the servant will break free and set out to rejoin his master, and the Dark Lord will rise again with his servant's aid, greater and more terrible than ever. Then she comes back to herself, apologises for dozing in the heat, and remembers nothing. Harry, not knowing yet who the servant is, runs to tell Ron and Hermione, who have just heard that Buckbeak's appeal is lost. In the hospital wing at the end of the night he tells Dumbledore, who calls it the second real prediction she has made (canon: PoA 16, 22).
+refs: PoA 16, 22; people sybill-trelawney, peter-pettigrew; events trelawneys-prophecy, shrieking-shack-night; places north-tower; timeline_1993-94

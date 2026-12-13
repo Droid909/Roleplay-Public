@@ -1,0 +1,11 @@
+# Cersei's regency
+type: event | src: canon | last: s0000 | tags: event, kings-landing, regency, small-council, cersei-lannister, tommen, kevan-lannister, jaime-lannister, tywin-lannister
+one-line: After Tywin's murder, Jaime and Kevan refuse to serve on her terms, and Cersei rules as regent for Tommen with a council of her own choosing
+
+date: 303-8-20 to 303-9-3   where: the Tower of the Hand, the Great Sept of Baelor and the small council chamber, King's Landing   who: Cersei Lannister, queen regent; Tommen; Jaime Lannister; Kevan Lannister; Mace Tyrell; Harys Swyft, Gyles Rosby, Orton Merryweather, Aurane Waters, Qyburn, Pycelle; Taena Merryweather
+outcome: Cersei rules alone for Tommen with weak men on her council; the Tyrells are shut out; Kevan goes west with Tywin's body (AFFC Cersei II).
+structure: At dawn on 303-8-20 Ser Osmund Kettleblack woke Cersei: Tywin lay dead on the privy and Tyrion was gone. She found Shae strangled in her father's bed and sought the gaolers, but Rugen the turnkey and Varys had vanished. She offered a lordship for the dwarf's head (AFFC Cersei I).
+Tywin lay in state in the Great Sept from 303-8-21; the silent sisters could not stop the stink, and the court whispered that he had not shat gold after all. On 303-8-22 Jaime kept the vigil in white; Cersei begged him to be Tommen's Hand and he refused, being Kingsguard (AFFC Jaime I). On 303-8-23 Kevan said he would be Hand only if she went home to Casterly Rock and left him the boy; she would not. Mace Tyrell offered himself at the wake and was not taken. Kevan rode west with the body on 303-8-25 (AFFC Cersei II).
+On 303-9-3 Cersei named her council: Lord Harys Swyft, Kevan's goodfather, Hand; Lord Gyles Rosby master of coin; Lord Orton Merryweather justiciar; Aurane Waters master of ships; Qyburn master of whisperers; Pycelle kept his chain. Ser Daven Lannister became Warden of the West. Mace was given nothing, and Lady Taena Merryweather was always at the queen's side (AFFC Cersei II, III).
+aftermath: Cersei armed the Faith to break the Tyrells (304-4), and it turned on her: Margaery was arrested 304-7-9 and Cersei 304-8-21, and Kevan came back as regent.
+refs: AFFC Cersei I, II, III; AFFC Jaime I

@@ -1,0 +1,11 @@
+# Venaz — history
+type: dossier | src: canon | last: s0000 | tags: baleros, titan's school, forgotten wing, minotaur, house of minos, hammerad, strategist, elvallian, history
+one-line: Venaz's life before 5620-11: a Minotaur of the House of Minos who led missions for his people, won the right to study under the Titan, and came to Elvallian; his student years after, in brief
+
+- Youth — of Hammerad on the Isles of Minos; takes six lessons from Neriha, later First of Horns (7.47 K). Chooses Strategist classes over officer classes (Strategists at Sea Pt. 1).
+- Before 5618 — trained in the Minotaur way, which holds skill at arms above levels: he pits himself against seasoned warriors many times, reckoning a Level 20 foe serious, Level 30 hard but possible. His people give him practical command before they send him abroad: he leads more than one mission in which people could have died, or did, and makes one bad mistake he has never forgotten (6.21 D, 6.23 D).
+- About 5618 — wins the House of Minos's competition, open to every Minotaur under thirty and entered by hundreds, for the right to learn from the Titan. On the way he beats a Level 28 [Armored Veteran] in a duel with bared swords and beats one of the Minotaurs' own princes (not Khedal), winning the honour of joining Minos's mercenary forces. Minos funds his study at Elvallian (6.23 D; Strategists at Sea Pt. 1).
+- About 5618 — arrives at the Titan's school; he has not been home since, three years by spring 5621 (6.21 D; wiki).
+- 5618–5620 — at the academy he causes the incident with the fire spitters, after which the teachers want to hear any idea of his before he brings it in (6.24 D). By 5620 he is the newest of Niers's top recruits (Interlude – Quiet Discussions).
+- 5620-14 to 5621-2 — the drum signal against [General] Grimvol (5620-14-2), the fundraiser's Antinium problems and Firebreath Whiskey (16-15 to 16-18), Niers's Liscor lesson and the mug in the eye at the Battle of Liscor (5621-2-14, 2-18) (Interlude – Quiet Discussions; 4.25 N; 5.54; 5.61; 5.62) → 5620-14_5621-02.md
+- later 5621 — his failed test read aloud at Niers's test, the Games at Daquin, recruiting Luan at Cinfal, an artifact that hides his coming and going (6.07 D; 6.22 D; Interlude – The Titan's Question) → 5621-02_5621-04.md and the later dated files

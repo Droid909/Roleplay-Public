@@ -1,0 +1,15 @@
+# Redfang Goblins — portrait
+type: dossier | src: canon | last: s0000 | tags: goblins, redfang, hobs, wandering-inn, portrait
+one-line: what the five Redfang Hobs are like to live beside, to watch fight, and to lose
+
+They are big. A Hob stands taller than most Humans and far broader than a Goblin, green-skinned, crimson-eyed, with a long pointed nose and two rows of sharp teeth; each of the five carries red Redfang war paint in his own pattern. At the Wandering Inn they sit at their own table in a mix of salvaged armour, white "Security" armbands on their arms, and newcomers reach for weapons until reminded of the sign outside: no killing Goblins (4.33, 5.04, 5.27; wiki).
+
+Each is easy to tell apart once you know them. Headscratcher, the strongest, scratches his head when he thinks, gives the orders, charges first, has the worst temper, and is the softest-hearted: he cried at a play and grieved hardest for the dead [Florist] of Esthelm. Shorthilt is the friendliest and the best swordsman, and sharpens his blade for pleasure. Badarrow is the sour one, the archer, who ignores Erin and pretends not to like the flowers by the window. Numbtongue speaks the most Common, reads, and is never without the guitar Erin gave him. Rabbiteater, the shortest, has the keenest ears, picks his nose, is always first to eat, likes his food too salty, and is the prankster (4.34, 5.07, 5.14, 5.27, 5.29, 5.34, 5.53).
+
+Life with them follows a rhythm. Before sunrise they are out on the dewy hill below the inn, sparring one on one and two on one, then with swords still in their scabbards, then pushups and sprints up the slope; they hit hard enough to draw blood. Garen drilled them that way, and Jelaqua, who taught Garen those exercises, sees him in them. They sit through the Players' shows in their armbands (5.07, 5.13).
+
+In a fight they become something else: a unit Garen drilled together. They hold a barricade of moth corpses on the third floor and set it alight on one Hob's word; they hang their archer upside down over a drop to give him a shot; three of them charge twenty-six Raskghar while Badarrow shoots from behind. As Hobs, Headscratcher reckons himself two or three times stronger than before. When the Cave Goblins see them, they follow (5.08, 5.15, 5.41).
+
+People do not agree on them. Halrac will not have them at his back; the Halfseekers and the Horns hold the inn beside them; a Gnoll child bites one and stabs another in the ear with a wand. Ylawes, who fought them at Esthelm, says they were honourable. Erin trusts them with her inn, and they answer to her before anyone else (4.41 L, 5.27, 5.38, 5.49, 5.58).
+
+They are not soft about what they are. Shamed in the basement for forgetting their tribe, they resolved to go back to Rags and to matter in the war against the Goblin Lord. They went into the dungeon to grow strong, and when the time came they took up an innkeeper's white sheet as a war banner and walked into the Goblin Lord's army after the Goblin Lord himself (5.14, 5.61, 5.62).

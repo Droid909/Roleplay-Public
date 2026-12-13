@@ -1,0 +1,17 @@
+# Eater of Spears — portrait
+type: dossier | src: canon | last: s0000 | tags: goblins, goblin-lord, hobgoblin, izril, champion, dead, portrait
+one-line: what Eater of Spears was like to see, hear and stand near: his size, his silence, his careful speech and his way in a fight
+
+He is the biggest Hob Pyrite has ever seen, Tremborag aside. At Liscor a watcher put him at nine feet at least, and in his lord's host he towers over every other Hob. Where Tremborag was fat, he is muscle from end to end, a green slab of a body with a head set on it almost as an afterthought. His jaws are massive. When he slaps his own chest it gives a thwack no one expects from flesh. He walks slowly, with long strides that leave the armoured Goblins around him straining to match his pace, and smaller Goblins edge away from him (4.46; 5.50 G; 5.55 G; 5.62).
+
+Most of the time he says nothing. Osthia Blackwing, a prisoner in Reiss's camp for weeks, never heard him say a word; he would only glance down at her and walk on. When he does speak, he surprises people. His bellow carries an educated voice, every word perfectly pronounced and chosen, though in easy talk with a friend he drops to the same few clipped words other Goblins use. His voice is a deep rumble. He nods, grunts, flicks his ears, grins; he laughs readily once something amuses him (4.46; 4.49; 5.48 G; 5.50 G; 5.55 G).
+
+Those who mistake his silence for slowness are wrong. Pyrite, who likes him, reminds himself not to forget that the big Hob is no fool. Eater of Spears notices when Pyrite looks too long at Reiss, keeps his lord's secrets without lying about having them, reads a battle well enough to tell Reiss that Tremborag will now chase Rags's tribe, and passes on what he learns to his lord. He is curious and quick to be fascinated by a new trick (5.51 G; 5.55 G).
+
+He loves food the way poor Goblins do. He eats raw roots, raw eggs whole, roasted rats in one crunch, and takes them delicately from a friend's hand. He believes a Hob should eat at every chance and keep his weight up, and he admires Pyrite's fat more than his own muscle. He feels guilty taking food when he has none to give back. He tells stories of his old tribe with relish, of Wyvern heads thrown over a Drake wall, and grows sombre at how they end (5.50 G; 5.55 G).
+
+He is gentle with those he cares for. He draws Snapjaw back from Reiss with a light hand, steadies Reiss with a pat on the shoulder, offers Pyrite his waterskin without a word. To his own people he is a hero; when he faces Zel Shivertail, Goblins draw back to watch (4.49; 5.48 G; 5.50 G; 5.55 G).
+
+In battle he wades in barehanded, unhurried, and treats blades as weather. A lance in the chest makes him stagger, roar and pull it out; he smashes a potion against the wound and goes back to killing. Arrows sprout from his arms and he ignores them. He fights with fists, kicks and stamps, picks up whatever heavy weapon is handed to him, and throws his axes calmly, taking aim and expecting his target to dodge. When something does hurt him he becomes terrible. Struck in the face with pepper, or seeing his lord maimed, he roars, flexes and charges straight ahead, throwing friend and foe aside, and does not stop even when Goblin pikes dig into him. Facing a foe he cannot beat, he still says he can try (4.46; 4.49; 5.56 G; 5.62).
+
+He dies the way he fought: on his feet, surrounded by Human riders and mages striking at his legs and eyes, still turning to catch one of them after his face has been burned away (5.62).

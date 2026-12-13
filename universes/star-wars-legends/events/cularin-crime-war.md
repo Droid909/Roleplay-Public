@@ -1,0 +1,8 @@
+# Cularin crime war
+type: event | src: canon | last: s0000 | tags: clone-wars, cularin, riboga, nirama, hutts, organization, kemix, holador, hedrett, crime
+one-line: with the Thaereians gone, Riboga the Hutt returns to take back the Cularin underworld he lost to his old majordomo Nirama at sabacc; the war ends with Riboga's capture on Holador
+
+date: -20-10-15 to -20-13-10 (canon: Living Force "Polarization", "For Every Action")   where: Cularin: Gadrin, Hedrett, the Cularin Estate, Nirama's public asteroid; Genarius's city Tolea Biqua; the moon Dorumaa; Kemix and Gravane station; Holador   who: Riboga the Hutt, his assassin Kills; Nirama and his Organization; Senator Lavina Wren, Master Lanius Qel-Bertuk
+outcome: Riboga captured; Nirama keeps his hold on the system's crime
+structure: Riboga ruled Cularin's smugglers from 110 BBY until 53 BBY, when Nirama, his majordomo, having quietly skimmed and doctored the books, won the Hutt's whole Cularin operation at sabacc; Riboga laughed and left for Nal Hutta. The Thaereians gone (-20-10-5), he comes back. Kills strikes down Nirama's lieutenants in Gadrin to herald the Hutt's return (-20-10-15); Riboga's hand is exposed and Nirama fights for his life between Cularin and Tolea Biqua (-20-10-28). The war comes to a showdown at the Cularin Estate (-20-11-12). Back in the system, his asteroid base is robbed (-20-11-26); his ship Rightful Dominion and his Kemix spice works are destroyed (-20-13-3); Riboga is run down and captured on Holador (-20-13-10).
+refs: Living Force "Polarization: Challenge", "Revelations", "Showdown"; "For Every Action: Preemptive Strike", "Counterstrike", "Strike III"; "Time After Time"

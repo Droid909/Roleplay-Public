@@ -1,0 +1,8 @@
+# Jedi coup of 44 ABY
+type: event | src: canon | last: s0000 | tags: coruscant, jedi-order, galactic-alliance, daala, triumvirate, coup, plan-delta
+one-line: the Jedi Council's Plan Delta arrests Chief of State Daala in the same hour as the Lecersen conspirators' own coup, and a triumvirate takes her place
+
+date: 44-5-4 to 44-5-5 (canon: Conviction)   where: Executive Building and Senate, Coruscant   who: Saba Sebatyne and the Jedi Council; Daala; Haydnat Treen, Merratt Jaxton, Sallinor Parova
+outcome: Daala jailed in the Armand Isard prison; the office of Chief of State suspended; a triumvirate of Saba, Treen and Jaxton rules by two-thirds vote; Daala escapes with Boba Fett on 44-5-10
+structure: Saba, made acting Grand Master after killing Kenth Hamner, moves before Daala can turn GAS on the Order. Jedi teams storm the Executive Building just as Parova's Fleet Security detail arrives to arrest Daala for Treen's conspirators; Daala, aware only of the Jedi, runs for her secret escape route and is stunned from behind. On 44-5-5 Saba tells the Senate the Chief is under arrest and the Jedi will hold power only until elections; most senators are glad to see Daala go. The triumvirate is built so no one person commands the forces or intelligence; the conspirators hold two of its three seats. Fearing charges of favouritism, the Jedi leave Tahiri Veila's trial to run its course, and she is condemned on 44-5-8. On 44-5-10 Fett breaks Daala out and Tahiri escapes too. Jaxton gives his seat to Wynn Dorvan on 44-5-15; the triumvirate ends on 44-5-29 when Luke takes the Order out of the state.
+refs: canon: Conviction; Ascension

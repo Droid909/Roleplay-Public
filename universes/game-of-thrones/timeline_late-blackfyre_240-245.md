@@ -1,0 +1,202 @@
+# Timeline — Game of Thrones: Aegon V's middle years, the new generation (240–245 AC)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, blackfyre, aegon-v, duncan-the-tall, jenny-of-oldstones, storms-end, reforms, timeline
+Anchor: see timeline.md (years AC, Y-M-D). Covers 240-1 to 245-12: Jaehaerys and Shaera's secret wedding (240) and the Tully and Tyrell grudges, Olenna Redwyne's match, Bloodraven's warnings from the Wall, the births of Tywin (242), Aerys (244), Kevan (244) and Rhaella (245), Rhaelle's marriage to Ormund Baratheon (245), Maelys growing in the Golden Company. Every moon has at least two dated events besides the State lines, most weeks one; State lines at moons 1, 4, 7 and 10. The era opens in timeline_blackfyre.md (196); shared ground in systems/targaryen-age.md.
+Before: timeline_late-blackfyre_237-239.md (237 to 239). After: timeline_late-blackfyre_246-251.md (246 to 251).
+Sides: the crown (Aegon V, his Kingsguard under Ser Duncan the Tall, the smallfolk who love him) against the great lords who guard their old rights; the Blackfyre exiles and the Golden Company across the Narrow Sea against both.
+Seasons: summer to 241-6; autumn 241-7 to 244-9; winter 244-10 to 245.
+Travel used here: King's Landing to Storm's End 10 days for a lord's party, 3 by sea; King's Landing to Riverrun 18 days; Riverrun to Oldstones 5 days; King's Landing to Summerhall 13 days; King's Landing to Highgarden 18 days; King's Landing to Castle Black some 40 days by the kingsroad; Tyrosh to Storm's End 4 days by sea.
+Format: `- Y-M-D | event | where | who | src`
+
+## 240 AC
+- 240-1-1 | State, the realm: summer lingering; Aegon V's justices still riding; the lords stronger since the king's own sons defied him; Lyonel at Storm's End | the realm | Aegon V | —
+- 240-1-6 | Shaera and Jaehaerys write to one another in cipher; the queen finds the cipher | the Red Keep | Shaera, Jaehaerys, Betha | —
+- 240-1-20 | Jaehaerys, 14, and Shaera, 13, slip their guardians, wed in secret before a septon in the city and bed one another the same night | King's Landing | Jaehaerys, Shaera | TWOIAF: Jaehaerys II
+- 240-1-27 | Jaehaerys and Shaera's servants are sent from court | the Red Keep | Jaehaerys, Shaera | —
+- 240-2-3 | The king learns of the marriage; he raves, then accepts it rather than see a second child cast out | the Red Keep | Aegon V, Jaehaerys, Shaera | TWOIAF
+- 240-2-17 | Aegon V sends Ser Duncan the Tall to Riverrun with apologies | Riverrun | Dunk | —
+- 240-2-25 | Lord Tully at Riverrun and Lord Tyrell at Highgarden receive the king's apologies and gifts of land and gold; neither forgives | Riverrun; Highgarden | — | TWOIAF
+- 240-3-8 | Lord Tully receives Ser Duncan and gives him a cold supper | Riverrun | Dunk | —
+- 240-3-18 | The king withdraws his ordinance on smallfolk leaving their lords' land, the price of quiet in the Reach | the Red Keep | Aegon V | —
+- 240-3-29 | Ser Duncan the Tall rides to Highgarden for the king; Lord Tyrell keeps him waiting a day | Highgarden | Dunk | —
+- 240-4-1 | State, the realm: the great houses cold to the crown; the Reach slow with taxes; the Riverlands angry; the Stormlands bound by Rhaelle; the North and Vale untouched by any of it | the realm | — | —
+- 240-4-12 | Jaehaerys and Shaera take Dragonstone's apartments; Jaehaerys is ill a week | Dragonstone | Jaehaerys, Shaera | —
+- 240-4-29 | To soothe Highgarden the king releases Olenna Redwyne from her match with Prince Daeron, 12, and she is betrothed to Luthor Tyrell instead | Highgarden; the Arbor | Luthor Tyrell, Olenna Redwyne, Daeron | —
+- 240-5-6 | Aegon V reads Bloodraven's letter and puts it in a locked chest | the Red Keep | Aegon V, Bloodraven | —
+- 240-5-20 | Bloodraven sends the king a sealed letter by raven; he warns of a cold that is coming beyond the Wall, not this year or the next | Castle Black | Bloodraven | —
+- 240-5-27 | The king's council sets the Golden Company's threat aside; the company is busy in Volantis | the Red Keep | Aegon V | —
+- 240-6-12 | A summer tourney at Bitterbridge; Ser Duncan the Tall rides in the king's escort and does not joust | Bitterbridge | Dunk | —
+- 240-6-27 | Prince Daeron, twelve, comes back from Oldtown for a moon and goes back | Oldtown | Daeron | —
+- 240-7-1 | State, the realm: harvest heavy; the treasury eased by justices' fines; Dorne's prince sends a son to court as ward | the realm | — | —
+- 240-7-10 | Jenny of Oldstones keeps court of her own in Maegor's Holdfast; singers from across the realm come to her | the Red Keep | Jenny | —
+- 240-7-24 | Aegon V gives Duncan and Jenny leave to go to Oldstones for the summer | the Red Keep | Aegon V, Duncan the Small, Jenny | —
+- 240-8-15 | Prince Duncan and Jenny travel to Oldstones; Duncan pays for the old hall to be roofed | Oldstones | Duncan the Small, Jenny | —
+- 240-8-29 | At Oldstones Duncan plants a weirwood seedling in the broken hall | Oldstones | Duncan the Small, Jenny | —
+- 240-9-9 | The Golden Company is broken at a battle on the Rhoyne by a Volantene triarch's elephants and retreats to the Disputed Lands | the Rhoyne | — | —
+- 240-9-27 | Duncan and Jenny ride back to King's Landing for the harvest | the Kingsroad | Duncan the Small, Jenny | —
+- 240-10-1 | State, the realm: an Indian summer; the river lords fortify their tollhouses; the Wall receives two hundred recruits; Blackfyre exiles poor in Tyrosh | the realm | — | —
+- 240-10-12 | Bloodraven's rangers find wildlings dead in the snow, frozen sitting | beyond the Wall | Bloodraven | —
+- 240-10-26 | Aegon V's justices ride their circuit; the Riverlands lords admit them | the Riverlands | — | —
+- 240-11-8 | Aegon V brings a new law against lords who hang smallfolk without a trial in a lord's hall | the Red Keep | Aegon V | —
+- 240-11-26 | Lord Tully refuses to come to court for the year's end | Riverrun | — | —
+- 240-12-12 | Prince Daeron returns to court from Oldtown and is given a knight of his own age as sworn shield | the Red Keep | Daeron | —
+- 240-12-20 | Aegon V keeps the year's end with Duncan and Jenny, Jaehaerys and Shaera | the Red Keep | Aegon V | —
+
+## 241 AC
+- 241-1-1 | State, the realm: last moons of summer; Jaehaerys and Shaera at Dragonstone; Duncan and Jenny at court and at Oldstones by turns; the lords at peace with the king and not with each other | the realm | Jaehaerys, Shaera, Duncan the Small, Jenny | —
+- 241-1-9 | Aegon V keeps the winter court; Jenny of Oldstones sings the song of her own wedding at the high table | the Red Keep | Aegon V, Jenny | —
+- 241-1-23 | Ser Duncan the Tall chooses a new Kingsguard from Harvest Hall's household knights | the Red Keep | Dunk | —
+- 241-2-14 | The Wall's rangers turn back a raid of free folk under a Thenn magnar at the Shadow Tower | the Shadow Tower | Bloodraven | —
+- 241-2-27 | Prince Jaehaerys, sixteen, holds his first small council as Prince of Dragonstone on Dragonstone itself | Dragonstone | Jaehaerys | —
+- 241-3-10 | Lord Lyonel's lady falls ill; Rhaelle nurses her and is loved at Storm's End | Storm's End | Rhaelle, Lyonel Baratheon | —
+- 241-3-24 | The Golden Company's captain-general sells its swords to Lys against Myr; Maelys, ten, goes to the fighting as a page | the Disputed Lands | Maelys | —
+- 241-4-1 | State, the realm: summer ending; a dry spring in the Reach; prices of bread rising in King's Landing; the king opens his granaries early | the realm | Aegon V | —
+- 241-4-7 | Aegon V gives a Kingswood manor to a hedge knight who saved a village from outlaws | the Kingswood | Aegon V | —
+- 241-4-21 | Prince Duncan and Jenny ride to Duskendale and keep a singers' feast; the lords stay away | Duskendale | Duncan the Small, Jenny | —
+- 241-4-28 | Lord Tully hunts the Riverlands with his sons and sends no gift for the king's name day | Riverrun | — | —
+- 241-5-6 | Luthor Tyrell, heir to Highgarden, rides in a tourney at Oldtown wearing no lady's favour; the Reach laughs that he waits on a child bride | Oldtown | Luthor Tyrell | —
+- 241-5-19 | Bloodraven's rangers find a giant's bones on the Milkwater and bring the skull to Castle Black | beyond the Wall | Bloodraven | —
+- 241-5-26 | Lord Lyonel's lady recovers; Rhaelle, twelve, sits her chair at table | Storm's End | Rhaelle, Lyonel Baratheon | —
+- 241-6-9 | Aegon V's council at last agrees one of his laws: a lord's bailiff must give a receipt for grain | the Red Keep | Aegon V | —
+- 241-6-20 | The Citadel's conclave sends white ravens: summer is over | Oldtown | — | —
+- 241-6-30 | The king rides out with Ser Duncan to see the harvest planting in the Kingswood | the Kingswood | Aegon V, Dunk | —
+- 241-7-1 | State, the realm: autumn; lords call in harvests early; the smallfolk grateful for the king's granaries; Duncan and Jenny on the road among the smallfolk villages | the realm | Duncan the Small, Jenny | —
+- 241-7-14 | The first autumn storm drowns a Redwyne wine fleet off Tarth | Tarth | — | —
+- 241-7-28 | Prince Daeron, thirteen, and his sworn shield ride to Oldtown together | Oldtown | Daeron | —
+- 241-8-12 | A tourney at Duskendale; Prince Duncan wins it with Jenny's favour on his arm and is jeered by the lords' tables | Duskendale | Duncan the Small, Jenny | —
+- 241-8-25 | Jaehaerys and Shaera come over from Dragonstone; Shaera is in the yard daily with a bow | the Red Keep | Jaehaerys, Shaera | —
+- 241-9-3 | Bloodraven sends a ranging to the Frostfangs; it does not return | beyond the Wall | Bloodraven | —
+- 241-9-17 | Aegon V asks Bloodraven by raven what became of the lost ranging; Bloodraven answers: the cold | Castle Black | Aegon V, Bloodraven | —
+- 241-9-24 | Lady Selmy's son Barristan, four, is put on a pony at Harvest Hall and does not fall off | Harvest Hall | Barristan Selmy | —
+- 241-10-1 | State, the realm: autumn rains, a poor harvest in the Riverlands; the Golden Company in Myrish pay again; the Wall feeding itself on the king's grants | the realm | — | —
+- 241-10-8 | The royal justices' circuit is cut by half for want of coin | the Red Keep | Aegon V | —
+- 241-10-22 | The Golden Company winters in Lys; Maelys breaks a page's arm wrestling | Lys | Maelys | —
+- 241-11-15 | Aegon V tours the Riverlands with Ser Duncan the Tall and the Kingsguard to soothe the Tullys | Riverrun | Aegon V, Dunk | —
+- 241-11-29 | At Riverrun the king and Lord Tully hunt together and part no warmer | Riverrun | Aegon V | —
+- 241-12-6 | Prince Duncan and Jenny keep the year's end at Duskendale with singers | Duskendale | Duncan the Small, Jenny | —
+- 241-12-18 | The court returns to King's Landing for the year's end | King's Landing | Aegon V | —
+
+## 242 AC
+- 242-1-1 | State, the realm: autumn's first winter-wheat sown; Riverrun reconciled by the king's visit; Highgarden cold, Lord Luthor Tyrell and young Lady Olenna rarely at court; Lyonel loyal at Storm's End with Rhaelle in his hall; the Golden Company in Myrish pay; Bloodraven's Watch short of men | the realm | Luthor Tyrell, Olenna Redwyne, Lyonel Baratheon, Rhaelle, Bloodraven | —
+- 242-1-11 | Aegon V keeps the winter court; the High Septon preaches against singers and the queen leaves the sept | the Red Keep | Aegon V, Betha | —
+- 242-1-25 | Lord Gerold Lannister of Casterly Rock grows old; his heir Tytos lends gold to any knight who asks | Casterly Rock | Tytos | —
+- 242-2-11 | At Casterly Rock the wife of Tytos Lannister, heir to the Rock, bears a son, Tywin | Casterly Rock | Tywin, Tytos | TWOIAF
+- 242-2-25 | The Lannisters name the boy Tywin in the Rock's sept; Lord Gerold's knights drink to him | Casterly Rock | Tywin, Tytos | —
+- 242-3-5 | Bloodraven's rangers bring a wildling chief's son to Castle Black as a hostage | Castle Black | Bloodraven | —
+- 242-3-19 | Two of the king's circuit justices are set on near the Golden Tooth; one is killed, and Aegon V demands the killers of the Lannisters | the Westerlands | Aegon V | —
+- 242-3-26 | Lord Lannister answers the king that the Golden Tooth's killers are outlaws and will be found; no one is | Casterly Rock | — | —
+- 242-4-1 | State, the realm: wet weather; the West hands over three outlaws and calls them the killers, and the king takes the answer rather than march; river roads mud to the axle; the North sowing its last crop before winter | the realm | Aegon V | —
+- 242-4-9 | Aegon V sends Ser Duncan the Tall to the Golden Tooth to find them himself | the Golden Tooth | Dunk | —
+- 242-4-23 | Ser Duncan hangs three men at the Golden Tooth; the Lannisters say nothing | the Golden Tooth | Dunk | —
+- 242-5-7 | Prince Duncan and Jenny ride to Oldstones; Duncan roofs half the old hall | Oldstones | Duncan the Small, Jenny | —
+- 242-5-17 | Ser Duncan the Tall rides to Harvest Hall and Blackhaven to see the Marches against Dornish raiders and is feasted by Lord Selmy, whose five-year-old Barristan follows him round the yard | the Dornish Marches | Dunk, Barristan Selmy | —
+- 242-5-28 | Harvest Hall's knights take a Dornish raiding party in the Marches; young Barristan watches from the wall | Harvest Hall | Barristan Selmy | —
+- 242-6-9 | Myr and Lys fight for the Stepstones; the Golden Company, in Myrish pay, takes Bloodstone from Lysene sellsails | the Stepstones | — | —
+- 242-6-25 | Aegon V gives the Watch a hundred convicts and a cog from the royal fleet | King's Landing | Aegon V | —
+- 242-7-1 | State, the realm: a middling harvest; the Stepstones closed by the Free Cities' war, Lysene and Tyroshi ships taken; wine and spice dear in King's Landing; Dorne profits from ships that go round by Sunspear | the realm | — | —
+- 242-7-9 | Jaehaerys and Shaera keep the summer on Dragonstone; Jaehaerys is well | Dragonstone | Jaehaerys, Shaera | —
+- 242-7-23 | The Golden Company holds Bloodstone in Myrish pay; its captains drink on the shore | Bloodstone | — | —
+- 242-8-14 | Prince Daeron, 14, squires for Ser Duncan the Tall at a tourney at Rosby and is praised for it | Rosby | Daeron, Dunk | —
+- 242-8-28 | Ser Duncan the Tall's knee swells after Rosby; he walks with a stick a fortnight | the Red Keep | Dunk | —
+- 242-9-10 | Lord Tytos Lannister's lady comes to court; Tywin is left at the Rock with his wet nurse | the Red Keep | Tytos | —
+- 242-9-22 | Maester Aemon begs the Citadel for maesters for the Watch's emptying castles; it sends two | Castle Black | Aemon | —
+- 242-10-1 | State, the realm: autumn deepening; Dorne at peace; the Wall's rangers find the Milkwater frozen a moon early; the Golden Company winters on Bloodstone | the realm | — | —
+- 242-10-8 | Aegon V's justices find three lords hanging smallfolk in the Reach; Lord Tyrell fines them lightly | the Reach | Aegon V | —
+- 242-10-22 | Bloodraven sends the king a dragonglass dagger found at the Fist of the First Men | Castle Black | Bloodraven, Aegon V | —
+- 242-11-7 | The High Septon asks the king to make septons his circuit justices; Aegon V refuses, keeping them knights | the Red Keep | Aegon V | —
+- 242-11-26 | Jenny of Oldstones's woods witch comes to court and frightens the pages | the Red Keep | Jenny, the Ghost of High Heart | —
+- 242-12-1 | Jaehaerys and Shaera come over from Dragonstone for the winter court; Shaera is with child | the Red Keep | Jaehaerys, Shaera | —
+- 242-12-20 | The king keeps the year's end; Shaera with child, Jaehaerys glad | the Red Keep | Aegon V, Shaera, Jaehaerys | —
+
+## 243 AC
+- 243-1-1 | State, the realm: autumn; the treasury thin after the justices' wages and the granaries; Myr and Lys make peace and the Golden Company leaves the Stepstones; Storm's End and Riverrun loyal, Highgarden cool, Casterly Rock lax | the realm | — | —
+- 243-1-10 | Aegon V keeps the winter court; Ser Duncan the Tall is fifty-seven and still first into the yard | the Red Keep | Aegon V, Dunk | —
+- 243-1-24 | Jaehaerys and Shaera sail to Dragonstone through ice; Shaera's first child is coming | Dragonstone | Jaehaerys, Shaera | —
+- 243-2-15 | Shaera miscarries at the Red Keep; Jenny sits with her through the night, and the two become friends | the Red Keep | Shaera, Jenny | —
+- 243-2-28 | Jenny and Shaera walk the godswood daily; Shaera says Jenny is the only one who does not want something | the Red Keep | Jenny, Shaera | —
+- 243-3-11 | Ser Duncan the Tall reviews the royal fleet at Driftmark for the king | Driftmark | Dunk | —
+- 243-3-25 | Aegon V's council asks the king to name a master of whisperers; he names a Blackwood cousin | the Red Keep | Aegon V | —
+- 243-4-1 | State, the realm: a dry season; the rains fail in the Reach; the king's granaries half empty after last year; lords forbid grain to leave their lands | the realm | Aegon V | —
+- 243-4-8 | Ser Duncan the Tall reviews the royal fleet at Driftmark a second time; it has lost four ships to rot | Driftmark | Dunk | —
+- 243-4-22 | Prince Daeron, fifteen, comes home from Oldtown taller and quiet | the Red Keep | Daeron | —
+- 243-5-6 | Tytos Lannister, heir of the Rock, lends gold to Lord Reyne and forgives the interest | Casterly Rock | Tytos | —
+- 243-5-20 | Bread riots in Oldtown; Hightower men clear the docks with spears | Oldtown | — | —
+- 243-5-27 | Oldtown's bread riots end when the Hightower opens its granaries | Oldtown | — | —
+- 243-6-11 | Prince Jaehaerys, 18, sits his first council as heir: thin, often ill, slow to speak and careful when he does | the Red Keep | Jaehaerys | —
+- 243-6-25 | Bloodraven sends Maester Aemon's letter to the king: the Watch has five hundred men | Castle Black | Bloodraven, Aemon | —
+- 243-7-1 | State, the realm: a poor harvest in the Reach and the Riverlands; lords hoard; the king buys grain in Pentos with crown gold | the realm | Aegon V | —
+- 243-7-9 | Aegon V gives Jaehaerys a seat on the council; Jaehaerys asks about the Golden Company and no one knows | the Red Keep | Aegon V, Jaehaerys | —
+- 243-7-23 | Maelys, twelve, kills a Tyroshi sellsword's horse with one blow of a mace | Tyrosh | Maelys | —
+- 243-8-17 | Pentoshi grain ships come up the Blackwater; the king sells bread at cost in the city, and the bakers' and lords' prices fall with it | King's Landing | Aegon V | —
+- 243-8-27 | Aegon V sells bread at cost for a moon; the bakers riot and are put down | King's Landing | Aegon V | —
+- 243-9-10 | Lyonel Baratheon's heir Ormund, eighteen, is knighted at Storm's End | Storm's End | Ormund Baratheon, Lyonel Baratheon | —
+- 243-9-25 | The Golden Company signs with Tyrosh against the Disputed Lands' petty princes; Maelys Blackfyre, 12, a huge, misshapen boy, squires for its captain | Tyrosh | Maelys | —
+- 243-10-1 | State, the realm: autumn rains; Reach lords furious at bread sold below their price; snow in the Frostfangs early; Bloodraven's rangers bring free folk to the gates begging food | the realm | Bloodraven | —
+- 243-10-8 | Prince Duncan and Jenny ride to Summerhall to see the new works | Summerhall | Duncan the Small, Jenny | —
+- 243-10-22 | The Golden Company winters in Tyrosh; Maelys squires for its captain | Tyrosh | Maelys | —
+- 243-11-14 | Shaera is with child again, and goes to Dragonstone to carry it in quiet | Dragonstone | Shaera | —
+- 243-11-26 | Shaera sails to Dragonstone in a storm; Jaehaerys follows her in a second | Dragonstone | Shaera, Jaehaerys | —
+- 243-12-6 | The court keeps the year's end; Prince Duncan sings for the king | the Red Keep | Aegon V, Duncan the Small | —
+- 243-12-20 | Bloodraven rides to the Fist of the First Men with forty brothers and returns having burned three bodies that would not lie still | the Fist of the First Men | Bloodraven | —
+
+## 244 AC
+- 244-1-1 | State, the realm: autumn's last year; the king 43, white at the temples; Jaehaerys and Shaera on Dragonstone awaiting a child; the Stormlands making ready for Rhaelle's wedding; the Golden Company in Tyroshi pay | the realm | Aegon V, Jaehaerys, Shaera | —
+- 244-1-10 | Shaera near her time on Dragonstone; Maester Aemon writes from the Wall that he prays for her | Dragonstone | Shaera, Aemon | —
+- 244-1-24 | Aegon V sends the Kingsguard's best to Dragonstone for the birth | Dragonstone | Aegon V | —
+- 244-2-10 | Prince Aerys is born at Dragonstone to Jaehaerys and Shaera | Dragonstone | Aerys, Jaehaerys, Shaera | TWOIAF
+- 244-2-24 | Jaehaerys writes to his father that the child is healthy and loud | Dragonstone | Jaehaerys, Aerys | —
+- 244-3-3 | Aegon V names his grandson at the Great Sept of Baelor and lays a dragon egg in his cradle | King's Landing | Aegon V, Aerys | —
+- 244-3-17 | Aerys's naming feast: Duncan and Jenny dance; Ser Duncan the Tall holds the baby | the Red Keep | Aerys, Duncan the Small, Jenny, Dunk | —
+- 244-3-31 | Tytos's rooms at the Rock fill with borrowers; his father's knights say the heir cannot say no | Casterly Rock | Tytos | —
+- 244-4-1 | State, the realm: autumn harvest recovers in the Riverlands; the North reports snow at Winterfell; Dorne trades through the reopened Stepstones | the realm | — | —
+- 244-4-14 | Bloodraven's rangers bring back wildlings who say the Others have been seen; the brothers laugh, and Bloodraven does not | Castle Black | Bloodraven | —
+- 244-4-28 | Aegon V asks Ser Duncan whether he believes in the Others; Dunk says he believes in Bloodraven | the Red Keep | Aegon V, Dunk | —
+- 244-5-13 | Lord Tytos Lannister succeeds his father at Casterly Rock: a gentle young lord who cannot say no, and the West's lords begin to laugh at him | Casterly Rock | Tytos | —
+- 244-5-27 | The Golden Company sails to Volantis; Maelys, thirteen, the biggest boy in the company | Volantis | Maelys | —
+- 244-6-15 | Prince Duncan and Jenny sail to Dragonstone to see the baby Aerys; Jenny's woods witch, sent for by Shaera, looks at the child and says nothing | Dragonstone | Duncan the Small, Jenny, Aerys, the Ghost of High Heart | —
+- 244-6-29 | Prince Duncan and Jenny sail home from Dragonstone; Jenny does not say what the witch said | the Red Keep | Duncan the Small, Jenny | —
+- 244-7-1 | State, the realm: harvest fair; Western lords borrow from Lannister coffers and do not repay; the king's justices ride with half the escorts they had | the realm | Tytos | —
+- 244-7-13 | Aegon V's justices ride their last full circuit; there is no gold for the next | the Red Keep | Aegon V | —
+- 244-7-27 | Ser Duncan the Tall rides to Harvest Hall; Barristan, seven, asks him to teach him a lance | Harvest Hall | Dunk, Barristan Selmy | —
+- 244-8-20 | Ormund Baratheon, 19, comes to court to be confirmed in his betrothal to Rhaelle | the Red Keep | Ormund Baratheon | —
+- 244-8-31 | Ormund Baratheon courts Rhaelle in the Red Keep's garden; she makes him wait | the Red Keep | Ormund Baratheon, Rhaelle | —
+- 244-9-18 | Ser Duncan the Tall presides over a trial by seven between Bracken and Blackwood knights at King's Landing; the queen, a Blackwood, leaves the hall | King's Landing | Dunk, Betha | —
+- 244-9-25 | White ravens from the Citadel: autumn ends; winter is come | Oldtown | — | —
+- 244-10-1 | State, the realm: white ravens fly: winter is come; the granaries full this time; the Wall snowed in to the gates; the Golden Company in winter quarters at Tyrosh | the realm | — | —
+- 244-10-12 | Winter on the Kingsroad; Aegon V opens the Red Keep's granaries early | King's Landing | Aegon V | —
+- 244-10-26 | Lord Tytos lends grain at no interest; the Westerlands lords take it and laugh | Casterly Rock | Tytos | —
+- 244-11-12 | Lord Tytos Lannister's second son, Kevan, is born at Casterly Rock | Casterly Rock | Tytos | TWOIAF
+- 244-11-15 | Shaera is with child again on Dragonstone | Dragonstone | Shaera | —
+- 244-11-26 | Bloodraven's Watch closes two castles for want of men | Castle Black | Bloodraven | —
+- 244-12-1 | Ormund and Rhaelle's wedding is fixed for the spring moons at Storm's End | Storm's End | Ormund Baratheon, Rhaelle | —
+- 244-12-20 | The court keeps the year's end; Aerys's first year | the Red Keep | Aegon V, Aerys | —
+
+## 245 AC
+- 245-1-1 | State, the realm: winter; roads shut north of the Neck; the court keeps to the Red Keep; Storm's End hung with banners for a wedding; the Wall on half rations | the realm | — | —
+- 245-1-10 | Shaera near her time again on Dragonstone | Dragonstone | Shaera | —
+- 245-1-24 | Snow on Storm's End; Rhaelle's wedding moved to the spring moons | Storm's End | Rhaelle | —
+- 245-2-18 | Princess Rhaella is born at Dragonstone | Dragonstone | Rhaella, Jaehaerys, Shaera | TWOIAF
+- 245-2-25 | Rhaella's naming on Dragonstone; Aegon V cannot come for the snow and sends a gift | Dragonstone | Rhaella | —
+- 245-3-5 | Bloodraven sends word of free folk massing under a new chief on the Milkwater; the Watch closes Queensgate and Deep Lake | Castle Black | Bloodraven | —
+- 245-3-19 | Aegon V falls ill with a chill; the Grand Maester keeps him abed | the Red Keep | Aegon V | —
+- 245-4-1 | State, the realm: winter thinner in the south; storms on the Narrow Sea; the Reach eating its seed corn; Dorne untouched | the realm | — | —
+- 245-4-8 | Ser Duncan the Tall rides to Storm's End to give Rhaelle away | Storm's End | Dunk, Rhaelle | —
+- 245-4-22 | Princess Rhaelle weds Ormund Baratheon at Storm's End; Ser Duncan the Tall gives her away for the king, who is ill with a chill | Storm's End | Rhaelle, Ormund Baratheon, Lyonel Baratheon, Dunk | TWOIAF
+- 245-4-29 | Rhaelle and Ormund ride round the Stormlands on a wedding progress | the Stormlands | Rhaelle, Ormund Baratheon | —
+- 245-5-17 | The king, recovered, gives Ormund a seat on the small council as master of laws | the Red Keep | Aegon V, Ormund Baratheon | —
+- 245-5-31 | Ormund takes the master of laws's seat and is good at it | the Red Keep | Ormund Baratheon | —
+- 245-6-10 | Aegon V asks Ormund to write him a law the lords cannot refuse; Ormund laughs | the Red Keep | Aegon V, Ormund Baratheon | —
+- 245-6-24 | A raven from Oldtown: a winter fever in the Reach; the Citadel sends maesters into the villages | Oldtown | — | —
+- 245-7-1 | State, the realm: winter; the fever burns out in the Reach by the eighth moon; the Riverlands half fed on the king's grain | the realm | — | —
+- 245-7-8 | The winter fever reaches King's Landing; Queen Betha nurses the sick | King's Landing | Betha | —
+- 245-7-22 | Bloodraven's Watch winters behind the Wall; rangers do not go out | Castle Black | Bloodraven | —
+- 245-8-15 | Jenny's woods witch reads Prince Duncan's palm at the Red Keep and tells him he will die in fire; he laughs and dances Jenny round the hall | the Red Keep | Duncan the Small, Jenny, the Ghost of High Heart | —
+- 245-8-26 | Barristan, eight, is taken as a page by Lord Swann at Stonehelm | Stonehelm | Barristan Selmy | —
+- 245-9-9 | Maelys, fourteen, kills a sellsword in the company's camp and is not punished | the Disputed Lands | Maelys | —
+- 245-9-29 | The Golden Company leaves Tyrosh for Volantene pay | Volantis | Maelys | —
+- 245-10-1 | State, the realm: deep winter in the North; brothers of the Watch lost to the cold on the Wall's top; the court quiet; Storm's End with an heir on the way | the realm | — | —
+- 245-10-14 | The winter fever ends in King's Landing; the queen is thanked by the High Septon | King's Landing | Betha | —
+- 245-10-28 | Ormund and Rhaelle go home to Storm's End for the winter | Storm's End | Ormund Baratheon, Rhaelle | —
+- 245-11-9 | Aegon V gives Jenny's woods witch a pension; the lords mock him | the Red Keep | Aegon V, the Ghost of High Heart | —
+- 245-11-23 | Rhaelle is with child at Storm's End | Storm's End | Rhaelle | —
+- 245-12-3 | Bloodraven's ravens report the Wall's ice moaning in the cold | Castle Black | Bloodraven | —
+- 245-12-17 | Aegon V keeps the year's end on Dragonstone with his grandchildren Aerys and Rhaella | Dragonstone | Aegon V, Aerys, Rhaella | —

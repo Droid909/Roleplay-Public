@@ -1,0 +1,16 @@
+# Ryoka Griffin — the wind and fae arts
+type: dossier | src: canon | last: s0000 | tags: izril, runner, courier, earther, wind, fae, ivolethe, wind runner
+one-line: how Ryoka learned to see, ask and move the wind, and the fae arts she gained, by date; from 5621-7 her flying is in skills.md
+
+- 5620-14-10: Ivolethe agrees to teach her to listen to the wind and run as the fae do, for friendship (3.04).
+- 5620-14-11: tries to feel the wind on a hill and fails; glimpses the wind's path from Magnolia's carriage that evening (3.09, 3.10).
+- 5620-16-13: sees the wind for the first time; it lifts her into a quadruple flip (4.17). Fae magic cannot be taught, only grasped in a moment of grace (4.17).
+- 5620-16-14 to 16-16: practises seeing it with Ivolethe and coloured chalk (4.18). 16-19: Ivolethe tells her the wind thinks, and to step as if into the sky (4.29).
+- 5620-16 to 5621-1: learns it on the run north; by 5621-2 the wind follows her, swirls her soup and rattles roof tiles when she is moved (6.00, Interlude – Thereafter).
+- Spring 5621: it mirrors her mood and she can nudge it, not command it. She uses it to break falls, blow dust storms from smokescreen powder, dirt, flour and sand carried in her bag, fling caltrops into riders, wrap one person in a cyclone, and run inside a dust vortex. A one-minute wind sprint outpaces Fierre (6.00, 6.01, 6.26). When someone else fights over the wind it will not answer her (6.35).
+- 5621-4-11: she frees the wind and asks it for more, naming herself the Wind Runner, and leads a fire tornado away from Riverfarm (6.46 E, 6.60).
+- 5621-4: she hears fae chatter; her missing fingers ache near the uncanny; Belavierr's undead and puppets ignore her (6.37 E, 6.44 E).
+- Summer 5621: since Riverfarm she controls more wind but cannot call the firestorm (7.24). She lifts Celum's children and catches Mrsha in mid-fall (7.25, 7.26); senses rooms and layouts by the wind, blasts doppelgangers to paste, moves objects at range with effort and pulls her bag to her (7.41), and calls it even in Mihaela's Courier's Road (7.44); she calls a wind punch [Gale Fist], a Skill she does not have (7.41). The wind turns on her in anger on 6-9 and bursts from her in grief on 6-32 (7.49, Solstice Pt. 1). Xrn tells her magic shapes itself around her (7.56).
+- Later: she moves the wind with finesse and force, lifting caltrops, raising dust, pushing at her back to run faster, and flies with a glider or wingsuit (8.03, wiki).
+- By 5621-9 the wind tears away illusions: it stripped Rhisveri's false dungeon to the marble room beneath (9.05 NPR). It catches a falling vial in mid-air (9.29), carries her and a child at a time over the snow (9.32), and holds her clear of specters until she is spent (9.67 (Pt. 1)). Even as a projection through Erin's theatre she stills a gale at a Chandrar oasis and raises one beside the [Martial Artist] Soloxenethn (9.58 O, 9.59 O).
+- [Perspective Shift], learned in the fae lands: she sees past illusions, invisibility and Skills that hide things (9.29, wiki). It shows her Ceria's hidden crown, Erin's fire hat, the invisible Fightipilota and the disguised Taletevirion (9.29, 9.30), and Xesci of Salazsar as faceless, her shape eaten by her class; Shaestrel kicks her ear to make her look less closely (9.52).

@@ -1,0 +1,9 @@
+# Timeline — school year 2002–03 (the Order of the Phoenix)
+type: timeline | src: malfoid | last: s0000 | tags: harry-potter, malfoid, timeline, year-five, order-of-the-phoenix, index
+
+Part of `timeline.md` (anchor and dating method there). Harry's fifth year, 1 July 2002 to 30 June 2003, the cold war: Voldemort back in secret and recruiting across Europe, the Ministry denying it and smearing Harry, the Order at Grimmauld Place, Umbridge's rule at Hogwarts and her blood quill, Dumbledore's Army drawn from all four houses against Pansy Parkinson's Inquisitorial Squad, the Azkaban breakout, the giants lost, and the Department of Mysteries, where Sirius dies and Lucius Malfoy is taken. Harry is twenty-one at the start and turns twenty-two on 31 July 2002, still living in his London bedsit; Hermione (Ravenclaw) turns twenty-three in September, Ron (Hufflepuff) in March and Draconia (Slytherin) in June; all of them sit their O.W.L.s in June 2003. Ron and Hermione are prefects of their houses, as are Draconia and Pansy; Ron keeps goal for Hufflepuff; Bill Weasley is Fudge's man and estranged from his family. Split in two parts.
+Format: `- Y-M-D | event | where | who | src`
+
+## Parts
+- 2002-7-1 | summer 2002 to the end of the Christmas holidays: the Dementors in the London alley, the hearing, Grimmauld Place and the locket, the giants' bloody failure, Emmeline Vance in Azkaban, Umbridge's first decrees and the blood quill, the D.A., Weasley Is Our King, Arthur and the snake, Kreacher's betrayal | see timeline_2002-03_1.md | — | index
+- 2003-1-6 | spring term to summer 2003: the Azkaban breakout, the Grey Lady, the Quibbler interview, Dumbledore's flight and the Inquisitorial Squad, Snape's worst memory, Hufflepuff's Cup, the O.W.L.s, the Department of Mysteries, Sirius's death, Lucius to Azkaban | see timeline_2002-03_2.md | — | index

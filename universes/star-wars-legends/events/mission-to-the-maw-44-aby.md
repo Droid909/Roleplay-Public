@@ -1,0 +1,8 @@
+# Mission to the Maw (44 ABY)
+type: event | src: canon | last: s0000 | tags: the-maw, abeloths-planet, lost-tribe-of-sith, abeloth, beyond-shadows, jedi
+one-line: Luke's false alliance with the Lost Tribe reaches Abeloth's world; the Sith betray him, and he strikes down Abeloth, who survives in Dyon Stadd's body and escapes
+
+date: 44-2-22 to 44-2-34 (canon: Allies; Vortex)   where: the Maw; Sinkhole Station; Abeloth's planet; the Pool of Knowledge   who: Luke, Ben, Vestara, Sarasu Taalon, Gavar Khai, Leeha Faal, Dyon Stadd, Jaina, Lando, Abeloth, Ship
+outcome: The Jedi madness lifts; Faal and Stadd die; Abeloth escapes in the Jade Shadow; Taalon bathes in the Pool and begins to become like her; the truce breaks and Vestara goes with the Skywalkers.
+structure: The Rockhound led the fleet in. Sinkhole Station lay in ruins and a frigate died in its debris. Over Abeloth's world Vestara freed the mad Stadd to lead them to her. Beyond shadows, Faal was dragged into the Depths of Eternity and Luke learned the call he had taken for Mara's was Abeloth's. In a courtyard beyond a volcano cave Abeloth showed Callista's face; the Sith dropped a Nightsister control web on her and Gavar turned on Luke, but Ben stopped him. Abeloth fled, ate the Sith guards and Stadd at the cave mouth, and Luke cut down what looked like her. Ship, free, crippled Jaina's StealthX and fled. Two days later Ship returned, the corpse proved to be Stadd's, and Abeloth was gone. Ship led them to the Pool of Knowledge, which showed Kesh and a Jedi queen on a throne; the Skywalkers attacked to hide Allana. Taalon dove in; Gavar lost his forearm, Ben took a blade in the ribs, and the Jedi escaped with Vestara in Taalon's shuttle.
+refs: canon: Allies; Vortex

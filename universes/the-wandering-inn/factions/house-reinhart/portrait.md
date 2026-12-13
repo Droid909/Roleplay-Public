@@ -1,0 +1,13 @@
+# House Reinhart — portrait
+type: dossier | src: canon | last: s0000 | tags: izril, five-families, reinhart, magnolia, invrisil, first-landing, nobility, portrait
+one-line: what House Reinhart is like to meet: its Lady, its servants, its houses and its reputation
+
+Everyone in the north knows the saying: better a serpent in bed than a Reinhart. The family's own sigil is a flower whose twisting vines look like snakes, and its reputation fits: tricks, poison, assassination, artifacts taken from those who could not hold them. In Ressa's words, there is nothing a Reinhart will not take. Reinharts are loyal to one another in that no Reinhart may kill another, but they do not get along (1.27 R, 4.44 M; wiki).
+
+In 5620–21 the house means Magnolia Reinhart. She is short and ordinary in build with curly dirty-blonde hair and forest-green eyes, dressed in pink silk that cannot stain, and her presence fills a room. She talks fast and warmly, laughs often, pours tea so sweet it is nearly syrup, and is generous in a way that always has a threat folded inside. A word from her can pin a grown man in his chair. Her pink carriage, driven by the butler Reynold at speeds no carriage should reach, is a sign on the road that the Lady is coming (1.27 R, 2.38, 3.13, 4.48; wiki).
+
+Her household is the second thing people notice. Maids and butlers in livery are everywhere, and many of them are former mages and warriors. The Head Maid, Ressa, Magnolia's childhood friend, walks like a queen, hears through closed carriage walls, moves too fast to see, and carries a green-edged dagger in her sleeve. Sacra disguises herself so well that she sat for weeks in Laken Godart's camp as an armoured adventurer. When assassins came to the mansion, the servants fought, and some died. They are employed as free families, never slaves (2.38, 3.13, 3.14, 4.22 E, 4.48).
+
+Her mansion outside Invrisil has a hedge maze, a library, magical illusions and Golems, and a storm cloud that waters the gardens and throws lightning at intruders. The old family seat at First Landing, in the first Human city on Izril, keeps a vault beneath it where weapons and artifacts float in ordered rows and an ancestor dead 3,800 years, Regis, grumbles over the treasure with four preserved ghost maids (3.13, 3.14, 4.26 M; wiki).
+
+Other nobles fear the house as the arbiter and enforcer of the north's unwritten law; few cross it openly. Drakes remember Reinharts as enemies: one was executed in Pallass six centuries ago. Towns know her by her levies: a [Mayor] who chased her carriage to argue his town's share was pulled inside, bargained down and put back out on the road (4.38 B, 7.20; wiki).

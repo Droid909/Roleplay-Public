@@ -1,0 +1,10 @@
+# The escape of Edric Storm
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, dragonstone, lys, davos-seaworth, edric-storm, andrew-estermont, salladhor-saan, melisandre, stannis-baratheon, nights-watch
+one-line: To save Robert's bastard from Melisandre's fire, Davos Seaworth smuggles Edric Storm off Dragonstone to Lys; Stannis spares Davos and turns north to the Wall
+
+date: 303-5-22 to 303-5-23 (canon: ASOS Davos VI)   where: Dragonstone's harbour; Stannis's Chamber of the Painted Table   who: Davos Seaworth, Hand of the King; Edric Storm; Ser Andrew Estermont and four men; Salladhor Saan's Lyseni galley; Maester Pylos; Stannis Baratheon; Melisandre
+outcome: Edric lives in Lys under Andrew Estermont's guard. Stannis spares Davos, and at the Watch's plea sails north to the Wall, where he arrives in time for the Battle of Castle Black (see battle-of-castle-black.md) (canon: ASOS Davos VI; ADWD Davos IV).
+structure: Melisandre had set her leeches on Edric Storm on 303-2-1 (see leeching-of-edric-storm.md). With Robb dead (303-3-29 at Dragonstone) she asked for the boy's king's blood to wake the stone dragons, and on 303-4-3 Stannis said he would consider it. Davos, with Maester Pylos and Ser Andrew Estermont, began to plan to get Edric off the island (canon: ASOS Davos V). When word of Joffrey's death came on 303-5-19 she said the second leech had spoken and asked again.
+On the night of 303-5-22 Davos put Edric aboard a Lyseni galley of Salladhor Saan's with Andrew Estermont and four men to keep him, and it sailed for Lys before dawn (canon: ASOS Davos VI).
+On 303-5-23 Davos told Stannis what he had done, then gave him the letter the Night's Watch had sent to every king, begging help against the wildlings and the cold. Melisandre, to his surprise, said Davos was right: the true war was in the north. Stannis spared Davos, said a king protects his people, and resolved to go to the Wall (canon: ASOS Davos VI).
+refs: canon: ASOS Davos V, VI; ADWD Davos IV

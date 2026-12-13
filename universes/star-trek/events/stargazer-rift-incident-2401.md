@@ -1,0 +1,8 @@
+# Stargazer rift incident
+type: event | src: canon | last: s0000 | tags: borg, uss-stargazer, transwarp-conduit, beta-quadrant, 2401, jurati-collective, q-continuum
+one-line: January 2401: a Borg ship from a rift asks for Picard, the crew are sent through Q's erased timeline and 2024, and the Jurati Queen's Collective saves the quadrant from a new transwarp conduit
+
+date: 2401-1-13 (canon: PIC 2.01, PIC 2.10)   where: a spatial rift in the Beta Quadrant   who: Picard, Rios, Seven, Raffi, Elnor, Jurati, Moshe, Kemi, Q, the Jurati Queen
+outcome: The *Stargazer* survives; Seven, a field captain, commands her; the Jurati Collective holds the conduit's wave in a shield grid with the fleet, saves billions and asks to guard the conduit as a provisional Federation member; Rios stays in 2024; Elnor lives.
+structure: The rift opens and broadcasts in many voices for Picard (2401-1-12). A Borg ship comes through; the fleet, the *Excelsior* with Raffi and Elnor among it, gathers round the *Stargazer*. The Queen beams onto the bridge, stuns the crew and begins taking the fleet's command codes through the ship's Borg-derived systems; Picard self-destructs the ship. Q pulls the crew out at the blast into an erased Confederation of Earth, where Elnor is killed, and on to Los Angeles in April 2024. When Q returns them to the second of the blast, Picard sees that the Queen is Jurati, four centuries into her new Collective, and cancels the destruction. A wave from a forming transwarp conduit of unknown makers would wreck the sector; the fleet's shields, joined to the Borg ship's in a grid by Picard's order, take it.
+refs: PIC 2.01, PIC 2.02, PIC 2.10

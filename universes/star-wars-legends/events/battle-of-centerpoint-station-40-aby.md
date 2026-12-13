@@ -1,0 +1,8 @@
+# Battle of Centerpoint Station (40 ABY)
+type: event | src: canon | last: s0000 | tags: corellia, centerpoint-station, anakin-solo, allana, jedi-coalition, rakehell-squadron, second-galactic-civil-war
+one-line: the Alliance tries to seize Centerpoint; the Jedi take Allana back from Caedus's flagship and make the station destroy itself
+
+date: 40-13-12 (canon: Fury)   where: the Corellian system: the Anakin Solo, Centerpoint Station   who: Luke, Ben, Saba; Han, Leia, Iella; Kyp and Toval Seyah; Wedge, Syal and the Rakehells; Tycho Celchu; Darth Caedus, Patra Tebut, Kral Nevil; Koyan, Teppler, Delpin; Rikel; Rogue Squadron
+outcome: Allana rescued; Centerpoint destroyed with much of the Confederation fleet; Koyan, Twool, Rikel and Tebut dead, Tycho wounded; Teppler and Delpin take Corellia; Caedus's crew turns fearful
+structure: The beacon Leia planted led the Jedi in behind Caedus. Tycho's shuttle Reveille, "chased" by Rakehell fire, landed in the Anakin Solo's hangar under false codes; Tycho followed and was shot. Luke, Ben and Saba fought YVH droids to the bridge to hold Caedus while the Solos and Iella crawled the cable shafts to Allana, showed her her mother's holo and ran for the airlock, where the Falcon with Katarn and Jag took them off. Caedus felt her joy, left the bridge, and arrived too late. On the station Seyah retargeted the star data; Teppler sent Koyan to his death at airlock Epsilon 34G; Rikel fired at Coruscant and the station fired into itself. The Rakehells fought Rogue Squadron; Twool died.
+refs: Fury; fandom Battle_of_Centerpoint_Station_(Second_Galactic_Civil_War)

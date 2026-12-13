@@ -1,0 +1,8 @@
+# Timeline — the founders and medieval wizarding Britain, 993–1699
+type: timeline | src: canon | last: s0000 | tags: harry-potter, timeline, history, medieval, founders, hogwarts, wizards-council, quidditch, deathly-hallows, statute-of-secrecy
+
+Part of `timeline.md`. Seven centuries from the opening of Hogwarts to the signing of the International Statute of Secrecy: the four founders and Slytherin's departure, Helena Ravenclaw and the diadem, Merlin, the Peverells and the Hallows, the Wizards' Council and its Chiefs, Kwidditch becoming Quidditch, the goblin rebellion of 1612 and the wand ban of 1631, the Muggle witch-hunts, and the old families' first records. The period is filed in two parts. Opening state of the world, 1 September 993: part 1.
+Format: `- Y-M-D | event | where | who | src`
+
+- 990-7-1 | the founders choose the site; Hogwarts opens 993-9-1; the first school year; Slytherin's departure 1015; the diadem and the deaths of Helena, the Baron and Rowena 1021; the founders' deaths; Kwidditch on Queerditch Marsh; the Normans and the Malfoys; Kneen's letter; Linfred the Potterer, to 1199 | see timeline_993-1699_1.md | — | index
+- 1203-7-1 | the Peverell brothers and the Hallows; Floo powder; the Snidget at Bragge's match 1269; the Potters marry the Cloak; the Triwizard founded 1294; Muldoon and Clagg; the Golden Snitch; Flamel's Stone; Spore and the medieval Heads; the first World Cup 1473; Gringotts 1474; Nearly Headless Nick 1492; the Leaky Cauldron; Gormlaith Gaunt and Ilvermorny; the goblin rebellion 1612; the wand ban 1631; the ICW; the Statute signed 1689 | see timeline_993-1699_2.md | — | index

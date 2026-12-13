@@ -1,0 +1,123 @@
+# Timeline — Warhammer 40,000: the Indomitus Crusade's long century, 41011–41099
+type: timeline | src: canon | last: s0000 | tags: warhammer-40k, timeline, indomitus-crusade, imperium-nihilus, hexarchy, pariah-nexus, octarius, tau-empire, leagues-of-votann, necrons, ghazghkull, plague-wars, m42
+
+Anchor: absolute Terran years (000.M42 = 41000); see timeline.md. Covers 41011 to 41099 a line or more a year: the Crusade's fleet fronts (events/indomitus-crusade/fleets.md), Terra's politics and the Hexarchy, the Pariah Nexus's early years, the T'au Fourth Sphere, the Votann, Ghazghkull, and the Death Guard's build-up to the Plague Wars. Before: timeline_indomitus_41001-41010.md. After: timeline_indomitus_41100-41112.md. Where a year has a single line, the fronts named in the lines before it go on as they were.
+Format: `- Y-M-D | event | where | who | src`
+
+## 41011–41020: the Gate won
+- 41011-5-14 | Fleet Primus's Custodian shield hosts and Ultramarines take the last daemon citadel of the Gate's eastern worlds | Segmentum Obscurus | Guilliman, Trajann Valoris | —
+- 41011-10-1 | The Rock seen over Baal; Dark Angels fight alongside Dante's Host in Nihilus | Baal | Azrael | canon: Codex Dark Angels
+- 41012-2-9 | Ecclesiarch Mesring dies on Terra; the Synod elects Cardinal Baldo Slyst, a reactionary who resists every reform | Terra | Mesring, Baldo Slyst | canon: Watchers of the Throne: The Regent's Shadow
+- 41012-6-1 | Ultima Founding Chapters given the worlds of shattered Chapters around the Rift's edge | the Rift's edge | Cawl | canon: Codex Space Marines
+- 41012-8-14 | The Triumph of Raukos: Guilliman's final great victory of the first phase on the world of Raukos; Geesan, a Logister of the Crusade, dies in the fighting; Mathieu is raised Militant-Apostolic of Fleet Primus | Raukos | Guilliman, Mathieu | canon: Dark Imperium chs. 1–3
+- 41012-8-17 | Felix, risen from Primaris aspirant to captain, is made Guilliman's equerry before the fleet turns for Ultramar | Raukos | Decimus Felix, Guilliman | canon: Dark Imperium ch. 3
+- 41012-9-10 | After the Triumph of Raukos ends the Indomitus Crusade's first phase, the Unnumbered Sons are broken up among the Chapters; Lieutenant Ferren Areios, healed of the wounds Pridor Vrakon gave him at Srinagar, is posted to the Ultramarines' 6th Company and sent to the war on Garrovire | Garrovire | Ferren Areios | canon: Hand of Abaddon
+- 41012-9-24 | On Garrovire, Captain Maximus Epathus and Lieutenant Varos investigate a psychic blind spot in a purged city and find a tainted idol; a daemon-possessed battle-brother kills them both and the Librarian Maendaius falls under suspicion; Areios takes command of the company | Garrovire | Ferren Areios, Maximus Epathus (dies), Varos (dies), Maendaius | canon: Hand of Abaddon
+- 41012-11-1 | After Raukos Cawl leads a Mechanicus fleet to Sotha to wake the Pharos on the Scythes of the Emperor's dead homeworld | Sotha | Cawl | canon: Belisarius Cawl: The Great Work
+- 41012-11-2 | Inquisitor Leonid Rostov uncovers the scheme of the Hand of Abaddon, the Black Legion's circle of champions, and gathers what loyal forces he can, while Tharador Yheng, straining against her master Tenebrus, and the Red Corsair Graeyl Herek vie for the gods' favour and an ancient power | the Imperium Sanctus | Leonid Rostov, Tharador Yheng, Graeyl Herek | canon: Hand of Abaddon
+- 41012-12-6 | Following Maendaius's vision, the 6th Company's strike cruiser joins Rostov's flotilla; Magda Kesh marches with the 84th Mordian Iron Guard | the Imperium Sanctus | Ferren Areios, Leonid Rostov, Magda Kesh | canon: Hand of Abaddon
+- 41013-2-15 | With the Omrigar Kindred of the Votann, Rostov's flotilla, the 6th Company, the 84th Mordian and a platoon of Inquisitorial Stormtroopers storm the captured Blackstone Fortress that is the Hand of Abaddon's base; Areios kills the Butcher King, but five of the Hand's other eight escape | the Hand of Abaddon's Blackstone Fortress | Ferren Areios, Leonid Rostov, the Butcher King (dies) | canon: Hand of Abaddon
+- 41013-3-1 | The Planet of the Sorcerers drifts into realspace near the Rift; Magnus pardons Ahriman | the Rift | Magnus, Ahriman | canon: Codex Thousand Sons
+- 41013-6-1 | Back on Macragge, Areios visits Epathus's tomb in the Fortress of Hera, where Cato Sicarius counsels him; Guilliman confirms him Captain of the 6th Company and Master of the Rites | Macragge | Ferren Areios, Cato Sicarius, Roboute Guilliman | canon: Hand of Abaddon
+- 41014-5-3 | Tobris Ekharth dies at his desk in the Administratum's halls; Irthu Haemotalion, a prefect of the old order, becomes Master of the Administratum | Terra | Tobris Ekharth, Irthu Haemotalion | canon: Watchers of the Throne: The Regent's Shadow
+- 41014-11-1 | Fleet Septimus fights Necron dynasties along Ultramar's flank | Segmentum Ultima | Fleet Septimus | canon: Codex Necrons
+- 41015-5-1 | Primaris-pattern Grey Knights first sent to the Rift's daemon worlds | Titan; the Rift | Draigo | canon: Codex Grey Knights
+- 41016-8-1 | Fleet Primus wins the Gate worlds; Guilliman turns toward Segmentum Pacificus | Segmentum Obscurus | Guilliman | —
+- 41017-2-1 | Genestealer cult risings seize whole worlds in Nihilus cut off by the Rift | Imperium Nihilus | the cults | canon: Codex Genestealer Cults
+- 41018-3-1 | A Chaos strike on the Sol system: Vorn Hagen dies holding Terra's void defences; Gregor Dessian, a Primaris, is elected Chapter Master of the Imperial Fists | Sol | Vorn Hagen (dies), Gregor Dessian | canon: Codex Space Marines
+- 41018-9-1 | Black Templars Crusades carry Helbrecht's war across the Obscurus Rift-edge | Segmentum Obscurus | Helbrecht | canon: Codex Space Marines
+- 41019-4-1 | Ghazghkull's Great Waaagh! sweeps worlds on both sides of the Rift | Imperium Sanctus; Nihilus | Ghazghkull | canon: Codex Orks
+- 41019-11-2 | Fleet Tertius's main body under VanLeskus completes its Pacificus campaign and turns into Segmentum Tempestus for good | Segmentum Tempestus | Cassandra VanLeskus | canon: Indomitus (Fleet Tertius)
+- 41020-7-1 | Fleet Secundus takes back the Pacificus shrine-worlds lost in the Noctis Aeterna | Segmentum Pacificus | Fleet Secundus | —
+
+## 41021–41060: the long middle
+- 41021-1-1 | The Necrons' pylon net begins to form the Pariah Nexus in the Nephilim Sector | Nephilim Sector | Szarekh | canon: Pariah Nexus; events/pariah-nexus-war.md
+- 41021-3-1 | A Fleet Quintus battlegroup of Primaris Ultramarines fights the Necrons on a world at the edge of the forming Pariah Nexus | Nephilim Sector | Fleet Quintus | canon: Indomitus
+- 41022-6-1 | Fleet Primus in Pacificus; Guilliman's war against the daemon princes there | Segmentum Pacificus | Guilliman | —
+- 41023-3-1 | The Nachmund Gauntlet fortified at Vigilus; convoys cross into Nihilus under Navy escort | Vigilus | Imperial Navy | canon: War of Vigilus
+- 41024-9-1 | Fleet Tertius under Dante's regency retakes forge worlds in Nihilus | Imperium Nihilus | Dante | —
+- 41025-5-1 | Dark Mechanicum strongholds rise on captured Nihilus forges | Imperium Nihilus | Dark Mechanicum | canon: Codex Chaos Space Marines
+- 41026-2-1 | Shadowsun gathers the scattered Fourth Sphere fleets; the T'au push into Rift-broken Imperial sectors | Ultima Segmentum | Shadowsun | canon: Codex T'au Empire
+- 41027-3-6 | An Inquisitorial expedition into the Nephilim Sector comes back with its psykers dead and its crews listless; the Ordos seal the report | Nephilim Sector | Inquisition | canon: Pariah Nexus
+- 41027-8-1 | Iron Hands clan-companies hold Medusa's sector against Death Guard raiders | Medusa | Kardan Stronos | canon: Codex Space Marines
+- 41028-11-1 | Fleet Quintus driven back from the Eye's rim by a daemon storm; Fleetmaster Tronion Prasorius dies when his flagship is boarded | Segmentum Obscurus | Tronion Prasorius | —
+- 41029-4-1 | Guilliman's Primaris reach every loyal Chapter; the last Chapters cross the Rubicon or refuse | the Imperium | Cawl | canon: Codex Space Marines
+- 41030-6-1 | Fleet Secundus crosses into Nihilus at a short-lived channel and is half-lost | the Rift | Fleet Secundus | —
+- 41031-10-1 | Salamanders under Tu'Shan fight the Dark Eldar slave-fleets of the Ultima rim | Segmentum Ultima | Tu'Shan | canon: Codex Space Marines
+- 41032-3-1 | Ynnari and Ulthwé at war over the Croneswords | the webway | Yvraine, Eldrad | canon: Codex Aeldari
+- 41033-7-1 | The Night Lords raid the Rift-edge worlds of Segmentum Ultima | Ultima Segmentum | Night Lords | canon: Codex Chaos Space Marines
+- 41034-1-1 | Guilliman returns to Terra and reshapes the Senatorum: Master of the Administratum Irthu Haemotalion and Ecclesiarch Baldo Slyst dismissed, the reform-minded Eos Ritira made Ecclesiarch; the Crusade's second phase planned | Terra | Guilliman, Irthu Haemotalion, Baldo Slyst, Eos Ritira | canon: Watchers of the Throne: The Regent's Shadow
+- 41035-9-1 | Fleet Primus sails from Terra for Segmentum Ultima | Sol | Guilliman | —
+- 41036-5-1 | The Leagues of Votann and the Imperium sign trade-pacts along the Tempestus core | Segmentum Tempestus | Fleet Quartus, the Kin | —
+- 41036-11-20 | The Hexarchy, deposed and sitting High Lords led by Irthu Haemotalion, tries to seize Terra while the Regent is away; Grand Master of Assassins Fadix, who joined them as a ruse, has every member killed and the Minotaurs crush their troops | Terra | Irthu Haemotalion, Baldo Slyst, Fadix, the Minotaurs | canon: Watchers of the Throne: The Regent's Shadow
+- 41037-2-1 | Space Wolves raid into Nihilus; Ragnar Blackmane hunts the Rift's warbands | Imperium Nihilus | Ragnar Blackmane | canon: Codex Space Wolves
+- 41038-8-1 | World Eaters warbands burn a Sanctus sector; Fleet Ultimus intercepts | Segmentum Solar | Fleet Ultimus | —
+- 41039-12-1 | Dante's Host breaks a Leviathan splinter fleet on the Baal approaches | Baal | Dante | canon: Codex Blood Angels
+- 41040-6-1 | Fleet Primus meets the T'au Fourth Sphere along the Ultima rim; the Indomitus fleets fight the T'au at the Gulf | Damocles Gulf | Guilliman, Shadowsun | canon: Codex T'au Empire
+- 41041-3-1 | Imotekh's Sautekh dynasty strikes Indomitus fleets on the Ultima frontier | Segmentum Ultima | Imotekh | canon: Codex Necrons
+- 41042-7-1 | The Pariah Nexus's Stilling spreads; Imperial worlds in the Nephilim Sector fall silent | Nephilim Sector | Szarekh | canon: Pariah Nexus
+- 41043-4-1 | Crimson Fists rebuild under Kantor; Rynn's World regarrisoned with Primaris | Rynn's World | Pedro Kantor | canon: Codex Space Marines
+- 41043-9-14 | Ghazghkull wounded almost to death in the war his Boyz call the Big Fight; Makari keeps the banner up over his body | Segmentum Solar | Ghazghkull, Makari | canon: Codex Orks
+- 41044-10-1 | Fleet Tertius retakes the Cryptus system | Cryptus | Fleet Tertius | —
+- 41045-1-1 | Guilliman's Ultramarines and Primaris Chapters break the Ork empires of the Ultima eastern rim | Segmentum Ultima | Guilliman | —
+- 41046-5-1 | Alpha Legion cells seed revolts on Sanctus worlds behind the fleets | Imperium Sanctus | Alpha Legion | canon: Codex Chaos Space Marines
+- 41047-2-11 | Ghazghkull rises again in a larger mega-armour built by Grotsnik and the Big Meks | Segmentum Solar | Ghazghkull | canon: Codex Orks
+- 41047-9-1 | A great astropathic relay chain re-established through Hydraphur | Hydraphur | Adeptus Astra Telepathica | —
+- 41048-3-1 | Fleet Primus at the edge of the Rift in Ultima; Primaris and Firstborn hold its crossings | the Rift | Guilliman | —
+- 41049-8-1 | Death Guard plague fleets probe Ultramar's rim; Calgar beats them back | Ultramar | Calgar | canon: Codex Space Marines
+- 41050-2-1 | The Crusade's half-century: Imperium Sanctus held; Nihilus partly relieved | the Imperium | Guilliman | —
+- 41051-6-1 | Fleet Septimus lost to a warp storm in the Ultima | Segmentum Ultima | Fleet Septimus | —
+- 41052-4-1 | Raven Guard under Shrike strike Chaos fleets on the Nachmund's flank | Nachmund Gauntlet | Kayvaan Shrike | canon: Codex Space Marines
+- 41052-11-8 | Farsight's Enclaves fight off a Crusade battlegroup on their border and offer it a truce it refuses | Farsight Enclaves | Commander Farsight | canon: Codex T'au Empire
+- 41053-10-1 | The Custodes' Dread Host hunts a daemon prince across Segmentum Solar | Segmentum Solar | Trajann Valoris | canon: Codex Adeptus Custodes
+- 41054-7-1 | White Scars hunt Ork warlords on the Rift's eastern edge | Segmentum Ultima | Jubal Khan | canon: Codex Space Marines
+- 41055-1-1 | The Octarius war threatens to spill out; Kryptman's successors reinforce the cordon | Octarius Sector | Inquisition | canon: War Zone Octarius
+- 41056-9-1 | Indomitus fleets fight Drukhari slave-raids along the Pacificus rim | Segmentum Pacificus | Fleet Secundus | canon: Codex Drukhari
+- 41057-3-1 | Celestine fights through the Rift's edge with the Sororitas | Segmentum Obscurus | Celestine | canon: Codex Adepta Sororitas
+- 41058-6-1 | Fleet Quartus clears the Tempestus pirate-worlds | Segmentum Tempestus | Fleet Quartus | —
+- 41059-12-1 | Black Legion fleets raid the outer Sol system; repulsed at the Jovian yards | Sol | Abaddon's warbands, Imperial Fists | —
+- 41060-4-1 | Creed's Cadians hold the rebuilt fortress worlds of the old Gate against a Black Legion strike | Segmentum Obscurus | Creed | —
+
+## 41061–41099: the Crusade's last decades
+- 41061-8-1 | Creed's Cadians retake a daemon-held world on the Gate's edge | Segmentum Obscurus | Creed | —
+- 41062-5-1 | Ynnari fight beside Imperial fleets against Slaanesh's daemons | the Rift | Yvraine | canon: Codex Aeldari
+- 41062-10-3 | Kâhl Ûthar the Destined ends the Dreadstar Campaign by killing the Ork warlord Gorbrak | Segmentum Tempestus | Ûthar the Destined | canon: Codex Leagues of Votann
+- 41063-2-1 | Dessian's Imperial Fists break a Chaos assault on Terra's outer defences | Sol | Gregor Dessian | —
+- 41064-9-1 | Fleet Tertius and Dante drive the Black Legion from the Baal approaches | Imperium Nihilus | Dante | —
+- 41065-6-1 | The Leagues of Votann push into Nihilus's dark worlds, claiming them for the Kin | Imperium Nihilus | the Kin | canon: Codex Leagues of Votann
+- 41066-3-1 | Fleet Primus wins in the Ultima's Rift-edge sectors; Guilliman's commanders take the fleets on | Segmentum Ultima | Guilliman | —
+- 41067-10-1 | Thousand Sons march on Imperial worlds to harvest psykers | the Rift | Ahriman | canon: Codex Thousand Sons
+- 41068-7-1 | Necron tomb worlds wake across the Rift's southern edge | Imperium Sanctus | Necrons | canon: Codex Necrons
+- 41069-4-1 | Fleet Quintus reborn under Fleetmaster Jerod Anselm; retakes Belis Corona's approaches | Belis Corona | Jerod Anselm | —
+- 41070-1-1 | The T'au and Imperium fight to a truce in the Damocles region | Damocles Gulf | Shadowsun | canon: Codex T'au Empire
+- 41071-8-1 | Space Wolves at war with the Thousand Sons over Fenris's border worlds | Fenris | Grimnar | canon: Codex Space Wolves
+- 41072-5-1 | A Genestealer cult seizes a Sanctus forge world; Mechanicus purges it | Imperium Sanctus | Mechanicus | canon: Codex Genestealer Cults
+- 41073-11-1 | Fleet Sextus's remnants reach Baal and join Dante | Baal | Dante | —
+- 41074-3-1 | Ghazghkull leads his Waaagh! against the Indomitus fleets in the Obscurus | Segmentum Obscurus | Ghazghkull | canon: Codex Orks
+- 41075-6-1 | Iron Warriors siege-masters take Rift-edge fortress worlds | Segmentum Obscurus | Iron Warriors | canon: Codex Chaos Space Marines
+- 41076-4-18 | The Stilling reaches the Nachmund's southern worlds; the Pariah Nexus's edge closes on the Gauntlet | Nephilim Sector | Szarekh | canon: Pariah Nexus
+- 41076-9-1 | Imperial Knight houses ride with the Crusade's Ultima fleets | Segmentum Ultima | Imperial Knights | canon: Codex Imperial Knights
+- 41077-2-1 | Daemon worlds multiply north of the Rift | Imperium Nihilus | — | canon: Codex Chaos Daemons
+- 41078-7-1 | Fleet Quartus fights the Leagues of Votann in a short border war | Segmentum Tempestus | Fleet Quartus, the Kin | —
+- 41079-10-1 | Calgar holds Ultramar against Word Bearers' raids on Calth | Calth | Calgar | canon: Codex Space Marines
+- 41080-5-1 | The Crusade's eightieth year: Sanctus steadied; Nihilus split between Dante's realm and darkness | the Imperium | Guilliman | —
+- 41081-1-1 | Fleet Primus in the Ultima Segmentum's eastern reaches | Segmentum Ultima | Guilliman | —
+- 41082-6-1 | Typhus's plague fleets strike the Nachmund's southern worlds | Nachmund Gauntlet | Typhus | canon: Codex Death Guard
+- 41083-4-1 | Dark Angels pursue the Fallen through the Nachmund | Nachmund Gauntlet | Azrael | canon: Codex Dark Angels
+- 41084-9-1 | The Croneswords' hunt reaches Commorragh; Vect watches | Commorragh | Yvraine, Vect | canon: Codex Aeldari
+- 41085-12-1 | Fleet Tertius at Hadex secures a second crossing | Hadex Anomaly | Fleet Tertius | —
+- 41086-3-1 | Ork empires on the Ultima rim break up | Segmentum Ultima | — | —
+- 41087-7-1 | World Eaters' Khârn leads a slaughter of a Nihilus sector | Imperium Nihilus | Khârn | canon: Codex World Eaters
+- 41088-5-1 | Ultramarines Primaris Chapters guard Ultramar's southern rim | Ultramar | Calgar | —
+- 41089-10-1 | Grey Knights seal a daemon breach in Segmentum Solar | Segmentum Solar | Draigo | —
+- 41090-2-1 | Fleet Primus approaches the Ultima eastern rim; Guilliman hears of plague in Ultramar | Segmentum Ultima | Guilliman | canon: Dark Imperium
+- 41091-8-1 | The Death Guard's Plague Companies leave the Eye; Mortarion gathers three Plague Fleets | Eye of Terror | Mortarion | canon: Dark Imperium
+- 41092-4-1 | Fleet Primus wins its last eastern campaigns | Segmentum Ultima | Guilliman | —
+- 41093-11-1 | The Ynnari meet the Phoenix Lords | the webway | Yvraine, Asurmen | canon: Phoenix Rising
+- 41094-6-1 | Fleet Secundus regathered for the Pacificus | Segmentum Pacificus | Fleet Secundus | —
+- 41095-3-1 | Krooldakka's Speedwaaagh! rampages along the Nachmund | Nachmund Gauntlet | Krooldakka | canon: War of Vigilus
+- 41096-9-1 | Abaddon's fleets gather in the Nachmund's Chaos-held side | the Rift | Abaddon | canon: War of Vigilus
+- 41097-1-1 | Mortarion's first plague-ships slip into Ultramar's border systems | Ultramar | Mortarion | canon: Dark Imperium
+- 41097-5-12 | Ghazghkull returns to Armageddon as the Prophet of the Waaagh!; the ash wastes' tribes rally and the endless war there swells | Armageddon | Ghazghkull | canon: Ghazghkull Thraka: Prophet of the Waaagh!
+- 41098-7-1 | Calgar recalls Ultramar's Chapters to guard the home worlds | Macragge | Calgar | canon: Dark Imperium
+- 41099-12-1 | Guilliman declares the Indomitus Crusade's first phase done and turns Fleet Primus home for Ultramar | Segmentum Ultima | Guilliman | canon: Dark Imperium; events/indomitus-crusade.md

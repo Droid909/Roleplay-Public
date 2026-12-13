@@ -1,0 +1,230 @@
+# Timeline — Game of Thrones: Maekar comes to the throne (220–225 AC)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, blackfyre, bloodraven, aerys-i, maekar, dunk-and-egg, golden-company, timeline
+Anchor: see timeline.md (years AC, Y-M-D). Covers 220-1 to 225-12: Aelora's death (220), Ser Aegon's marriage to Betha Blackwood, Aerys I's death and Maekar I's crowning (221), Ser Aegon's young family at Raventree Hall and Summerhall with Ser Duncan the Tall in his service, Maekar's Dornish settlement and Westerlands progress, Bloodraven as Hand under a king who mistrusts him. Every moon has at least two dated events besides the State lines, most weeks one; State lines at moons 1, 4, 7 and 10. The era opens in timeline_blackfyre.md (196); shared ground in systems/targaryen-age.md.
+Before: timeline_late-blackfyre_216-219.md (216 to 219). After: timeline_late-blackfyre_226-231.md (226 to 231).
+Sides: the crown (Aerys I, Bloodraven, Maekar and his sons, the Raven's Teeth) against the Blackfyre exiles (Bittersteel, Haegon and Daemon III, the Golden Company in Essos) and their friends in the Reach and the Riverlands.
+Seasons: spring 219–220; summer 221–228.
+Travel used: King's Landing to Winterfell 6 weeks a-horse; King's Landing to Whitewalls 8 days; King's Landing to Summerhall 12 days; King's Landing to Eastwatch 15 days by sea; Tyrosh to the stormland coast 12 days by sail; a host makes 15 miles a day.
+Format: `- Y-M-D | event | where | who | src`
+
+## 220 AC
+- 220-1-1 | State, King's Landing: Aelora heir; Bloodraven Hand | King's Landing | Aelora, Bloodraven | —
+- 220-1-1 | State, the Riverlands: spring; Ser Aegon at Raventree | Raventree Hall | Egg | —
+- 220-1-1 | State, the exiles: Bittersteel raises Daemon III in Tyrosh | Tyrosh | Bittersteel, Daemon III Blackfyre | —
+- 220-1-13 | Ser Aegon and Betha plan their wedding for the spring; Maekar sends gifts | Raventree Hall | Egg, Betha Blackwood, Maekar | —
+- 220-1-27 | Bloodraven gives a masked ball in the Red Keep for Aelora's twenty-first year, against her will | the Red Keep | Bloodraven, Aelora | —
+- 220-2-6 | Dagon Greyjoy's sons raid Lannisport's harbour while the city sleeps | Lannisport | Dagon Greyjoy | —
+- 220-2-22 | At a masked ball in the Red Keep three men assault Princess Aelora | King's Landing | Aelora | TWOIAF
+- 220-2-29 | Bloodraven hunts the masked men of the ball; one is found dead in the Blackwater, two are never named | King's Landing | Bloodraven, Aelora | —
+- 220-3-8 | Aelora takes her own life; Maekar is heir | King's Landing | Aelora, Maekar | TWOIAF
+- 220-3-15 | Aelora is burned in the Red Keep; Maekar comes for the rites and sits beside the king | the Red Keep | Aelora, Maekar, Aerys I | —
+- 220-3-29 | Maekar takes his place on the council; he and Bloodraven do not speak | the Red Keep | Maekar, Bloodraven | —
+- 220-4-1 | State, King's Landing: Maekar heir; Bloodraven watches him | King's Landing | Maekar, Bloodraven | —
+- 220-4-1 | State, the West: Dagon's ships at sea again | the West | Dagon Greyjoy | —
+- 220-4-12 | Ser Duncan the Tall rides to Raventree Hall ahead of Ser Aegon to see the wedding readied | Raventree Hall | Dunk | —
+- 220-4-26 | Ser Aegon rides from Summerhall to Raventree with his household | the Kingsroad | Egg | —
+- 220-5-6 | Bloodraven's galleys and Lannister ships gather at Lannisport against Dagon | Lannisport | Bloodraven | —
+- 220-5-16 | Ser Aegon weds Betha Blackwood, 19, at Raventree Hall; a love match, and no one minds, for he stands far from the throne | Raventree Hall | Egg, Betha Blackwood | TWOIAF
+- 220-5-27 | Ser Aegon and Betha ride from Raventree to Summerhall; Black Betha frightens the household within a week | Summerhall | Egg, Betha Blackwood | —
+- 220-6-6 | Dagon Greyjoy sails his whole fleet against Fair Isle | Fair Isle | Dagon Greyjoy | —
+- 220-6-20 | Lannister and royal ships beat Dagon Greyjoy off Fair Isle; Dagon gives hostages and goes home to Pyke | Fair Isle | Dagon Greyjoy | —
+- 220-6-27 | Dagon Greyjoy's hostages arrive at Lannisport; Bloodraven sends one to court | Lannisport | Dagon Greyjoy, Bloodraven | —
+- 220-7-1 | State, the realm: peace; good harvest; Maekar at court | the realm | Maekar | —
+- 220-7-10 | Maekar takes the heir's seat in council; Bloodraven keeps the Hand's | the Red Keep | Maekar, Bloodraven | —
+- 220-7-24 | Ser Aegon and Betha keep the summer at Summerhall; Betha rides out hawking with Maekar and outflies him | Summerhall | Egg, Betha Blackwood, Maekar | —
+- 220-8-5 | Ser Duncan the Tall wins the tourney for Maekar in King's Landing; the court calls him the tallest knight in the realm | King's Landing | Dunk | —
+- 220-8-15 | Tourney at King's Landing in honour of Maekar | King's Landing | Maekar | —
+- 220-8-26 | Maekar asks the king to dismiss Bloodraven; Aerys does not answer | the Red Keep | Maekar, Aerys I, Bloodraven | —
+- 220-9-6 | Aerion asks his father for a command in the West against the ironmen; Maekar refuses | the Red Keep | Aerion, Maekar | —
+- 220-9-25 | Bittersteel's company goes to Myr | Myr | Bittersteel | —
+- 220-10-1 | State, the realm: harvest in; ironmen quiet | the realm | — | —
+- 220-10-1 | State, the exiles: the Golden Company in Myrish pay | Myr | Bittersteel | —
+- 220-10-12 | Betha is with child; she goes to Raventree to winter among her kin | Raventree Hall | Betha Blackwood | —
+- 220-10-26 | Ser Aegon and Ser Duncan ride to Raventree for the year's end | Raventree Hall | Egg, Dunk | —
+- 220-11-11 | Aerys I falls ill with a chill | King's Landing | Aerys I | —
+- 220-11-26 | Aerys I lies in his tower; Bloodraven reads to him | the Red Keep | Aerys I, Bloodraven | —
+- 220-12-6 | Maekar is at court for the king's illness; he and Bloodraven sit on opposite sides of the bed | the Red Keep | Maekar, Bloodraven, Aerys I | —
+- 220-12-30 | Year's end; the king abed | King's Landing | Aerys I | —
+
+## 221 AC: Maekar I
+- 221-1-1 | State, King's Landing: Aerys I failing; Maekar at court; Bloodraven ruling | King's Landing | Aerys I, Maekar, Bloodraven | —
+- 221-1-1 | State, the exiles: the Golden Company in Myr | Myr | Bittersteel | —
+- 221-1-13 | Aerys I asks for his star-maps and cannot read them | the Red Keep | Aerys I | —
+- 221-1-27 | Bloodraven writes to the great lords that the king is failing and Maekar is heir | the Red Keep | Bloodraven, Maekar | —
+- 221-2-9 | Aerys I dies in the Red Keep, childless; Maekar is king | King's Landing | Aerys I, Maekar | TWOIAF
+- 221-2-16 | Aerys I is burned; the court in black; Queen Aelinor goes home to Penrose | the Red Keep | Aerys I, Aelinor Penrose | —
+- 221-2-23 | Maekar's council: Bloodraven keeps the Hand's chain on Maekar's word, because no one else can do the work | the Red Keep | Maekar, Bloodraven | —
+- 221-3-1 | Maekar I is crowned in the Great Sept of Baelor with a new, warlike crown; he keeps Bloodraven as Hand | King's Landing | Maekar, Bloodraven | TWOIAF
+- 221-3-15 | Maekar holds his first court; Ser Aegon and Ser Duncan stand near the throne | the Red Keep | Maekar, Egg, Dunk | —
+- 221-3-29 | Ser Aegon rides home to Raventree to Betha | Raventree Hall | Egg, Betha Blackwood | —
+- 221-4-1 | State, King's Landing: summer; Maekar I's reign begins in peace | King's Landing | Maekar | —
+- 221-4-1 | State, the Riverlands: Ser Aegon and Lady Betha at Raventree | Raventree Hall | Egg, Betha Blackwood | —
+- 221-4-12 | Bittersteel's company fights in Myr; the boy Daemon III, five, is carried in its baggage | Myr | Bittersteel, Daemon III Blackfyre | —
+- 221-4-26 | Aerion, now a king's son, wears a crown of red gold at feasts; Maekar takes it from his head | the Red Keep | Aerion, Maekar | —
+- 221-5-6 | Ser Duncan the Tall rides north for Ser Aegon's son's birth | Raventree Hall | Dunk | —
+- 221-5-20 | Ser Aegon's first son, Duncan, is born at Raventree Hall | Raventree Hall | Egg, Betha Blackwood | —
+- 221-5-27 | Ser Aegon's son is named Duncan for Ser Duncan the Tall; Dunk weeps | Raventree Hall | Egg, Dunk, Betha Blackwood | —
+- 221-6-6 | Maekar names Daeron the Drunken Prince of Dragonstone | the Red Keep | Maekar, Daeron the Drunken | —
+- 221-6-25 | Maekar names his eldest, Daeron the Drunken, his heir | King's Landing | Maekar, Daeron the Drunken | —
+- 221-7-1 | State, the realm: summer; peace | the realm | — | —
+- 221-7-10 | Maekar rides the Kingswood with Ser Aegon and finds him a better rider than either of his elder sons | the Kingswood | Maekar, Egg | —
+- 221-7-24 | Bloodraven sends Raven's Teeth to watch Starpike | Starpike | Bloodraven | —
+- 221-8-5 | Ser Duncan the Tall rides in the Maidenpool tourney and loses to Aerion; Aerion jeers | Maidenpool | Dunk, Aerion | —
+- 221-8-18 | Tourney at Maidenpool for Maekar's crowning | Maidenpool | — | —
+- 221-8-26 | Maester Aemon refuses his father's summons to court; he serves at Dragonstone | Dragonstone | Aemon | —
+- 221-9-6 | Lady Betha keeps Raventree's harvest and lets Ser Aegon judge the smallfolk's quarrels | Raventree Hall | Betha Blackwood, Egg | —
+- 221-9-12 | Bloodraven and Maekar quarrel over the Hand's powers | King's Landing | Bloodraven, Maekar | —
+- 221-9-27 | Maekar rides to Summerhall with his knights and comes back angry with Bloodraven | Summerhall | Maekar | —
+- 221-10-1 | State, the realm: harvest; peace | the realm | — | —
+- 221-10-12 | Bittersteel's company winters in Myr | Myr | Bittersteel | —
+- 221-10-26 | Ser Aegon and Ser Duncan ride the Riverlands on Maekar's business | the Riverlands | Egg, Dunk | —
+- 221-11-14 | Maekar keeps the Redgrass anniversary at the field; the old men there are fewer every year | the Redgrass Field | Maekar | —
+- 221-11-30 | Ser Duncan the Tall rides with Ser Aegon to Summerhall | Summerhall | Dunk, Egg | —
+- 221-12-6 | Ser Aegon and Betha keep the year's end at Summerhall with Maekar | Summerhall | Egg, Betha Blackwood, Maekar | —
+- 221-12-20 | Year's end at court | King's Landing | Maekar | —
+
+## 222 AC
+- 222-1-1 | State, King's Landing: Maekar I, 47, rules from the saddle and the training yard and leaves the realm's books to Bloodraven, Hand, whom he neither trusts nor dismisses; Daeron the Drunken, heir, wed to Kiera of Tyrosh | King's Landing | Maekar, Bloodraven, Daeron the Drunken | TWOIAF
+- 222-1-1 | State, the Reach and the Marches: high summer; Lord Gareth Peake rules Starpike quietly, his son still a hostage at court; the Marcher lords rich on good harvests | Starpike | Gareth Peake | —
+- 222-1-1 | State, the Riverlands: Ser Aegon, Lady Betha and the infant Duncan at Raventree Hall; Ser Duncan the Tall captains Aegon's household knights | Raventree Hall | Egg, Betha Blackwood, Dunk | —
+- 222-1-1 | State, the exiles: Bittersteel, 50, keeps the Golden Company in Myrish pay; the boy Daemon III, 6, learns letters and the sword in Tyrosh | Tyrosh | Bittersteel, Daemon III Blackfyre | —
+- 222-1-13 | Daeron the Drunken sleeps through his own council seat; Maekar has a servant wake him with cold water | the Red Keep | Daeron the Drunken, Maekar | —
+- 222-1-27 | Ser Duncan the Tall teaches young Duncan to walk in Raventree's yard | Raventree Hall | Dunk, Egg | —
+- 222-2-3 | Bittersteel sends Daemon III to a Tyroshi master for letters; the boy wants only the yard | Tyrosh | Bittersteel, Daemon III Blackfyre | —
+- 222-2-14 | Maekar holds his first tourney as king at King's Landing; Ser Duncan the Tall breaks nine lances and is unhorsed by a Kingsguard | King's Landing | Maekar, Dunk | —
+- 222-2-24 | Aerion lames a horse in the tourney lists; the crowd hisses | King's Landing | Aerion | —
+- 222-3-9 | Daeron the Drunken's wife Kiera of Tyrosh gives birth to a daughter, Vaella, in the Red Keep; the child is slow from the cradle | King's Landing | Daeron the Drunken, Vaella | TWOIAF
+- 222-3-23 | Vaella's naming; the septons see she is slow and say nothing | the Red Keep | Vaella, Daeron the Drunken | —
+- 222-4-1 | State, King's Landing: Maekar and Bloodraven quarrel at council over the cost of the Raven's Teeth | King's Landing | Maekar, Bloodraven | —
+- 222-4-1 | State, the West: the ironmen quiet under Dagon's hostages | Pyke | Dagon Greyjoy | —
+- 222-4-1 | State, the exiles: the Golden Company fights Tyrosh in the Disputed Lands | the Disputed Lands | Bittersteel | —
+- 222-4-12 | Ser Aegon and Ser Duncan ride the Riverlands judging smallfolk complaints for Maekar | the Riverlands | Egg, Dunk | —
+- 222-4-26 | Dornish raiders in the Marches; Maekar sends Aerion, who burns a village | the Marches | Aerion, Maekar | —
+- 222-5-6 | Bloodraven sends a Raven's Teeth captain to Tyrosh to buy a captain of the Golden Company | Tyrosh | Bloodraven | —
+- 222-5-20 | Maester Aemon comes to court from Dragonstone for his niece Vaella's naming | King's Landing | Aemon | —
+- 222-5-27 | Maester Aemon leaves King's Landing for Dragonstone after Vaella's naming | Dragonstone | Aemon | —
+- 222-6-6 | Ser Aegon brings Betha and the boy to court for the summer | the Red Keep | Egg, Betha Blackwood | —
+- 222-6-18 | Dornish raiders cross the Boneway and burn villages in the Marches; Lord Dondarrion hangs a score at Blackhaven | the Marches | — | —
+- 222-6-27 | Maekar sends Lord Dondarrion's men to the Boneway to stop the raids | the Marches | Maekar | —
+- 222-7-1 | State, the realm: high summer, full granaries; Maekar's peace | the realm | Maekar | —
+- 222-7-10 | Shiera Seastar is seen at the king's table; Maekar asks her to leave and she smiles and stays | the Red Keep | Shiera Seastar, Maekar | —
+- 222-7-24 | Bittersteel's company wins a battle in the Disputed Lands; Daemon III, six, watches from a hill | the Disputed Lands | Bittersteel, Daemon III Blackfyre | —
+- 222-8-11 | Ser Aegon takes his wife and son to Summerhall to see his father | Summerhall | Egg, Betha Blackwood, Maekar | —
+- 222-8-26 | Ser Duncan the Tall rides north with Ser Aegon to Raventree for the harvest | Raventree Hall | Dunk, Egg | —
+- 222-9-6 | Maekar's daughter Rhae, seventeen, is betrothed to a Rowan son; she weds in 223 | the Red Keep | Rhae, Maekar | —
+- 222-9-23 | Bloodraven sends the Raven's Teeth to hunt a robber knight in the Kingswood | the Kingswood | Bloodraven | —
+- 222-10-1 | State, the realm: rich harvest; tourneys from Oldtown to Maidenpool | the realm | — | —
+- 222-10-1 | State, the exiles: Bittersteel winters at Tyrosh | Tyrosh | Bittersteel | —
+- 222-10-12 | Daeron the Drunken falls from his horse in the yard and breaks two fingers | the Red Keep | Daeron the Drunken | —
+- 222-10-26 | Ser Aegon and Ser Duncan ride to Summerhall for the winter | Summerhall | Egg, Dunk | —
+- 222-11-15 | A Myrish envoy at court offers trade and is found to carry Blackfyre letters; Bloodraven sends him home without his tongue | King's Landing | Bloodraven | —
+- 222-11-26 | Bloodraven's captain in Tyrosh is found dead in a canal | Tyrosh | Bloodraven | —
+- 222-12-6 | Kiera of Tyrosh brings Vaella to the year's end; the child sleeps through the feast | the Red Keep | Vaella | —
+- 222-12-20 | Year's end feast at the Red Keep | King's Landing | Maekar | —
+
+## 223 AC
+- 223-1-1 | State, King's Landing: Maekar rules; Bloodraven, Hand; Shiera Seastar still at court, ageless to every eye | King's Landing | Maekar, Bloodraven, Shiera Seastar | —
+- 223-1-1 | State, the Riverlands: Ser Aegon and Betha at Raventree; Blackwood and Bracken at peace | Raventree Hall | Egg, Betha Blackwood | —
+- 223-1-1 | State, the exiles: the Golden Company in Tyrosh | Tyrosh | Bittersteel | —
+- 223-1-13 | Maekar rides to the Marches with five hundred knights | the Marches | Maekar | —
+- 223-1-27 | Ser Aegon and Ser Duncan ride with Maekar to the Marches | the Marches | Egg, Dunk, Maekar | —
+- 223-2-10 | Aerion Brightflame wins the joust at a Duskendale tourney and maims a squire in the melee | Duskendale | Aerion | —
+- 223-2-24 | Aerion hangs a Dornish raider without trial; Maekar fines him | the Marches | Aerion, Maekar | —
+- 223-3-6 | Maekar's host rides the Prince's Pass | the Prince's Pass | Maekar | —
+- 223-3-15 | Maekar rides to the Marches to settle the Dornish raids himself and meets Prince Maron Martell's envoys at the Prince's Pass | the Prince's Pass | Maekar | —
+- 223-3-29 | Maekar and Prince Maron's envoys agree a tithe for raided sheep and a hanging for every raider caught | the Prince's Pass | Maekar | —
+- 223-4-1 | State, the Marches: Maekar's knights in the passes; the raiding ends | the Marches | Maekar | —
+- 223-4-1 | State, the exiles: Bittersteel recruits Westerosi exiles in Pentos | Pentos | Bittersteel | —
+- 223-4-12 | Ser Duncan the Tall stays at Nightsong with fifty knights to watch the pass | Nightsong | Dunk | —
+- 223-4-26 | Ser Aegon rides home to Raventree; Betha is with child again | Raventree Hall | Egg, Betha Blackwood | —
+- 223-5-12 | Ser Duncan the Tall wins the tourney at Stoney Sept | Stoney Sept | Dunk | —
+- 223-5-26 | Ser Duncan the Tall rides from Stoney Sept back to Nightsong | Nightsong | Dunk | —
+- 223-6-6 | Maekar's daughter Rhae weds a Rowan son at Goldengrove | Goldengrove | Rhae | —
+- 223-6-28 | Bloodraven's whisperers break a plot in Oldtown to free Lord Gareth Peake's hostage son | Oldtown | Bloodraven | —
+- 223-7-1 | State, the realm: high summer; Dornish trade back on the Boneway; Oldtown wine cheap | the realm | — | —
+- 223-7-10 | Betha loses the child at Raventree; Ser Aegon stays with her a moon | Raventree Hall | Betha Blackwood, Egg | —
+- 223-7-24 | Maekar rides north from the Marches | the Marches | Maekar | —
+- 223-8-5 | Bittersteel's company takes a Myrish contract for the coming year | Myr | Bittersteel | —
+- 223-8-19 | Maekar returns to King's Landing from the Marches | King's Landing | Maekar | —
+- 223-9-6 | Ser Duncan the Tall rides north to Raventree; Ser Aegon greets him at the gate | Raventree Hall | Dunk, Egg | —
+- 223-9-14 | Bittersteel leads the company to a victory for Myr at a river ford in the Disputed Lands | the Disputed Lands | Bittersteel | —
+- 223-9-27 | Bloodraven hangs a Kingswood robber who wore the Black Dragon on his shield | the Kingswood | Bloodraven | —
+- 223-10-1 | State, the realm: harvest strong; the Raven's Teeth number some three hundred bows | the realm | Bloodraven | —
+- 223-10-1 | State, the West: Lannisport trade booming with the ironmen quiet | Lannisport | — | —
+- 223-10-12 | Aerion is sent to Summerhall in disgrace for beating a squire | Summerhall | Aerion | —
+- 223-10-26 | Maester Aemon refuses again his father's call to the council | Dragonstone | Aemon | —
+- 223-11-21 | Maester Aemon is named to the council at Dragonstone by his father's wish; he declines to leave his post | Dragonstone | Aemon | —
+- 223-11-26 | Daeron the Drunken drinks with hedge knights in a Kingswood inn and is robbed | the Kingswood | Daeron the Drunken | —
+- 223-12-6 | Ser Aegon and Betha keep the year's end at Raventree | Raventree Hall | Egg, Betha Blackwood | —
+- 223-12-18 | Year's end at court | King's Landing | Maekar | —
+
+## 224 AC
+- 224-1-1 | State, King's Landing: peace; Daeron the Drunken heir in his cups; Bloodraven's grip steady | King's Landing | Daeron the Drunken, Bloodraven | —
+- 224-1-1 | State, the exiles: Daemon III, 8, rides with the company's baggage | Tyrosh | Daemon III Blackfyre | —
+- 224-1-13 | Bloodraven's spies report Aenys Blackfyre in Lys, writing letters | Lys | Bloodraven, Aenys Blackfyre | —
+- 224-1-27 | Ser Duncan the Tall rides the Riverlands for Ser Aegon on a quarrel between Blackwood and Bracken millers | the Riverlands | Dunk | —
+- 224-2-3 | Maekar keeps his name day; he is forty-nine and tired | the Red Keep | Maekar | —
+- 224-2-17 | Ser Aegon and Ser Duncan ride to Lannisport for a tourney | Lannisport | Egg, Dunk | —
+- 224-2-24 | Ser Aegon and Ser Duncan ride west on the Goldroad | the Goldroad | Egg, Dunk | —
+- 224-3-10 | At Lannisport the Lannisters feast Ser Aegon; he talks to the stewards more than the lords | Lannisport | Egg | —
+- 224-3-30 | At the Lannisport tourney Ser Aegon takes second place to a Lannister knight; Ser Duncan wins the melee | Lannisport | Egg, Dunk | —
+- 224-4-1 | State, the realm: summer; peace; Bloodraven pays for new Raven's Teeth | the realm | Bloodraven | —
+- 224-4-1 | State, the exiles: the Golden Company in Tyrosh | Tyrosh | Bittersteel | —
+- 224-4-12 | Ser Aegon and Ser Duncan ride home from Lannisport | the Goldroad | Egg, Dunk | —
+- 224-4-26 | Bittersteel's company fights the Second Sons in the Disputed Lands; old comrades again | the Disputed Lands | Bittersteel | —
+- 224-5-6 | Aerion at court wins a mêlée and breaks a man's back | the Red Keep | Aerion | —
+- 224-5-26 | Aerion quarrels with Maekar at council and is sent to Summerhall | King's Landing | Aerion, Maekar | —
+- 224-6-6 | Lady Betha is with child at Raventree | Raventree Hall | Betha Blackwood | —
+- 224-6-12 | Bloodraven hangs a Kingswood outlaw band | the Kingswood | Bloodraven | —
+- 224-6-27 | Maekar holds a small council on Dagon Greyjoy's old age; Bloodraven says the ironmen will rise again under his heir | the Red Keep | Maekar, Bloodraven, Dagon Greyjoy | —
+- 224-7-1 | State, the realm: high summer; dust on the Roseroad; tourneys at Highgarden and Bitterbridge | the realm | — | —
+- 224-7-10 | Ser Aegon and young Duncan, three, ride a pony in Raventree's yard | Raventree Hall | Egg | —
+- 224-7-24 | Bittersteel loses a captain to a fever in the camp; the company grows thin | the Disputed Lands | Bittersteel | —
+- 224-8-8 | Maekar hunts the Kingswood with Ser Aegon and Ser Duncan | the Kingswood | Maekar, Egg, Dunk | —
+- 224-8-26 | Ser Duncan the Tall takes Ser Aegon to the old stone sept at Ashford; they say a prayer for Baelor | Ashford | Dunk, Egg | —
+- 224-9-6 | Bloodraven's galleys catch an ironborn longship off Crakehall | the West | Bloodraven | —
+- 224-9-17 | Ironborn reave a Westerlands village; Dagon disowns them | the West | — | —
+- 224-10-1 | State, the realm: harvest strong; a raid of ironmen on the Crakehall shore the only war | the realm | — | —
+- 224-10-1 | State, the exiles: Bittersteel in Volantis seeking ships | Volantis | Bittersteel | —
+- 224-10-12 | Maekar hunts in the Kingswood with Bloodraven; it is not a friendly hunt | the Kingswood | Maekar, Bloodraven | —
+- 224-10-26 | Lady Betha goes to Raventree to winter among her kin before the birth | Raventree Hall | Betha Blackwood | —
+- 224-11-9 | Daeron the Drunken falls down the Serpentine Steps drunk and breaks his arm | King's Landing | Daeron the Drunken | —
+- 224-11-26 | Daeron the Drunken, his arm in a sling, sits a council for the first time sober | the Red Keep | Daeron the Drunken | —
+- 224-12-6 | Ser Aegon and Ser Duncan keep the year's end at Raventree | Raventree Hall | Egg, Dunk | —
+- 224-12-20 | Year's end | King's Landing | Maekar | —
+
+## 225 AC
+- 225-1-1 | State, King's Landing: Maekar's peace; Bloodraven, Hand | King's Landing | Maekar, Bloodraven | —
+- 225-1-1 | State, the Riverlands: Lady Betha with child at Raventree | Raventree Hall | Betha Blackwood | —
+- 225-1-1 | State, the exiles: the Golden Company sells its swords in the Disputed Lands | the Disputed Lands | Bittersteel | —
+- 225-1-13 | Maekar keeps the winter court; Aerion at Summerhall | the Red Keep | Maekar | —
+- 225-1-27 | Bloodraven names a new master of coin for Maekar | the Red Keep | Bloodraven | —
+- 225-2-11 | Ser Aegon's second son, Jaehaerys, is born at Raventree Hall | Raventree Hall | Egg, Betha Blackwood | TWOIAF
+- 225-2-25 | Jaehaerys is named at Raventree's heart tree and in the castle sept; he is small and sickly | Raventree Hall | Egg, Betha Blackwood | —
+- 225-3-6 | Ser Duncan the Tall rides to King's Landing with letters from Ser Aegon | King's Landing | Dunk | —
+- 225-3-21 | Bloodraven exposes a Blackfyre-paid knight in the Kingsguard's household; the man is sent to the Wall | King's Landing | Bloodraven | —
+- 225-3-29 | Maekar thanks Bloodraven at council for the Kingsguard traitor | the Red Keep | Maekar, Bloodraven | —
+- 225-4-1 | State, the realm: summer; Reach wheat ripening early; the Kingsroad full of wool carts bound for the Vale | the realm | — | —
+- 225-4-1 | State, the exiles: Daemon III, 9, squires for a Golden Company knight | Tyrosh | Daemon III Blackfyre | —
+- 225-4-12 | Maekar sets out on a progress through the Westerlands | the Goldroad | Maekar | —
+- 225-4-26 | Ser Aegon and Ser Duncan join Maekar's progress at the Golden Tooth | the Golden Tooth | Egg, Dunk, Maekar | —
+- 225-5-15 | Maekar makes a progress through the Westerlands | the West | Maekar | —
+- 225-5-26 | Maekar's progress at Lannisport; the Lannister lord feasts him for a week | Lannisport | Maekar | —
+- 225-6-6 | Maekar's progress at Casterly Rock; Ser Aegon walks the Rock's tunnels with Ser Duncan | Casterly Rock | Maekar, Egg, Dunk | —
+- 225-6-19 | Maekar feasts at Casterly Rock | Casterly Rock | Maekar | —
+- 225-6-27 | Maekar's progress at the Crag; the Westerlings host him | the Crag | Maekar | —
+- 225-7-1 | State, the West: Maekar's progress through Lannisport, Crakehall and Banefort; the western lords pleased to see a king who rides | the West | Maekar | —
+- 225-7-10 | Maekar's progress turns home along the Goldroad | the Goldroad | Maekar | —
+- 225-7-24 | Bittersteel's company takes a Lysene contract | Lys | Bittersteel | —
+- 225-8-5 | Ser Aegon rides to Raventree to see Jaehaerys; Betha is well and the boy grows | Raventree Hall | Egg, Betha Blackwood | —
+- 225-8-20 | Maekar returns to King's Landing | King's Landing | Maekar | —
+- 225-9-13 | Ser Duncan the Tall serves Ser Aegon at a tourney at Harrenhal | Harrenhal | Dunk, Egg | —
+- 225-9-27 | Ser Duncan the Tall wins the Harrenhal mêlée and gives his purse to a widow | Harrenhal | Dunk | —
+- 225-10-1 | State, the realm: harvest strong; bread at a penny a loaf in King's Landing | the realm | — | —
+- 225-10-1 | State, the exiles: the company in Tyrosh | Tyrosh | Bittersteel | —
+- 225-10-12 | Aerion writes to his father begging to come back to court; Maekar lets him | Summerhall | Aerion, Maekar | —
+- 225-10-26 | Bloodraven hangs a Tyroshi spy at the Dragon Gate | King's Landing | Bloodraven | —
+- 225-11-12 | Ser Duncan the Tall rides to Raventree with Summerhall's gifts for Jaehaerys's first winter | Raventree Hall | Dunk | —
+- 225-11-30 | Aerion returns to court | King's Landing | Aerion | —
+- 225-12-6 | Ser Aegon and Betha keep the year's end at Raventree | Raventree Hall | Egg, Betha Blackwood | —
+- 225-12-21 | Year's end | King's Landing | Maekar | —

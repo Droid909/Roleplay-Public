@@ -1,0 +1,10 @@
+# The death of the insurance man
+type: event | src: canon | last: s0000 | tags: event, braavos, arya-stark, house-of-black-and-white, faceless-men, kindly-man, poison, acolyte, hall-of-faces
+one-line: Wearing another girl's face, Arya kills an old Braavosi insurance man with a poisoned coin, her first gift for the House, and is made an acolyte
+
+date: 304-8-24 to 304-10-9   where: a dockside market in Braavos; the House of Black and White and its Hall of Faces   who: Arya Stark; the kindly man; an old insurer of ships' cargoes; the widow who paid for his death
+outcome: The insurance man dies of his heart in the night 304-10-8; Arya receives the robe of an acolyte of the House 304-10-9 (ADWD The Ugly Little Girl).
+structure: Arya's sight was given back on 304-8-24, when she answered the kindly man that she was no one (ADWD The Blind Girl). He set her to watch an old man who insured ships' cargoes against loss: someone had paid the House for his death. From 304-9-8 she watched him day after day: his scales, the captains who paid him, the widow he had cheated. She asked whether he deserved to die, and the kindly man told her that was not hers to judge. By 304-9-29, posing as an orphan girl in the market, she had learned how he took coins and tested each with his teeth (ADWD The Ugly Little Girl).
+On 304-10-6 the kindly man told her she would need another face for the gift, and took her down to the Hall of Faces, where the faces of the dead hang. On 304-10-8, wearing the face of an ugly girl with a broken nose, she slipped a coin smeared with poison among the insurance man's coins. He tested it with his teeth and died of his heart that night (ADWD The Ugly Little Girl).
+aftermath: On 304-10-9 the kindly man gave her the robe of an acolyte of the House. As Mercy she played in Izembaro's company and killed Raff the Sweetling (305-1). She left the House on 305-6-25 keeping her own name and face, and sailed for Westeros 305-7-4.
+refs: ADWD The Blind Girl; ADWD The Ugly Little Girl

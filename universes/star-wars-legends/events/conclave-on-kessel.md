@@ -1,0 +1,8 @@
+# Conclave on Kessel
+type: event | src: canon | last: s0000 | tags: kessel, jedi-purge, vader, 501st-legion, spice-mine, dark-times
+one-line: eight Jedi survivors gather in a Kessel spice mine to trap Vader; he kills them all with the help of Appo and Bow's troopers
+
+date: -19-6-16 (canon: Purge)   where: Kessel, an abandoned spice mine   who: Vader; Appo, Bow and a 501st squad; Jedi Shadday Potkin, Tsui Choi, Bultar Swan, Koffi Arana, Jastus Farr, Roblio Darté, Sia-Lan Wezz, Ma'kis'shaalas
+outcome: all eight Jedi die; Vader badly hurt, saved by the clones; Palpatine spreads a tale of fifty Jedi slain and Pestage's report blames a Jedi power struggle
+structure: Potkin, tired of hiding, calls the meeting and leaks it to the Empire with Kenobi's name as bait, armed with a cortosis-weave sword; Swan brings Choi from Eriadu. The Jedi split three ways: wait, strike, or (Arana) use the dark side. Vader breaks in alone against Palpatine's orders, demanding Kenobi. He kills Wezz and Ma'kis'shaalas and takes a slash across the back from Farr's double blade; Potkin shorts his saber with cortosis and dies with her neck snapped; with her sword he kills the others' blades; Choi takes his hand and Swan cuts his leg and he yields. Arana, refusing mercy, kills Swan and dies on the cortosis blade Vader flings. Choi, Farr and Darté bury Vader under ore carts; Appo and Bow's troopers, sent by Palpatine after him, shoot Farr and Darté, and Vader holds Choi in the air to be shot; Choi's thrown saber opens Vader's helmet. Vader is told the Emperor commands his return (canon: Purge).
+refs: Purge; Conclave_on_Kessel (Wookieepedia)

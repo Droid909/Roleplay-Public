@@ -1,0 +1,5 @@
+# Thunderbow
+type: item | src: canon | last: s0000 | tags: goblinhome, flooded waters tribe, rags, high passes, ballista, crossbow, goblins, tenbault, orefell
+one-line: the Goblins' heavy Wyvern-bone crossbows
+
+Thunderbows are Goblin heavy crossbows of Wyvern bone and sinew with glass sights, some mounted as ground turrets; their iron-tipped bone bolts overload barrier spells (8.14 N; 8.16; 8.39; 9.12). An oversized one, a ballista on the cliffs over Goblinhome in the High Passes, is Rags's last defence, worked by a [Greatbow Sniper] above a trap hill of Cave Goblin crossbowmen; on 5621-6-4 it killed three Wyvern-bounty hunters, one Gold-rank (7.43 G). From 7-10 Goblinhome's sentries caught the Wings of Pallass with them; on 7-23 they backed the taking of Tenbault (8.14 N; 8.16; 8.39; Interlude – Songs and Stories). On the night of 9-16 near Orefell, Hobs aimed them from Frost Wyverns and the ground; with [Instantaneous Reload] three dozen loosed together, and two hits only staggered the Void Eater Goat (9.12).

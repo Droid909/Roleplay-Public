@@ -1,0 +1,17 @@
+# Keldrass — portrait
+type: dossier | src: canon | last: s0000 | tags: pallass, drake, oldblood, gold-rank, adventurer, flamewardens, portrait
+one-line: what Keldrass is like to meet, argue with and stand behind in a tunnel
+
+Keldrass makes an entrance. When the Pallass adventurers came through Erin's magic door he led them into the room: big, bright green of scale, in thick plate burnished gold, his helmet open at the face, smoke streaming from him and a spurt of blue fire escaping before he spoke. Three more Drakes in the same armour marched in behind him in perfect step. Out of armour, in plain clothes on a rainy day, he is still large, and still coughs smoke. (5.35 H, 5.46, 5.58)
+
+The smoke is the first thing anyone learns about him. He is an Oldblood who cannot hold his fire as well as others of his blood, so he talks in short bursts, a few words at a time, to keep from setting his listeners alight. Annoyance comes out of him as coughed smoke, anger as spat wisps of flame. The rasp of his voice carries in a tunnel and tells other teams who is coming. In loot talks his temper is a weapon of its own: Bevussa complains that there is no arguing with him once he is angry, because he simply smokes you out. (5.36, 5.38, 5.40, 5.43; Interlude – Bird)
+
+People follow him. At Liscor the Gold- and Silver-rank leaders gather at his table when he calls a meeting; he runs the meeting briskly, lays out what was done and what comes next, asks for objections, and sends the teams Zevara has requested to the walls with twenty minutes to spare. Even Erin is surprised how readily they take his orders. He thinks of safety in practical terms: an unknown masked adventurer roaming the dungeon puts herself and others at risk, and he wants her name and rank. (5.38)
+
+He is proud, and so is his team. The Flamewardens are among the best teams for narrow dungeon corridors: the four of them breathe together and the combined fire melts a charging platoon of enchanted armour to slag. The cost is that afterwards they can hardly breathe, which is why they are not a Named team. Keldrass will rest half an hour and go again rather than let the northern teams outdo Pallass. He carries a small artifact jar that blows air, and after the battle in the Raskghar camp he hands it to a winded Zevara. (5.40, 5.44)
+
+He is suspicious, and he can be wrong. He distrusted the message Ceria smuggled out of the Raskghar camp and said so in front of Pisces, who called him a fool; he flushed and held his tongue. He let the Horns slip deeper into the dungeon and then snapped back at Ylawes for blaming him. He would not walk into an inn full of Goblins, and called Erin's feeding them an outrage, until he caught Olesm's eye and found more official words. (5.40, 5.43, 5.59)
+
+He is not without warmth. On a grey day he stood in Erin's doorway looking out at the sunlit meadow where the baseball game was being played, and remarked that sunlight felt like something he had not seen in ages. He defends Peslas's cooking at the Tailless Thief, where the Pallass teams lodge. At baseball he throws flaming fastballs. In the cave fight against Garen's Redfangs a crossbow bolt aimed at his open mouth glanced off his helmet as he jerked aside. (5.46, 5.58)
+
+Among the Pallass captains he and Bevussa are colleagues rather than friends. They know each other professionally, walk to the inn together to bargain, take opposite sides over loot, land in jail after the same brawl, and sit apart glaring afterwards. (5.46, 5.54, 5.57)

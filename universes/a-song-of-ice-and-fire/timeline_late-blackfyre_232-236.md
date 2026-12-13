@@ -1,0 +1,207 @@
+# Timeline — Game of Thrones: Starpike, the Great Council, Wendwater (232–236 AC)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, blackfyre, bloodraven, maekar, aegon-v, great-council, starpike, wendwater, golden-company, timeline
+Anchor: see timeline.md (years AC, Y-M-D). Covers 232-1 to 236-12: Aerion's death by wildfire (232); the Peake rising and Maekar's death storming Starpike (233); Bloodraven's Great Council, the murder of Aenys Blackfyre under safe conduct and the choosing of Aegon V; Bloodraven and Maester Aemon sent to the Wall; Aegon V's first laws and the winter of 234–235; the Fourth Blackfyre Rebellion and the Wendwater bridge (236). Every moon has at least two dated events besides the State lines, most weeks one; State lines at moons 1, 4, 7 and 10. The era opens in timeline_blackfyre.md (196); shared ground in systems/targaryen-age.md.
+Before: timeline_late-blackfyre_226-231.md (226 to 231). After: timeline_late-blackfyre_237-239.md (237 to 239).
+Sides: the crown (Maekar I, then Aegon V, Bloodraven until 233, Ser Duncan the Tall) against the Blackfyre exiles (Bittersteel, Aenys, Daemon III, the Golden Company) and House Peake of Starpike.
+Seasons: autumn to 233-12; winter 234–235; spring 236-1 to 236-6; summer from 236-7.
+Travel used: King's Landing to Starpike 20 days for a host; King's Landing to Eastwatch 15 days by sea; Eastwatch to Castle Black 4 days a-horse; Tyrosh to Massey's Hook 12 days by sail; Massey's Hook to the Wendwater bridge 3 days for a host; King's Landing to the Wendwater bridge 5 days for a host.
+Format: `- Y-M-D | event | where | who | src`
+
+## 232 AC
+- 232-1-1 | State, King's Landing: autumn; Aerion's madness worse; Bloodraven watches | King's Landing | Aerion, Bloodraven | —
+- 232-1-1 | State, the Reach: the Peakes ready horses and arms | Starpike | Gareth Peake | —
+- 232-1-1 | State, the exiles: the company in Tyrosh | Tyrosh | Bittersteel | —
+- 232-1-13 | Lord Gareth Peake buys a hundred crossbows in Myr | Myr | Gareth Peake | —
+- 232-1-27 | Aerion has the pyromancers bring wildfire to his chambers | the Red Keep | Aerion | —
+- 232-2-14 | Aerion's son Maegor is born in the Red Keep | King's Landing | Aerion, Maegor | TWOIAF
+- 232-2-24 | Maegor's naming in the Great Sept; Aerion says the child is a dragon's son | King's Landing | Aerion, Maegor | —
+- 232-3-6 | Aerion's servants flee his chambers; Maekar sends the Kingsguard to watch him | the Red Keep | Aerion, Maekar | —
+- 232-3-20 | Aerion tells the court he will become a dragon | King's Landing | Aerion | —
+- 232-3-29 | Maester Aemon writes to his father to lock Aerion away; the letter comes too late | Dragonstone | Aemon, Maekar | —
+- 232-4-1 | State, the realm: autumn rains; Aerion's talk the court's fear | the realm | Aerion | —
+- 232-4-1 | State, the exiles: the company in the Disputed Lands | the Disputed Lands | Bittersteel | —
+- 232-4-12 | Aerion drinks with the pyromancers in their guildhall; the alchemists say he is mad | King's Landing | Aerion | —
+- 232-4-26 | Aerion stops eating; he says a dragon needs no bread | the Red Keep | Aerion | —
+- 232-5-9 | Aerion Brightflame drinks a cup of wildfire in his chambers, believing it will turn him into a dragon, and dies burning | King's Landing | Aerion | TWOIAF
+- 232-5-12 | Aerion is burned; his wife takes Maegor to her kin | the Red Keep | Aerion, Maegor | —
+- 232-5-26 | Maekar shuts himself in his tower for a moon | the Red Keep | Maekar | —
+- 232-6-12 | Aerion burned; Maekar names no new heir at once; the realm counts his grandsons and sons | King's Landing | Maekar | TWOIAF
+- 232-6-26 | Lord Gareth Peake writes to Aenys that the dragon is dead and the old king alone | Starpike | Gareth Peake, Aenys Blackfyre | —
+- 232-7-1 | State, the realm: autumn; the succession disputed among Aerion's infant Maegor, Daeron's simple daughter Vaella, Maester Aemon, Ser Aegon | the realm | Maegor, Vaella, Aemon, Egg | TWOIAF
+- 232-7-1 | State, the exiles: Aenys and Bittersteel watch Westeros | Tyrosh | Aenys Blackfyre, Bittersteel | —
+- 232-7-10 | Maekar's council: Bloodraven asks him to name an heir; Maekar says he will not choose between a babe and his sons | the Red Keep | Maekar, Bloodraven | —
+- 232-7-24 | Ser Aegon and Ser Duncan ride to King's Landing at Maekar's call | King's Landing | Egg, Dunk | —
+- 232-8-16 | Maekar sends Ser Aegon to the Marches to watch Starpike | the Marches | Egg | —
+- 232-8-26 | Ser Aegon and Ser Duncan ride the Marches by Starpike; the gates are shut to them | Starpike | Egg, Dunk | —
+- 232-9-6 | Ser Duncan the Tall counts Peake's horses from a hill and says there are too many | Starpike | Dunk | —
+- 232-9-22 | Ser Aegon reports the Peakes arming | Starpike | Egg | —
+- 232-10-1 | State, the realm: harvest in; winter talk | the realm | — | —
+- 232-10-1 | State, the Reach: Starpike shut to the king's men | Starpike | Gareth Peake | —
+- 232-10-12 | Maekar musters his household and the Raven's Teeth | the Red Keep | Maekar, Bloodraven | —
+- 232-10-26 | Ser Aegon rides back to Summerhall to ready his knights | Summerhall | Egg | —
+- 232-11-14 | Bloodraven sends Raven's Teeth to Bitterbridge | Bitterbridge | Bloodraven | —
+- 232-11-26 | Lord Gareth Peake writes to his friends that he rides at the new year | Starpike | Gareth Peake | —
+- 232-12-6 | Maekar tells Ser Aegon he will lead the host himself | the Red Keep | Maekar, Egg | —
+- 232-12-20 | Year's end at court; Maekar grim | King's Landing | Maekar | —
+
+## 233 AC: Starpike and the Great Council
+- 233-1-1 | State, King's Landing: Maekar I, 58, heirless in all but law; Bloodraven, Hand | King's Landing | Maekar, Bloodraven | —
+- 233-1-1 | State, the Reach: Lord Gareth Peake ready to rise | Starpike | Gareth Peake | —
+- 233-1-1 | State, the exiles: Bittersteel promises Peake ships and does not send them | Tyrosh | Bittersteel | —
+- 233-1-15 | Lord Gareth Peake raises his banners at Starpike against Maekar and calls Aenys Blackfyre king; a few Blackfyre-hearted knights of the Marches ride to him | Starpike | Gareth Peake | TWOIAF
+- 233-1-24 | Maekar calls the Kingsguard and his household knights to the Red Keep yard and tells them he rides himself | the Red Keep | Maekar | —
+- 233-2-1 | Maekar marches from King's Landing to put down the rising himself, with Ser Aegon, Ser Duncan and Lord Reyne of Castamere | King's Landing | Maekar, Egg, Dunk, Reyne | TWOIAF
+- 233-2-21 | Maekar's host invests Starpike | Starpike | Maekar | TWOIAF
+- 233-3-18 | The Storming of Starpike: Maekar leads the attack on the gates and is killed when a rock thrown from the battlements crushes his crowned helm; Lord Reyne and Ser Tywald Lannister die in the assault; Starpike falls | Starpike | Maekar, Reyne, Tywald Lannister | TWOIAF
+- 233-3-19 | Lord Reyne's son Ser Roger Reyne kills seven Peake captives in revenge until Ser Aegon stops him | Starpike | Roger Reyne, Egg | TWOIAF
+- 233-3-20 | Lord Gareth Peake is beheaded for treason at Starpike, as his father was at Whitewalls | Starpike | Gareth Peake | TWOIAF
+- 233-3-25 | Bloodraven calls a Great Council at King's Landing to choose the next king | King's Landing | Bloodraven | TWOIAF
+- 233-4-1 | State, the realm: Maekar dead; no king; the lords of the realm ride for King's Landing | the realm | — | —
+- 233-4-1 | State, the exiles: Aenys Blackfyre writes to the council | Tyrosh | Aenys Blackfyre | TWOIAF
+- 233-4-8 | Maekar's body comes to King's Landing and is burned | King's Landing | Maekar | —
+- 233-4-15 | Bloodraven grants Aenys Blackfyre safe conduct to King's Landing | King's Landing | Bloodraven, Aenys Blackfyre | TWOIAF
+- 233-5-10 | Aenys Blackfyre lands at King's Landing; gold cloaks seize him at the gate and drag him to the Red Keep, where he is executed | King's Landing | Aenys Blackfyre, Bloodraven | TWOIAF
+- 233-5-15 | The Great Council opens; Bloodraven shows Aenys's head to the lords | King's Landing | Bloodraven | TWOIAF
+- 233-5-22 | Maester Aemon is offered the crown and refuses it | King's Landing | Aemon | TWOIAF
+- 233-6-1 | The Great Council passes over Maegor and Vaella and chooses Ser Aegon | King's Landing | Egg, Maegor, Vaella | TWOIAF
+- 233-6-20 | Aegon V is crowned in the Great Sept of Baelor; Ser Duncan the Tall is Lord Commander of the Kingsguard | King's Landing | Egg, Dunk | TWOIAF
+- 233-6-21 | Aegon V's first act: he arrests Bloodraven for Aenys's murder | King's Landing | Egg, Bloodraven | TWOIAF
+- 233-6-25 | Bloodraven is sentenced to death; Aegon offers him the Wall instead and he accepts | King's Landing | Egg, Bloodraven | TWOIAF
+- 233-7-1 | State, the realm: Aegon V king; the lords uneasy at a king who loves smallfolk | the realm | Egg | —
+- 233-7-1 | State, the exiles: Bittersteel crowns Daemon III again in Tyrosh after Aenys's death | Tyrosh | Bittersteel, Daemon III Blackfyre | —
+- 233-7-8 | Shiera Seastar sails from King's Landing for Lys two days before Bloodraven goes north, and is not seen at court again | King's Landing | Shiera Seastar, Bloodraven | —
+- 233-7-10 | Bloodraven and Maester Aemon sail for the Wall together | King's Landing | Bloodraven, Aemon | TWOIAF
+- 233-7-25 | They land at Eastwatch | Eastwatch | Bloodraven, Aemon | —
+- 233-7-29 | They come to Castle Black | Castle Black | Bloodraven, Aemon | —
+- 233-8-15 | Aegon V names his small council from men who never served Bloodraven, and finds Bloodraven's whisperers gone to ground with their master's fall | King's Landing | Egg | —
+- 233-8-26 | Ser Duncan the Tall chooses the Kingsguard's new brothers; two are hedge knights he rode with | the Red Keep | Dunk | —
+- 233-9-8 | Prince Duncan, eleven, is named heir; the court calls him Duncan the Small to tell him from his godfather | the Red Keep | Duncan the Small, Dunk | —
+- 233-9-20 | Aegon rides the Crownlands villages with Ser Duncan and a dozen knights, hearing smallfolk grievances at roadside septs | the Crownlands | Egg, Dunk | —
+- 233-10-1 | State, King's Landing: autumn's end; the great lords mutter that the king, who slept in ditches as a squire, loves smallfolk more than his own blood | King's Landing | Egg | TWOIAF
+- 233-10-1 | State, the Wall: Bloodraven, sworn brother, rides with the rangers; Maester Aemon keeps the rookery and the books at Castle Black | Castle Black | Bloodraven, Aemon | —
+- 233-10-1 | State, the exiles: Bittersteel, 61, rages over Aenys's murder and swears the company to Daemon III | Tyrosh | Bittersteel, Daemon III Blackfyre | —
+- 233-10-14 | Aegon V gives Ser Roger Reyne a seat on his council for his house's dead at Starpike | the Red Keep | Egg, Roger Reyne | —
+- 233-10-28 | The Wall's first snows; Bloodraven takes the black before the weirwoods beyond the Wall and asks to range | beyond the Wall | Bloodraven | —
+- 233-11-14 | Starpike is given back to the Peakes' cadet line under heavy fines; Dunstonbury and Whitegrove stay with the crown's men | Starpike | Egg | —
+- 233-11-26 | Aegon V tells his small council he will make laws for the smallfolk first and the lords after | the Red Keep | Egg | —
+- 233-12-6 | Bittersteel and Daemon III winter in Tyrosh and hear the new king loves beggars | Tyrosh | Bittersteel, Daemon III Blackfyre | —
+- 233-12-20 | Aegon V's first year's end at court; Queen Betha keeps the feast plain | King's Landing | Egg, Betha Blackwood | —
+
+## 234 AC
+- 234-1-1 | State, King's Landing: winter; Aegon V, 33, king; Queen Betha, Black Betha, at his side; Ser Duncan the Tall commands the Kingsguard; Prince Duncan, 12, heir | King's Landing | Egg, Betha Blackwood, Dunk | —
+- 234-1-1 | State, the Wall: Bloodraven and Aemon winter at Castle Black; snow to the battlements | Castle Black | Bloodraven, Aemon | —
+- 234-1-1 | State, the exiles: Daemon III, 18, and Bittersteel winter the company in Tyrosh and buy Lysene ships | Tyrosh | Daemon III Blackfyre, Bittersteel | —
+- 234-1-13 | Aegon V keeps the winter court plainly; Queen Betha serves the smallfolk petitioners bread with her own hands | the Red Keep | Egg, Betha Blackwood | —
+- 234-1-27 | Ser Duncan the Tall chooses three new Kingsguard from hedge knights and Marcher sons; the lords sneer | the Red Keep | Dunk | —
+- 234-2-11 | Aegon V decrees that a lord cannot take a smallfolk's crop by right of winter need without coin | King's Landing | Egg | —
+- 234-2-24 | Lords of the Crownlands petition Aegon against the winter-need decree; he receives them standing | the Red Keep | Egg | —
+- 234-3-6 | Bloodraven takes his first ranging beyond the Wall in snow with forty men | beyond the Wall | Bloodraven | —
+- 234-3-15 | Great lords of the Reach and the West protest the decree at court; Aegon will not yield | King's Landing | Egg | —
+- 234-3-29 | Aegon V sends the Watch a hundred men from the city's cells, Bloodraven's first request | King's Landing | Egg, Bloodraven | —
+- 234-4-1 | State, the realm: winter holds; grain short in the Riverlands; lords hoard | the realm | — | —
+- 234-4-1 | State, the Wall: Bloodraven ranges beyond the Wall with the rangers through the haunted forest | beyond the Wall | Bloodraven | —
+- 234-4-12 | Prince Duncan, twelve, squires for Ser Duncan the Tall in the yard and is quick and careless | the Red Keep | Duncan the Small, Dunk | —
+- 234-4-26 | Snow on the Kingsroad; the Watch's convict wagons are a moon late to Castle Black | the Kingsroad | — | —
+- 234-5-6 | Bittersteel's company winters in Tyrosh and buys horses with Aenys's last gold | Tyrosh | Bittersteel | —
+- 234-5-20 | Bread riot in Flea Bottom; Aegon V goes out himself with the gold cloaks and stops the hangings | King's Landing | Egg | —
+- 234-5-27 | Aegon V walks Flea Bottom with Ser Duncan after the riot and pays for the dead | King's Landing | Egg, Dunk | —
+- 234-6-15 | Aegon V opens the Red Keep's granaries to the city | King's Landing | Egg | —
+- 234-6-27 | Queen Betha's kin, the Blackwoods, are given the stewardship of the Raven's Teeth's old lands | the Riverlands | Betha Blackwood | —
+- 234-7-1 | State, the realm: winter; famine in the Vale's clans and the Riverlands' hills | the realm | — | —
+- 234-7-1 | State, the exiles: Golden Company recruits in Pentos and Myr | Pentos | Bittersteel | —
+- 234-7-10 | Aegon V's council asks for a new master of whisperers; he says he wants none | the Red Keep | Egg | —
+- 234-7-24 | Bloodraven is made First Ranger of the Night's Watch | Castle Black | Bloodraven | —
+- 234-8-12 | Ironborn reave the Westerlands coast in a winter gale; Lord Lannister begs ships | the West | — | —
+- 234-8-26 | Maester Aemon writes to his brother the king of the Wall's empty castles | Castle Black | Aemon, Egg | —
+- 234-9-6 | Aegon V sends Prince Duncan to Dragonstone to learn its holdings | Dragonstone | Duncan the Small | —
+- 234-9-18 | Wildlings cross the frozen Milkwater; the Night's Watch, with Bloodraven, drives them back | beyond the Wall | Bloodraven | —
+- 234-10-1 | State, the realm: winter deep; the king's reforms unpopular with lords, loved in the villages | the realm | Egg | —
+- 234-10-1 | State, the North: Winterfell snowbound | Winterfell | — | —
+- 234-10-12 | Bittersteel tells Daemon III, eighteen, that the realm hates the beggar king's laws and will rise for him | Tyrosh | Bittersteel, Daemon III Blackfyre | —
+- 234-10-26 | Aegon V keeps the Redgrass anniversary at the field with Ser Duncan; he stands bareheaded in the snow | the Redgrass Field | Egg, Dunk | —
+- 234-11-8 | Queen Betha sends Raventree's hounds to the Wall with a gift of furs for Bloodraven, her kinsman | Castle Black | Betha Blackwood, Bloodraven | —
+- 234-11-22 | The crown learns, too late without Bloodraven's eyes, that the Golden Company has bought twenty ships | King's Landing | Egg | —
+- 234-12-6 | Prince Jaehaerys, nine, sickly, is put to his books; Shaera, eight, follows him everywhere | the Red Keep | Jaehaerys, Shaera | —
+- 234-12-20 | Year's end at court | King's Landing | Egg | —
+
+## 235 AC
+- 235-1-1 | State, King's Landing: second winter year; Aegon V governs; Ser Duncan the Tall trains the young Kingsguard | King's Landing | Egg, Dunk | —
+- 235-1-1 | State, the Wall: Bloodraven and Aemon at Castle Black | Castle Black | Bloodraven, Aemon | —
+- 235-1-1 | State, the exiles: the company readies in Tyrosh; Daemon III rides in the company's lists | Tyrosh | Daemon III Blackfyre | —
+- 235-1-13 | Aegon V's council approves the winter-need decree's second reading; three lords walk out | the Red Keep | Egg | —
+- 235-1-27 | Bloodraven leads rangers to the Frostfangs and returns with half | beyond the Wall | Bloodraven | —
+- 235-2-14 | Prince Duncan, 13, is made Prince of Dragonstone and sent to learn its holdings under Maester Aemon's successor | Dragonstone | Egg | —
+- 235-2-24 | Ser Duncan the Tall rides with Prince Duncan to Dragonstone; the prince sings all the way | Dragonstone | Dunk, Duncan the Small | —
+- 235-3-6 | Bittersteel's agents buy ships in Lys; Aegon V hears of it from a merchant | Lys | Bittersteel, Egg | —
+- 235-3-18 | Reach lords defy the king's smallfolk decrees at harvest-rent; Aegon fines two | the Reach | Egg | —
+- 235-3-29 | Aegon V fines two Reach lords for taking smallfolk grain at harvest-rent | the Reach | Egg | —
+- 235-4-1 | State, the realm: winter; snow melting in Dorne and the Marches | the realm | — | —
+- 235-4-1 | State, the exiles: Bittersteel's ships gather at Tyrosh | Tyrosh | Bittersteel | —
+- 235-4-12 | Aegon V rides the Riverlands with Betha and the Kingsguard | the Riverlands | Egg, Betha Blackwood | —
+- 235-4-26 | At Raventree Hall the king sleeps in the room he slept in as Ser Aegon; Betha laughs at him | Raventree Hall | Egg, Betha Blackwood | —
+- 235-5-20 | Aegon V tours the Riverlands and stays at Raventree Hall | Raventree Hall | Egg, Betha Blackwood | —
+- 235-5-27 | Aegon V hears petitions at Raventree's gate for three days | Raventree Hall | Egg | —
+- 235-6-15 | At Riverrun Aegon hears the Tullys complain of his decrees | Riverrun | Egg | —
+- 235-6-27 | Aegon V rides back from Riverrun to King's Landing | the Kingsroad | Egg | —
+- 235-7-1 | State, the realm: winter's end nears; the lords sullen | the realm | — | —
+- 235-7-1 | State, the exiles: the company drills on the beaches | Tyrosh | Bittersteel | —
+- 235-7-10 | Ser Duncan the Tall drills the city levies in the Dragonpit's ruins | King's Landing | Dunk | —
+- 235-7-24 | Bloodraven's rangers bring back a dead man that moves; they burn it at Castle Black | Castle Black | Bloodraven | —
+- 235-8-12 | Lysene merchants bring word to the Red Keep that the Golden Company has hired ships for the spring | King's Landing | Egg | —
+- 235-8-26 | The king's council orders beacons along the stormland and crownland coasts | the Red Keep | Egg | —
+- 235-9-6 | Daemon III, nineteen, is hailed by the Golden Company in Tyrosh | Tyrosh | Daemon III Blackfyre | —
+- 235-9-18 | Aegon V sends ravens to the Stormlands and Crownlands lords to watch the coasts | King's Landing | Egg | —
+- 235-9-27 | Lord Lyonel Baratheon writes that Storm's End will hold the coast | Storm's End | Lyonel Baratheon | —
+- 235-10-1 | State, the realm: winter; ravens and watchfires on the coasts | the realm | Egg | —
+- 235-10-1 | State, the Wall: Bloodraven ranges far beyond the Wall | beyond the Wall | Bloodraven | —
+- 235-10-12 | Aegon V sends the Kingsguard's youngest to Massey's Hook to watch | Massey's Hook | Egg | —
+- 235-10-26 | Bittersteel's fleet gathers in Tyrosh | Tyrosh | Bittersteel | —
+- 235-11-22 | Aegon V names marshals for the Crownlands levy | King's Landing | Egg | —
+- 235-11-26 | Ser Duncan the Tall tells the king he will meet them at the water | the Red Keep | Dunk, Egg | —
+- 235-12-6 | Aegon V keeps the year's end with his five children, who know the war is coming | the Red Keep | Egg | —
+- 235-12-30 | White ravens fly from Oldtown: spring | Oldtown | — | —
+
+## 236 AC: the Fourth Blackfyre Rebellion
+- 236-1-1 | State, King's Landing: spring; Aegon V watches the sea; the lords half-hearted | King's Landing | Egg | —
+- 236-1-1 | State, the Stormlands and Crownlands: coastal watch; floods in the Wendwater | the Stormlands | — | —
+- 236-1-1 | State, the exiles: Daemon III, 20, ready to sail with the company | Tyrosh | Daemon III Blackfyre, Bittersteel | TWOIAF
+- 236-1-13 | Aegon V's marshals muster the crownland levies at Duskendale | Duskendale | Egg | —
+- 236-1-27 | Ser Duncan the Tall rides the coast from Duskendale to the Wendwater | the Crownlands | Dunk | —
+- 236-2-6 | Bittersteel's fleet loads in Tyrosh; Daemon III rides a white horse onto the dock | Tyrosh | Bittersteel, Daemon III Blackfyre | —
+- 236-2-20 | The Golden Company sails from Tyrosh | Tyrosh | Bittersteel, Daemon III Blackfyre | TWOIAF
+- 236-2-27 | The Golden Company's fleet passes the Stepstones; storms scatter two ships | the Stepstones | Bittersteel | —
+- 236-3-4 | Daemon III and Bittersteel land at Massey's Hook; few lords join, the realm thinking the Blackfyre cause done | Massey's Hook | Daemon III Blackfyre, Bittersteel | TWOIAF
+- 236-3-6 | A beacon fires at Massey's Hook; riders carry the word to King's Landing | Massey's Hook | — | —
+- 236-3-8 | Aegon V rides from King's Landing with his sons Duncan, Jaehaerys and Daeron and Ser Duncan the Tall | King's Landing | Egg, Dunk | TWOIAF
+- 236-3-10 | Aegon V's host rides south from King's Landing; Prince Duncan, fourteen, rides at his father's side | the Kingsroad | Egg, Duncan the Small | —
+- 236-3-13 | The Battle of the Wendwater Bridge: Ser Duncan the Tall kills Daemon III in the press on the bridge; the rebels are routed; the king's losses under a hundred, Ser Tion Lannister among them | the Wendwater bridge | Dunk, Daemon III Blackfyre, Tion Lannister, Egg | TWOIAF
+- 236-3-20 | Bittersteel escapes back across the narrow sea | the narrow sea | Bittersteel | TWOIAF
+- 236-3-27 | Ser Duncan the Tall and the king ride home from the Wendwater; the city cheers them | King's Landing | Dunk, Egg | —
+- 236-4-1 | State, King's Landing: spring; the victory feasted; Ser Duncan the Tall the realm's hero | King's Landing | Egg, Dunk | —
+- 236-4-1 | State, the exiles: Bittersteel, 64, in Tyrosh with the company's remnant; no Blackfyre heir grown | Tyrosh | Bittersteel | —
+- 236-4-12 | Aegon V gives the Wendwater dead a common grave and a stone | Wendwater Bridge | Egg | —
+- 236-4-15 | Aegon V pardons the few Westerosi lords who joined Daemon III and takes hostages | King's Landing | Egg | —
+- 236-4-26 | Bittersteel reaches Tyrosh with a handful of ships; the company is broken | Tyrosh | Bittersteel | —
+- 236-5-6 | Aegon V names his Kingsguard's dead and puts their names on the White Book | the Red Keep | Egg, Dunk | —
+- 236-5-15 | Aegon V holds a tourney for the victory; Prince Duncan rides his first tilt | King's Landing | Egg | —
+- 236-5-27 | Ser Duncan the Tall rides in the victory tourney at fifty and wins it | King's Landing | Dunk | —
+- 236-6-6 | Queen Betha's name day; the king gives her a hound of Raventree's breed | the Red Keep | Betha Blackwood | —
+- 236-6-20 | Aegon V renews his smallfolk decrees in the victory's afterglow | King's Landing | Egg | —
+- 236-6-27 | Bloodraven's rangers bring wildling captives to Castle Black; he sends them south to the Wendwater's empty farms | Castle Black | Bloodraven | —
+- 236-7-1 | State, the realm: summer declared by the Citadel; peace; ironmen quiet | the realm | — | —
+- 236-7-1 | State, the Wall: Bloodraven and Aemon hear of Wendwater by raven | Castle Black | Bloodraven, Aemon | —
+- 236-7-10 | Aegon V gives Ser Duncan the Tall a hall in the Kingswood; Dunk never sleeps in it | the Kingswood | Egg, Dunk | —
+- 236-7-24 | White ravens fly: summer | Oldtown | — | —
+- 236-8-15 | Bittersteel takes the company into the Disputed Lands again | the Disputed Lands | Bittersteel | —
+- 236-8-26 | Bittersteel, sixty-four, takes to his bed in Lys with a flux and rises from it | Lys | Bittersteel | —
+- 236-9-6 | Prince Duncan rides with his father's progress through the Stormlands and sings for Lyonel's lady | Storm's End | Duncan the Small, Lyonel Baratheon | —
+- 236-9-20 | Aegon V makes a progress through the Stormlands | the Stormlands | Egg | —
+- 236-9-27 | Aegon V's progress at Storm's End; Lyonel and Dunk drink as they did at twenty | Storm's End | Egg, Lyonel Baratheon, Dunk | —
+- 236-10-1 | State, the realm: the first summer harvest, a good one | the realm | — | —
+- 236-10-1 | State, the exiles: the company in Myrish pay | Myr | Bittersteel | —
+- 236-10-12 | Aegon V's progress at Bronzegate and Felwood | the Stormlands | Egg | —
+- 236-10-26 | Aegon V's progress at Harvest Hall; Lord Selmy's wife is with child | Harvest Hall | Egg | —
+- 236-11-15 | Aegon V returns to King's Landing | King's Landing | Egg | —
+- 236-11-26 | Aegon V's council resumes the smallfolk laws | the Red Keep | Egg | —
+- 236-12-6 | Bittersteel winters in Myr with the company's remnant; he talks of Daemon to the young men | Myr | Bittersteel | —
+- 236-12-20 | Year's end at court | King's Landing | Egg | —

@@ -1,0 +1,8 @@
+# Raid on Utopia Planitia (2409)
+type: event | src: canon | last: s0000 | tags: klingon-war, mars, utopia-planitia, alhena, klingon-defense-force, sol-system
+one-line: with codes taken from a captured Starfleet captain, a Klingon force strikes the Utopia Planitia yards at Mars
+
+date: 2409-6-5 to 2409-6-6 (STO: Mars, the Bringer of War)   where: Alhena system; Utopia Planitia, Mars   who: Commander Alvek's Klingon squadron with the raid's captains, under Chancellor J'mpok's leave; the Starfleet task force under the *USS DeWitt*, Captain Hollingsworth; the yards' defenders
+outcome: the task-force ships building at Utopia Planitia destroyed; Alvek captured covering the retreat; Starfleet changes every Sol defence code and pulls squadrons home (2409-6-7); the war-weary in the Federation Council press for talks, and within three weeks the front goes quiet after Khitomer
+structure: The Klingons take Alhena, which the Empire has claimed for centuries. A Starfleet task force led by the *DeWitt* comes to retake its starbase on 2409-6-5 and is beaten; Klingon boarders take the *DeWitt*, and Hollingsworth, who will not yield his ship's codes, gives up the Sol defence grid's access codes under interrogation. J'mpok names Utopia Planitia the target. The next day the raiders pass the grid, destroy the relay satellites around Mars to stop the call for help, and wreck the ships on the slips. A Bird-of-Prey that took part goes missing on the way home and is found crashed on Orith II.
+refs: STO: Mars, the Bringer of War; Second Star to the Right, Straight on 'til Morning; Alpha; timeline_sto-vega_2409.md

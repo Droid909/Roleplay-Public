@@ -1,0 +1,8 @@
+# Cedric Diggory's funeral, 2002
+type: event | src: malfoid | last: s0000 | tags: year-four, cedric, funeral, grief, hufflepuff, ron, amos, ottery-st-catchpole
+one-line: Cedric Diggory is buried in the churchyard at Ottery St Catchpole four days after the graveyard, carried by his housemates
+
+date: 2002-6-28, Friday (malfoid)   where: the churchyard at Ottery St Catchpole, Devon, over the hill from the Burrow   who: Amos and Mrs Diggory; the Hufflepuff house, Ron Weasley, Ernie Macmillan, Zacharias Smith, Hannah Abbott, Susan Bones; Cho Chang; Harry Potter; Hermione Granger; Albus Dumbledore; Pomona Sprout; Arthur and Molly Weasley
+outcome: Cedric buried. Ron has lost his housemate and his captain, the first person in Hufflepuff who treated him as himself; the Keeper's place Cedric told him to try for is still there in September. Cho grieves into the next year. The Ministry sends a wreath and no Minister, and the Prophet prints a death notice without a cause.
+structure: Cedric's body went home to Ottery St Catchpole with his parents on 2002-6-25, after Amos saw him on the pitch before the whole school. Dumbledore lets the Hufflepuffs, and anyone Cedric's family asks for, go down by Portkey for the day. Ron, Ernie and Zacharias carry the coffin with three of the house team. Amos and his wife asked for Harry; he stands at the back with Hermione, and Amos takes his hand at the gate as he did at Hogwarts. Cho stands with the Hufflepuffs. Fudge's wreath is the largest. The Leaving Feast is the next evening (malfoid).
+refs: people cedric-diggory, amos-diggory, mrs-diggory, ronald-weasley, cho-chang; events graveyard-at-little-hangleton, unmasking-of-crouch-junior, leaving-feast-2002; places ottery-st-catchpole; timeline_2001-02_2

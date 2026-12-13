@@ -1,0 +1,19 @@
+# Wiskeria — portrait
+type: dossier | src: canon | last: s0000 | tags: witch, general, riverfarm, unseen empire, portrait
+one-line: what Wiskeria is like to see, hear and serve beside: the sensible witch, the general, and what lies under the persona
+
+At first sight Wiskeria is the most ordinary [Witch] imaginable: a young woman in plain robes of dark cobalt blue and a pointed hat of the same colour, spectacles on her nose, sturdy work boots on her feet. Her hair is dark, near black, with the faintest blue at the roots; her eyes are a yellowish green. She never takes the hat off, indoors or out, and when she is thinking she tugs at its brim. She adjusts her spectacles as she speaks. (4.21 E, 5.31 G; 6.36 E, 9.10 W wiki)
+
+She is pale, with long fingers, shorter than Ryoka; her eyes glow in ritual and she adjusts her spectacles as she talks. Her mother's cobalt robes burned in 5621-3 and she wears plain ones since, keeping the dark-blue hat on indoors; wand, dagger and sickle at her belt. Since 5621-4 a thin scar crosses her throat and burned handprints mark both arms (4.21 E; 5.31 G; 6.36 E; 6.41 E; 6.43 E; 6.44 E; 6.47 E).
+
+Her voice is quiet, smooth and exact, and people take her for someone formally educated. She speaks in short, ordered reports, gives odds rather than hopes, and says plainly what she thinks of a plan, including when she thinks Laken is wrong. She moves with an unexpected grace, pouring tea as neatly as a [Maid]. Laken saw at once that she was the real brains of the Celestial Trackers, too sharp to be left out of any decision, though she had no wish to lead them and Odveig feared she might. (4.20 E, 4.21 E, 5.31 G)
+
+She is a practical witch. Her pouches hold roots, dried insects, eggs and tufts of fur: the pastes that neutralise a Goblin poison, the hair that lets her call a Corusdeer or a Mossbear, the hellebore she boils with charcoal and a pale root into a smoke that chokes a camp. She carries canteens of a strong, minty tea that keeps her awake. She throws blue fire, lightning and fox-fire, sprays water to break up a brawl, and lays a hand on a man to paralyse him. She cannot send a [Message], which is hard for her kind of magic, and needs a [Mage] at her elbow in the field. (4.22 E, 4.23 E, 4.35 E, 5.09 E, 5.10 E, 5.22 G, 5.32 G)
+
+As Laken's [General] she is careful and steady, a beginner by level who learns fast. She counts her soldiers and the enemy's, puts archers where they will tell, pins rather than charges when she is outnumbered, and suspects a trap before others do. She deliberately spreads her Emperor's name and watches the noblewoman who has moved in beside him. When she is wrong, as when she obeys a forged order and sends hundreds to their deaths before the ruined city, it shakes her badly. When Durene wakes after the battle, Wiskeria sits on her bed and gives her the news straight. (4.35 E, 5.09 E, 5.23 G, 5.31 G, 5.52; 6.43 E wiki)
+
+What she wants is small: a cottage of her own in a forest, with a mushroom garden. What she is, is stranger. She is the adopted daughter of Belavierr, the Stitch Witch, raised on wonders and spoiled past all sense, and her sensible persona is something she built over years of watching ordinary people. She still struggles to read their feelings and grows anxious when the mask slips; her ideas of justice can be startlingly literal and harsh. She finds law itself beautiful. (5.09 E; 9.11 W, Interlude – The Pets of Innworld wiki)
+
+Riverfarm trusts her. Beniar calls her Wis; Durene, after first cornering her as a traitor, fights beside her; Laken, who once accused her, makes her the first of his officers. (4.22 E, 4.23 E, 5.23 G)
+
+Her smiles are often put on; she can weep and stop at will, and in grief she is hard on herself (6.34 E, 6.41 E). She brews soups, poisons and minty tea, is sharp with her mother and gentle with the bereaved (4.35 E, 5.09 E).

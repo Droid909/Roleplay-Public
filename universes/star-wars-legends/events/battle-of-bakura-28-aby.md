@@ -1,0 +1,8 @@
+# Second Battle of Bakura (28 ABY)
+type: event | src: canon | last: s0000 | tags: vong-war, bakura, ssi-ruuk, pwecks, keeramak, jaina, tahiri, force-heretic
+one-line: the Ssi-ruuk's second invasion of Bakura, hidden behind a P'w'eck alliance and a droid premier, foiled when the P'w'eck turn on their masters
+
+date: 28-9-22   where: Bakura: Salis D'aar's arena and streets; orbit   who: Han, Leia, Jaina, Tahiri, Jagged Fel and Twin Suns, the Pride of Selonia; General Grell Panib, Vice Premier Blaine Harris, Malinza Thanas and the Freedom movement, Premier Molierre Cundertol; the Keeramak, Ssi-ruuk raiders, Envoy Lwothin and the P'w'eck; the Ryn Goure
+outcome: The invasion beaten; Cundertol and Harris dead; the P'w'eck free of the Ssi-ruuk; Tahiri in a coma
+structure: The Solos arrive (28-7-30) to a Bakura sure it needs no help, allied with the P'w'eck and awaiting the Keeramak's blessing. Cundertol has vanished; Malinza is jailed. Jag pulls Cundertol from a lifepod off the exploding Jaunty Cavalier. Jaina and Malinza escape, are tracked and taken by Harris, who secretly funded Freedom. At the arena ceremony Harris makes Jaina arm a bomb; she overpowers him and warns her parents through the Force; Tahiri, trying to defuse it, is caught in the blast inside a Force shell. Ssi-ruuk ships land; Cundertol, revealed as a man turned droid, shoots Harris; the P'w'eck, who never knew the Keeramak's plan, turn on the invaders. In orbit Twin Suns, held in tractor beams, break free as they weaken (canon: Force Heretic II: Refugee).
+refs: Force Heretic II: Refugee; factions/ssi-ruuvi-imperium.md; timeline_vong-war_28-29.md

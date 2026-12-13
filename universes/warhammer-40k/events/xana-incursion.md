@@ -1,0 +1,12 @@
+# Xana Incursion
+type: event | src: canon | last: s0000 | tags: xana, xana-tisiphone, forge-world, ordinatus, ulator, endryd-haar, blackshields, fangs-of-the-emperor, callidus, amphion, dark-angels, dark-sovereign, iron-hands, dark-mechanicum, 30009
+one-line: Endryd Haar's Blackshields, a Terran raiding fleet and the Dark Angels' Dark Sovereign wreck the forge world Xana's arms fleet bound for Horus and steal two Ordinatus Ulators
+
+date: 30009-11-5 to 30009-11-21 (canon: Book VI Retribution; Blackshields: The False War)   where: the Xana system, a forge world arming the Warmaster; Xana I's atmosphere; the prison-forge Tisiphone-Shaol and the test grounds of Xana-Tisiphone   who: Endryd Haar and his Blackshields, the Fangs of the Emperor; a Callidus assassin; the Terran raiding fleet under the battleship Amphion; the Dark Angels' Dark Sovereign; Archmagos Gilim Raijan and Xana's Dark Mechanicum; the Iron Hands dead in Horus's cargo pods
+outcome: Two thirds of Xana's arms fleet wrecked; Raijan dead; the Ordinatus Nepothax destroyed; the Ulators Mithrax and Ashurax stolen for the loyalists.
+structure:
+- 30009-11-5: Haar's warband kills the Sons of Horus captain Raxhal Koraddon and takes his grand cruiser Cicatrice Tyrannis (canon: Blackshields: The False War).
+- 30009-11-20: the Amphion's raiders strike the system, wearing down its defence fleets. Haar, posing as Koraddon, with the Callidus in the guise of Horus's Davinite envoy, watches Xana test three Ordinatus Ulators on slave armies on Xana-Tisiphone. The Dark Sovereign rises out of Xana I's atmosphere and wrecks two thirds of the arms fleet; the assassin and Haar kill Raijan; the Blackshields seize the Ordinatus and storm Tisiphone-Shaol; and the Iron Hands dead in Horus's cargo pods rise and burn the forge-fanes.
+- 30009-11-21: unknown battle-automata drive Haar back and destroy the Nepothax; he escapes with Mithrax and Ashurax, the Dark Angels with a barque and the dromond Mu-571.
+After: the Cicatrice Tyrannis, renamed Ruination, lies up for repair. Xana's Vodian Consistory is overthrown from within (30010-1), and darker masters rebuild the forge world, which pours ever stranger war machines into the traitor armies by 30013. Mithrax and Ashurax go into the loyal line at Beta-Garmon (30013-4-20) and fight in the Titandeath. Haar binds his warband to the loyal cause (30010-3) and reaches Terra in 30013-7.
+refs: Book VI Retribution; Blackshields; events/battle-of-beta-garmon.md

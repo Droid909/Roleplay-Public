@@ -1,0 +1,8 @@
+# The locket nobody could open, Grimmauld Place, August 2002
+type: event | src: malfoid | last: s0000 | tags: year-five, horcrux, locket, grimmauld-place, kreacher, regulus, sirius
+one-line: cleaning the drawing room at Grimmauld Place, the Weasleys, Hermione, Harry and Sirius throw out a heavy gold locket none of them can open; Kreacher steals it back
+
+date: 2002-8-9 (canon: OotP 6; DH 10)   where: the drawing room, 12 Grimmauld Place; Kreacher's den under the boiler   who: Harry Potter, Ron and Hermione, Ginny, Fred and George, Molly Weasley, Sirius Black, Kreacher
+outcome: Slytherin's locket, Voldemort's Horcrux, which Regulus Black died to take, lies in Kreacher's den in the house where the Order meets, unknown to all of them; it stays there through the year; after Sirius's death Mundungus Fletcher takes it from the house, and he sells it to Umbridge in 2004.
+structure: The day after Sirius shows Harry the tapestry and speaks of his brother Regulus, the cleaners reach the glass-fronted cabinet: a silver instrument that pinches, a music box that sends listeners to sleep, a seal with the Black crest, Sirius's grandfather's Order of Merlin, and a heavy gold locket. Sirius tries to prise it open and cannot; Hermione tries an Unlocking Charm and Ron his fingernails; Harry holds it and feels it grow warm and heavy, and a faint unpleasantness he puts down to the house. It goes into the rubbish sack with the rest. That night Kreacher, muttering of Master Regulus, takes it back and hides it with his other saved things under the boiler. Nobody notices it gone (canon: OotP 6; DH 10).
+refs: OotP 6; DH 10; people kreacher, regulus-black, sirius-black, mundungus-fletcher; events regulus-and-the-locket; places grimmauld-place; timeline_2002-03_1

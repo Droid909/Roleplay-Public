@@ -1,0 +1,5 @@
+# Serkonian Lance
+type: item | src: canon | last: s0000 | tags: nailihuaile, wistram, lizardfolk, staff, lance, artifact, relic, archmage, typhoon, quarass, ger, naga
+one-line: Archmage Naili's relic-class Lizardfolk treasure staff, taken by the Quarass of Ger
+
+A Lizardfolk treasure, a relic-class staff carried by Nailihuaile, Wistram's Star Lamia Archmage, who scratched her back with it. Curved wood set with crystals, a jealous weapon, it raises the Field of Serkonis for linking spells, alters ambient mana, fires lances of magic and casts [The Serpentine Shield of Queth] (6.60; 8.04 T; 8.63 K; 8.64 K). On 5621-6-9, as Magical Typhoon Erannda struck, Feor linked the three Archmages, the Lance and Wistram's mages to stretch the Weatherward three miles south for the Emerald Signet (7.49). In Wistram's breakout of 5621-8-21 the Quarass, disguised as Emirea, killed Nailihuaile and took it; on 8-23 she bore it against Belavierr (8.64 K; 8.65; 8.85). Fetohep took her holding it as proof of the Archmage's death (9.01).

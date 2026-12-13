@@ -1,0 +1,13 @@
+# Klingon Civil War (2367–2368)
+type: event | src: canon | last: s0000 | tags: klingon-empire, civil-war, house-of-duras, gowron, romulans, sela, tachyon-net
+one-line: the House of Duras, secretly armed by the Romulans, rebels against Gowron's installation as Chancellor and is broken when Picard's blockade exposes the Romulan supply line
+
+date: 2367-12-31 to 2368-01-10 (canon: TNG 4.26, stardate 44998.3; TNG 5.01)   where: Qo'noS; Beta Thoridar; the Mempa sector; Beta Lankal; the Klingon–Romulan border   who: Gowron and loyal houses; Kurn and his squadron (*Hegh'ta*); Worf; Lursa, B'Etor and Toral of Duras; Commander Sela and the Romulan Star Empire; Picard and a Federation fleet; Fleet Admiral Shanthi
+outcome: Gowron's rule secure; the Duras sisters flee; Toral spared by Worf; the Romulans exposed and withdrawn; the House of Mogh's honour restored and Kurn on the High Council; the Klingon–Federation alliance confirmed.
+structure:
+- Roots: K'mpec poisoned (2367-03); Duras killed by Worf; Gowron sole claimant; Duras's sisters raise Toral and take Romulan latinum through Sela (2367-04 to 2367-10).
+- 2367-12-30: the *Bortas* meeting; Worf talks with Gowron and Kurn. 2367-12-31: Picard, as Arbiter, rejects Toral and installs Gowron. Duras ships attack the *Bortas*; Kurn's squadron, brought in by Worf's bargain, saves it. Gowron restores Mogh's honour. Most of the Council goes over to Duras; war. Worf resigns from Starfleet to serve on Kurn's *Hegh'ta*.
+- First days: Gowron burns Duras supply bases in the Mempa sector, then loses three engagements; Gowron loses in the Mempa system and pulls back to Beta Lankal. 2368-01-07: Kurn escapes pursuers through a star's corona.
+- 2368-01-08: at Starbase 234 Picard persuades Shanthi; the Council approves a blockade. 2368-01-09: Kulge challenges Gowron; at 0900 twenty-three ships, captained from the *Enterprise-D*'s officers (Riker the *Excalibur*, Data the *Sutherland*), leave to lay a tachyon net along the border. Sela, daughter of an alternate Tasha Yar, demands withdrawal in twenty hours. Worf is taken by Duras men and offered B'Etor's hand; he refuses.
+- 2368-01-10: Gowron attacks to force the Duras forces to call for supply; the Romulans blast the net with a tachyon burst; Data, against orders, fires torpedoes into the gap and lights up the cloaked convoy, which turns back. The Duras complex burns; Lursa and B'Etor beam away; Worf and Kurn take Toral. Gowron gives Worf Toral's life; Worf spares him and returns to Starfleet.
+refs: TNG 4.07 "Reunion"; TNG 4.26 and 5.01 "Redemption"; timeline_tng-s4_2367_b.md and timeline_tng-s5_2368_a.md (2367-12 to 2368-01)

@@ -1,0 +1,15 @@
+# Frost Faeries — portrait
+type: dossier | src: canon | last: s0000 | tags: fae, frost-faeries, winter-sprites, winter-court, winter, portrait
+one-line: what the Frost Faeries look and sound like, and what it is like to have them about
+
+Most people never properly see a Frost Faerie. A glamour hides them, so a Drake or Gnoll sees at best a fuzzy blue-and-white blur, a glow at a window, snow falling from a clear sky; Gnolls cannot smell them at all. Those who can see them, among them people from Earth, a few servants like Ressa, Ceria by her Elven blood, and anyone inside a building of iron where the glamour fails, find tiny bodies small enough to stand on a hand, seemingly made of flowing ice and clear crystal, naked and featureless, with pupil-less eyes, sharp teeth and two pairs of dragonfly wings. They glow, and can change the colour of the glow at will, even to crimson to pass for a Runner's flare (2.05, 2.07, 2.08, 2.28, 3.09, 3.13, 3.41; wiki).
+
+They talk constantly, in voices like crystal, in accents a Human from Earth hears as Irish, Welsh, Scots and West Country, and almost everything they say is an insult. Gnolls are dogs, Drakes failed Dragons, Antinium slaves, half-Elves filth; Humans are slow, frail, stupid; Teriarch is an old fool and a bag of scales. They never say hello or goodbye. Behind the chatter lies a deeper, older voice they rarely use; among themselves they speak a tongue no mortal follows (2.05, 2.07, 2.21, 2.28, 2.45).
+
+Where they go, winter goes. They ride the storm down off the mountains and bury plains waist-deep in an afternoon; they freeze metal to skin, spook horses, crack cart wheels, pelt travellers with snowballs, and drop avalanches into rooms that offend them. They steal food and drink, mugs from the kegs, fried bees from the floor, sweets above all, and stare through windows at anything strange. They do not go indoors if they can help it and prefer a bed of snow to an inn (2.07, 2.08, 2.09, 2.20, 2.21, 2.43).
+
+They are not simply cruel. They deny delighting in harming children or the innocent, care for children in their way, and hold oaths, guest-right and vengeance dearer than lives. Liscor treats them as weather, a force of nature, and they rarely trouble the city except to torment Relc (2.09, 2.34, 2.43, 3.09).
+
+Their pride is enormous and their attention short. They answer to no god or mortal ruler, only to their own King; they love stories, riddles, mysteries and drama, sulk when nothing happens, and lose interest in a mortal as quickly as they fasten on one. Few keep company with anyone for long; Ivolethe, who stayed with Ryoka Griffin through a whole winter, was the exception, liking the number-trickery her sisters disliked (2.21, 2.45, 3.03, 3.09).
+
+At winter's end they change. Their crystal brightens with the colours of spring, green and sunlit and sky-blue, and in that season the same fae appear to those who can see as tall, lithe, long-limbed, angular, with pointed ears and some with insect wings, neither clearly male nor female. The small bodies of winter are not their true form (5.11 E, 9.69 H Pt. 2).

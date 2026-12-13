@@ -1,0 +1,9 @@
+# Garia Strongheart — history
+type: dossier | src: canon | last: s0000 | tags: celum, strongheart-farm, farm-worker, runner, history
+one-line: Garia's family, childhood on the Strongheart farm and start as a Runner, before 5620-11
+
+Garia is the daughter of Wailant and Viceria Strongheart. Her father was born to Balerosian pirates, lost his parents and siblings young, sailed under a [Pirate Captain], fought Gold-rank adventurers and retired rich as a Level 27 [Pirate]; he spent most of his fortune clearing his bounty and bought an inland farm a few miles west of Celum, far from water and enemies. He met Viceria, a Wistram graduate studying the Bloodfields, when he saved her from Carn Wolves. Viceria is a [Green Mage] and [Farmer] with merchant contacts who sell to nobility; the farmhouse keeps a shelf of first editions. Wailant tries to grow nali-sticks (1.20 R, 4.17).
+
+From dawn to dusk every day of her childhood Garia works her father's farm as a [Farm Worker], ploughing and lifting, reaching Level 14 and gaining [Lesser Strength] and then [Enhanced Strength], a Skill usually seen only in Level 30 [Warriors] but a little more common among [Farm Workers] (1.44 R, wiki). Her father is a big man, and the class makes her big too; Viceria says classes shape bodies, as [Farmers] grow large. Other girls bully her for it (4.17).
+
+At eighteen she leaves the farm and becomes a [Runner] in Celum, starting as a Street Runner and rising to City Runner. She stays one of the slowest Runners in the guilds around Celum and Wales, but carries more than anyone, hauling ore and heavy goods for the Merchant's Guild for coppers or a few silver. By 5620-11 she is a Level 11 [Runner], a regular customer of Octavia's potions, lodges at the Frenzied Hare, and is sweet on the Runner Fals; Persua, risen from the Street Runners, controls many of the area's Runners and the cliques share out the best jobs (1.20 R, 2.08, 2.15, 2.47, wiki).

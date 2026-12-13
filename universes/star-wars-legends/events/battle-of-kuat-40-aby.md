@@ -1,0 +1,8 @@
+# Battle of Kuat (40 ABY)
+type: event | src: canon | last: s0000 | tags: second-galactic-civil-war, kuat, confederation, galactic-alliance, jedi, hapes, caedus, cal-omas
+one-line: the week-long clash for Kuat, where Omas's death drives the Jedi to abandon Caedus and the battle becomes a grinding draw
+
+date: 40-11-8 to 40-11-14   where: the Kuat system; Cal Omas's house on Coruscant   who: Caedus, Vice Admiral Nek Bwua'tu, Admiral Atoko's Fifth Fleet, the Megador; Luke and the Jedi StealthX wing; the Hapan Home Fleet; the Corellian and Bothan Confederation fleets; Ben Skywalker and Cal Omas (dies)
+outcome: no victory for either side; the Jedi withdraw from the Alliance; the Hapan fleet goes home; Caedus breaks the stalemate by taking the Fifth Fleet to Kashyyyk and turns on the Jedi at Ossus and the Temple
+structure: Caedus foresaw that whoever won at Kuat would win the war. Bwua'tu was to hold the massed fleets while Jedi StealthXs struck the enemy capital ships with shadow bombs, reloading on the Megador. As the fighting opened, Ben, on Coruscant, learned the recording blaming Omas for Mara's death was faked, and Omas killed himself on Ben's blade to give him a story. Told his son was blamed, Luke pinned Caedus to his chair with the Force and took the Jedi out of the battle. Caedus would not risk Tenel Ka's throne and sent her fleet home. Ben came to the Anakin Solo claiming Omas's killing (40-11-13) and, when he revealed the Jedi had gone to Kashyyyk, Caedus took the Fifth there (40-11-14), ordering Serpa to strike on Ossus and the GAG to seize the Temple.
+refs: Legacy of the Force: Inferno

@@ -1,0 +1,14 @@
+# Yuuzhan Vong biotech — ships, war creatures and living buildings
+type: dossier | src: canon | last: s0000 | tags: yuuzhan-vong, biotech, coralskipper, dovin-basal, yammosk, voxyn, grutchin, worldship, damutek
+one-line: the catalogue of ship biots, war creatures and structures
+
+- **Yorik coral**: black coral grown on a planet into a ship, nerved and veined so the biots in it work together; it eats rock and ore and needs organic food; damage cuts supply to every system (canon: fandom Yorik_coral). Grown to a fighter in under a month.
+- **Coralskipper (yorik-et)**: the triangular fighter with a dark canopy; a pilot steers through a cognition hood; the Yaret-Kor spits a magma rock, plasma projectors "rock-spit"; it refuels by eating rock and asteroids, ages and dies (canon: fandom Coralskipper).
+- **Dovin basal**: a spherical living gravity engine, fitted to every ship; it makes micro-black holes that swallow shots, drains shields, drives the ship, sets interdiction fields that drag ships from hyperspace, and at planetary scale drags a moon down (Yo'gand's Core at Sernpidal). The Republic's answer to shield-draining was a thirteen-metre inertial compensator (canon: fandom Dovin_basal; Destruction_of_Sernpidal).
+- **Yammosk**: a brain-vat creature with thousands of tentacles and a single tooth; the war coordinator that links a fleet's minds so coralskippers manoeuvre as one; also gives covert teams a private link; the body of Yun-Yammka in the world; tended by a keeper; at Helska 4 shieldships turned its own field's energy back on the ice world (canon: fandom Yammosk).
+- **Grutchin**: a half-metre black locust-like insect with acid mandibles that eats through hulls; mindless; cannot be recalled; torpedoes carry hundreds (canon: fandom Grutchin).
+- **Voxyn**: a fero xyn–vornskr cross, eight-legged and four metres long, all cloned from one queen; it senses Force-users and kills with acid, sonic blast, disease claws and a barbed tail; bred aboard the worldship Baanu Rass over Myrkr, its queen killed in 27 ABY (canon: fandom Voxyn; timeline_vong-war.md).
+- **Chazrach and warbeasts**: reptoid slaves herded by thrall herders and rakamats; kill the herder and they rampage (canon: fandom Chazrach).
+- **Worldship (koros-strohna)**: an enormous coral disc with spiral arms, a city, battleship and carrier in one, with outrider ganglia to cross the void; a Praetorite worldship sank into Helska 4's ice (canon: fandom Worldship, Helska_IV).
+- **Damutek**: a plant-like building dropped from orbit; acids dissolve what stood there, then it roots, grows two storeys high and holds hangars, canals and pools; membranes and poison gas defend it (canon: fandom Damutek).
+- **Vongforming**: yorik coral, damutek and planet-eating biots remake a conquered world after Yuuzhan'tar, as at Duro and Coruscant (canon: fandom).

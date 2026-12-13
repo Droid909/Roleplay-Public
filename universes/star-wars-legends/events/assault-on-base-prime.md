@@ -1,0 +1,7 @@
+# Assault on Base Prime
+type: event | src: canon | last: s0000 | tags: chiloon-rift, base-prime, monolith, jedi, mandalorians, nargons, qreph-brothers
+one-line: Jedi strike on the Qrephs' monolith fortress that frees Han and ends with the brothers dead inside the monolith
+date: 45-5-23 (—)   where: Base Prime, heart of the Chiloon Rift   who: Luke, Leia, Han, Ben, Tahiri, Lando, Omad Kaeg, six YVH droids; Marvid and Craitheus Qreph, Mirta Gev, Vestara (as Savara Raine), Savara Two, Barduun, Nargons
+outcome: Han free; Qrephs and Savara Two dead; Gev and Vestara escape in Ship; Barduun and Ohali Two dead; the base later demolished and the Rift's heart cordoned
+structure: Guided by Ohali Soroc's astromech Ninette, the Falcon put the Jedi and six YVH war droids onto the base as Han, Ohali and the mad Barduun broke out of the sabacc parlor; Han killed Barduun at the gate. The Qrephs gave Savara Raine command; she and Gev set a trap at the gate, but the droids broke through too fast and she fell back through the brothers' residence. Fighting Ben, she shielded herself with Craitheus, who was half killed; Marvid shot her legs and left her. Gev, persuaded the nanovirus cure was a lie, pulled her Mandalorians out and carried Savara to Ship. Marvid took Craitheus and Savara Two through the gate; Luke, Leia and Han followed into the world beyond, where Luke destroyed Savara Two, Leia burned Craitheus and Luke unmade Marvid. Luke and Leia faded into the Force until Han called them back; Lando guided them out.
+refs: canon: Crucible

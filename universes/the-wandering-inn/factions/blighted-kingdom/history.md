@@ -1,0 +1,22 @@
+# The Blighted Kingdom — history
+type: dossier | src: canon | last: s0000 | tags: rhir, blighted-kingdom, paranfer, demons, deathless, antinium, walls, creler-wars, history
+one-line: the Kingdom from Blight's End to the eve of the Great Ritual, to 5620-10
+
+- 420 — the Creler Wars end after eight hundred years, an age of legends in which some pass Level 80; the first Blighted King, one of them, settles Rhir and with other heroes founds the Kingdom of Blight's End, a colony and a wall to keep Rhir's calamities from spreading; its crest is a rook-like bastion wall rising out of rot over a cracked wasteland (6.68; wiki)
+- about 5,000 years before 5620 — the newest Blighted Kingdom founded; the First Wall, of glowing golden crystal, raised with the capital Paranfer; it has never fallen, even to the Demon King (1.00 C; wiki)
+- thousands of years — war with the Demon Kingdom without either side able to win; the Fourth, Third and Second Walls breached in great wars and retaken (1.00 C; wiki)
+- 2118 — the Kingdom destroys the Soiretham; the Demon King's Deathless Silvenia Ettertree looses the Vorepillar in its fields and Rhir nearly starves that decade; the plague lasts until 2128 (6.68; wiki)
+- centuries before 5621 — Rhir's trade fleets stop calling at Chandrar after an incident with Roshal's Slavers (6.55 K)
+- 5488 — the war of Arruif Yal: after the half-Elf village is destroyed, Perril Chandler leads a world coalition, Zelkyr and Wistram with nearly every nation, to the Kingdom's aid, and the last Blighted King and Queen march with Archmages Chandler and Zelkyr, a disaster; the Deathless break it, but two Deathless are killed and the three survivors, thought slain, sleep in hibernation for well over a century, leaving a stalemate (6.55 K; 7.34 C; 9.27 RC; 9.46 S; events/fall-of-the-deathless-5488.md; wiki). Chandler's legacy is the Kingdom's [Necromancer] corps; Rhir has never outlawed necromancy, permitting it if used with care, and honours him as a hero whom the rest of the world calls a villain (7.34 C).
+- 5488 to 5620 — with the Deathless absent, the Demons weaken; Silvenia later mocks the Fifth Wall as all the Kingdom built in its hundred years of respite (7.34 C; 7.36 C)
+- across its history — six Blighted Kings and Queens have died at Monarch's Pass, the funnel through which the Demons come: in old age the rulers go to die assailing the heart of the Demons, the source of their monsters; Othius is expected to follow, if age or poison does not take him first (7.34 C)
+- 5500s on — Othius IV reigns, kept alive past two hundred years by his Chronomancer Nereshal; his household once numbered seven: two sons died in battle, a daughter of a plague thought Demon-sent, and earlier queens are dead (1.03 C, 1.04 C; wiki)
+- 5578 — a Bone Behemoth enters service; by 5621, after nearly forty-three years, it is commanded by Mage-Captain Hetarria (7.36 C)
+- 5597 — an army the King sends from Rhir, moved, Niers believes, by Wistram's warning that Flos might ally with the Demon King, defeats Takhatres, Flos's Lord of the Skies (4.02 K; Interlude – The Titan's Question)
+- 5598 — the Antinium, stalemated with the god beneath Rhir, break the Kingdom's armies, storm every wall but the First, and spare the capital they could have taken; they sail on about two hundred stolen greatships to take Terandria, the Kingdom's warships pursuing them with fire and magic, and only a remnant reaches Izril; the King rebuilds over the following months (6.29; Antinium Wars Pt. 1; wiki)
+- 5603 — Crown Princess Isodore born (wiki)
+- 5611 — Princess Erille born to Othius and Queen Coretine (wiki)
+- 5612 — honouring the treaties, a small Rhir army lands in Izril against the Goblin King and fights at the Bloodfields; home by 5613 (Antinium Wars Pt. 5)
+- 5613 — the [Demon Hunter] Delezza of Noelictus comes to Rhir, leaving her husband and two children, and never goes home (7.34 C)
+- 5618 — Manus's division of ten thousand Drakes under Cirille Bitterclaw begins its four-year rotation on Rhir, most of it on guard and parade duty around Paranfer; Merish's Plain's Eye Gnolls join it in 5620-6 (7.34 C; 7.35 C)
+- decades before 5620 — High Mages under Nereshal prepare a summoning of Heroes of Prophecy from a scroll recovered from an ancient hiding place; the King plans a Fifth Wall across the continent, its outposts already rising in black swampland beyond the Fourth (1.00 C; Interlude – The Great Ritual)

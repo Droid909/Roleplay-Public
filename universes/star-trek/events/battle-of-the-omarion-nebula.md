@@ -1,0 +1,8 @@
+# Battle of the Omarion Nebula
+type: event | src: canon | last: s0000 | tags: omarion-nebula, obsidian-order, tal-shiar, dominion, founders, jem-hadar, cardassia, romulans
+one-line: A secret Obsidian Order and Tal Shiar fleet strikes the Founders' homeworld and is annihilated by the Jem'Hadar, ending the Obsidian Order
+
+date: 2371-10-09 (canon: DS9 3.21)   where: the Founders' homeworld in the Omarion Nebula, Gamma Quadrant   who: Enabran Tain, Colonel Lovok (a Changeling), Elim Garak, Odo, Benjamin Sisko and the *Defiant*, the Female Changeling
+outcome: Twenty warships (five Romulan warbirds, fifteen Cardassian Keldon-class cruisers) destroyed, the cruiser *Koranak* and the warbirds *Makar* and *Belak* among the first; the Obsidian Order is finished and the Tal Shiar crippled; Tain is missing; the Founders had abandoned their world; the Dominion proves it reaches into the Alpha Quadrant's councils.
+structure: Tain, retired head of the Obsidian Order, plans with the Tal Shiar a first strike to kill the Founders. The Obsidian Order builds a fleet secretly in the Orias system (seen June 2371). The fleet gathers in the Romulan Empire; Tain takes Garak and Odo, whom Garak interrogates aboard the flagship. The fleet decloaks near DS9 and passes the wormhole. Its bombardment finds the planet empty; about 150 Jem'Hadar ships burst out of the nebula; the Tal Shiar's colonel Lovok, a Changeling, who let the plan go forward, lets Garak and Odo go. Sisko takes the *Defiant* against orders, cloaked with the Romulan device, saves Odo and Garak.
+refs: DS9 3.20 "Improbable Cause", 3.21 "The Die Is Cast"; DS9 3.09 "Defiant"

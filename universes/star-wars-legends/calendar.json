@@ -1,0 +1,79 @@
+{
+  "name": "Galactic Standard Calendar (Coruscant reckoning; years counted from the Battle of Yavin)",
+  "months": [
+    {
+      "name": "Fete Week",
+      "days": 5
+    },
+    {
+      "name": "Month 1",
+      "days": 35
+    },
+    {
+      "name": "Month 2",
+      "days": 35
+    },
+    {
+      "name": "Month 3",
+      "days": 35
+    },
+    {
+      "name": "Month 4",
+      "days": 35
+    },
+    {
+      "name": "Month 5",
+      "days": 35
+    },
+    {
+      "name": "Month 6",
+      "days": 35
+    },
+    {
+      "name": "Festival of Life",
+      "days": 5
+    },
+    {
+      "name": "Month 7",
+      "days": 35
+    },
+    {
+      "name": "Month 8",
+      "days": 35
+    },
+    {
+      "name": "Month 9",
+      "days": 35
+    },
+    {
+      "name": "Festival of Stars",
+      "days": 5
+    },
+    {
+      "name": "Month 10",
+      "days": 35
+    },
+    {
+      "name": "Year's End",
+      "days": 3
+    }
+  ],
+  "seasons": [],
+  "weekdays": [
+    "Primeday",
+    "Centaxday",
+    "Taungsday",
+    "Zhellday",
+    "Benduday"
+  ],
+  "times_of_day": [
+    "dawn",
+    "morning",
+    "midday",
+    "afternoon",
+    "evening",
+    "night"
+  ],
+  "format": "{weekday}, {month} day {day}, year {year}",
+  "epoch_note": "Y-M-D form: Y is the signed year number (negative = BBY, 0 = the Yavin year, positive = ABY), M is the segment index 1-14 from the months list above, D the day within it; e.g. -22-4-14 is 22 BBY, Month 3, day 14 (segment 4 = Month 3). The year is 368 days: ten months of seven five-day weeks (35 days) plus three five-day festival weeks and three holidays (canon: The Essential Atlas / Build the Millennium Falcon 61, via swficreference Calendars). Placement of the festival weeks is canon: Fete Week opens the year; the Festival of Life falls between Months 6 and 7; the Festival of Stars between Months 9 and 10. The three holidays are modelled as one three-day 'Year's End' segment closing the year (it keeps every month intact; Tatooine's Boonta Eve falls by the Hutts' own calendar, not on this segment; a place entry may name what its world celebrates on them). Weekday names are canon (Dining at Dex's); the five-day cycle is run continuously through festivals and holidays, so a year does not begin on the same weekday. Year 0 is the Great ReSynchronization (GrS) year 35: 0 BBY is the part of year 0 before the Battle of Yavin, 0 ABY the part after it. GrS stamps (HoloNet News, The Essential Atlas, via fandom year pages such as 0_BBY/Legends and 9_ABY/Legends) are written y:m:d with y = Y + 35 and twelve numbered months a year; the weekly HoloNet News issues (13:2:21, 13:2:28, 13:3:7 ...) show those months are 28 days long (canon: fandom 22_BBY/Legends), while a few stamps run to day 31 and month 12 (canon: 9_ABY/Legends, 0_ABY/Legends), so the two reckonings cannot be laid over each other month for month. Settled conversion (fixed once for the whole timeline): a GrS stamp y:m:d is the N-th numbered day of its year, N = 28*(m-1)+d, and lands on the N-th month-day of the Standard Calendar counted from Month 1 day 1 with the festival and holiday segments skipped (the 32 festival days are taken to be unnumbered in the GrS). Fixed anchors by that rule: Battle of Geonosis 13:5:21 = -22-5-28 (22 BBY, Month 4, day 28); Declaration of a New Order 16:5:23 = -19-5-30; Tantive IV taken 35:3:3 = 0-3-24; Senate dissolved 35:3:5 = 0-3-26; Alderaan destroyed 35:3:6 = 0-3-27; Battle of Yavin 35:3:8 = 0-3-29 (year 0, Month 2, day 29) (canon stamps: fandom 0_BBY/Legends, 19_BBY/Legends, 22_BBY/Legends); Coruscant liberated 42:2:17 = 7-3-10; Battle of Bilbringi 44:8:27 = 9-9-13. The script <work>/grs.py (timeline seeding) applies the rule; timeline.md lists the results. Scene-header form: 22 BBY, Month 3, day 14 (Taungsday) - the writer converts the signed year: -22 -> 22 BBY; 0 -> 0 BBY before 0-3-29, 0 ABY from it; 9 -> 9 ABY. Days are 24 standard hours of 60 minutes (canon: swficreference Calendars). No leap days exist in the source."
+}

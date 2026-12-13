@@ -1,0 +1,192 @@
+# Timeline — Game of Thrones: The Dance of the Dragons, 130 AC Fifth Moon to 131 AC (Tumbleton to the Hour of the Wolf)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, dance-of-the-dragons, targaryen, greens, blacks, dragons, tumbleton, hour-of-the-wolf, timeline
+Anchor: see timeline.md (years AC, Y-M-D). Rhaenyra holds King's Landing, Aegon II and Aemond hunt the riverlands for Vhagar, and Ormund holds Tumbleton. Covers 130-5 to 131-12: the Treasons at Tumbleton and Helaena's death, Daemon and Aemond over the Gods Eye, the Storming of the Dragonpit and the Moon of the Three Kings, the Second Battle of Tumbleton, Rhaenyra's death on Dragonstone, Aegon II's return and death, the Battle of the Kingsroad, the Hour of the Wolf, Aegon III's crowning and the regency's first year (HotD 3.08; F&B: Rhaenyra Triumphant, Rhaenyra Overthrown, The Short, Sad Reign of Aegon II, Aftermath: The Hour of the Wolf). Lines that open with "State" give each region's condition at moons 1, 4, 7 and 10 (monthly through 130).
+Before: timeline_dance-war.md (130-1 to 130-4). After: timeline_blackfyre.md (196); 132 to 195 are in timeline.md "Before the span".
+Sides from 130: the **Greens** (Aegon II, Aemond to his death, Daeron and the Hightower host, Larys, Tyland Lannister, Borros Baratheon, and Hugh Hammer and Ulf the White once they turn) against the **Blacks** (Rhaenyra, Daemon, Corlys and his sons Alyn and Addam, Baela, Rhaena, the river lords under the Tullys and Blackwoods, the Winter Wolves, the Vale's coin, and Cregan Stark's North). After 130-10-22 the Blacks fight in Aegon the Younger's name.
+Travel used here: King's Landing to Dragonstone a day by ship, under an hour by dragon; King's Landing to Duskendale two days' ride, a day by ship; King's Landing to Tumbleton seven days for a host, half a day by dragon; Tumbleton to Harrenhal a day by dragon; King's Landing to Harrenhal 14 days for a host, 6 for riders; Riverrun to King's Landing 18 days for a host; Winterfell to King's Landing 45 days for a host, 30 for picked riders. Season: autumn from 130-1-1; the Citadel declares winter 131-10-1.
+Format: `- Y-M-D | event | where | who | src`
+
+## 130 AC: the war of dragons
+- 130-5-1 | State, King's Landing: Aegon and Sunfyre known to be alive, and the smallfolk read it as the gods' will; walls daubed with the Queen of Bastards | King's Landing | Rhaenyra | HotD 3.08
+- 130-5-1 | State, Dragonstone and the narrow sea: Dragonstone under Broome with a small garrison; Driftmark without its lord | Dragonstone; Driftmark | Alfred Broome | —
+- 130-5-1 | State, the Riverlands: Daemon joins Oscar Tully's host and the Winter Wolves on the march for Tumbleton; Aegon and Aemond hunt the riverlands for Vhagar | the Riverlands | Daemon, Oscar Tully, Roderick Dustin, Aegon II, Aemond | HotD 3.08
+- 130-5-1 | State, the Reach and the stormlands: Ormund waits at Tumbleton with Ulf bought and the townsfolk penned in; Borros in the Red Mountains | Tumbleton | Ormund, Ulf, Borros | HotD 3.08
+- 130-5-1 | State, the North and the Vale: Jeyne Arryn keeps the Eyrie; Sheepstealer, mauled, is gone wild in the riverlands | the Vale; the Riverlands | Jeyne Arryn | HotD 3.07
+- 130-5-1 | Orwyle tells Rhaenyra that Aegon and Sunfyre live and are together again; she orders Daemon to take Tumbleton, and dismisses Mysaria without warning, to be put on a ship for Essos | the Red Keep | Orwyle, Rhaenyra, Daemon, Mysaria | HotD 3.08
+- 130-5-3 | Gwayne tells Ormund the river host and the Winter Wolves are a day away, carrying Criston's head; Ormund boasts of a hidden trump card; Daeron tells Gwayne he wants no crown and no one dying for one | Tumbleton | Gwayne Hightower, Ormund, Daeron | HotD 3.07
+- 130-5-4 | Rhaenyra forces her way into the Great Sept with Joffrey, Alyn and Velaryon soldiers and orders the High Septon to anoint her before the people; he refuses again, she says Targaryens answer to older gods, names him traitor, and Alyn kills him | the Great Sept | Rhaenyra, Joffrey, Alyn, the High Septon | HotD 3.08; F&B: Rhaenyra Triumphant
+- 130-5-4 | On the Great Sept's steps Rhaenyra tells the crowd of the Conqueror's dream of the prince that was promised and the danger in the far north, which no Hightower can stand against; Mysaria, still in the city, listens in horror | the Hill of Visenya | Rhaenyra, Joffrey, Mysaria | HotD 3.08
+- 130-5-5 | Helaena will not eat; when she insults Rhaenyra, the queen has her held and force-fed | the Red Keep | Helaena, Rhaenyra | HotD 3.08
+- 130-5-5 | Daemon comes before Tumbleton with the river host and the Winter Wolves; Gwayne frees Corlys and rides out to sue for peace; Daemon refuses terms and keeps Corlys; Gwayne begs Daeron to flee on Tessarion, and Daeron will not run while men die for him | Tumbleton | Daemon, Gwayne Hightower, Corlys, Daeron, Oscar Tully, Roderick Dustin | HotD 3.08
+- 130-5-6 | Ulf, sworn to Ormund, gets blind drunk in a Tumbleton tavern boasting to the townsfolk | Tumbleton | Ulf | HotD 3.08
+- 130-5-7 | The Treasons at Tumbleton: Ormund lines the walls with children; Daemon sends Roddy's northmen to scale them and open the gates; the North opens one, Caraxes burns another, Oscar Tully and Black Aly Blackwood break a third; Ormund drags Ulf from a privy, beats him in the street and sends him to his dragon; Roddy loses a hand to Ormund and stabs him from behind; Jon Roxton has Daemon beaten when Ulf comes on Silverwing and burns the town without choosing sides, killing Ormund and Roddy among the first; falling ruin parts Daemon from Roxton; Corlys, Oscar and Alysanne bring Daemon off, and the Blacks withdraw with the last Winter Wolves dead; Hugh, who stayed loyal through the fight, finds Kat dead | Tumbleton | Daemon, Ormund, Roderick Dustin, Ulf, Jon Roxton, Corlys, Oscar Tully, Alysanne Blackwood, Hugh, Kat | HotD 3.08; F&B: Rhaenyra Triumphant
+- 130-5-7 | That night Helaena, a hostage for good, throws herself from her window in Maegor's Holdfast; Elinda Massey brings word to Rhaenyra and Joffrey; in her chamber Rhaenyra finds an unfinished tapestry of things past and to come | the Red Keep | Helaena, Rhaenyra, Joffrey, Elinda Massey | HotD 3.08; F&B: Rhaenyra Overthrown
+- 130-5-8 | Ulf and Silverwing join Daeron, Gwayne and Jon Roxton in Tumbleton's ashes; the Hightower men sack what is left of the town for days | Tumbleton | Ulf, Daeron, Gwayne Hightower, Jon Roxton | F&B: Rhaenyra Triumphant
+- 130-5-9 | Daemon leaves the host and flies Caraxes to Harrenhal, where he knows Aemond lay hidden, to wait for him; Alys Rivers keeps the castle and does not hide | Harrenhal | Daemon, Alys Rivers | F&B: Rhaenyra Overthrown
+- 130-5-10 | Aegon and Aemond find Vhagar feeding on the Gods Eye's eastern shore; Aemond takes her up again, and Aegon, Sunfyre too weak for war, turns east for the coast below Rook's Rest | the Gods Eye | Aegon II, Aemond | —
+- 130-5-12 | Rhaenyra, her trust broken by Ulf, suspects every dragonseed: she orders Addam seized; Corlys pleads for him and is thrown into the black cells; Addam is warned and flies off on Seasmoke | the Red Keep | Rhaenyra, Addam, Corlys | F&B: Rhaenyra Triumphant
+- 130-5-13 | Aemond on Vhagar burns villages and holdfasts of the river lords along the Gods Eye and the Trident to draw Daemon out | the Riverlands | Aemond | F&B: Rhaenyra Overthrown
+- 130-5-14 | Rhaenyra sends a Velaryon ship to Pentos for Aegon the Younger, to keep her heirs under her own eye; Viserys stays with Reggio Haratis | the Red Keep | Rhaenyra | —
+- 130-5-15 | Hugh Hammer, raging at the queen whose war killed his wife, takes Vermithor over to the Greens at Tumbleton; with Ulf he is one of the Two Betrayers, and Daeron knights them both lords | Tumbleton | Hugh, Ulf, Daeron | F&B: Rhaenyra Triumphant
+- 130-5-17 | Baela and Rhaena are kept under guard in the Red Keep; Alicent is held in chains | the Red Keep | Baela, Rhaena, Alicent | F&B: Rhaenyra Overthrown
+- 130-5-22 | The Battle above the Gods Eye: on Daemon's fourteenth day at Harrenhal Aemond comes on Vhagar; the dragons meet over the lake; Caraxes tears at Vhagar's throat, Daemon leaps onto Vhagar's back and drives Dark Sister through Aemond's blind eye; both dragons and both princes fall into the lake. Caraxes crawls ashore under Harrenhal's walls and dies | the Gods Eye; Harrenhal | Daemon, Aemond | F&B: Rhaenyra Overthrown
+- 130-5-24 | Aegon II hides Sunfyre on the wild coast beyond Rook's Rest, where Tyland waits | the crownlands coast | Aegon II, Tyland Lannister | —
+- 130-5-26 | Word of the Gods Eye reaches King's Landing: Daemon and Aemond both dead; Rhaenyra grieves and grows harder | the Red Keep | Rhaenyra | F&B: Rhaenyra Overthrown
+- 130-5-28 | Aegon the Younger lands at King's Landing from Pentos | the Red Keep | Aegon the Younger, Rhaenyra | —
+- 130-5-29 | Alys Rivers proclaims herself mistress of Harrenhal and says she carries Aemond's child; Black banners torn down from Kingspyre Tower | Harrenhal | Alys Rivers | F&B: Rhaenyra Overthrown
+- 130-6-1 | State, King's Landing: a queen without a husband or a Hand; only Syrax and Joffrey's young Tyraxes left to her, with Dreamfyre, Morghul and Shrykos in the Dragonpit; Mysaria still hiding in the city | King's Landing | Rhaenyra, Joffrey, Mysaria | F&B: Rhaenyra Overthrown
+- 130-6-1 | State, Dragonstone and the narrow sea: Broome keeps Dragonstone and nurses a grudge for being passed over; the Velaryon fleet idle with its lord in the cells | Dragonstone; Driftmark | Alfred Broome, Corlys | F&B: Rhaenyra Overthrown
+- 130-6-1 | State, the Riverlands: the river host, beaten at Tumbleton and leaderless after Daemon, regroups under Oscar Tully; Harrenhal in the witch's hands | the Riverlands | Oscar Tully, Alysanne Blackwood, Alys Rivers | —
+- 130-6-1 | State, the Reach and the stormlands: Tumbleton sacked to the bone by the Greens, with three dragons and no one to lead them; Borros home from the Red Mountains | Tumbleton; Storm's End | Daeron, Hugh, Ulf, Borros | F&B: Rhaenyra Overthrown
+- 130-6-1 | State, the North and the Vale: Cregan Stark gathers lords for a march south; the Vale keeps its coin | Winterfell; the Eyrie | Cregan, Jeyne Arryn | —
+- 130-6-5 | Daeron, Hugh and Ulf hold Tumbleton with Ser Hobert Hightower's Reach levies; they quarrel over precedence and plunder and do not march | Tumbleton | Daeron, Hugh, Ulf, Hobert Hightower, Gwayne Hightower | F&B: Rhaenyra Overthrown
+- 130-6-12 | Rhaenyra closes the city's gates and doubles the gold cloaks; leaflets and whispers turn against her | King's Landing | Rhaenyra, Joffrey | F&B: Rhaenyra Overthrown
+- 130-6-19 | A one-handed preacher, the Shepherd, begins to preach at the Hill of Rhaenys against dragons and the queen who keeps them | the Hill of Rhaenys | the Shepherd | F&B: Rhaenyra Overthrown
+- 130-6-22 | Larys, who left his king, finds Aegon on the coast beyond Rook's Rest and is taken back into his service | the crownlands coast | Larys, Aegon II, Tyland Lannister | —
+- 130-6-26 | Aegon II sends Larys to treat secretly with Dragonstone's discontented garrison | the crownlands coast | Aegon II, Larys | F&B: Rhaenyra Overthrown
+- 130-7-1 | State, King's Landing: hungry, frightened, crowded with the burned-out of Tumbleton; the Shepherd draws thousands; Baela and Rhaena under guard, Corlys in the cells, Alicent in chains | King's Landing | Rhaenyra, the Shepherd, Baela, Rhaena, Corlys, Alicent | F&B: Rhaenyra Overthrown
+- 130-7-1 | State, Dragonstone and the narrow sea: Broome sounds his men on the Greens' offer | Dragonstone | Alfred Broome, Larys | F&B: Rhaenyra Overthrown
+- 130-7-1 | State, the Riverlands: Oscar Tully and the river lords gather at the Mander's head; Addam on Seasmoke rides with them to clear his name | the Riverlands | Oscar Tully, Addam, Benjicot Blackwood, Alysanne Blackwood | F&B: Rhaenyra Overthrown
+- 130-7-1 | State, the Reach and the stormlands: the Greens at Tumbleton eat the countryside bare; Borros Baratheon calls his banners | Tumbleton; Storm's End | Daeron, Hugh, Borros | F&B: Rhaenyra Overthrown
+- 130-7-1 | State, the North and the Vale: Cregan Stark's lords gather at Winterfell; Viserys stays in Pentos | Winterfell; Pentos | Cregan, Viserys | —
+- 130-7-5 | The Shepherd's preaching spreads to the Street of Steel and Flea Bottom; gold cloaks who try to stop him are stoned | King's Landing | the Shepherd | —
+- 130-7-10 | Hugh Hammer puts on a crown of black iron at Tumbleton and his men begin to call him king; the Reach knights round Daeron, the Caltrops, plot against him and Ulf | Tumbleton | Hugh, Jon Roxton, Hobert Hightower | F&B: Rhaenyra Overthrown
+- 130-7-14 | Addam leads river riders on Seasmoke against Green foragers north of the Mander | the Mander | Addam | —
+- 130-7-18 | Rhaenyra sends Baela home to Dragonstone on Moondancer to hold the island | Dragonstone | Baela, Rhaenyra | —
+- 130-7-24 | Ulf demands Highgarden for his own, saying the Tyrells sat out the war; Daeron makes him lord of Bitterbridge instead, and he goes there to hold it | Tumbleton; Bitterbridge | Ulf, Daeron | F&B: Rhaenyra Overthrown
+- 130-7-29 | Word runs through the city that the queen means to burn it rather than lose it to the Greens at Tumbleton; the Shepherd's mob gathers in the night | King's Landing | the Shepherd | F&B: Rhaenyra Overthrown
+- 130-8-1 | The Storming of the Dragonpit: the Shepherd's mob, thousands strong, breaks into the pit and kills the dragons chained there, Tyraxes, Dreamfyre, Shrykos and Morghul; Joffrey flies Syrax from the Red Keep to save them, falls from her back and dies on the hill; Syrax dies in the pit; the dome cracks | the Dragonpit | the Shepherd, Joffrey, Rhaenyra | F&B: Rhaenyra Overthrown
+- 130-8-2 | Rhaena slips out of the burning city by the river gate on a Gulltown trader bound for the Vale | King's Landing | Rhaena | —
+- 130-8-3 | Rhaenyra flees the city with Aegon the Younger and a few sworn swords; Corlys walks out of the cells as the guards desert, and Alicent is left in the Keep | King's Landing | Rhaenyra, Aegon the Younger, Corlys, Alicent | F&B: Rhaenyra Overthrown
+- 130-8-5 | Rhaenyra reaches Duskendale; Lady Meredyth Darklyn shelters her and will not arm her | Duskendale | Rhaenyra, Aegon the Younger, Meredyth Darklyn | F&B: Rhaenyra Overthrown
+- 130-8-10 | The Moon of the Three Kings begins: the hedge knight Trystane Truefyre holds the Red Keep, the whore's child Gaemon Palehair is proclaimed on the Hill of Visenya, the Shepherd rules the Hill of Rhaenys and the ruined pit | King's Landing | Trystane Truefyre, Gaemon Palehair, the Shepherd | F&B: Rhaenyra Overthrown
+- 130-8-12 | Rhaena reaches Gulltown and goes up to the Eyrie to Jeyne Arryn | the Eyrie | Rhaena, Jeyne Arryn | —
+- 130-8-17 | Rhaenyra at Duskendale writes to Dragonstone for a ship and hears nothing; Aegon the Younger will not leave her side | Duskendale | Rhaenyra, Aegon the Younger | —
+- 130-8-24 | Mysaria is caught trying to slip out of the city and made to walk naked under the whip to the Gate of the Gods; she dies halfway | King's Landing | Mysaria | F&B: Rhaenyra Overthrown
+- 130-8-28 | Corlys goes home to Driftmark and sits in the ruins of High Tide, choosing no side | Driftmark | Corlys | —
+- 130-8-31 | Stormlanders cross the Wendwater on the road north to King's Landing | the stormlands | Borros | —
+- 130-9-2 | Rhaenyra sells her crown at Duskendale to buy passage home and waits for word from Dragonstone | Duskendale | Rhaenyra | F&B: Rhaenyra Overthrown
+- 130-9-6 | Borros's host comes up through the Kingswood toward the city | the Kingswood | Borros | —
+- 130-9-10 | Borros Baratheon's stormlanders enter King's Landing and end the Moon of the Three Kings; Gaemon Palehair is taken and the Shepherd and his chief followers are hanged before the Dragonpit; Alicent is freed | King's Landing | Borros, the Shepherd, Gaemon Palehair, Alicent | F&B: Rhaenyra Overthrown
+- 130-9-17 | The river lords under Oscar Tully and young Benjicot Blackwood, with Addam on Seasmoke, come down on Tumbleton | the Mander | Oscar Tully, Benjicot Blackwood, Addam | F&B: Rhaenyra Overthrown
+- 130-9-19 | The Caltrops strike at Tumbleton as the river host comes: Ser Jon Roxton kills Hugh Hammer as he goes to his dragon, and Hugh's men cut Roxton down | Tumbleton | Jon Roxton, Hugh | F&B: Rhaenyra Overthrown
+- 130-9-20 | The Second Battle of Tumbleton: the river host falls on the leaderless Greens; Seasmoke and the riderless Vermithor kill each other, and Addam dies with his dragon; Tessarion dies; Daeron dies in the fighting; Gwayne Hightower and Oscar Tully fall | Tumbleton | Addam, Daeron, Gwayne Hightower, Oscar Tully, Benjicot Blackwood | F&B: Rhaenyra Overthrown
+- 130-9-24 | Kermit Tully, Oscar's brother, takes up the river host; the river lords hold Tumbleton's ashes and call themselves the queen's men | Tumbleton | Kermit Tully, Benjicot Blackwood | F&B: Rhaenyra Overthrown
+- 130-9-25 | At Bitterbridge Ulf, who slept drunk through the battle, hears Hugh is dead and says he will take the Iron Throne himself | Bitterbridge | Ulf | F&B: Rhaenyra Overthrown
+- 130-9-26 | Ser Hobert Hightower brings Ulf two casks of wine as a peace offering; Ulf makes him drink first, then drinks three cups of the poisoned Arbor gold, sleeps and dies; Hobert, too late to bring it up, dies with him; Silverwing flies off wild | Bitterbridge | Ulf, Hobert Hightower | F&B: Rhaenyra Overthrown
+- 130-9-28 | Aegon II on Sunfyre lands on Dragonstone, where Broome's men open the castle; Baela rises on Moondancer to fight him; Moondancer dies, Sunfyre is torn, Aegon's legs are smashed, Baela is taken | Dragonstone | Aegon II, Baela, Alfred Broome, Larys | F&B: Rhaenyra Overthrown
+- 130-10-1 | State, King's Landing: Borros holds the city for Aegon II; Alicent free in the Red Keep; the Dragonpit stands broken and empty | King's Landing | Borros, Alicent | F&B: Rhaenyra Overthrown
+- 130-10-1 | State, Dragonstone and the narrow sea: Aegon II sits Dragonstone with Sunfyre dying in the yard and Baela in a cell; the Velaryon ships wait on Corlys, who sits at High Tide and chooses no one | Dragonstone; Driftmark | Aegon II, Baela, Corlys | F&B: Rhaenyra Overthrown
+- 130-10-1 | State, the Riverlands: the river lords, the Lads, under Kermit Tully and Benjicot Blackwood, hold the Mander and the Trident for the queen | the Riverlands | Kermit Tully, Benjicot Blackwood | F&B: Rhaenyra Overthrown
+- 130-10-1 | State, the Reach and the stormlands: the Reach's host is gone, its lords dead at Tumbleton; Oldtown mourns Ormund; the stormlanders are in King's Landing | Oldtown | Borros | F&B: Rhaenyra Overthrown
+- 130-10-1 | State, the North and the Vale: Cregan Stark's host gathers at Winterfell for the spring; Rhaena at the Eyrie, where her egg Morning hatches | Winterfell; the Eyrie | Cregan, Rhaena | F&B: Rhaenyra Overthrown
+- 130-10-8 | Larys rides back to King's Landing with Aegon II's letters for Borros and Alicent | King's Landing | Larys, Borros, Alicent | —
+- 130-10-15 | Broome sends Rhaenyra word at Duskendale that Dragonstone is safe and waits for her | Duskendale | Alfred Broome, Rhaenyra | F&B: Rhaenyra Overthrown
+- 130-10-20 | Rhaenyra sails from Duskendale on the Braavosi ship Violande with Aegon the Younger and a handful of knights | Duskendale | Rhaenyra, Aegon the Younger | F&B: Rhaenyra Overthrown
+- 130-10-22 | Rhaenyra lands on Dragonstone to find Aegon II waiting in a chair; Broome turns his sword on her men; Sunfyre eats her in six bites before her son's eyes | Dragonstone | Rhaenyra, Aegon II, Aegon the Younger, Alfred Broome | F&B: Rhaenyra Overthrown
+- 130-10-29 | Aegon the Younger is kept chained in a cell on Dragonstone; Aegon II's legs mend crooked | Dragonstone | Aegon the Younger, Aegon II | —
+- 130-11-1 | Aegon II, lamed for life, takes ship back to King's Landing with Aegon the Younger as his prisoner and Baela in chains | the narrow sea | Aegon II, Aegon the Younger, Baela | F&B: The Short, Sad Reign of Aegon II
+- 130-11-8 | The Lads hear of Rhaenyra's death at Tumbleton, take up the cause of her captive son, and send to Pentos for word of Viserys | Tumbleton | Kermit Tully, Benjicot Blackwood | —
+- 130-11-15 | Aegon II sits the Iron Throne again, carried to it; Larys his whisperer, Tyland his Hand, Borros his sword | the Red Keep | Aegon II, Larys, Tyland Lannister, Borros | F&B: The Short, Sad Reign of Aegon II
+- 130-11-22 | Corlys comes to King's Landing under a peace banner and bends the knee; Aegon II pardons him and seats him on the council for the Velaryon ships | the Red Keep | Corlys, Aegon II | F&B: The Short, Sad Reign of Aegon II
+- 130-11-29 | Aegon II's surgeons set his shattered legs crooked; he walks no more without two sticks and takes the poppy morning and night | the Red Keep | Aegon II | F&B: The Short, Sad Reign of Aegon II
+- 130-12-2 | Baela is kept in the black cells as surety for the Velaryon fleet; Corlys visits her once a week | the Red Keep | Baela, Corlys | —
+- 130-12-9 | Sunfyre dies of his wounds on Dragonstone | Dragonstone | Sunfyre | F&B: The Short, Sad Reign of Aegon II
+- 130-12-16 | Aegon II promises to wed Cassandra Baratheon, Borros's daughter, for his sword | the Red Keep | Aegon II, Borros | F&B: The Short, Sad Reign of Aegon II
+- 130-12-22 | Cregan Stark's ravens reach Riverrun: the North will come south when the roads allow, for Rhaenyra's son | Riverrun | Cregan, Kermit Tully | —
+- 130-12-28 | The Lads keep their Year's End at Riverrun and swear to march on King's Landing in the spring for Aegon the Younger | Riverrun | Kermit Tully, Benjicot Blackwood, Alysanne Blackwood | —
+
+## 131 AC: the Hour of the Wolf
+- 131-1-1 | State, King's Landing: Aegon II, in pain and on the poppy, rules from a litter; Aegon the Younger a prisoner in Maegor's Holdfast, chained by the neck; Baela in the cells; Alicent and Jaehaera in the Holdfast; bread scarce | King's Landing | Aegon II, Aegon the Younger, Baela, Alicent, Jaehaera | F&B: The Short, Sad Reign of Aegon II
+- 131-1-1 | State, Dragonstone and the narrow sea: Dragonstone held for Aegon II; the Velaryon fleet obeys Corlys, and Corlys obeys peace | Dragonstone; Driftmark | Corlys | F&B: The Short, Sad Reign of Aegon II
+- 131-1-1 | State, the Riverlands: the Lads winter at Riverrun and Raventree; Harrenhal half-empty, Alys Rivers its mistress | the Riverlands | Kermit Tully, Benjicot Blackwood, Alys Rivers | F&B: The Short, Sad Reign of Aegon II
+- 131-1-1 | State, the Reach and the stormlands: Oldtown's new lord is Ormund's young son; Borros's stormlanders keep the capital | Oldtown; King's Landing | Borros | —
+- 131-1-1 | State, the North and the Vale: Cregan's host waits at Winterfell for the roads to clear; Jeyne Arryn keeps Rhaena and her hatchling Morning at the Eyrie; Viserys in Pentos | Winterfell; the Eyrie; Pentos | Cregan, Jeyne Arryn, Rhaena, Viserys | —
+- 131-1-8 | Aegon II holds court from a litter; he names no new Kingsguard but Ser Gyles Belgrave and keeps the boy prisoner within reach | the Red Keep | Aegon II, Gyles Belgrave | —
+- 131-1-14 | The poppy keeps Aegon II abed nine hours in ten; Tyland and Larys hold the council in his name | the Red Keep | Aegon II, Tyland Lannister, Larys | —
+- 131-1-20 | Aegon II sends Borros to burn the river lords' winter stores along the Trident; the stormlanders turn back without a battle | the Trident | Borros | —
+- 131-1-27 | Snow and rain shut the Kingsroad above the Trident for a fortnight | the Riverlands | — | —
+- 131-2-3 | Tyland Lannister, Hand, sends to Casterly Rock for men and gets none; the Lannister lords bury Jason and keep home | the Red Keep | Tyland Lannister | —
+- 131-2-7 | Baela, in the cells, refuses Aegon II's offer of a Green husband | the Red Keep | Baela | —
+- 131-2-12 | Alys Rivers leaves Harrenhal in the night with her women; the castle is taken by Blackwood men without a blow | Harrenhal | Alys Rivers, Benjicot Blackwood | —
+- 131-2-16 | Benjicot Blackwood's men burn the Green holdfasts round Harrenhal | the Riverlands | Benjicot Blackwood | —
+- 131-2-20 | Jaehaera, Aegon II's surviving daughter, is moved from her grandmother's rooms to guarded chambers; Alicent keeps to Maegor's Holdfast and speaks little | the Red Keep | Jaehaera, Alicent | —
+- 131-2-24 | Cregan Stark sends riders south through the Neck to scout the roads | the Neck | Cregan | —
+- 131-2-27 | The Lads gather their host at Riverrun: Tullys, Blackwoods, Brackens and Mallisters under one banner | Riverrun | Kermit Tully, Benjicot Blackwood | —
+- 131-3-5 | The Lads march from Riverrun down the Kingsroad, ten thousand under Kermit Tully, Benjicot Blackwood and Alysanne Blackwood | the Kingsroad | Kermit Tully, Benjicot Blackwood, Alysanne Blackwood | F&B: The Short, Sad Reign of Aegon II
+- 131-3-10 | Word of the Lads' march reaches the Red Keep; Aegon II has Aegon the Younger brought to the throne room in chains | the Red Keep | Aegon II, Aegon the Younger | —
+- 131-3-15 | Borros's stormlanders muster in the yards of the Red Keep; Cassandra Baratheon comes to court to be wed when the war is won | King's Landing | Borros, Cassandra Baratheon | —
+- 131-3-19 | Corlys visits Baela in the cells and tells her the Lads are coming | the Red Keep | Corlys, Baela | —
+- 131-3-24 | Corlys and Larys sound out the council on making peace with the Lads; Aegon II refuses all terms and talks of gelding the boy prisoner | the Red Keep | Corlys, Larys, Aegon II | F&B: The Short, Sad Reign of Aegon II
+- 131-3-30 | The Lads cross the Red Fork and turn east for the Trident | the Riverlands | Kermit Tully, Benjicot Blackwood | —
+- 131-4-1 | State, King's Landing: Borros readies the stormlanders to march out; the city fears another sack | King's Landing | Borros | —
+- 131-4-1 | State, the Riverlands: the Lads cross the Trident at the ruby ford and camp on the Kingsroad | the Trident | Kermit Tully, Benjicot Blackwood | —
+- 131-4-1 | State, the North and the Vale: Cregan Stark marches south from Winterfell with eight thousand northmen | Winterfell | Cregan | F&B: Aftermath: The Hour of the Wolf
+- 131-4-1 | State, the Reach, the west and the narrow sea: the Lannisters, their lord dead at the Lakeshore, keep to the Rock; the Velaryon fleet lies at Driftmark | Casterly Rock; Driftmark | Corlys | —
+- 131-4-5 | Borros's outriders skirmish with river scouts above Duskendale road | the crownlands | Borros | —
+- 131-4-10 | The Lads come down the Kingsroad past the Crossroads, burning Green holdfasts as they go | the Kingsroad | Kermit Tully, Benjicot Blackwood | —
+- 131-4-15 | Aegon II, from his litter, vows to hang the river lords from the walls | the Red Keep | Aegon II | —
+- 131-4-20 | Borros marches out of King's Landing north up the Kingsroad to meet the Lads | King's Landing | Borros | F&B: The Short, Sad Reign of Aegon II
+- 131-4-27 | Cregan's northmen reach Moat Cailin and the Neck | Moat Cailin | Cregan | —
+- 131-5-2 | Borros's scouts find the Lads on the Kingsroad above the Antlers; he means to meet them on open ground | the Kingsroad | Borros | —
+- 131-5-6 | Cregan's northmen come down the Kingsroad past the Twins | the Riverlands | Cregan | —
+- 131-5-10 | The two hosts feel for each other along the Kingsroad in the rain | the Kingsroad | Borros, Kermit Tully | —
+- 131-5-14 | Borros draws up on the high ground above the Kingsroad | the Kingsroad | Borros | —
+- 131-5-18 | The Battle of the Kingsroad: the Lads break the stormlanders; Borros is cut down by Kermit Tully; the river host comes on toward the city | the Kingsroad | Kermit Tully, Benjicot Blackwood, Borros | F&B: The Short, Sad Reign of Aegon II
+- 131-5-22 | Stormland stragglers flee back into King's Landing; the gates are shut | King's Landing | — | —
+- 131-5-26 | The Lads camp a day's march from King's Landing and send to Aegon II for the boy; Corlys rides out to talk | the Kingsroad | Kermit Tully, Corlys | F&B: The Short, Sad Reign of Aegon II
+- 131-5-30 | Borros's dead are buried on the Kingsroad; Cassandra Baratheon goes home to Storm's End unwed | the Kingsroad; King's Landing | Cassandra Baratheon | —
+- 131-6-3 | Aegon II dies in his litter after his wine, poisoned by his own council to make peace; his councillors proclaim Aegon the Younger king as Aegon III | the Red Keep | Aegon II, Corlys, Larys, Aegon III | F&B: The Short, Sad Reign of Aegon II
+- 131-6-5 | The Lads enter King's Landing and take the boy king under their banners; Baela is freed from the cells | King's Landing | Kermit Tully, Benjicot Blackwood, Aegon III, Baela | F&B: Aftermath: The Hour of the Wolf
+- 131-6-8 | Rhaena comes down from the Vale by ship to her half-sister and the boy king | the Red Keep | Rhaena, Baela, Aegon III | —
+- 131-6-9 | Cregan Stark reaches King's Landing with his northmen, six days after the king's death; the Hour of the Wolf: he takes the Handship and holds the city, and arrests twenty-two men for the old king's murder and the bargaining with the Lads, Corlys and Larys among them | King's Landing | Cregan, Corlys, Larys | F&B: Aftermath: The Hour of the Wolf
+- 131-6-13 | Cregan tries the poisoners and the bargainers in the throne room; nineteen choose the Night's Watch; Corlys is pardoned by the boy king when Baela and Rhaena plead for their grandsire | the throne room | Cregan, Corlys, Aegon III, Baela, Rhaena | F&B: Aftermath: The Hour of the Wolf
+- 131-6-14 | Larys Strong and Ser Gyles Belgrave are beheaded by Cregan with Ice | the Red Keep | Cregan, Larys, Gyles Belgrave | F&B: Aftermath: The Hour of the Wolf
+- 131-6-15 | Cregan lays down the Handship; Tyland Lannister is named Hand | the Red Keep | Cregan, Tyland Lannister | F&B: Aftermath: The Hour of the Wolf
+- 131-6-20 | Aegon III, ten, is crowned in the Great Sept and wed the same day to Jaehaera, Aegon II's last child, kept calm with sweetsleep by Grand Maester Munkun | the Great Sept | Aegon III, Jaehaera, Munkun, Tyland Lannister | F&B: Aftermath: The Hour of the Wolf
+- 131-6-24 | The regency council is named: Lady Jeyne Arryn, Corlys Velaryon, Lord Roland Westerling, Lord Royce Caron, Lord Manfryd Mooton, Ser Torrhen Manderly and Munkun; Ser Leowyn Corbray Lord Protector | the Red Keep | Corlys, Jeyne Arryn, Torrhen Manderly, Munkun, Leowyn Corbray | F&B: Aftermath: The Hour of the Wolf
+- 131-6-28 | Cregan weds Alysanne Blackwood; many of his northmen take river widows and stay south | King's Landing | Cregan, Alysanne Blackwood | F&B: Aftermath: The Hour of the Wolf
+- 131-7-1 | State, King's Landing: the boy king never smiles; Tyland and the regents rule; Baela and Rhaena at court; Corlys on the council | King's Landing | Aegon III, Tyland Lannister, Baela, Rhaena, Corlys | F&B: Aftermath: The Hour of the Wolf
+- 131-7-1 | State, the Riverlands: the Lads go home to burned fields; Harrenhal held by the Blackwoods for the crown | the Riverlands | Kermit Tully, Benjicot Blackwood | —
+- 131-7-1 | State, the North and the Vale: Viserys still in Pentos; the North's men home before the snows | Pentos; the North | Viserys | —
+- 131-7-1 | State, the Reach, the stormlands and the narrow sea: Storm's End mourns Borros and his daughters wait to be wed; the Triarchy's ships no longer come up the narrow sea | Storm's End | — | —
+- 131-7-2 | Cregan Stark rides north with his household and his bride, refusing a place among the regents | King's Landing | Cregan, Alysanne Blackwood | F&B: Aftermath: The Hour of the Wolf
+- 131-7-9 | The regents send to Pentos to bring Viserys home; the magisters ask a price | the Red Keep | Tyland Lannister, Corlys | —
+- 131-7-16 | Aegon III keeps to his rooms and will not go near the Dragonpit's ruin | the Red Keep | Aegon III | —
+- 131-7-23 | The Lads disband at the Trident; Kermit Tully goes home to Riverrun as its lord | Riverrun | Kermit Tully | —
+- 131-7-30 | The Reach lords send their sons to court to bend the knee to the regents | the Red Keep | Leowyn Corbray | —
+- 131-8-6 | Corlys, as regent, makes Alyn the heir to Driftmark with the council's seal | the Red Keep | Corlys, Alyn | F&B: Aftermath: The Hour of the Wolf
+- 131-8-10 | Corlys sends Velaryon ships to Pentos with the regents' terms for Viserys | Driftmark | Corlys | —
+- 131-8-15 | Cregan reaches Winterfell; northern swords wed to river widows stay south | Winterfell | Cregan | —
+- 131-8-20 | The regents send ravens to every lord: the war is ended, the king's peace stands, and the hostages of both sides go home | the Red Keep | Tyland Lannister | —
+- 131-8-24 | The regents strip the Green lords who poisoned the king of their offices | the Red Keep | Leowyn Corbray | —
+- 131-8-28 | Alicent is confined to the Tower of the Hand's upper rooms by the regents, kept from the boy king | the Red Keep | Alicent | F&B: Aftermath: The Hour of the Wolf
+- 131-9-3 | Baela weds Alyn Velaryon at the Great Sept and goes with him to Driftmark | the Great Sept | Baela, Alyn | —
+- 131-9-8 | The regents pay off the Lads' sellswords with crown plate | the Red Keep | Torrhen Manderly | —
+- 131-9-12 | Benjicot Blackwood weds; Raventree feasts while its fields lie fallow | Raventree Hall | Benjicot Blackwood | —
+- 131-9-16 | First frosts in the Riverlands | the Riverlands | — | —
+- 131-9-21 | Harvests in the Riverlands are half what they were; the regents buy grain from Braavos and the Reach | the Red Keep | Tyland Lannister, Torrhen Manderly | —
+- 131-9-28 | Ships bring the first Braavosi grain up the Blackwater | King's Landing | — | —
+- 131-10-1 | The Citadel declares winter | Oldtown | — | —
+- 131-10-1 | State, King's Landing: winter coming early on a realm that lost its harvest; the regents ration grain to the city; Jaehaera hides from her husband | King's Landing | Aegon III, Jaehaera, Tyland Lannister | —
+- 131-10-1 | State, the Riverlands: lords who fought for both sides make their peace before the crown; the Brackens pay a blood price to Raventree | the Riverlands | Benjicot Blackwood | —
+- 131-10-1 | State, the North and the Vale: Cregan is home at Winterfell; snow on the Kingsroad above the Neck | Winterfell | Cregan | —
+- 131-10-1 | State, the Reach, the stormlands and the narrow sea: Oldtown's Citadel sends maesters for the winter; Driftmark rebuilds High Tide | Oldtown; Driftmark | Corlys, Alyn | —
+- 131-10-5 | The regents send Aegon III's first letters under his own seal | the Red Keep | Aegon III | —
+- 131-10-10 | The regents' council meets weekly in the Tower of the Hand; Leowyn Corbray keeps the Kingsguard thin and the gates shut at night | the Red Keep | Leowyn Corbray, Tyland Lannister | —
+- 131-10-15 | Grand Maester Munkun begins setting down the war's history from the witnesses at court | the Red Keep | Munkun | —
+- 131-10-20 | Autumn storms close the narrow sea to all but the largest ships | the narrow sea | — | —
+- 131-10-25 | Snow closes the high road into the Vale | the Vale | — | —
+- 131-10-30 | Rhaena takes Morning to the Dragonpit's ruin to fly; the hatchling will not go near the broken dome | King's Landing | Rhaena | —
+- 131-11-5 | Corlys falls ill at Driftmark and recovers slowly | Driftmark | Corlys | —
+- 131-11-10 | Silverwing is seen nesting on an islet of the Red Lake, wild, and no one tries her | the Red Lake | — | F&B: Aftermath: The Hour of the Wolf
+- 131-11-15 | The regents hang grain hoarders in the Shambles | King's Landing | — | —
+- 131-11-20 | First snow in the city; the regents open the Red Keep's granaries to Flea Bottom by the cupful | King's Landing | Tyland Lannister | —
+- 131-11-25 | Ice on the Blackwater's banks; the last Braavosi ships of the year come in | King's Landing | — | —
+- 131-11-30 | Grain riots in the Shambles are put down by the gold cloaks | King's Landing | — | —
+- 131-12-5 | The boy king's household is cut by half to feed the city | the Red Keep | Aegon III | —
+- 131-12-10 | Rhaena goes back to the Vale with Morning | the Red Keep | Rhaena | —
+- 131-12-15 | Corlys comes back to court for the winter council | the Red Keep | Corlys | —
+- 131-12-20 | The regents keep the court small for want of bread | the Red Keep | Tyland Lannister | —
+- 131-12-25 | Snow in the Kingswood; outlaws on the roads south of the city | the Kingswood | — | —
+- 131-12-30 | Year's End at the Red Keep: the boy king sits the throne with his child queen; the city fed by the regents' Braavosi grain | the Red Keep | Aegon III, Jaehaera | —

@@ -1,0 +1,170 @@
+# Timeline — Star Trek, January 2285 – October 2286 (the original crew's films: Khan, Genesis, the whale probe and the *Enterprise-A*'s first year)
+type: timeline | src: canon | last: s0000 | tags: star-trek, tos-films, 2285, 2286, khan, genesis, ceti-alpha-v, regula-i, mutara-nebula, vulcan, whale-probe, spacedock, enterprise-a, excelsior, klingon-empire
+
+Anchor: see `timeline.md`. Kirk, a rear admiral teaching at the Academy, watches his old ship train cadets under Spock while Project Genesis seeks a dead world to test on; the Klingons, under Chancellor Kesh, nurse their suspicion of the Federation along a cold-war border. From April 2285 Kirk's crew lives in exile on Vulcan with a captured Bird-of-Prey, and from March 2286 sails the new *Enterprise-A*, half-finished, on her shakedown. Before: `timeline_tos-films-2271-2284_b.md`; after: `timeline_films_2285-2294_b.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+## 2285
+- 2285-1-4 | Galaxy state: Klingon agents chase rumours of Genesis, which the High Council takes for a planet-killing weapon; the *Excelsior* nears transwarp trials at Spacedock; Kirk, a rear admiral, teaches at the Academy and feels old; the *Reliant* hunts a dead world for Genesis | Federation space | Kirk, Terrell | canon: film: The Wrath of Khan, film: The Search for Spock
+- 2285-1-8 | Saavik, a senior cadet, sits her command examinations under Spock's eye | Starfleet Academy | Saavik, Spock | —
+- 2285-1-12 | The *USS Gallant* posted to the Klingon Neutral Zone near Gamma Hydra to stop Klingon incursions | Gamma Hydra | — | comic: The Wormhole Connection
+- 2285-1-16 | Sulu, Uhura and McCoy sign on as instructors for the spring training cruise | Starfleet Academy | Sulu, Uhura, McCoy | —
+- 2285-1-20 | Spock, captain of the training ship *Enterprise*, takes a class of cadets on a two-week cruise to Mars and back | Sol system | Spock, Saavik | —
+- 2285-1-27 | A squadron of Klingon battle cruisers destroys the *Gallant* in Section 14 of Gamma Hydra; Starfleet protests and the Klingons deny it | Gamma Hydra | — | comic: The Wormhole Connection
+- 2285-2-3 | Carol Marcus's team at Regula I readies Genesis Stage 3, a test on a lifeless planet, and waits for the *Reliant* to find one | Regula I | Carol Marcus, David Marcus | canon: film: The Wrath of Khan
+- 2285-2-10 | Captain Lawrence Styles named master of the *Excelsior*, the Great Experiment; he boasts she will break every speed record the *Enterprise* holds | Earth Spacedock | Styles | canon: film: The Search for Spock
+- 2285-2-14 | The Klingon embassy on Earth complains of Federation survey ships near the Mutara sector | Earth | Kamarag | —
+- 2285-2-18 | The *USS Constellation* (NCC-1728) and the *USS El Nath* lost with all hands in a field of time distortions | Federation space | Carmen Ikeya | novel: Time for Yesterday
+- 2285-2-25 | The *Reliant*, at the edge of its search, sets course for the Ceti Alpha system, charted as holding a dead sixth planet | USS Reliant | Terrell, Chekov | canon: film: The Wrath of Khan
+- 2285-3-4 | Spock's cadets drill on the *Enterprise* in Spacedock for the spring training cruise; Saavik his star pupil | Earth Spacedock | Spock, Saavik | —
+- 2285-3-11 | Kirk sits on the Academy's command review board and signs off the Kobayashi Maru schedule for the senior cadets | Starfleet Academy | Kirk, Saavik | —
+- 2285-3-17 | The *Reliant* enters the Ceti Alpha system and begins a long orbital survey of the planet it takes for the sixth | Ceti Alpha system | Terrell, Chekov | canon: film: The Wrath of Khan
+- 2285-3-22 | Saavik commands the Kobayashi Maru no-win simulation, crosses into the Neutral Zone to save the stricken freighter and loses her ship to three Klingon cruisers; Kirk tells her how one faces death is as important as how one faces life; he is the only cadet who ever beat it, by reprogramming it | Starfleet Academy | Saavik, Kirk, Spock, McCoy, Sulu, Uhura | canon: film: The Wrath of Khan
+- 2285-3-22 | Kirk's 52nd birthday: Spock gives him an antique *A Tale of Two Cities*; that night McCoy brings 2283 Romulan ale and reading glasses and tells him to get his command back before he grows old | San Francisco | Kirk, McCoy, Spock | canon: film: The Wrath of Khan
+- 2285-3-22 | The *Reliant* finds a faint energy reading; Terrell and Chekov beam down in environment suits and find cargo carriers half-buried in sand; it is Ceti Alpha V, a desert since its neighbour exploded six months after Khan's exile, and Khan takes them and puts Ceti eels in their ears | Ceti Alpha V | Khan, Joachim, Chekov, Terrell | canon: film: The Wrath of Khan
+- 2285-3-23 | Kirk inspects the training ship *Enterprise* with McCoy; Scott shows off his engine room and his nephew, Cadet Peter Preston; the ship leaves Spacedock on a short cruise, Spock commanding, Kirk observing | Earth Spacedock | Kirk, Spock, Scott, Peter Preston, Saavik, Sulu, Uhura | canon: film: The Wrath of Khan
+- 2285-3-23 | Khan seizes the *Reliant*, maroons her crew on Ceti Alpha V and, through Chekov, learns of Genesis; Chekov tells Regula I that Kirk orders the project handed over, and Carol Marcus's broken call to Kirk is jammed at its source | Ceti Alpha V; Regula I | Khan, Joachim, Chekov, Carol Marcus | canon: film: The Wrath of Khan
+- 2285-3-23 | Starfleet orders the *Enterprise* to Regula I; Spock gives Kirk the ship, calling command his first, best destiny; Kirk briefs Spock and McCoy on Genesis, which McCoy fears as a weapon | USS Enterprise | Kirk, Spock, McCoy | canon: film: The Wrath of Khan
+- 2285-3-24 | The *Reliant* reaches Regula I; Khan's men torture and kill the station staff for Genesis; Carol and David have already beamed the device into the Genesis cave inside the planetoid | Regula I | Khan, Joachim, Carol Marcus, David Marcus | canon: film: The Wrath of Khan
+- 2285-3-25 | The *Reliant*, silent and shields down, ambushes the *Enterprise* off Regula, knowing where to strike; Preston and other cadets die; Kirk lowers the *Reliant*'s shields with her prefix code, 16309, and Sulu's shots drive Khan off | Regula | Kirk, Khan, Joachim, Scott, Saavik, Sulu, Peter Preston | canon: film: The Wrath of Khan
+- 2285-3-26 | At Regula I Kirk, McCoy and Saavik find the staff murdered and Chekov and Terrell alive; in the Genesis cave David attacks his unknown father; Terrell, ordered to kill Kirk, turns his phaser on himself; Jedda is killed; Khan beams up the Genesis device | Regula I | Kirk, McCoy, Saavik, Carol Marcus, David Marcus, Terrell, Chekov, Khan | canon: film: The Wrath of Khan
+- 2285-3-26 | In the cave Kirk learns David is his son and sees the world the first Genesis test made inside Regula; Spock's coded report, two days that meant two hours, brings the *Enterprise* back to beam them out | Regula | Kirk, Carol Marcus, David Marcus, Spock, Saavik | canon: film: The Wrath of Khan
+- 2285-3-27 | Battle of the Mutara Nebula: Kirk taunts Khan into the nebula, where sensors and shields fail; Joachim dies on the *Reliant*'s bridge; Spock's word that Khan thinks in two dimensions wins the fight; the dying Khan triggers Genesis | Mutara Nebula | Kirk, Khan, Joachim, Spock, Chekov, Sulu | canon: film: The Wrath of Khan
+- 2285-3-27 | Spock nerve-pinches McCoy, melds with him, enters the flooded reactor room and restores warp power; the *Enterprise* escapes as Genesis turns the nebula into a new world; Spock dies behind the glass with Kirk watching | Mutara Nebula | Spock, Kirk, McCoy, Scott | canon: film: The Wrath of Khan
+- 2285-3-28 | Spock's funeral on the torpedo deck, Scott on the pipes; his casket is shot into orbit and comes to rest on the new Genesis planet; David tells Kirk he is proud to be his son | Genesis planet | Kirk, McCoy, Scott, Saavik, David Marcus | canon: film: The Wrath of Khan
+- 2285-3-29 | The *Enterprise* leaves Genesis for Ceti Alpha V to collect the *Reliant*'s marooned crew; Starfleet seals Genesis as forbidden and sends the science ship *Grissom*, Captain J.T. Esteban, to study it | Mutara sector | Kirk, Carol Marcus, Esteban | canon: film: The Wrath of Khan, film: The Search for Spock
+- 2285-3-31 | At Ceti Alpha V the *Enterprise* beams up the *Reliant*'s stranded crew, Kyle among them; Saavik and David transfer to the *Grissom* for the Genesis survey | Ceti Alpha V | Kirk, Kyle, Saavik, David Marcus | canon: film: The Wrath of Khan, film: The Search for Spock
+- 2285-4-2 | Valkris passes stolen Genesis data to Kruge from a hired freighter; because she has seen it, he destroys the freighter with her aboard and steers his Bird-of-Prey for the Mutara sector | Federation space | Kruge, Valkris, Maltz, Torg | canon: film: The Search for Spock
+- 2285-4-3 | The *Excelsior* (NX-2000), first of her class, commissioned at Spacedock under Styles with an untried transwarp drive | Earth Spacedock | Styles | canon: film: The Search for Spock; PIC 2.01
+- 2285-4-5 | The *Grissom* reaches Genesis; her sensors find an unknown lifeform at Spock's casket; Esteban, wary of the forbidden world, reports every step to Starfleet | Genesis planet | Esteban, Saavik, David Marcus | canon: film: The Search for Spock
+- 2285-4-7 | The battered *Enterprise* docks beside the *Excelsior*; McCoy, speaking in Spock's voice, is found in Spock's sealed quarters; Fleet Admiral Morrow tells the crew she will be decommissioned, Genesis is closed, and Scott is promoted captain and posted to the *Excelsior* | Earth Spacedock | Kirk, McCoy, Morrow, Scott, Sulu, Chekov, Uhura | canon: film: The Search for Spock
+- 2285-4-7 | That night at Kirk's apartment Sarek, finding no *katra* in Kirk's mind, learns from the flight recorder that Spock melded with McCoy; Kirk swears to bring Spock's body and McCoy to Mount Seleya; on Genesis Saavik and David find the casket empty | San Francisco; Genesis planet | Kirk, Sarek, Saavik, David Marcus | canon: film: The Search for Spock
+- 2285-4-8 | Morrow forbids a return to Genesis; McCoy, trying to hire a ship there, is arrested; Kirk and Sulu break him out, Uhura holds the Old City transporter station, Scott sabotages the *Excelsior* and Kirk's crew steals the *Enterprise*; the *Excelsior* stalls outside the space doors | San Francisco; Earth Spacedock | Kirk, McCoy, Sulu, Chekov, Scott, Uhura, Styles, Morrow | canon: film: The Search for Spock
+- 2285-4-9 | On Genesis Saavik and David find a Vulcan boy in the snow, Spock's body reborn and aging with the planet; Esteban waits for Starfleet's word before beaming him up | Genesis planet | Saavik, David Marcus, Spock, Esteban | canon: film: The Search for Spock
+- 2285-4-10 | Kruge's Bird-of-Prey destroys the *Grissom* with a lucky shot, Esteban and all aboard; Kruge kills his gunner and lands a party; David admits the Genesis matrix used unstable protomatter; that night Saavik eases the adolescent Spock through *pon farr* | Genesis planet | Kruge, Esteban, Saavik, David Marcus, Spock | canon: film: The Search for Spock
+- 2285-4-11 | Kruge's men take Saavik, David and Spock; the *Enterprise* arrives and cripples the Bird-of-Prey; David dies defending Saavik; Kirk feigns surrender and self-destructs the *Enterprise* with the boarders aboard | Genesis planet | Kirk, Kruge, David Marcus, Saavik, Spock, Torg | canon: film: The Search for Spock
+- 2285-4-11 | As Genesis breaks up Kirk fights Kruge on a cliff over a lava flow and kicks him to his death, then takes the Bird-of-Prey, Maltz captive, with Spock's mindless body aboard | Genesis planet | Kirk, Kruge, Maltz, Spock, McCoy | canon: film: The Search for Spock
+- 2285-4-11 | As the *Enterprise* self-destructs over Genesis, Dot saves Ephraim's hatchlings and returns them to her; mother and young go back into the network | Genesis planet | Ephraim, Dot | canon: ST 2.04
+- 2285-4-14 | The Bird-of-Prey lands at Mount Seleya, met by Sarek and Uhura; the high priestess T'Lar performs the *fal-tor-pan* through the night | Vulcan | Spock, McCoy, Sarek, T'Lar, Kirk | canon: film: The Search for Spock
+- 2285-4-15 | At dawn on Mount Seleya Spock, whole again, knows Kirk's name | Vulcan | Spock, Kirk, McCoy | canon: film: The Search for Spock
+- 2285-4-20 | Starfleet lists Kirk and his officers as fugitives and opens an inquiry into the theft and loss of the *Enterprise* | Starfleet Command | Morrow | canon: film: The Voyage Home
+- 2285-4-27 | The *Excelsior*'s first transwarp runs fail in the Sol system; Scott's sabotage is found and repaired, the deeper faults are not | Sol system | Styles | canon: film: The Search for Spock; PIC 2.01
+- 2285-5-4 | Spock begins retraining his mind on Vulcan, drilled by the teaching computers of his boyhood | Vulcan | Spock | canon: film: The Voyage Home
+- 2285-5-8 | Vulcan's elders debate the standing of a man returned by *fal-tor-pan*; Sarek keeps his counsel | Vulcan | Sarek, Spock | —
+- 2285-5-12 | The High Council demands Kruge's killers; Klingon ships shadow the Federation border in force | Klingon Neutral Zone | — | —
+- 2285-5-19 | Carol Marcus buries David on Earth and retreats from the Genesis team's ruins | Earth | Carol Marcus | —
+- 2285-5-26 | Maltz, last survivor of Kruge's crew, held by Vulcan security; he asks to die and is refused | Vulcan | Maltz | canon: film: The Search for Spock
+- 2285-6-1 | At a classified Starfleet station near the Lantaru sector, the scientist Ketteract synthesises a single Omega molecule; it destabilises, killing him and 126 others and tearing subspace for light-years around; Starfleet buries the work and issues the Omega Directive, known only to captains and above | Lantaru sector | Ketteract | canon: VOY 4.21
+- 2285-6-2 | The USS *Hathaway*, a Constellation-class ship, launched from the Copernicus yards on Luna | Luna | — | canon: TNG 2.21
+- 2285-6-8 | Kirk's crew settles on Vulcan in borrowed quarters near Sarek's house; Amanda Grayson makes them welcome | Vulcan | Kirk, Amanda Grayson | canon: film: The Voyage Home
+- 2285-6-15 | Starfleet files nine charges against Kirk; Maltz remanded to Federation custody | Vulcan | Kirk, Spock, Maltz | canon: film: The Voyage Home
+- 2285-6-22 | The *Excelsior*'s transwarp drive fails its first full trial; she limps back to Spacedock | Sol system | Styles | canon: film: The Search for Spock; PIC 2.01
+- 2285-6-29 | Saavik stays on Vulcan near Spock while he relearns himself | Vulcan | Saavik | canon: film: The Voyage Home
+- 2285-7-3 | Spock walks the desert behind Sarek's house each dawn, reciting what he has relearned | Vulcan | Spock | —
+- 2285-7-8 | The Federation Council debates Genesis in closed session; Carol Marcus, grieving David, testifies that it must never be built again | Earth | Carol Marcus | —
+- 2285-7-12 | Kirk writes his own account of the Genesis affair for the inquiry and sends it to Morrow | Vulcan | Kirk, Morrow | —
+- 2285-7-17 | Klingon raiders strike a Federation survey post near the Neutral Zone; Starfleet answers with patrols, not reprisals | Klingon Neutral Zone | — | —
+- 2285-7-24 | Uhura and Chekov rig a link from Vulcan to the Federation news nets to follow the Genesis hearings | Vulcan | Uhura, Chekov | —
+- 2285-7-30 | Spock answers his first retraining questions without hesitation and still cannot name what he feels | Vulcan | Spock | canon: film: The Voyage Home
+- 2285-8-3 | Klingon merchantmen refuse Federation ports along the border | Klingon border | — | —
+- 2285-8-9 | Starfleet ends the transwarp programme; the *Excelsior* stays in Spacedock to be refitted with a conventional warp drive | Earth Spacedock | Styles | canon: film: The Search for Spock; PIC 2.01
+- 2285-8-13 | Sulu and Chekov strip the Bird-of-Prey's weapons for inspection under Vulcan oversight | Vulcan | Sulu, Chekov | —
+- 2285-8-18 | Morrow defends his decisions before the Council's inquiry; his standing falls with Kirk's | Earth | Morrow | —
+- 2285-8-23 | Kirk walks Vulcan's Forge for a week alone, mourning David | Vulcan | Kirk | —
+- 2285-8-28 | Kirk's crew begins to study the captured Bird-of-Prey's systems and Klingon script | Vulcan | Kirk, Scott, Uhura | canon: film: The Voyage Home
+- 2285-9-4 | Sulu tunes the Bird-of-Prey's helm to human hands in short flights over Vulcan's deserts | Vulcan | Sulu | —
+- 2285-9-8 | Sarek tells Kirk the Council will hear Kamarag before it hears Starfleet | Vulcan | Sarek, Kirk | —
+- 2285-9-12 | The Klingon High Council calls Genesis a weapon and Kirk a criminal; the cold war turns colder | Qo'noS | Kamarag | canon: film: The Voyage Home
+- 2285-9-16 | The Genesis wreck site placed off limits; a Federation picket watches the Mutara sector | Mutara sector | — | —
+- 2285-9-20 | Ambassador Kamarag tells the Federation Council that Genesis was built to exterminate the Klingon people | Earth | Kamarag | —
+- 2285-9-24 | The *Excelsior* laid up with her drive opened; Styles's crew is scattered to other ships | Earth Spacedock | Styles | canon: PIC 2.01
+- 2285-9-28 | Romulan ships probe the Romulan Neutral Zone for the first time in years, watching the Klingon quarrel | Romulan Neutral Zone | — | —
+- 2285-10-2 | Uhura sends coded word home to the crew's families from Vulcan | Vulcan | Uhura | —
+- 2285-10-7 | The Genesis Nonproliferation Treaty: the Federation outlaws Genesis research and seals its data; the Klingons refuse to sign | Earth | — | novel: The Genesis Wave
+- 2285-10-12 | Klingon cruisers mass at the Neutral Zone opposite the *Saratoga*'s station | Klingon Neutral Zone | — | —
+- 2285-10-16 | Carol Marcus leaves Starfleet science for civilian research on Earth | Earth | Carol Marcus | —
+- 2285-10-22 | McCoy, still shaken by carrying Spock's *katra*, sleeps badly and complains of it daily | Vulcan | McCoy | canon: film: The Voyage Home
+- 2285-10-29 | Klingon and Federation ships play chicken along the border for weeks; no shots fired | Klingon Neutral Zone | — | —
+- 2285-11-2 | Saavik and Spock speak for the first time since Genesis of what passed there; he does not remember | Vulcan | Saavik, Spock | —
+- 2285-11-6 | Scott begins rebuilding the Bird-of-Prey's engines and dilithium chamber on Vulcan | Vulcan | Scott | canon: film: The Voyage Home
+- 2285-11-10 | Starfleet Command debates sending a ship for Kirk's crew and decides against it | Starfleet Command | Morrow | canon: film: The Voyage Home
+- 2285-11-14 | The Klingon High Council rejects Federation compensation for the *Grissom* and demands Kirk | Qo'noS | — | —
+- 2285-11-20 | On Trill the scientist Torias Dax dies in a shuttle accident; the Dax symbiont is joined to Joran Belar, a musician rejected by the Symbiosis Commission | Trill | Torias Dax, Joran Dax | canon: DS9 3.04
+- 2285-11-25 | McCoy and Spock begin to argue again | Vulcan | McCoy, Spock | canon: film: The Voyage Home
+- 2285-11-30 | Scott fires the *Bounty*'s rebuilt engines for the first time | Vulcan | Scott | canon: film: The Voyage Home
+- 2285-12-5 | Klingon ships tighten patrols at the Neutral Zone; the *Saratoga* and *Yorktown* take border stations | Klingon Neutral Zone | — | canon: film: The Voyage Home
+- 2285-12-12 | Chekov restores the Bird-of-Prey's cloak, which he swears now works in every flight mode | Vulcan | Chekov | canon: film: The Voyage Home
+- 2285-12-19 | McCoy names the captured Bird-of-Prey *HMS Bounty*, after the mutineers of five centuries before | Vulcan | Kirk, McCoy | canon: film: The Voyage Home
+- 2285-12-24 | Kirk's crew keeps a quiet Christmas on Vulcan with Amanda Grayson | Vulcan | Kirk, Amanda Grayson | —
+- 2285-12-28 | Kirk decides his crew will go home in the *Bounty* and stand trial | Vulcan | Kirk | canon: film: The Voyage Home
+
+## 2286
+- 2286-1-1 | Kirk offers each officer the choice of staying on Vulcan; none takes it | Vulcan | Kirk | —
+- 2286-1-5 | Galaxy state: Kirk's crew in exile on Vulcan; the Klingons call Genesis a Federation weapon; the *Excelsior* laid up at Spacedock for her conventional-warp refit; Hiram Roth President of the Federation | Federation space | Kirk, Hiram Roth | canon: film: The Voyage Home
+- 2286-1-9 | The Federation Council's security committee calls the Klingon border situation grave | Earth | — | —
+- 2286-1-14 | Kirk's crew fits the *Bounty* for the voyage, Scott calling her a Klingon junk heap | Vulcan | Kirk, Scott | canon: film: The Voyage Home
+- 2286-1-18 | Sulu flies the *Bounty* on a cloaked test run over Vulcan's deserts | Vulcan | Sulu | —
+- 2286-1-23 | The Federation Council schedules Kirk's trial; Kamarag lobbies member worlds for extradition | Earth | Kamarag | canon: film: The Voyage Home
+- 2286-1-30 | Uhura teaches herself to read Klingon displays and swears it is harder than repairing them | Vulcan | Uhura | canon: film: The Voyage Home
+- 2286-2-6 | Spock, retrained, tests his memory against Vulcan's teaching computers in three disciplines at once; the question of how he feels still stops him | Vulcan | Spock | canon: film: The Voyage Home
+- 2286-2-13 | Sarek leaves Vulcan for Earth to speak in the Council against the Klingon extradition demand | Vulcan | Sarek | canon: film: The Voyage Home
+- 2286-2-20 | The *Saratoga*, patrolling Sector 5 of the Neutral Zone, tracks a huge cylindrical probe of unknown origin heading for the Sol system; Starfleet tells her to keep watching | Klingon Neutral Zone | — | canon: film: The Voyage Home
+- 2286-2-25 | In the Federation Council Kamarag demands Kirk's extradition for murder and theft and swears there will be no peace while Kirk lives; Sarek answers that the Klingons shed first blood over Genesis; the President calls Kirk to trial | Earth | Kamarag, Sarek, Hiram Roth | canon: film: The Voyage Home
+- 2286-2-25 | On Vulcan Kirk's crew votes to go home and face the charges; Spock tells his mother he will testify; Amanda reminds him he is half human | Vulcan | Kirk, Spock, Amanda Grayson, McCoy, Scott | canon: film: The Voyage Home
+- 2286-2-26 | Kirk's crew leaves Vulcan aboard the *Bounty*; Spock goes with them; Saavik stays on Vulcan | Vulcan | Kirk, Spock, Saavik | canon: film: The Voyage Home
+- 2286-2-27 | The probe drains the *Saratoga* at the Neutral Zone; two Klingon ships are lost and two Federation starships and three smaller vessels go dead in its wake; the *Yorktown*'s engineer rigs a solar sail to keep her alive | Klingon Neutral Zone | — | canon: film: The Voyage Home
+- 2286-3-1 | The probe reaches Earth, drains Spacedock and every ship inside, ionizes the atmosphere and begins to boil the oceans; cloud covers the planet; Cartwright declares a planetary emergency and the President broadcasts a warning to keep away | Earth | Hiram Roth, Cartwright, Sarek | canon: film: The Voyage Home
+- 2286-3-1 | Aboard the *Bounty* Spock finds the probe is singing to humpback whales, extinct since the 21st century; Kirk signals Starfleet his plan and slingshots past the Sun into the past | Sol system | Kirk, Spock, Uhura, McCoy | canon: film: The Voyage Home
+- 2286-3-2 | In 1986 San Francisco: the cloaked *Bounty* sits in Golden Gate Park with her dilithium failing; Kirk and Spock find two humpbacks, George and Gracie, at the Cetacean Institute in Sausalito and meet the biologist Gillian Taylor; Scott and McCoy trade the formula for transparent aluminum for plexiglass | San Francisco | Kirk, Spock, Scott, McCoy, Gillian Taylor | canon: film: The Voyage Home
+- 2286-3-2 | In 1986 San Francisco: Chekov and Uhura gather photons from the reactor of the carrier *Enterprise*; Uhura beams out, Chekov is caught, falls and is taken to hospital with a head injury; the whales are released early | San Francisco | Chekov, Uhura, Kirk, Gillian Taylor | canon: film: The Voyage Home
+- 2286-3-3 | In 1986 San Francisco: Kirk, McCoy and Taylor take Chekov from Mercy Hospital, McCoy curing a dialysis patient on the way; Sulu flies the plexiglass in by helicopter; the *Bounty* beams up the whales off Alaska ahead of a whaler | San Francisco; Pacific Ocean | Kirk, McCoy, Chekov, Sulu, Gillian Taylor | canon: film: The Voyage Home
+- 2286-3-3 | The *Bounty* returns powerless into the probe's storm and crashes in San Francisco Bay; George and Gracie answer the probe; it stops, restores Earth's power and leaves | San Francisco | Kirk, Spock, Gillian Taylor, Cartwright, Sarek | canon: film: The Voyage Home
+- 2286-3-6 | Court-martial before the President: eight charges dropped for saving Earth; for disobeying a superior officer Kirk is reduced to captain and given command of a starship, the new *USS Enterprise* (NCC-1701-A); his officers keep their posts | Earth | Kirk, Spock, McCoy, Scott, Sulu, Uhura, Chekov, Hiram Roth, Sarek | canon: film: The Voyage Home
+- 2286-3-6 | Gillian Taylor leaves on a science vessel to learn three centuries of science; Sarek tells Spock his friends are people of good character | Earth | Gillian Taylor, Sarek, Spock | canon: film: The Voyage Home
+- 2286-3-12 | The *Bounty*, her work done, is impounded at Spacedock and her Klingon logs sealed | Earth Spacedock | — | —
+- 2286-3-19 | Morrow resigns as Commander, Starfleet; Admiral Cartwright succeeds him | Starfleet Command | Morrow, Cartwright | novel: Elusive Salvation
+- 2286-3-24 | Spock reports aboard Starfleet Command for re-evaluation and passes | San Francisco | Spock | —
+- 2286-3-28 | Kamarag walks out of the Council again and the Klingon embassy on Earth goes silent | Earth | Kamarag | —
+- 2286-4-4 | Starfleet counts the probe's cost: coastal floods, ships drained, the oldest power grids burned out | Earth | Cartwright | canon: film: The Voyage Home
+- 2286-4-11 | Kirk and Gillian Taylor spend a month aboard a schooner in the South Pacific studying George and the pregnant Gracie | Earth | Kirk, Gillian Taylor | comic: Debt of Honor
+- 2286-4-16 | Kirk tours the new *Enterprise*'s hull with Scott; she is a shell | Earth Spacedock | Kirk, Scott | —
+- 2286-4-20 | Rand, a lieutenant, takes a post at Starfleet Headquarters | San Francisco | Rand | —
+- 2286-4-25 | McCoy takes charge of the *Enterprise-A*'s sickbay fit-out | Earth Spacedock | McCoy | —
+- 2286-4-29 | Earth's weather, wrecked by the probe, settles; rebuilding along every coast | Earth | — | —
+- 2286-5-3 | Federation scientists start a study of the probe's signal with Gillian Taylor's whale recordings | Earth | Gillian Taylor | —
+- 2286-5-8 | The *Enterprise-A*, a new Constitution-class hull, fitted out at Spacedock with Scott in charge | Earth Spacedock | Scott | novel: Mr. Scott's Guide to the Enterprise
+- 2286-5-14 | On Acamar III the Lornak clan massacres the Tralesta clan; a girl, Yuta, is among five survivors | Acamar III | Yuta | canon: TNG 3.07
+- 2286-5-20 | Gracie gives birth to a calf, Harpo, with Kirk and Gillian Taylor watching | Earth | Gillian Taylor, Kirk | short story: The Hero of My Own Life
+- 2286-5-24 | Uhura installs the *Enterprise-A*'s communications suite and finds half of it wired wrong | Earth Spacedock | Uhura | canon: film: The Final Frontier
+- 2286-5-28 | Klingon border ships return to their patrols after the probe's passage | Klingon Neutral Zone | — | —
+- 2286-6-1 | Chekov certified as the *Enterprise-A*'s security chief and navigator | Earth Spacedock | Chekov | canon: film: The Voyage Home
+- 2286-6-6 | Spock resumes his rank as the *Enterprise-A*'s science officer and Kirk's first officer | Earth | Spock | canon: film: The Voyage Home
+- 2286-6-10 | On Trill Joran Dax, who has murdered three people since his joining, is killed by a Trill security officer six months into the joining; the symbiont goes to the young diplomat Curzon, and the Commission buries Joran's name | Trill | Joran Dax, Curzon Dax | canon: DS9 3.04
+- 2286-6-17 | Starfleet tests its first counter to the probe's power drain; it does not work | Starfleet Command | Cartwright | —
+- 2286-6-22 | Kamarag returns to the Council chamber; the Klingons demand compensation for Kruge's crew | Earth | Kamarag | —
+- 2286-6-27 | Gillian Taylor founds a new cetacean institute for George, Gracie and Harpo | Earth | Gillian Taylor | novel: The Final Frontier
+- 2286-7-1 | Curzon Dax, newly joined, takes up his first diplomatic post | Trill | Curzon Dax | canon: DS9 3.04
+- 2286-7-5 | Kirk's dog Butler dies at his house in the country | Earth | Kirk | canon: film: Generations
+- 2286-7-10 | The *Enterprise-A*'s warp drive is lit at Spacedock and holds | Earth Spacedock | Scott | canon: film: The Final Frontier
+- 2286-7-16 | The *Excelsior*'s transwarp core is cut out of her at Spacedock; a skeleton crew under Styles waits for its replacement | Earth Spacedock | Styles | canon: PIC 2.01
+- 2286-7-20 | Spock and McCoy debate the probe's makers over dinner; neither yields | San Francisco | Spock, McCoy | —
+- 2286-7-24 | The Klingon High Council protests Kirk's pardon as an insult to Kruge's house | Qo'noS | Kamarag | —
+- 2286-7-31 | Scott reports that the *Enterprise-A*'s systems are only half finished | Earth Spacedock | Scott | canon: film: The Final Frontier
+- 2286-8-4 | Klingon courts try Maltz's family for Kruge's failure | Qo'noS | Maltz | —
+- 2286-8-9 | The Federation Council confirms the Genesis ban and seals the probe's records for study | Earth | — | —
+- 2286-8-14 | Kirk takes the *Enterprise-A* out of dock under tow to test her hull | Earth Spacedock | Kirk, Scott | —
+- 2286-8-20 | Klingon Birds-of-Prey of a refitted type with uprated phasers enter service | Klingon space | — | game: Starfleet Command
+- 2286-8-25 | Saavik returns to Starfleet duty on a survey ship | Federation space | Saavik | —
+- 2286-8-30 | Sulu, Uhura and Chekov train the *Enterprise-A*'s young crew aboard the docked ship | Earth Spacedock | Sulu, Uhura, Chekov | —
+- 2286-9-4 | Sarek returns to Vulcan after a year among the Council's committees | Vulcan | Sarek | —
+- 2286-9-9 | The *Excelsior* still in dock, her refit stalled for want of a warp core; Sulu, promised her, visits her bridge | Earth Spacedock | Styles, Sulu | canon: PIC 2.01
+- 2286-9-14 | A Klingon cruiser crosses the Zone at Gamma Hydra and withdraws before Starfleet arrives | Gamma Hydra | — | —
+- 2286-9-18 | Federation colonies on the Klingon border petition for more Starfleet patrols | Klingon border | — | —
+- 2286-9-23 | Starfleet lists the *Enterprise-A* fit for trials, Scott dissenting | Starfleet Command | Scott | canon: film: The Final Frontier
+- 2286-9-28 | Kirk takes the *Enterprise-A* out for trials in the Sol system; doors stick and turbolifts stall | Sol system | Kirk, Scott | canon: film: The Final Frontier
+- 2286-10-3 | Turbolifts on the *Enterprise-A* stall between decks with the captain inside | Enterprise-A | Kirk | canon: film: The Final Frontier
+- 2286-10-7 | The *Enterprise-A* begins her shakedown cruise; half her systems do not work | Earth orbit | Kirk, Scott | canon: film: The Final Frontier
+- 2286-10-12 | The *Enterprise-A* shakes down at Starbase 12 and reports half her systems dead | Starbase 12 | Kirk, Scott | canon: film: The Final Frontier
+- 2286-10-16 | On shakedown a religious fanatic nearly destroys the *Enterprise-A*; Spock stops him | Enterprise-A | Spock, Kirk | comic: Choices!
+- 2286-10-22 | Chekov drills the *Enterprise-A*'s young security teams in boarding defence | Enterprise-A | Chekov | —
+- 2286-10-27 | The *Enterprise-A* answers a distress call and finds a Klingon raider gone; the border on edge | Klingon border | Kirk | —

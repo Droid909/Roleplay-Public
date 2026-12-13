@@ -1,0 +1,8 @@
+# Gothic War
+type: event | src: canon | last: s0000 | tags: gothic-war, twelfth-black-crusade, abaddon, black-legion, blackstone-fortress, planet-killer, battlefleet-gothic, ravensburg, segmentum-obscurus, 40139, 40160, m41
+one-line: Abaddon's Twelfth Black Crusade: a void war across the Gothic sector for the Blackstone Fortresses
+
+date: 40139-1-1 to 40160-1-1; main war 40143-2-1 to 40151-9-1 (canon: Battlefleet Gothic)   where: the Gothic sector, Segmentum Obscurus: Port Maw, Kharlos II, Schindlegeist, the Blackstone Fortresses' stations   who: Abaddon and the Black Legion's fleets with the Planet Killer; Battlefleet Gothic under Admiral Ravensburg; Space Marine fleets; Aeldari of the craftworlds
+outcome: Abaddon takes two Blackstone Fortresses into the Eye, a third destroyed; the Planet Killer destroyed; the sector in ruins (factions/black-legion/history.md).
+structure: Opening (40139): Black Legion fleets slip into the sector and raid supply lines. Planet Killer (40143): Abaddon's world-burning flagship destroys Kharlos II; the Navy learns what it faces. The fortresses: six ancient Blackstone Fortresses, used by the Navy as stations, are Abaddon's real prize; his fleets hunt them while Battlefleet Gothic tries to keep them from him; whole convoys die in the void. Schindlegeist (40151): the climactic battle; Abaddon takes two fortresses into the Eye; the Planet Killer is destroyed. Mopping up (to 40160). What it was like: battleships miles long trading broadsides over hours, crews of tens of thousands in the gun decks, boarding torpedoes, torpedo salvos crawling across the void. One of the two fortresses he took is the Will of Eternity, which he drives into Cadia in 40999.
+refs: Battlefleet Gothic; Codex Chaos Space Marines

@@ -1,0 +1,8 @@
+# Operation Roundabout
+type: event | src: canon | last: s0000 | tags: corellia, centerpoint-station, tralus, galactic-alliance, jedi, second-galactic-civil-war
+one-line: the Alliance's show of force against Corellia, with Jedi strikes on Centerpoint and the Five Worlds' leaders, that ends in the seizure of Tralus
+
+date: 40-5-21 (canon: Betrayal, series day 9)   where: Corellian system: Coronet City, Centerpoint Station, Tralus   who: Galactic Alliance Second Fleet (Matric Klauskin), Hardpoint Squadron (Luke), Jedi teams Mynock (Jacen, Ben, Toval Seyah), Purella (Jaina, Zekk, Kolir Hu'lya, Thann Mithric), Tauntaun (Tahiri, Doran Sarkin-Tainer, Tiu Zax); Corellian Defense Force; Thrackan Sal-Solo, Aidel Saxan
+outcome: Centerpoint's repulsors disabled; the snatches of Saxan and Thrackan fail; Klauskin takes Tralus; the Corellians are enraged
+structure: Five Jedi teams go in under cover of the fleet. Team Purella trails Saxan's convoy, warned by Han and Leia; YVH droids and a decoy wait, Zekk is burned and Kolir's jaw broken. Team Tauntaun's try for Thrackan fails; Tiu Zax stays behind feigning death. On Centerpoint Thrackan's sonic trap catches Jacen, who beats his guards and has Thrackan in his hands but loses him to a prepared distraction; Ben, alone, sheds his robe, bluffs past guards, and talks the Anakin Sal-Solo droid into wiping itself and the repulsor controls. Hardpoint Squadron covers the Jedi's withdrawal from Behareh Spaceport. Klauskin, steered by Lumiya's phantom of his wife, microjumps the Blue Diver to Tralus; Rellidir falls in two hours. Toile Senn dies over Corellia. Klauskin is relieved the next day.
+refs: Legacy of the Force: Betrayal; fandom Operation_Roundabout

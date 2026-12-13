@@ -1,0 +1,8 @@
+# Gryffindor against Hufflepuff, February 1992
+type: event | src: canon | last: s0000 | tags: year-one, quidditch, snape, quirrell, forbidden-forest
+one-line: with Snape refereeing Harry wins in under five minutes; that evening he follows Snape into the Forest and hears him threaten Quirrell
+
+date: 1992-2-22, Saturday (canon: PS 13)   where: the Quidditch pitch; a clearing in the Forbidden Forest   who: Harry Potter and the Gryffindor team, Hufflepuff (Cedric Diggory Seeker), Severus Snape refereeing, Albus Dumbledore in the stands; Ron Weasley, Neville Longbottom, Draco Malfoy, Vincent Crabbe, Gregory Goyle; Quirinus Quirrell
+outcome: Gryffindor go top of the House Championship for the first time in seven years; the trio believe Quirrell is holding out against Snape for the Stone.
+structure: Snape has asked to referee, and Wood fears for Harry; Dumbledore comes to watch. In the stands Draco taunts Neville and Ron; Ron fights Draco while Neville takes on Crabbe and Goyle alone and is knocked out. Snape awards Hufflepuff a penalty for nothing, and Harry, diving past him so close that Snape's robes brush, catches the Snitch in under five minutes, a record. Putting his broom away, Harry sees a hooded Snape slip into the Forest and follows by broom. In a clearing Snape presses a stammering Quirrell about getting past Hagrid's beast and Quirrell's hocus-pocus, and tells him to decide where his loyalties lie. Harry flies back and tells Ron and Hermione: the Stone is safe only as long as Quirrell holds out (canon: PS 13).
+refs: PS 13; places quidditch-pitch, forbidden-forest; timeline_1991-92

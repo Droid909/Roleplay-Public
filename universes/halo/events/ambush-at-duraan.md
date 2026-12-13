@@ -1,0 +1,8 @@
+# Rahnelo, Duraan and the prototype Halo
+type: event | src: canon | last: s0000 | tags: shadow-of-intent, rtas-vadum, san-shyuum, prototype-halo, rahnelo, duraan, swords-of-sanghelios, 2553
+one-line: Two surviving San'Shyuum use a miniature Halo to hunt Rtas 'Vadum and plan to wipe out Sanghelios; the Prelate turns and destroys it
+
+date: 2553-9-6 to 2553-9-18 (canon: Halo: Shadow of Intent)   where: the Sangheili frontier colonies Rahnelo and Duraan; a Forerunner prototype Halo in a region the San'Shyuum had forbidden   who: Shipmaster Rtas 'Vadum, Blademaster Vul 'Soran, Unggoy lieutenant Stolt, Tul 'Juran of Rahnelo; Prelate Tem'Bhetek on the light cruiser Spear of Light with fifty Jiralhanae; Minister of Preparation Boru'a'Neem with Yanme'e
+outcome: The installation is destroyed before it can fire; Tem'Bhetek and the Minister die. Tul 'Juran becomes the first female in the Swords' navy after the Arbiter changes the naval code. Spear of Light's logs show thousands of San'Shyuum escaped High Charity, and Rtas begins hunting them.
+structure: 9-6: Spear of Light bombs Rahnelo and takes the kaidon and his elder sons. 9-7: the Minister tests the ring on them. 9-9: Rtas answers the distress call and takes Tul aboard. 9-12: at Duraan the red dwarf's storms strip both ships' shields and the Jiralhanae board by pod; Tem is beaten and taken. 9-13: questioning shows the Minister lied about Tem's family dying in the Flood. 9-15: a pulse cripples the Phantoms, Tem escapes, the Minister confesses and his Yanme'e shoot Tem, Rtas wounds the Minister, and Tem blows the core with grenades. 9-18: back at Duraan.
+refs: Halo: Shadow of Intent (Halo: Fractures); Halopedia Attack_on_Rahnelo, Ambush_at_Duraan

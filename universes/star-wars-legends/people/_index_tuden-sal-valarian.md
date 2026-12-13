@@ -1,0 +1,72 @@
+# Index — people, tuden-sal to valarian
+type: index | src: canon | last: s0000 | tags: star-wars-legends, people
+<!-- one line per entry: file | aliases | one-line summary | tags | last:sNNNN -->
+tuden-sal.md | Tuden Sal | Sakiyan restaurateur and fence who wiped I-5YQ's memory in 32 BBY, was ruined by Palpatine, and died in 18 BBY leading Whiplash's attack on the Emperor | sakiyan, whiplash, coruscant | last:s0000
+tudrath-dyn.md |  | Young Yuuzhan Vong student warrior who alone answered Czulkang Lah rightly and was spared the scar, 27 ABY | yuuzhan-vong, warrior, student, yuuzhantar, vong-war, new-jedi-order | last:s0000
+tul-kar.md | Tul'kar | Rakatan Predor who conquers Tatooine and dies over Tython, 25,793 BBY | rakata, infinite-empire, predor, tatooine, dawn-of-the-jedi | last:s0000
+tulkh.md | Tulkh | Huge Whiphid bounty hunter who steals the black orchid and its keeper for Darth Scabrous, then fights the dead beside her | old-republic, tor, bounty-hunter, whiphid, marfa, odacer-faustin, mirocaw, red-harvest | last:s0000
+tungo-li.md | Tungo Li, Li | Small, tailed head of the Rebel spy network aboard Rebel One, who blew up the flagship at Bannistar Station. | alliance, spynet, rebel-one, rebellion-era | last:s0000
+tup.md | Tup | CT-5385 "Tup", cautious 501st rookie whose failing inhibitor chip makes him shoot a Jedi | 501st, clone-trooper, umbara, ringo-vinda, inhibitor-chip | last:s0000
+turi-altamik.md | Turi Altamik | Jedi Knight whose madness brings the Mandalorian siege of the Temple, 44 ABY | jedi-knight, coruscant, maw-children | last:s0000
+turk-brand.md |  | Human New Republic commodore who designed the Centerpoint trap at Corellia, 25–27 ABY | human, commodore, new-republic-defense-force, fifth-fleet, indomitable, coruscant, vong-war, new-jedi-order | last:s0000
+turk-falso.md | Turk Falso | Weequay pirate, Hondo's resentful lieutenant, who wants to sell Dooku to the Separatists and is killed by him | weequay, pirate, ohnaka-gang, florrum, clone-wars | last:s0000
+turman-durra.md | Turman Durra; Embassy-Who-Climbs; Avvan Hocroft | Clawdite actor of Wraith Squadron whose personae lure Thaal | clawdite, wraith-squadron, actor | last:s0000
+turr-phennir.md | Turr Phennir | Soontir Fel's successor at the head of the 181st, an Imperial ace turned general who becomes Supreme Commander of the Confederation's forces against the Alliance, 40–41 ABY | 181st-fighter-group, galactic-empire, imperial-remnant, corellia, confederation, general, tie-pilot, second-galactic-civil-war | last:s0000
+tvrrdko.md |  | Wookiee clan elder who sold Chewbacca to a slaver for his son's sake and gave up the feud when Chewbacca saved his clan's children | wookiee, kashyyyk, clan-elder, vong-war, new-jedi-order | last:s0000
+twingo.md |  | Sullustan smuggler who shared the Dubrillion belt record with Moss Deevers, 25 ABY | sullustan, smuggler, pilot, dubrillion, vong-war, new-jedi-order | last:s0000
+twool.md | Twool | young Rodian Jedi apprentice at the Coruscant Temple in 35 ABY; a StealthX Knight killed in the Second Galactic Civil War | rodian, jedi, new-jedi-order, stealthx, rakehell-squadron | last:s0000
+tx-20.md | TX-20 | T-series tactical droid commanding Wat Tambor's army at Nabat on Ryloth, who used the townsfolk as a living shield; torn apart by freed Twi'leks | droid, tactical-droid, confederacy, ryloth, nabat, clone-wars | last:s0000
+tycho-celchu.md | Tycho Celchu, Tycho | Alderaanian TIE pilot who defected when his world died; Rogue Squadron's executive, Lusankya survivor tried for treason, Rogue Leader for a decade | alderaan, hoth, endor, coruscant, rogue-squadron, new-republic, galactic-civil-war, new-republic-era, vong-war, new-jedi-order | last:s0000
+tycho-celchu/0-3_4-14.md | Tycho Celchu 0-3-29 to 4-14-3 | Imperial defector, Rogue pilot, Wedge's second, Winter's suitor | tycho-celchu, rogue-squadron, rebel-alliance, new-republic, alderaan, dantooine, cilpar, tatooine, eiattu, period | last:s0000
+tycho-celchu/5-1_5-14.md | Tycho Celchu — 5-1-1 to 5-14-3 | Tycho's year: Winter, Tavira's cell, Ciutric, the Coruscant spy mission and the Lusankya | tycho-celchu, rogue-squadron, winter, eiattu, axxila, ciutric, coruscant, lusankya, period | last:s0000
+tycho-celchu/6-2_7-6.md | Tycho Celchu — 6-2-29 to 7-6-2 | Tycho's suspect year: executive officer under guard, the man reported dead at Noquivzor, tried for Corran's murder, cleared, and the Rogues' buyer in the Bacta War | tycho-celchu, rogue-squadron, lusankya, coruscant, trial-of-tycho-celchu, bacta-war, period | last:s0000
+tycho.md | Master Tycho | Jedi Master who teaches military strategy to Padawans at the Coruscant Temple in the Clone Wars (not Tycho Celchu) | jedi-temple, instructor | last:s0000
+tyionsis-cex.md | Tyionsis Cex, Cex | Srrors'tok hunter serving the Empire out of a life debt and hatred of Rebels | srrors-tok, bounty-hunter, galactic-empire, kalandis-iv, rebellion-era | last:s0000
+tyko-thul.md | — | brother of Bornan Thul and uncle of Raynar, master of the droid works of Mechis III, who stages his own kidnapping in 24 ABY to draw his brother out | thul, mechis-iii, bornaryn, young-jedi-knights | last:s0000
+tyl-krain.md | Tyl Krain | Vaandt's mentor and cam operator who films her murder, 44 ABY | journalist, cam-operator | last:s0000
+tyler-lucian.md | Tyler Lucian | Rebel deserter who fled Yavin and killed himself rather than give Luke to Vader. | rebel alliance, deserter, centares, rebellion-era | last:s0000
+tyneir-renz.md | Tyneir Renz | Jedi survivor of the Purge serving as an Alliance field operative | jedi, alliance, jiaan, rebellion-era | last:s0000
+tyr-taskeen.md | Tyr Taskeen | Rebel general who invited Brenn Tantor to defect, then made him prove it. | rebel-alliance, general, kalaan, abridon, new-republic, rebellion-era | last:s0000
+tyrann.md | Tyrann, Supreme Master Tyrann | Supreme Master of Ophideraan's Serpent Masters, killed reaching for his control medallion | ophideraan, serpent-masters, slaver, rebellion-era | last:s0000
+tyria-sarkin.md | Tyria Sarkin, Tyria Sarkin Tainer | Toprawan Wraith pilot with a Force-touched sense of danger who saves the Mon Remonda at Jussafet Four; Kell Tainer's partner | toprawa, wraith-squadron, pilot, force-sensitive, new-republic-era | last:s0000
+tyro-viveca.md | Tyro Viveca | renowned game hunter of Kabal who hunted Cecil Noone and was killed by his crew's bomb | kabal, hunter, rebellion-era | last:s0000
+tyvokka.md | Tyvokka | Wookiee Jedi Master of the High Council, Plo Koon's master; killed at the Troiken talks in the Stark Hyperspace War, 44 BBY | jedi-order, high-council, jedi-temple, coruscant, kashyyyk, wookiee, troiken | last:s0000
+tyzen-xebec.md | Xebec, Tyzen | Keelyvine Reus's Padawan, veteran of the loss of Ukio, who fought beside Ahsoka Tano in the Valsedian belt | jedi, padawan, ukio, valsedian-belt | last:s0000
+u-thr.md | U-THR | Protocol droid who serves Thune unwillingly and turns on her | droid, protocol-droid, starlight-red, rebellion-era | last:s0000
+ualp-xathan.md | Ualp Xathan | Xenoarchaeologist who found Seoul 5's crystals and was made prisoner by the Imperials. | seoul-5, scholar, rebellion-era | last:s0000
+ubris.md |  | Veteran Hapan bodyguard of Prince Isolder since before Tenel Ka's birth | human, hapan, hapes, bodyguard, royal-guard, vong-war, new-jedi-order | last:s0000
+udin.md | Udin | Kubaz bounty hunter who led the hunt for Han Solo through his home hive on Kubindi. | kubaz, bounty-hunter, kubindi, zabin-hive, rebellion-era | last:s0000
+ukert.md | Ukert | Ugnaught junk dealer of Kothlis who smuggles Bothamco ammunition to the Rebels | kothlis, ugnaught, smuggler, reclamation-services, rebellion-era | last:s0000
+ula-vii.md | Ula Vii | Epicanthix in Republic service who spies for the Empire; envoy at the Hutt auction and neutral commander of the Sebaddon strike | old-republic, tor, epicanthix, spy, imperial-intelligence, republic, hutta, sebaddon | last:s0000
+ulaaar.md | Ulaaar | Leader of the Wookiee resistance at Rwookrrorrro | wookiee, kashyyyk, resistance, rebellion-era | last:s0000
+ulabore.md | Ulabore | Sith lieutenant of the Gloom Walkers who took credit for Dessel's feats, shot in the back by his own trooper in 1002 BBY | brotherhood-of-darkness, gloom-walkers, officer | last:s0000
+ulaha-kore.md | Ulaha Kore, Ulaha, Minstrel | Bith Jedi and musician of the Myrkr strike team, the first of them lost, 27 ABY | bith, jedi, new-jedi-order, eclipse, myrkr, vong-war | last:s0000
+uldir-lochett.md | Uldir Lochett, Uldir | pilots' son with almost no Force talent who stows away to the Praxeum in 22 ABY, is fooled by the conjurer Orloc, and leaves to fly search and rescue | jedi-praxeum, yavin-4, pilot, search-and-rescue, junior-jedi-knights, vong-war, new-jedi-order | last:s0000
+uli-divini.md | Uli, Kornell Divini | Kornell "Uli" Divini, Tatooine-born prodigy surgeon who replaces Zan Yant at Rimsoo Seven in 20 BBY; later an unwilling Imperial surgeon who deserts the Death Star | surgeon, drongar, rimsoo | last:s0000
+ulic-qel-droma.md | Ulic Qel-Droma, Ulic | Jedi Knight who infiltrates the Krath, falls as Exar Kun's Sith apprentice, kills his brother, is stripped of the Force and dies redeemed on Rhen Var, 3986 BBY | old-republic, jedi, sith, great-sith-war, krath, onderon, rhen-var | last:s0000
+ulicx-vinaq.md | Ulicx Vinaq, Vinaq | Devaronian merchant with many facial piercings, framed for beating a governor at cards | devaronian, merchant, gambler, rebellion-era | last:s0000
+ulric-tagge.md | Ulric Tagge | Imperial general of the House of Tagge who held the Yavin blockade and became Vader's pliant baron. | house of tagge, imperial general, yavin blockade, tepasi, baron, rebellion-era | last:s0000
+umak-leth.md | Leth | Imperial weapons designer of the Death Star, the World Devastators and the Galaxy Gun; dies at Byss 11 ABY | byss, empire, weapons-designer, superweapons, dark-empire | last:s0000
+umbrag.md | Umbrag | Techno Union overseer who ran Kynachi's captive factories and fled the Republic in 22 BBY | skakoan, techno-union, overseer, kynachi | last:s0000
+ummar.md |  | Galactic Alliance major and aide to Airen Cracken who received the Solos on Contruum, 29 ABY | human, major, galactic-alliance, intelligence, contruum, vong-war, new-jedi-order | last:s0000
+umwak.md | Umwak | Sly Dulok shaman and potion-maker, King Gorneesh's adviser in his plots against the Ewoks. | endor, dulok, dulok-swamp, shaman, rebellion-era | last:s0000
+una-poot.md | Una Poot | Leader of a Rebel cell based on Silver Station, who took in the maimed Daye Azur-Jamin and partnered with Chenlambec. | rebel-alliance, cell-leader, silver-station, monor, dragonflower-nebula, rebellion-era | last:s0000
+uran-lavint.md | Uran Lavint | Bespin smuggler who sells her convoy to Jacen, is stranded by him, carries Alema to the Errant Venture and gives up the Gilatter VIII summit, 40 ABY | smuggler, bespin, errant-venture, second-galactic-civil-war | last:s0000
+urek.md | Urek, Conor | Rebel spy who posed as the stormtrooper Conor on Monor II and freed Azur-Jamin. | alliance, spy, monor-ii, rebellion-era | last:s0000
+urgah.md | Urgah, Queen Urgah | Queen of the Duloks, Gorneesh's bossy wife | endor, dulok, dulok-swamp, rebellion-era | last:s0000
+urias-xhaxin.md |  | Aging human cyborg pirate, captain of the Free Lance and old Alliance privateer, who briefed the Republic on Vong tactics, 25 ABY | human, cyborg, pirate, privateer, free-lance, rebel-alliance, vong-war, new-jedi-order | last:s0000
+urlor-sette.md | Sette | Lusankya prisoner who helped Corran Horn escape, and who dies at the Rogues' Bilbringi celebration from a killswitch planted by Isard's clone | lusankya, coruscant, prisoner | last:s0000
+usan-joyl.md | Usan Joyl | old Duros identity forger held by Thaal to build his new self, freed by the Wraiths; grandfather of Dashan Joyl | duros, forger, vandor-3 | last:s0000
+ushk-choka.md |  | Yuuzhan Vong commander who lifted Nom Anor off Zonama Sekot under fire, 28 ABY | yuuzhan-vong, warrior, commander, zonama-sekot, vong-war, new-jedi-order | last:s0000
+uthar-wynn.md | Uthar Wynn | Headmaster of Revan's Sith academy on Korriban, killed in Naga Sadow's tomb in 3956 | old-republic, kotor, sith, korriban, academy, headmaster, 3959-bby, 3956-bby | last:s0000
+uther-kermen.md | Admiral Kermen | Imperial admiral of the Belligerent; lost Kaal to the New Republic, 6 ABY | imperial-navy, admiral, kaal, belligerent | last:s0000
+utoxx-prentioch.md |  | Warlord of the fringes, beaten at Kaal and captured at Bomis Koori, 6 ABY | warlord, imperial-remnant, kaal, bomis-koori | last:s0000
+uul-rha-shan.md | Uul-Rha-Shan | Tiss'shar gunfighter, Corporate Sector celebrity and Hirken's bodyguard at Stars' End, killed by Han Solo in the falling tower | corporate-sector, stars-end, tiss-shar, gunfighter | last:s0000
+vaantaar.md | Vaantaar, none | Leader of Troukree refugees on Poln Major, Thrawn's agent, who fought beside the Hand of Judgment. | troukree, poln-major, thrawn, rebellion-era | last:s0000
+vaclen-tor.md | Vaclen Tor, Captain Tor | stubborn Sith-Imperial frigate captain who refuses to surrender at Ralltiir and turns the whole Third Fleet toward self-destruction | sith-empire, imperial-navy, captain, ralltiir, legacy | last:s0000
+vaecta.md |  | Yuuzhan Vong priestess of Yun-Yammka attached to Warmaster Tsavong Lah and Shimrra's agent, 26–27 ABY | yuuzhan-vong, priestess, priest, yun-yammka, sunulok, duro, vong-war, new-jedi-order | last:s0000
+vak-somoril.md | Vak Somoril, Colonel Somoril | ISB colonel aboard the Reprisal who covered up the desertion with Ozzel | galactic-empire, isb, colonel, reprisal, rebellion-era | last:s0000
+vaklu.md | Vaklu, General Vaklu | Onderon's general and Talia's cousin, separatist and Sith ally, executed after his coup 3951 | old-republic, kotor, onderon, iziz, general, separatist | last:s0000
+valance.md | Valance the Hunter | Valance the Hunter, ex-stormtrooper cyborg bounty hunter who hated droids and hunted Luke; his body wakes once more in 5 ABY | bounty-hunter, cyborg, stormtrooper, crimson-forever | last:s0000
+valance/0-3_4-14.md | Valance 0-3-29 to 4-14-3 | The cyborg hunter's chase after the pilot who destroyed the Death Star | valance, beilert-valance, cyborgs, bounty-hunters, telos-iv, aduba-3, junction, centares, period | last:s0000
+valarian.md | Lady Valarian | Whiphid crime boss of Mos Eisley, owner of the Lucky Despot and Jabba's rival | tatooine, mos-eisley, whiphid, crime-lord, lucky-despot | last:s0000

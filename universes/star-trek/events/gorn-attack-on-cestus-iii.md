@@ -1,0 +1,8 @@
+# Gorn attack on Cestus III
+type: event | src: canon | last: s0000 | tags: cestus-iii, gorn, metrons, first-contact, outpost
+one-line: The Gorn destroy the Federation outpost on Cestus III, which they take for an invasion; the Metrons stop the pursuit and set Kirk and the Gorn captain to fight
+
+date: 2266-12-17 to 2266-12-22 (TOS 1.18)   where: Cestus III; the Metron system   who: Commodore Travers, Lieutenant Harold, Kirk, Spock, McCoy, Sulu, Kelowitz, the Gorn captain, the Metron
+outcome: The outpost and its garrison destroyed but for Harold; the *Enterprise*'s O'Herlihy and Lang killed; Kirk wins the Metron duel and spares the Gorn; both ships sent home; no war follows, and the Federation learns the Gorn's claim.
+structure: The Gorn bombard the outpost, knocking out its phasers with the first salvo, and kill Travers and the garrison. They send a dinner invitation in Travers's name to bring in the sector's only starship. 12-21, Kirk's landing party lands in the ruins under mortar fire, finds Harold, loses two men; the Gorn ship drives the *Enterprise* from orbit; Kirk's grenade launcher drives the Gorn troops back aboard. Kirk pursues at warp six, seven, eight, meaning to destroy the ship before it can report. 12-22, both ships are stopped at the edge of Metron space; the Metrons put the two captains on a barren planet with the makings of weapons and show the duel to both crews. The Gorn explains Cestus III was theirs. Kirk builds a bamboo cannon from sulphur, coal, saltpetre and diamonds, wins, and refuses to kill. The Metron frees both ships and sends the *Enterprise* five hundred parsecs away.
+refs: TOS 1.18

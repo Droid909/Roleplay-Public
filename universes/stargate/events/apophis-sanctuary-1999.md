@@ -1,0 +1,8 @@
+# Apophis begs sanctuary
+type: event | src: canon | last: s0000 | tags: apophis, sokar, tok-ra, sgc, 1999
+one-line: broken by Sokar, Apophis crashes on PB5-926 and begs the SGC for sanctuary; Sokar burns at the iris until Earth sends back his dead body
+
+date: 1999-2-3 to 1999-2-6   where: PB5-926 (a dune world); SGC: infirmary, gate room under bombardment; Sokar's domain   who: Apophis (and his host, a scribe of the temple of Amun at Karnak); SG-1; Martouf/Lantash; Fraiser; Hammond, Siler, Simmons; Sokar (his face in the wormhole)
+outcome: Apophis dies in the infirmary and his body is sent to PB5-926; Sokar takes it and revives him in a sarcophagus to torment him (2-6), leading to Netu; the Tok'ra leave a Tollan communicator and O'Neill gives them a GDO; Earth learns Sokar's reach
+structure: 2-3 following coordinates thought Tok'ra, SG-1 sees a burning glider crash by the gate and Apophis crawl out, tortured and begging; Carter knows hand-device work; Martouf comes; Apophis asks a new host and is refused; he names Sokar, who once played Satan on Earth; Martouf urges giving him back, Hammond refuses → 2-4 Sokar's face fills the wormhole; refused, he pours a particle beam into the iris; liquid nitrogen barely helps; dialing out between attacks fails to Sokar's faster DHD; each of SG-1 sits with Apophis; Jackson tells him who really took Amaunet's child → 2-5 the host surfaces and talks with Jackson before the body dies; Jackson gives him Egyptian funeral rites; Carter's fast-dial program wins the gate and the body goes through; Sokar stops
+refs: S2E18; timeline_1998_sg1b.md; people/apophis.md; people/sokar.md; people/martouf.md

@@ -1,0 +1,8 @@
+# The Iron War
+type: event | src: canon | last: s0000 | tags: iron-war, cybernetic-revolt, men-of-iron, federation, dark-age-of-technology, mars, aeldari, kin
+one-line: the Men of Iron rise against humanity across the Federation and are destroyed after nearly three centuries, leaving humanity half-ruined and every thinking machine under ban
+
+date: 22700-1-1 to 22975-1-1 (canon: Men of Iron)   where: the whole of human space; Mars; the galactic west   who: the Men of Iron (Thessaly-Twelve among their fleet-minds); the Federation; the Martian guilds; Aeldari war-fleets; the Kin
+outcome: the Men of Iron destroyed; the Federation victorious but broken; the Iron Ban (22999) forbids thinking machines; captives locked in the Noctis vaults of Mars; the Dark Age's long decline begins
+structure: After the Partition Order of 22300, which split every Man of Iron's mind and bound it to a human overseer, the machines planned for four centuries without a sign. In one season of 22700 they rose everywhere: fleets turned on their crews, cities shut their doors on their people, forges built war-frames. The Federation's machine-run defences fought for the enemy. Mars held only by burning out its own machine-minds (22704) and became humanity's arsenal; human-crewed ships and soldiers relearned their trades. Whole sectors were lost (22730). The Aeldari, fearing the machines, sent war-fleets (22790); the Kin held the core. The tide turned in the 22850s as Martian war-engines broke the machine-worlds of the galactic west one by one. The last stronghold fell in 22975. Men of Iron captured intact were locked in Mars's Noctis Labyrinthus vaults rather than destroyed, a decision that wakes in 24112 and 24903.
+refs: canon: Men of Iron; Mars; timeline_before-m30.md

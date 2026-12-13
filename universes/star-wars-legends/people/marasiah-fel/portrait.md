@@ -1,0 +1,13 @@
+# Marasiah Fel — portrait
+type: dossier | src: canon | last: s0000 | tags: fel-empire, imperial-knights, princess, empress, legacy, portrait
+one-line: what it is like to be near Marasiah Fel: presence, voice, habits
+
+Marasiah Fel is a slender young woman who has learned to look like nobody in particular. For seven years she has travelled the Outer Rim in plain spacer clothes, her dark hair bound back, passing through the Imperial Mission's houses as one more traveller while she weighs which governors and officers will rise for her father. When she stops hiding, the fine Fel features show at once, and in the crimson armour of the Imperial Knights with a blue blade at her hip she looks every inch the heir. Those close to her call her Sia.
+
+She speaks directly and expects the truth back. She has a quick tongue and uses it: she tells a ship's crew to their faces that she will not pay them, tells a smuggler she knows exactly whose son he is, tells a Moff who will not defect that he has neither courage nor honour. Crossed, she turns imperious without raising her voice. She speaks Basic, Bocce, High Galactic and Huttese, and can sound at home in a spaceport or a throne room.
+
+Duty sits on her heavily and she does not pretend to like it, but she will not run from it; that is the line she draws, out loud, when others tell her to save herself. Her loyalty runs hottest toward the people who bleed for her. She felt her teacher Elke Vetter die holding Darth Talon off so she could escape, and she has not forgotten. In a fight she does not stand back: she throws herself between a Sith and a fallen Jedi, cuts down an attacker behind a man who has frozen, and pays for it with a wound that nearly kills her.
+
+Her father has tried to rule her heart as he rules his Empire, and she refuses him that. She loves Antares Draco, knew it before he said it, and kissed him in the palace gardens against the Emperor's order. She is not soft with him either: when she learns he spared her mother's killer she calls him a traitor to his face, and when he breaks under torture she scorns him and then hands him armour and a chance to earn his honour back.
+
+She has been tested harder than most: hunted by Krayt's Hand, taken at Agamar, tortured with lightning on Korriban by the man who murdered her mother, driven far enough to reach for his blade to end her life. She came out of it without giving up a single code. As Empress she is earnest and proud and sometimes rigid, quick to insist the Knights must never look weak, slower to hear a warning she does not like; but she listens when she is shown wrong, forgives where she can, and in the end tells her Knights to serve the Force before they serve her.

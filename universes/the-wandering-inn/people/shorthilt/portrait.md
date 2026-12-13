@@ -1,0 +1,11 @@
+# Shorthilt — portrait
+type: dossier | src: canon | last: s0000 | tags: goblins, redfang, hobgoblin, weapon-expert, wandering-inn, portrait
+one-line: what Shorthilt is like: the quiet one of the five, devoted to edges, the best swordsman among them
+
+Shorthilt is a Hob of the Redfangs, green-skinned with crimson eyes, a long pointed nose and the double row of sharp teeth his kind have, grown taller than a Human after the change from a small Goblin. Red tattoos mark him as a Redfang. He is the quietest of the five Goblins who live at Erin's inn and the friendliest of them as a guard; when asked his name he mimes it rather than speak, and he cannot read. (4.34; 5.14; wiki)
+
+Weapons are his love. He sharpens his sword for the pleasure of it and keeps it to himself; the other Goblins may not touch it. He sharpens knives the same way, and once honed Erin's kitchen knives to an edge that bit into her cutting board. Given the chance he will recite helmets, coifs, vambraces, glaives, zweihanders, bardiches, bucklers, pauldrons, oil and whetstones until someone stops him. He ties knots with care. When Erin finally gives him a shining steel sword he lays his worn iron one on the ground with a last stroke of its handle, and he comes to run the Goblins' armourers and weaponsmiths, who work in wood, bone and stone, from a small armoury she gave him. (5.07; 5.29; 5.36; 5.41; 5.49; 5.53; wiki)
+
+He is the five's fighting expert and their best swordsman, first in the sparring order. He studies economy in a cut and the blow an opponent will not see coming; his unenchanted blade goes through a club's haft and a Hob's neck in two strokes. He tackled the undead Toren from behind at Esthelm and held on while a kick broke his own nose, took an arrow of Halrac's in the arm to save a Cave Goblin, and was the only Goblin at Liscor who could follow Az'kerash's fencing at all. (3.20 T; 5.38; 5.62)
+
+He is loyal in a plain, unshowy way. He told Greydath that Erin is good, a friend to Goblins, and that no one hurts her; he told Garen that every night at the inn he slept feeling safe and smiled, and that Erin gave him that. At the end, his stomach and ribs opened by wounds that would not close, he gave Rabbiteater the gold-and-jade axe, pushed him away to run, picked up a dull, muddy claymore and walked back to meet the Human lancers. (5.53; 5.58; 5.62)

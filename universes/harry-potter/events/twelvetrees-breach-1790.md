@@ -1,0 +1,8 @@
+# The Twelvetrees breach and Rappaport's Law
+type: event | src: canon | last: s0000 | tags: macusa, america, statute-of-secrecy, scourers, rappaports-law, history
+one-line: a MACUSA official's daughter tells a Scourer descendant where the American wizarding world lives; the exposure brings in Rappaport's Law and 175 years of segregation
+
+date: 1790-7-1 (canon: Pottermore Rappaport's Law)   where: North America: the seat of MACUSA, Ilvermorny, No-Maj newspapers   who: Dorcus Twelvetrees, Aristotle Twelvetrees, Bartholomew Barebone, President Emily Rappaport
+outcome: MACUSA moves its seat and is censured by the ICW; Rappaport's Law bans marriage and friendship with No-Majs, permits wands only to adults outside school, and stands until 1965; Dorcus serves a year in prison; the Barebone line keeps its hatred.
+structure: Dorcus Twelvetrees, pretty, idle and dim, daughter of MACUSA's Keeper of Treasure and Dragots, meets the handsome No-Maj Bartholomew Barebone at a neighbourhood picnic, shows him tricks, and answers every question he asks: where MACUSA sits, where Ilvermorny is, how wizards hide. Barebone comes of a Scourer line that believes in magic and wants it wiped out. He steals her wand and shows it to every newspaper that will look; a few print pictures of it. He prints leaflets of wizarding addresses and writes to men of influence; then he shoots at No-Majs he takes for Congress officials and is jailed. MACUSA Obliviates everyone it can find, moves, and faces the ICW; Rappaport admits at the inquiry she cannot be sure it got them all. Some want Dorcus jailed for life or executed; she serves a year and lives out her days alone. Rappaport's Law follows.
+refs: Pottermore Rappaport's Law; Pottermore History of Magic in North America

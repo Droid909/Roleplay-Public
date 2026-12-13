@@ -1,0 +1,8 @@
+# The erigah crisis at Federation Headquarters
+type: event | src: canon | last: s0000 | tags: breen, sixth-flight, federation-headquarters, diplomacy, erigah, 3191
+one-line: a Breen dreadnought comes to Federation Headquarters to claim L'ak and Moll; L'ak dies and Moll goes to the Breen
+
+date: 3191-5-13 to 3191-5-14 (canon: DSC 5.07)   where: Federation Headquarters; USS Discovery   who: T'Rina, Vance, Burnham, Rayner, Culber, Nhan, Booker, Ruhn, Arisar, Moll, L'ak
+outcome: L'ak dead; Moll handed to Ruhn as the Scion's widow; no war; Ruhn learns the Federation hides a great power
+structure: The *Locherer* picks up the couriers' SOS pod; Culber keeps L'ak alive in a biobed chilled with a captured Breen suit. A Breen message demands the fugitives under the erigah; Ruhn's dreadnought, dwarfing headquarters, arrives at maximum warp. Rillak stays on Tellar Prime and T'Rina leads the talks; first official contact with the Breen since before the Burn. Burnham learns L'ak is the Scion, without whom Ruhn has no claim. T'Rina, fluent in Breen, wins an hour; Vance offers forty-five tons of dilithium and is refused; T'Rina and Burnham bluff a rival offer from Tahal, backed by Rayner's memory of Kellerun, and Ruhn agrees to leave L'ak in Federation care. L'ak overdoses to cover Moll's escape; Booker talks her down; L'ak dies. Ruhn arms torpedoes; four Starfleet ships jump in. Moll shows her marriage marks, claims a place with her husband and promises Ruhn the hidden power; T'Rina judges little is lost and much risked by keeping her, and Moll is beamed over. The dreadnought leaves in peace.
+refs: DSC 5.07

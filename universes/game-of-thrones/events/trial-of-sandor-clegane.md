@@ -1,0 +1,9 @@
+# The trial of Sandor Clegane
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, trial-by-combat, brotherhood-without-banners, hollow-hill, beric-dondarrion, thoros, sandor-clegane, arya, red-god
+one-line: The Brotherhood Without Banners tries the Hound by combat in its hollow hill; he kills Beric Dondarrion, Thoros raises Beric, and the Hound goes free
+
+date: 299-11-26 to 299-11-27 (canon: GoT 3.04, 3.05)   where: the Brotherhood's hollow hill, a cave under a hill in the Riverlands   who: Sandor Clegane; Beric Dondarrion, Thoros of Myr, Anguy and the Brotherhood; Arya Stark, Gendry
+outcome: Beric dies and rises, his sixth life; the gods' verdict clears the Hound, who is set loose robbed of his gold; Gendry stays as the Brotherhood's smith; Arya slips away and is taken by the Hound (299-12) (canon: GoT 3.05, 3.06).
+structure: The Brotherhood caught the Hound after he left King's Landing at the Blackwater, and on 299-10-16 brought him hooded into the crossroads inn, where he named Arya Stark before them. On 299-11-26 they led Arya, Gendry and the Hound into the hollow hill, where Beric sat. The Hound was charged with the crimes of the Lannisters; he answered that he did not answer for his family. Arya named the butcher's boy Mycah, whom he had ridden down for Joffrey on the kingsroad, and Beric judged him to trial by combat (canon: GoT 3.02, 3.04).
+On 299-11-27 they fought in a ring in the cave. Beric drew his sword along his palm and it burst into flame with his blood; the Hound, who fears fire above all, fought on with his shield burning and cut Beric down through collarbone and chest. Arya ran forward to finish the Hound. Thoros knelt by Beric and prayed, and Beric breathed again. The Brotherhood let the Hound go, keeping his gold (canon: GoT 3.05).
+refs: canon: GoT 3.02, 3.04, 3.05, 3.06

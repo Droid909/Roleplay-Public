@@ -1,0 +1,64 @@
+# Timeline — Star Wars Legends: the Triumvirate's second year, Ania Solo and the Floating World (Fete Week 139 ABY – Year's End 139 ABY)
+type: timeline | src: canon | last: s0000 | tags: star-wars-legends, legacy, coruscant, mala, lasgo-port, carreras, dac, galactic-federation-triumvirate, imperial-knights, one-sith, bounty-hunters, war-crimes, timeline
+
+Anchor: see timeline.md (years from the Battle of Yavin, 0-3-29). The Galactic Federation Triumvirate of Empress Marasiah Fel, Admiral Gar Stazi and Jedi Master K'Kruhk governs from Coruscant and, flush with the popularity of the Liberation of the Ring, turns to hunting the war criminals of the civil war; the One Sith hide inside governments and businesses under Darth Nihl, and the rogue Darth Wredd wages his own war on them. Works, in order: Ania Solo's kidnapping, the glass world and her trial (issues 11–15), Jao Assam's escape and the Battle of the Floating World (16–18). Before: timeline_legacy_138_b.md; after: none. Months are calendar segments 2–7, 9–11 and 13; segments 1, 8, 12 and 14 are Fete Week, the Festival of Life, the Festival of Stars and Year's End.
+Format: `- Y-M-D | event | where | who | src`
+
+- 139-1-3 | The Triumvirate keeps its first Fete Week on Coruscant; the Empress, Stazi and K'Kruhk appear together before the crowds | Coruscant | Marasiah, Gar Stazi, K'Kruhk | —
+- 139-2-6 | The Temporary Archive for Integration of Materials Related to the Second Imperial Civil War opens on Coruscant to sort the records of Krayt's Empire | Coruscant | — | —
+- 139-2-18 | Wredd goes on killing One Sith infiltrators in planetary governments; the Triumvirate still leaves him be | Mid and Outer Rim | Darth Wredd | canon: Legacy II 11
+- 139-2-30 | Ania, Jao, Sauk and AG-37 live on cargo runs in AG-37's freighter, never quite out of debt, still hunting Wredd | Outer Rim | Ania, Jao Assam, Sauk, AG-37 | canon: Legacy II 11
+- 139-3-10 | Yalta Val trains new Imperial Knight recruits at the Coruscant facility to fill the Order's thinned ranks | Coruscant, Imperial Knights training facility | Yalta Val | canon: Legacy II 12
+- 139-3-24 | Mon Calamari and Quarren survivors gather at the Ring, the flooded shipyards over Dac, under Triumvirate protection | Dac, Mon Calamari Orbital Shipyards | — | canon: Legacy II 11
+- 139-4-8 | Fanoste, a One Sith adept, works under cover as a diplomat, one of Nihl's many hidden in the new order | Undisclosed | Fanoste, Darth Nihl | canon: Legacy II 17
+- 139-4-26 | Saarai, Wyyrlok's daughter, serves the hidden One Sith as an agent inside the Triumvirate's worlds | Undisclosed | Saarai | —
+- 139-5-12 | The G51 array is built out across the Outer Rim world by world, each station guarded by Imperial Knights | Outer Rim | Marasiah, Antares Draco | —
+- 139-5-30 | Creditors chasing Ania's debts come looking for her at her old junkyard | Carreras Minor's moon | — | canon: Legacy II 11
+- 139-6-3 | The Empress launches a campaign to hunt down the war criminals of the civil war; Imperial Knight trainees are needed for it | Coruscant | Marasiah, Antares Draco | canon: Legacy II 12
+- 139-6-10 | The Triumvirate puts Ania on its Most Wanted list with a bounty for the wartime murder of Imperial Knight Teemen Alton; Draco wants the galaxy to see that no crime against the Knights goes unpunished | Coruscant | Antares Draco, Ania | canon: Legacy II 11
+- 139-6-14 | A masked bounty hunter kills the creditors at Ania's old junkyard | Carreras Minor's moon | — | canon: Legacy II 11
+- 139-6-22 | Short of credits, Ania's crew threads an old war minefield to deliver cargo at Lasgo Port; Ania loses her comlink betting on taming a yarthul, and Jao finds her face on a wanted poster; she will not explain | Lasgo Port | Ania, Jao Assam, Sauk, AG-37 | canon: Legacy II 11
+- 139-6-22 | Answering a crippled ship, Ania finds her old lover Ramid; he and his crew seize her and make a cold jump, firing on the freighter, which Jao's quick flying saves | Lasgo Port system | Ania, Ramid, Jao Assam, AG-37, Sauk | canon: Legacy II 11
+- 139-6-23 | The companions trace Ania's comlink only to Lasgo Port; aboard Ramid's ship she downs her Klatooinian guard and is retaken; Ramid blames her for leaving him at the Drash-So camp and means to sell her to the Triumvirate | Hyperspace | Ania, Ramid | canon: Legacy II 12
+- 139-6-23 | Stazi tells Val he has filed his report on the Ring, that the Empress counts it a triumph, and of the war-crimes hunt; Val refuses promotion and learns of the bounty on Ania | Coruscant, Imperial Knights training facility | Gar Stazi, Yalta Val | canon: Legacy II 12
+- 139-6-23 | Val confronts Draco in his apartments; Draco admits the Animus was sent to make Ania quietly vanish and that the Triumvirate needs her as a public example | Coruscant | Yalta Val, Antares Draco | canon: Legacy II 12
+- 139-6-23 | Jao doubts Ania; Sauk recalls how she fed and housed him, and AG-37 tells of his promise to Han Solo and of finding her fled from Drash-So | AG-37's freighter | Jao Assam, Sauk, AG-37 | canon: Legacy II 12
+- 139-6-24 | Short of fuel, Ramid lands on the fourth world of a remote system where glass and molten silica fall as rain; a TIE bomber kills his Twi'lek pilot, and Ania crash-lands the ship | Glass world | Ania, Ramid | canon: Legacy II 12
+- 139-6-24 | The bomber's masked pilot demands Ania; she sends a medical droid to Ramid, knocks the hunter down with a blaster and flees into the wastes | Glass world | Ania, Ramid | canon: Legacy II 13
+- 139-6-24 | Val confronts the Empress over the hunt for Ania and comes away surer she is innocent | Coruscant | Yalta Val, Marasiah | canon: Legacy II 13
+- 139-6-24 | Ania finds a ruined temple among giant beetles; the hunter catches her, but Ramid overpowers the hunter and they flee together on his speeder bike | Glass world | Ania, Ramid | canon: Legacy II 13
+- 139-6-25 | In the archives Val finds that Alton's killer had a prosthetic hand; he sends the proof to Jao and Sauk | Coruscant | Yalta Val, Jao Assam, Sauk | canon: Legacy II 14
+- 139-6-25 | Sheltering from a glass storm under the bike, shielded by glass-eating beetles, Ania and Ramid forgive each other | Glass world | Ania, Ramid | canon: Legacy II 14
+- 139-6-25 | At the world's only settlement they find everyone dead; the hunter kills Ramid; Jao arrives and fights her, and Ania flees into an acid storm | Glass world settlement | Ania, Ramid, Jao Assam | canon: Legacy II 14
+- 139-6-25 | AG-37 carries Ania out of the acid; his circuits failing, he has her shut him down to save his memory | Glass world | AG-37, Ania | canon: Legacy II 15
+- 139-6-25 | The hunter, once a guard at the Drash-So camp, reveals she killed Alton and means to cut off Ania's left hand and leave her own prosthetic on it; Jao severs the prosthetic, and Ania crushes the hunter with her own TIE bomber by remote | Glass world | Ania, Jao Assam | canon: Legacy II 15
+- 139-6-25 | Stormtroopers land and arrest Ania for extradition to Coruscant; Jao and Sauk follow with the dormant AG-37 | Glass world | Ania, Jao Assam, Sauk | canon: Legacy II 15
+- 139-7-6 | Before a tribunal of Draco, a Sullustan Alliance official and a Human Jedi, Val defends Ania: the killer strangled Alton with a lightwhip worked by a matching prosthetic; Jao brings the severed hand, and Ania is acquitted | Coruscant | Ania, Yalta Val, Antares Draco, Jao Assam | canon: Legacy II 15
+- 139-7-6 | Draco has Jao imprisoned for desertion, a capital crime among the Imperial Knights | Coruscant | Antares Draco, Jao Assam | canon: Legacy II 15
+- 139-7-10 | Ania begs for an audience with the Empress for Jao; the Empress's days are full, and Draco tells her the sentence is final | Coruscant | Ania, Antares Draco | canon: Legacy II 16
+- 139-7-21 | Wredd appears at Jao's cell and offers him a way out, a Sith lightsaber through the bars | Coruscant | Darth Wredd, Jao Assam | canon: Legacy II 15
+- 139-7-22 | Wredd and Jao break out, killing stormtroopers and blasting through the prison wall | Coruscant | Darth Wredd, Jao Assam | canon: Legacy II 16
+- 139-7-23 | Stormtroopers bring Ania to the Empress, who believes Jao has not fallen and is keeping his vows as he sees them; if Ania brings him back, she will look for a way past the desertion charge, and gives her a platoon of Trandoshan stormtroopers | Coruscant | Marasiah, Ania | canon: Legacy II 16
+- 139-7-24 | The rescue party leaves Coruscant in AG-37's freighter | Coruscant | Ania, Sauk, AG-37 | canon: Legacy II 16
+- 139-7-26 | On Mala Wredd tells Jao his life: a Force-sensitive swordsman who could not reach the Jedi, his world killed by a Sith bioweapon and knocked from its orbit, himself made apprentice by force; he shows the broken blade of his old sword | Mala | Darth Wredd, Jao Assam | canon: Legacy II 16
+- 139-7-27 | Wredd lets Jao send Mala's coordinates; Ania's party picks them up, and Sauk and AG-37 know the wandering world | Mala | Darth Wredd, Jao Assam, Ania, Sauk, AG-37 | canon: Legacy II 16
+- 139-7-29 | The freighter lands by the wreck of the Carreras array; one trooper secretly transmits to the Empire; in a cave they free Jao, who says Wredd meant to lure the Imperials | Mala | Ania, Jao Assam, Sauk, AG-37 | canon: Legacy II 17
+- 139-7-29 | A fleet of civilian ships lands an army of One Sith hunting Wredd; their leader Fanoste orders the Imperials attacked; Wredd fights beside Ania's party and hands Jao a Sith lightsaber | Mala | Fanoste, Darth Wredd, Jao Assam, Ania | canon: Legacy II 17
+- 139-7-29 | Jao and Wredd bring a section of the array down on the Sith; in a trench Wredd offers Jao the apprenticeship of the Rule of Two and Jao refuses for the Empress's sake | Mala | Jao Assam, Darth Wredd | canon: Legacy II 17
+- 139-7-29 | Marasiah arrives with Predator fighters, Imperial Knights and stormtroopers; the Sith refuse her ultimatum and the Knights go in, led by Draco and Val | Mala | Marasiah, Antares Draco, Yalta Val | canon: Legacy II 17
+- 139-7-29 | Draco is run through by a Devaronian Sith; Ania and Sauk seal his wound; the Empress enters the battle; Ania and Sauk blow up a Chadra-Fan lander the Sith are using | Mala | Antares Draco, Ania, Sauk, Marasiah | canon: Legacy II 18
+- 139-7-29 | Wredd kills Fanoste; by nightfall every Sith on the field is dead but Wredd; AG-37 reckons the Sith infiltrators of the galaxy died there | Mala | Marasiah, Jao Assam, AG-37, Darth Wredd, Fanoste | canon: Legacy II 18
+- 139-7-29 | As the shuttle Neuer lifts the wounded, Wredd stabs the Empress through the chest; Jao cuts off his hands but will not kill him, and Ania shoots him dead | Mala | Darth Wredd, Marasiah, Jao Assam, Ania | canon: Legacy II 18
+- 139-7-30 | Jao tells Val that Wredd staged the battle to destroy the One Sith for his world and goaded his own death to end the last Sith; Val thinks the Sith are finished, the Empress doubts it | Mala | Jao Assam, Yalta Val, Marasiah | canon: Legacy II 18
+- 139-8-3 | The Empress lies in the medical ward on Coruscant through the Festival of Life; Draco recovers beside her | Coruscant | Marasiah, Antares Draco | canon: Legacy II 18
+- 139-9-4 | Draco, grateful for his life, brings Ania to the Empress, who offers her the captaincy of her personal guard; Ania refuses, disliking Coruscant, and wins Jao's pardon | Coruscant | Marasiah, Ania, Antares Draco, Jao Assam | canon: Legacy II 18
+- 139-9-6 | Jao says farewell to Val and leaves Coruscant with Ania, Sauk and AG-37 | Coruscant | Jao Assam, Yalta Val, Ania, Sauk, AG-37 | canon: Legacy II 18
+- 139-9-20 | The Empress begins reforming the Imperial Knights so that their first loyalty is to the Force, not to her alone | Coruscant | Marasiah, Antares Draco | canon: Legacy II 18
+- 139-10-8 | The war-crimes hunt goes on through the former Sith–Imperial worlds, with Val's trainees in the field | Mid Rim | Yalta Val | —
+- 139-10-26 | Ania's crew trades and runs cargo along the Outer Rim | Outer Rim | Ania, Jao Assam, Sauk, AG-37 | —
+- 139-11-9 | The Jedi under K'Kruhk teach openly again and take new students | Coruscant | K'Kruhk, Tili Qua | —
+- 139-11-27 | Stazi's Alliance fleets police the Calamari sector and the Hydian Way against pirates | Calamari sector | Gar Stazi | —
+- 139-12-3 | The Festival of Stars is kept across the Triumvirate's worlds | Coruscant | — | —
+- 139-13-5 | Cade, Jariah and Deliah wander the galaxy aboard the Mynock, far from the Triumvirate's wars | Outer Rim | Cade, Jariah Syn, Deliah Blue | —
+- 139-13-24 | Nihl keeps the surviving One Sith hidden and patient, waiting for the Triumvirate to rot from within | Undisclosed | Darth Nihl, Darth Havok | —
+- 139-14-2 | The year ends with the Triumvirate unchallenged, the G51 array spanning the Outer Rim and the Imperial Knights rebuilding | Coruscant | Marasiah, Gar Stazi, K'Kruhk | —

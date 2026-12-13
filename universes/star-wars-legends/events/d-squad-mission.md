@@ -1,0 +1,8 @@
+# D-Squad mission
+type: event | src: canon | last: s0000 | tags: clone-wars, d-squad, r2-d2, meebur-gascon, wac-47, abafar, pons-ora, carida, encryption-module, gregor
+one-line: an all-droid squad under the miniaturised Colonel Gascon steals a Separatist encryption module, crashes on Abafar, and stops a droid-hijacked Venator from ramming the Carida conference
+
+date: -20-10-1 to -20-10-7 (canon: TCW 5.10-5.13)   where: a Separatist dreadnought; the void-white desert of Abafar and its rhydonium town Pons Ora; a Republic Venator; Carida, the military academy   who: Colonel Meebur Gascon, WAC-47, R2-D2, QT-KT, M5-BZ, U9-C4; Windu; the amnesiac commando Gregor; Separatist droids
+outcome: the module delivered; the Carida conference saved; the Venator destroyed; Gregor left behind on Abafar
+structure: Windu briefs the squad: droids can pass where clones cannot (-20-10-1). Gascon, a Zehethbra strategist a few centimetres tall who has never seen the field, rides on R2-D2's dome; they slip aboard the dreadnought, crack its vault and take the module. Comets wreck their shuttle and it comes down on Abafar (-20-10-4), a flat white desert with a featureless sky. They cross it to Pons Ora, a rhydonium mining town, where the clone dishwasher Gregor, a commando who has lost his memory, helps them steal a ship and stays to hold off the droids (-20-10-5). Picked up by what seems a friendly Venator, they find it crewed by droids and rigged to ram the Carida conference (-20-10-7); the squad fights its way through the ship and R2-D2 sets it to blow, and the squad gets out before it is destroyed.
+refs: TCW 5.10 "Secret Weapons", 5.11 "A Sunny Day in the Void", 5.12 "Missing in Action", 5.13 "Point of No Return"

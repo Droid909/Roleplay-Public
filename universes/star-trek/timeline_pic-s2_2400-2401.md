@@ -1,0 +1,95 @@
+# Timeline — Star Trek, January 2400 – February 2401 (Picard season 2: the year of peace, Q's last trial and the Stargazer's Borg)
+type: timeline | src: canon | last: s0000 | tags: star-trek, picard, 2400, 2401, chateau-picard, la-barre, starfleet-academy, uss-stargazer, la-sirena, coppelius, fenris-rangers, borg, q-continuum, confederation-of-earth, romulan-free-state
+
+Anchor: see `timeline.md`. The synth ban is gone and Coppelius is a protected world; Picard, in his synthetic body, keeps the Château with Laris and becomes chancellor of Starfleet Academy, Rios takes the new *USS Stargazer*, Seven flies the *La Sirena* for the Fenris Rangers, Raffi is back in Starfleet Intelligence and mentors Elnor through the Academy, while rogue Changelings begin their quiet work inside Starfleet. In January 2401 a Borg ship comes through a rift asking for Picard, Q sends the crew into an erased timeline and to the year 2024, and they come home with a new Collective of consent at their side. Before: `timeline_pic-s1_2388-2399.md`; after: `timeline_pic-s3_2401.md`. The days in 2024 are in `timeline_pic-s2_2024.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+- 2400-1-1 | The Federation's first new year since the synth ban fell; President Anton Chekov's government reopens the Daystrom Institute's android programme under Council oversight | Paris; Okinawa | Anton Chekov | —
+- 2400-1-8 | Jurati, acquitted and back at the Daystrom Institute, joins Soji's synth envoy work as its scientific adviser; she and Rios have drifted apart since Coppelius | Okinawa | Jurati, Soji, Rios | canon: PIC 2.01
+- 2400-1-14 | Picard becomes chancellor of Starfleet Academy, an admiral again in all but daily command; he keeps his home at the Château and transports to San Francisco | San Francisco | Picard | canon: PIC 2.01
+- 2400-1-18 | Starfleet Medical reports that Picard's synthetic body ages as his old one would; he takes up riding and fencing again at the Academy | San Francisco | Picard | —
+- 2400-1-22 | Laris and Picard run the vineyard together in Zhaban's absence; she keeps his tea, his diary and his house, and neither speaks of what has grown between them | La Barre | Picard, Laris | canon: PIC 2.01
+- 2400-1-29 | Seven, flying Ranger patrols on the Romulan frontier, comes back to Earth between runs to stay with Raffi | Earth; the frontier | Seven, Raffi | canon: PIC 2.01
+- 2400-2-5 | The freed ex-Borg of the Artifact are settled on a Federation world with medical care and counsellors; Seven speaks for them to Starfleet Medical | Earth | Seven | canon: PIC 2.01
+- 2400-2-12 | Rios and Jurati part badly; her last word to him is that he should never speak to her again | Earth | Rios, Jurati | canon: PIC 2.01
+- 2400-2-15 | The Federation Council formally recognises Coppelius as a protected world, the claim Riker made at Coppelius on 2399-8-26; Soji speaks for the synths before the Council | Coppelius; Paris | Soji | canon: PIC 2.01
+- 2400-2-20 | The Daystrom Institute opens its first synth fellowship; synths from Coppelius study beside organics in Okinawa | Okinawa | — | —
+- 2400-2-26 | Soji leaves on a long envoy tour of Federation and non-aligned worlds to build trust for the synths, speaking to each people in its own tongue; Jurati goes with her | Federation space | Soji, Jurati | canon: PIC 2.01
+- 2400-3-4 | At the Academy Picard reshapes the second-year curriculum and starts to think of rewriting the Kobayashi Maru test | San Francisco | Picard | canon: PIC 2.01
+- 2400-3-10 | Altan Soong dies before finishing his last golem, a synthetic holding Data, Lore, B-4, Lal and his own memories; Starfleet takes his work to Daystrom Station, where the half-made android, M-5-10, guards the vault | Daystrom Station | Altan Soong, Data | canon: PIC 3.06
+- 2400-3-11 | Starfleet completes the new *Stargazer*, the third of the name and the first of her class built with components drawn from research on the Artifact's Borg technology; many officers distrust her for it | Earth | Starfleet Command | canon: PIC 2.01
+- 2400-3-16 | Rios, before taking his ship, hands Seven the *La Sirena*'s codes and her holograms, which she merges into one, Emmet | Earth | Rios, Seven | canon: PIC 2.01
+- 2400-3-20 | Rios takes command of the new *USS Stargazer* (NCC-82893), named for Picard's first command, and gives the *La Sirena* to Seven | Earth | Rios, Seven | canon: PIC 2.01
+- 2400-3-27 | Rios's *Stargazer* sails on her first patrol; Commander Moshe is his first officer, Ensign Kemi at the helm | Federation space | Rios, Moshe, Kemi | canon: PIC 2.01
+- 2400-4-1 | Raffi visits her estranged son Gabe and his family; the door stays open a little wider | Earth | Raffi | —
+- 2400-4-5 | Mars memorials on the fifteenth anniversary of the attack; synths are invited to them for the first time | Mars | Soji | —
+- 2400-4-9 | Raffi, a commander again, is attached to the Academy as an instructor for Starfleet Intelligence and takes Elnor under her wing | San Francisco | Raffi, Elnor | canon: PIC 2.01
+- 2400-4-16 | Frontier Day, the NX-01's launch day, is kept across the fleet; Starfleet Command begins planning the 250th in 2401 as the largest review of ships in its history | Earth | Starfleet Command | canon: PIC 3.09
+- 2400-4-23 | Raffi tutors Elnor in tactical engineering, the course he must pass to become a security officer; he tells her he would make a poor one, since he cannot dissemble | San Francisco | Raffi, Elnor | —
+- 2400-4-30 | Soji's envoys reach the Vulcan and Andorian worlds; trust between synths and organics grows slowly, through talk at table | Vulcan; Andor | Soji, Jurati | canon: PIC 2.01
+- 2400-5-7 | The Fenris Rangers ask Seven back for the summer's work against pirates and slavers along the Romulan border | the frontier | Seven | canon: PIC 2.01
+- 2400-5-12 | Seven goes back to the Rangers in the *La Sirena*; she and Raffi part, Raffi hoping for more than Seven can give, and keep talking by subspace | the frontier | Seven, Raffi | canon: PIC 2.01
+- 2400-5-17 | Seven's Ranger patrols take her along the Romulan border worlds; she carries medicine and runs from no fight | the frontier | Seven | —
+- 2400-5-21 | Starfleet's survey ships report spatial anomalies with tachyon and Hawking-radiation spikes in the outer Beta Quadrant; none is yet explained | Beta Quadrant | — | canon: PIC 2.01
+- 2400-5-28 | First anniversary of the synth ban's repeal; Coppelius opens to Federation visitors under the synths' own rules | Coppelius | Soji | —
+- 2400-6-4 | Elnor ends his first Academy year with top marks in hand-to-hand and poor ones in tactical engineering; Raffi keeps him at his books through the summer | San Francisco | Elnor, Raffi | —
+- 2400-6-8 | Rogue Changelings who refuse the Great Link's peace begin replacing Starfleet officers one by one; their leader Vadic commands the bounty ship *Shrike* | Federation space | Vadic | canon: PIC 3.07
+- 2400-6-13 | Graduation week at the Academy; Picard hands out commissions and dislikes the speeches | San Francisco | Picard | —
+- 2400-6-18 | Romulan Free State patrols and Fenris Rangers clash with Orion slavers along the Neutral Zone; Seven takes a slaver ship's hold of prisoners back to Vashti | Romulan Neutral Zone; Vashti | Seven | —
+- 2400-6-25 | Picard spends the Academy summer at the Château; he and Laris walk the vines every evening | La Barre | Picard, Laris | —
+- 2400-7-1 | Sidney La Forge, nicknamed "Crash" at the Academy for wrecking two shuttles, joins the *Titan-A* as helm ensign | Titan-A | Sidney La Forge | canon: PIC 3.01
+- 2400-7-2 | The *Stargazer* surveys the Beta Quadrant frontier; Rios, never at ease in a Starfleet uniform, keeps his cigars and his Spanish on the bridge | Beta Quadrant | Rios | canon: PIC 2.01
+- 2400-7-9 | Praetor Taris tightens her hold on the Romulan Free State from Nova Roma; the Zhat Vash are hunted out of the fleet | Rator III | Taris | —
+- 2400-7-16 | Starfleet unifies its transporters and ship systems in the Fleet Formation network for the Frontier Day armada | Earth | Starfleet Command | canon: PIC 3.09
+- 2400-7-23 | Seven on the frontier carries medical supplies for the Rangers; pirates now and then try her hold for them | the frontier | Seven | canon: PIC 2.01
+- 2400-7-30 | Chancellor Martok's Empire keeps the peace with the Federation; Klingon and Gorn ships skirmish at the border | Qo'noS | Martok | —
+- 2400-8-6 | Zani writes from Vashti that the refugees there still need the sisters' sword arms; Elnor answers that he will finish at the Academy first | Vashti; San Francisco | Elnor, Zani | —
+- 2400-8-13 | Jurati, tired of the envoy circuit and of herself, drinks more and keeps her love affairs short | Federation space | Jurati | canon: PIC 2.01
+- 2400-8-17 | Raffi, back in Starfleet Intelligence's analysis halls, tracks arms sales on the frontier between Academy duties | San Francisco | Raffi | —
+- 2400-8-21 | Geordi La Forge, commodore at the Fleet Museum on Athan Prime, keeps restoring the *Enterprise-D* in secret, as he has for twenty years | Athan Prime | Geordi | canon: PIC 3.08
+- 2400-8-27 | The Academy's new year opens; Picard welcomes the cadets in the hall that bears the old *Stargazer*'s plaque | San Francisco | Picard | canon: PIC 2.01
+- 2400-9-3 | Seven brings the *La Sirena* to Earth for repairs and Raffi works on the ship with her, wanting her to stay and helping her leave | Earth | Seven, Raffi | —
+- 2400-9-9 | Elnor's second year at the Academy; Picard, his mentor, keeps his distance | San Francisco | Elnor, Picard | canon: PIC 2.01
+- 2400-9-13 | The Federation Council debates a fleet review for the 250th Frontier Day; President Chekov approves the full armada | Paris | Anton Chekov | —
+- 2400-9-17 | Seven leaves Earth again in the mended *La Sirena* for the Rangers; Raffi does not ask her to stay | Earth | Seven, Raffi | —
+- 2400-9-24 | The *Stargazer* is joined to a Starfleet task group with the Excelsior II-class *USS Excelsior* (NCC-42037), Captain Benbassat, for patrols on the Beta Quadrant frontier | Beta Quadrant | Rios | canon: PIC 2.01
+- 2400-10-1 | The vintage comes in at Château Picard: the automated harvesters bring in the grapes, the first full season Picard has worked since his return | La Barre | Picard, Laris | —
+- 2400-10-8 | Soji's tour reaches the Beta Quadrant; she has been on the road eight months and speaks a dozen languages from the heart | Beta Quadrant | Soji, Jurati | canon: PIC 2.01
+- 2400-10-15 | Laris and Picard put up the first wine of his new body's first full season; she labels the bottles | La Barre | Picard, Laris | —
+- 2400-10-22 | Raffi is told she will go with the *Excelsior* in the new year to watch over Elnor, who will make his cadet cruise aboard her | San Francisco | Raffi, Elnor | canon: PIC 2.01
+- 2400-10-29 | The Fenris Rangers lose a ship to Orion raiders near Freecloud; Seven hunts them for a month | Freecloud | Seven | —
+- 2400-11-5 | Jurati, at the Daystrom Institute between envoy journeys, works on synth-organic neural links | Okinawa | Jurati | —
+- 2400-11-11 | The refit Neo-Constitution *USS Titan-A* (NCC-80102-A) sails under Captain Liam Shaw | Earth | Shaw | canon: PIC 3.01
+- 2400-11-15 | Soji speaks to the Romulan refugees on Vashti of synths and Romulans as fellow survivors of the Zhat Vash | Vashti | Soji | —
+- 2400-11-19 | Picard and Raffi talk of the Academy's graduating cadets and of the posts they will take in January | San Francisco | Picard, Raffi | canon: PIC 2.01
+- 2400-11-26 | The Federation Council debates the synths' place in Starfleet; Soji counsels patience | Paris | Soji | —
+- 2400-12-3 | Romulan refugees on Vashti still go short; the Qowat Milat keep order among them | Vashti | Zani | —
+- 2400-12-10 | The *Stargazer* winters on routine patrols; her crew trust Rios more than when she sailed | Beta Quadrant | Rios, Moshe | —
+- 2400-12-15 | Changelings break into Daystrom Station and steal Picard's original body, which holds the Borg's mark | Daystrom Station | Vadic | canon: PIC 3.06
+- 2400-12-19 | The Academy's term ends; postings for January are posted, Elnor's and Raffi's among them | San Francisco | Picard, Elnor, Raffi | —
+- 2400-12-24 | Christmas at the Château; Picard and Laris dine alone; Seven calls Raffi from the frontier | La Barre; the frontier | Picard, Laris, Seven, Raffi | —
+- 2400-12-31 | The year closes quiet: the synths at peace, the Romulans divided, the Borg thought finished, Starfleet preparing the Frontier Day armada | Alpha Quadrant | — | —
+- 2401-1-3 | Soji and Jurati reach Raritan IV in the Beta Quadrant on the Deltan stage of the envoy tour | Raritan IV | Soji, Jurati | canon: PIC 2.01
+- 2401-1-8 | A spatial rift opens near the Beta Quadrant frontier, throwing off tachyons, Hawking radiation and Adler-Lasky temporal radiation | Beta Quadrant | — | canon: PIC 2.01
+- 2401-1-11 | The last harvest of the season at Château Picard; that evening Laris asks Picard why he has chosen to be alone, he nearly kisses her and draws back; alone in the broken solarium, he remembers his mother telling him to look up at the stars | La Barre | Picard, Laris | canon: PIC 2.01
+- 2401-1-12 | Laris tells Picard that things between them cannot stay as they were; he speaks at the Academy of time as the last frontier and honours Elnor, the first wholly Romulan cadet; the cadets take their postings, Elnor and Raffi to the *Excelsior*, and Picard gives Elnor Spock's memoir | La Barre; San Francisco | Picard, Laris, Elnor, Raffi | canon: PIC 2.01
+- 2401-1-12 | Pirates board the *La Sirena* for its Ranger medical supplies; Seven and the hologram Emmet, safety limits off, beat them and beam them off; the rift opens on her screen | the frontier | Seven, Emmet | canon: PIC 2.01
+- 2401-1-12 | Soji toasts a Deltan delegation on Raritan IV; Rios, ordered to the rift, calls Jurati aboard the *Stargazer*; the rift begins to broadcast in many voices a single plea for Picard's help | Raritan IV; Stargazer | Soji, Jurati, Rios, Seven | canon: PIC 2.01
+- 2401-1-12 | Picard drinks with Guinan at her Los Angeles bar; she tells him he has never risked his heart; that night Fleet Admiral Whitley brings him the plea, a request to join the Federation that asks for him alone, and he leaves by shuttle as Laris comes home | Los Angeles; La Barre | Picard, Guinan, Whitley, Laris | canon: PIC 2.01
+- 2401-1-13 | Picard boards the *Stargazer* at the rift; a Borg ship comes through; Seven urges its destruction, Jurati caution; the fleet, the *Excelsior* among it, gathers | the Beta Quadrant rift | Picard, Rios, Seven, Jurati, Raffi | canon: PIC 2.01
+- 2401-1-13 | The Borg send their Queen; her beam cuts the shields and she takes the *Stargazer*'s bridge, stunning the crew and using the ship's Borg-derived systems to reach the fleet's command codes; Picard sets the auto-destruct and, at zero, she tells him to look up | Stargazer | Picard, Rios, Seven, Jurati, Moshe, the Borg Queen | canon: PIC 2.01
+- 2401-1-13 | In an erased timeline: Picard wakes in his house as the Confederation of Earth's most feared general, served by a synth called Harvey; Q, white-haired and failing, tells him it is a penance, not a lesson, and shows him the skulls of Dukat, Martok and Sarek on his trophy wall | La Barre (Confederation) | Picard, Q | canon: PIC 2.01, PIC 2.02
+- 2401-1-13 | Picard, with seconds left, cancels the auto-destruct as he comes back from 2024 to the instant he left: the Queen is Jurati, the head of a Collective of consent four hundred years old, who called him because she needed a friend | Stargazer | Picard, Jurati, Seven, Raffi, Elnor | canon: PIC 2.10
+- 2401-1-13 | A transwarp conduit of unknown makers bursts open in the sector; Picard makes Seven a field captain in command of the *Stargazer*; the fleet, under the Jurati Queen's control by his order, joins its shields to the Borg ship's in a grid and holds; Elnor, brought back by Q, is at his post on the *Excelsior* | the Beta Quadrant rift | Picard, Seven, Jurati, Raffi, Elnor, Kemi, Moshe | canon: PIC 2.10
+- 2401-1-14 | In an erased timeline: on Eradication Day President Annika Hansen, Seven in the Confederation, plays her part; Elnor, caught among Okinawa's insurgents, and Raffi meet Picard at the palace; Jurati finds the caged Borg Queen, who places the break in time in Los Angeles, 2024 | San Francisco (Confederation) | Picard, Seven, Raffi, Elnor, Jurati, the Borg Queen | canon: PIC 2.02
+- 2401-1-14 | In an erased timeline: Picard refuses to execute the Queen on stage; the crew fight their way onto Rios's ship, recalled from the bombardment of Vulcan; the magistrate shoots Elnor, who dies of the wound; the Queen slingshots the ship round the sun into 2024 | Earth; Sol (Confederation) | Picard, Rios, Seven, Raffi, Jurati, Elnor (dies), the magistrate (dies), the Borg Queen | canon: PIC 2.02, PIC 2.03
+- 2401-1-14 | The Jurati Queen asks for provisional membership of the Federation and takes post as guardian at the conduit; the *Stargazer* comes home without Rios, who stayed in 2024 | the Beta Quadrant rift | Jurati, Seven, Picard | canon: PIC 2.10
+- 2401-1-17 | Picard, Seven, Raffi and Elnor drink at Guinan's bar; she shows them a photograph of Rios and Teresa and tells them of the lives they made; Picard goes home and finds Laris packing, the solarium mended; he asks her to stay | Los Angeles; La Barre | Picard, Seven, Raffi, Elnor, Guinan, Laris | canon: PIC 2.10
+- 2401-1-17 | Starfleet lists Captain Rios as lost; his record shows he made his home in the 21st century and died there | Earth | Rios | canon: PIC 2.10
+- 2401-1-24 | Starfleet Command, Seven's report in hand, posts no fleet to the conduit and leaves it to the Jurati Collective's watch | Earth | Seven | canon: PIC 2.10
+- 2401-1-31 | Elnor sails with the *Excelsior*; Raffi with him | Beta Quadrant | Elnor, Raffi | canon: PIC 2.10
+- 2401-2-1 | Picard and Laris are together; Starfleet confirms Seven in its ranks as a commander, her captaincy at the rift having lapsed with the crisis | La Barre; Earth | Picard, Laris, Seven | canon: PIC 2.10; PIC 3.01
+- 2401-2-6 | Worf, a Starfleet Intelligence operative, becomes Raffi's handler on the trail of stolen Daystrom weapons | Federation space | Worf, Raffi | canon: PIC 3.01
+- 2401-2-13 | Raffi goes undercover on the frontier, alone; her letters to Seven grow few | the frontier | Raffi | canon: PIC 3.01
+- 2401-2-20 | Seven joins the *Titan-A* as first officer; Shaw calls her Commander Hansen and not Seven | Titan-A | Seven, Shaw | canon: PIC 3.01
+- 2401-2-27 | Picard settles into his life at the Château with Laris; Academy business keeps him in San Francisco three days a week | La Barre; San Francisco | Picard, Laris | —

@@ -1,0 +1,9 @@
+# The raid on Stannis's camp
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, north, winterfell, ramsay-bolton, stannis, sortie, winter, war
+one-line: Ramsay Bolton rides out of besieged Winterfell with a sortie and burns part of Stannis's snowbound camp before he is driven back inside the walls
+
+date: 305-2-12   where: Stannis's camp in the snow before Winterfell's walls   who: Ramsay Bolton and his riders; Stannis Baratheon and his host, with the Manderly knights who joined him at the Battle of the Ice
+outcome: Part of Stannis's camp and stores are burned; Ramsay is driven back in, and Stannis keeps his lines. It is Ramsay's only sortie against Stannis. On 305-2-16 Roose and Ramsay quarrel in the hall: Roose would wait for Stannis to starve, Ramsay would ride out and finish him. The siege stands until the Battle of Winterfell (305-3-18) (see battle-of-winterfell.md).
+structure: After the Battle of the Ice (305-1-12), where the Freys broke on the lake ice and the Manderly knights turned on them, Stannis fed his host from the Frey wagons and marched on Winterfell, ten days through the snow (see battle-of-the-ice.md). He came before the castle on 305-2-1 and camped in the drifts with no siege engines and too few horses. Inside, Lord Wyman Manderly sent word by a servant that his men would rise when the moment came, and the food in the drifted vaults began to spoil.
+On 305-2-12 Ramsay took a sortie out of Winterfell's gate against the camp. His riders fired tents and stores in the nearest lines, and Stannis's men, rallied, drove them back through the gate. Roose, who had not wanted it, kept the walls after that, and the hunger inside grew: by 305-2-28 the Ryswells and Dustins were eating their horses while Lord Wyman kept his own stores.
+refs: —

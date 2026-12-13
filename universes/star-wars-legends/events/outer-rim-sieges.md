@@ -1,0 +1,8 @@
+# Outer Rim Sieges
+type: event | src: canon | last: s0000 | tags: clone-wars, outer-rim, mygeeto, felucia, saleucami, cato-neimoidia, belderone, sieges
+one-line: the war's last campaign: the Republic besieges the Separatist strongholds of the Outer Rim world by world, until Grievous's strike at Coruscant and Order 66
+
+date: -19-2-1 to -19-5-29 (canon: Ep III)   where: Mygeeto, Felucia, Saleucami, Cato Neimoidia, Belderone, Nelvaan, Serenno, Siskeen, Yag'Dhul, Praesitlyn, Utapau   who: Kenobi, Skywalker, Ki-Adi-Mundi, Bacara, Plo Koon, Aayla Secura, Bly, Barriss Offee, Stass Allie, Neyo, Oppo Rancisis, Quinlan Vos; Grievous, Dooku, Gunray, the Techno Union and Banking Clan
+outcome: By 19 BBY Month 4 the Confederacy is pinned to its Rim fortresses; Grievous answers by raiding Coruscant; the sieges end in the Jedi generals' deaths at Order 66 and the Separatist Council's at Mustafar
+structure: Six theatres open in 19 BBY Month 1 (-19-2-1): Mygeeto under Ki-Adi-Mundi's marines; Felucia under Secura and Offee; Saleucami, where Rancisis and Vos break the caldera fortress after five months; Serenno, Siskeen, Yag'Dhul and Praesitlyn. Kenobi and Skywalker hunt Grievous and the Separatist leadership: Cato Neimoidia falls and Gunray flees (-19-4-19); Belderone, where Grievous escapes behind a refugee convoy (-19-4-29); Nelvaan (-19-5-12); Tythe (-19-5-16). With the Republic stretched to the Rim, Grievous jumps through the Deep Core to Coruscant (-19-5-20). The last sieges are being won when the clones turn on their generals (-19-5-29) (canon: same; timeline_clone-wars_19.md).
+refs: Clone Wars (2003); Labyrinth of Evil; Revenge of the Sith; timeline_clone-wars_19.md

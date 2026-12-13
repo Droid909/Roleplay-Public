@@ -1,0 +1,8 @@
+# Liberation of Klatooine
+type: event | src: canon | last: s0000 | tags: klatooine, hutts, slavery, lost-tribe-of-sith, freedom-flight, treaty-of-vontor
+one-line: Sith raiders desecrate the Fountain of the Ancients; a Jedi-and-Lando hearing upholds the Hutts' treaty, but the Klatooinians rise anyway and throw off the Hutts
+
+date: 44-2-14 to 44-2-19 (canon: Allies)   where: Fountain of the Ancients, Derelkoos Desert; Treema; Klatooine   who: Vyn Holpur, Leeha Faal, Darima Kedari, Jaina, Lando, the Hutts
+outcome: Holpur and the Starstalker's crew are executed; the Treaty of Vontor is judged unbroken, but the Klatooinians rise across the planet; slave revolts spread through the galaxy behind the Freedom Flight.
+structure: For more than twenty-five thousand years the Klatooinians served the Hutts in return for the Hutts' guard on the wintrium Fountain, a glassy plume grown over ages in a crater, ringed by a kilometer where no machine may go. Taalon coveted it. When the Jedi-Sith fleet left to wait outside the Maw, he left two frigates behind; on Faal's order Holpur's crew stormed the Fountain, cut wintrium with lightsabers and killed guards, losing the Saber Kaara. Hutt ships answered the treaty call, crippled the Starstalker and boxed in the Winged Dagger. Four days later Jaina and Lando arrived, and Chancellor Kedari asked them to judge. Faal swore Holpur acted alone; he did not deny it. They condemned him and ruled that the Hutts, still poor from the Vong war, had done all they could. The planet rose before the ruling was known. Daala's footage of the hearing later became blackmail against Jag.
+refs: canon: Allies; Vortex

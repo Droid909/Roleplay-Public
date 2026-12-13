@@ -1,0 +1,8 @@
+# Battle of Nam Chorios (44 ABY)
+type: event | src: canon | last: s0000 | tags: nam-chorios, crystal-valley, abeloth, lost-tribe-of-sith, jedi, stealthx, callista-ming, theran-listeners
+one-line: in a droch-infested pumping station and the skies above, Luke frees Callista's spirit from Abeloth while Jedi StealthXs ambush the Sith flotilla
+
+date: 44-5-10 (canon: Conviction)   where: Crystal Valley pumping station and the Chorios system   who: Luke, Ben, Vestara; Abeloth; Valin and Jysella Horn; Tola Annax's Sith; Gavar Khai's flotilla; the Jedi StealthX wing (Jaina, Zekk, Raynar)
+outcome: Callista Ming freed into the Force; Nenn dead by his own hand; Abeloth escapes in Ship, weaker than ever; the Horns and the Theran Listeners freed; Luke's X-wing shot down, Luke saved by Jaina and Zekk
+structure: Luke has Vestara call her Sith in while the hidden StealthXs wait. In the morning the three go below Crystal Valley, where Oldtimers lie in Abeloth's dream among the droch tanks; Valin, mad again, meets them; Abeloth comes as Callista. Luke lets Callista share her memories with him, then uses mnemotherapy to tear her spirit out of Abeloth. Nenn, her vessel, stabs himself. Annax's Sith attack both sides; Vestara kills a tsil, whose death shock stuns every Force user, and Abeloth flies off in Ship. Gavar Khai's frigates, which had seized the orbital gun platforms but not Herkan Base, are ambushed by Gray and Gold StealthX squadrons. Raynar's shadow bomb hurts Ship; Herkan Base, set to fire on Jedi, shoots Luke down; Abeloth escapes the system and offers Khai an alliance.
+refs: canon: Conviction

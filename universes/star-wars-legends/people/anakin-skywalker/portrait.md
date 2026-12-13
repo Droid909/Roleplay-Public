@@ -1,0 +1,7 @@
+# Anakin Skywalker — portrait
+type: dossier | src: canon | last: s0000 | tags: coruscant, jedi-order, sith, galactic-empire, vader, portrait
+one-line: how Anakin and then Vader look, sound and carry themselves
+
+At nine he is a sun-browned slave boy of Mos Espa in a patched tunic, all questions and engines (canon: Ep I). Grown, he stands 1.88 m, sandy-blond, with blue eyes that go yellow when rage takes him, a scar by the right eye and, from Geonosis on, a cybernetic right forearm under a glove (canon: fandom Anakin_Skywalker/Legends). He is quick and impatient, cocky with Obi-Wan, tender with Padmé, blunt to the point of rudeness with the Council. When a friend is at risk he disobeys without a second thought. He is the best pilot in the Order and a born mechanic who fixes things to calm himself. Under it all runs the fear of loss, sharpened by the Tusken massacre he keeps hidden.
+
+As Vader he is 2.02 m and 136 kg of black armour, cape and skull-like mask, every limb prosthetic, each breath a steady mechanical rasp that announces him before he enters (canon: fandom). He speaks slowly, deeply and formally, and seldom. Failure is sentenced on the spot, as Admiral Ozzel learns at Hoth. He hunts Jedi as an obsession, Kenobi above all, tortures captives whether or not they have anything to give, and holds love to be weakness. His blade, blue in the Order, is red after; the suit has slowed him, so he fights with heavy two-handed strokes and the weight of his reach (canon: same).

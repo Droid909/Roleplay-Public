@@ -1,0 +1,8 @@
+# Winn's plot against Bareil (2369)
+type: event | src: canon | last: s0000 | tags: bajor, vedek-assembly, kai-election, deep-space-nine, assassination, school
+one-line: Vedek Winn stirs DS9's Bajorans against Keiko O'Brien's school to lure her rival Vedek Bareil to the station to be shot
+
+date: 2369-12-28 to 2369-12-31 (canon: DS9 1.20)   where: Deep Space 9 (Promenade, school, Bajoran shrine, runabout pads); Bareil's monastery, Bajor   who: Winn Adami, Bareil Antos, Neela, Benjamin Sisko, Keiko O'Brien, Miles O'Brien, Kira Nerys, Odo, Jadzia Dax, Aquino
+outcome: Bareil survives; Neela is arrested and will not name Winn; nothing is proved against Winn; the station's Bajorans and Starfleet staff come closer, and Kira tells Sisko she trusts him.
+structure: Before dawn on 2369-12-28 Neela, O'Brien's Bajoran assistant, kills Ensign Aquino, who caught her rigging a runabout pad for her escape, and leaves his body in a conduit to be burned; that morning she alters Odo's security console. Winn arrives and calls Keiko's science of the wormhole blasphemy. On 12-29 vendors refuse O'Brien, Winn's boycott empties the school but for five children, Bareil declines to help Sisko before the election, and Bajoran crew refuse duty. On 12-30 orthodox vedeks arrive, O'Brien finds the tampering, and a bomb burns the empty school; Winn tells Neela to go on without escape. On 12-31 O'Brien finds her hidden route; Bareil comes to the school to call for peace beside Winn; Sisko sees Neela draw a phaser and tackles her as she fires.
+refs: DS9 1.20 "In the Hands of the Prophets"; timeline_ds9-s1_2369_b.md

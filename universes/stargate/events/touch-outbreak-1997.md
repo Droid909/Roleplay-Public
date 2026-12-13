@@ -1,0 +1,8 @@
+# The Touch outbreak (1997)
+type: event | src: canon | last: s0000 | tags: sgc, quarantine, fraiser, land-of-light, 1997
+one-line: a histamine-fed madness carried home from P3X-797 turns SG-3 and most of the SGC savage until Fraiser finds the antihistamine cure
+
+date: 1997-3-15 to 1997-3-19   where: P3X-797: the dark forest and the sunlit Land of Light; SGC, locked down   who: SG-1; Col. Makepeace's SG-3 (Lt Johnson first to turn); Capt. Janet Fraiser; Hammond; High Councillor Tuplo, his daughter Melosha, Leedora; the Touched of the forest
+outcome: the base dosed and the lockdown lifted; the Touched of the Land of Light darted, brought in and returned to their families with medicine; Fraiser's first great save
+structure: 3-15 SG-1 and SG-3 are attacked by savage folk in the forest, then walk into the Land of Light, where Tuplo explains the cursed are driven into the dark; Melosha falls sick → 3-16 at the SGC Johnson attacks Teal'c; SG-3 turns one man at a time; Carter, infected, tries to seduce O'Neill; the mountain is sealed and cut off → 3-17 O'Neill, jealous, attacks Jackson and is sedated; Jackson and Teal'c, still well, go back for a sample from the Untouched; Leedora refuses Teal'c, and the Touched carry Jackson off into the forest → 3-18 Fraiser sees the sickness feeds on histamine and that her allergy pills and Jackson's protected them; she doses O'Neill overnight with Teal'c on guard → 3-19 O'Neill wakes clean; the base is dosed; SG-1 goes back with tranquilliser darts, brings down the Touched, Jackson among them, and hands Melosha to her father and Leedora's father to her
+refs: S1E05; timeline_1997_sg1a.md

@@ -1,0 +1,5 @@
+# Shifthold
+type: item | src: canon | last: s0000 | tags: irurx, pirates, savere, runsblud, bloodtear, ship, alchemy, ceria springwalker, revine
+one-line: the uncanny ship of Irurx the Writhing Alchemist
+
+Irurx's ship answers to no power, not even Roshal. In 5621-8: dark green moss-grown wood, sails not of cloth, lower decks of experiments the Siren shuns (8.53 FH; 8.59 H). Later: a squat two-masted black brigantine under pristine white sails, moving without sail or oar, hull rippling; masked mutated victims crew it, cheap catapults throw alchemical flasks (Interlude – The Competition). As dangerous as a Terandrian flagship, it hatches flying creatures (9.64 BH). On 5621-8-13 it came to Runsblud wanting a thousand healing potions (8.53 FH). On 8-15, Bloodtear's Drowned Night, Ceria Springwalker dined aboard, saw the hold and bluffed her way off (8.57 H; 8.58 PFH). From 8-16 it sailed upriver beside Savere's army marching on Tiqr (8.59 H). On 5621-14-4 Irurx offered Bloodtear potions to pirates joining him against the Terandrian fleets (9.41 Pt. 3).

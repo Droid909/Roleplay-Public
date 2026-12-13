@@ -1,0 +1,9 @@
+# The rise of the Faith Militant
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, kings-landing, faith-militant, sparrows, high-sparrow, cersei, lancel, loras, faith-of-the-seven
+one-line: Cersei restores the Faith Militant to the High Sparrow; its armed Sparrows sack the city's brothels and seize Ser Loras Tyrell
+
+date: 301-3-5 to 301-3-8 (canon: GoT 5.04)   where: King's Landing: the Great Sept, the brothels and taverns, the Red Keep's yard   who: Cersei, the High Sparrow, Lancel Lannister and the Faith Militant; Loras and Margaery Tyrell, Tommen; Olyvar
+outcome: The Faith is armed again for the first time since King Maegor; Loras is imprisoned to be judged for buggery; Tommen cannot free him; Margaery sends for Olenna. The inquest that follows takes Margaery too (301-5-5), and in time Cersei herself (301-5-28) (see inquest-of-loras-tyrell.md, arrest-of-cersei-lannister.md) (canon: GoT 5.04, 5.06, 5.07).
+structure: On 301-2-18 Sparrows caught the High Septon in Littlefinger's brothel and drove him naked through the streets; Cersei had the High Septon jailed instead of the Sparrow and, at her word, the High Sparrow was raised in his place (canon: GoT 5.03).
+On 301-3-5 she gave him more: Tommen would lift the old Targaryen ban and let the Faith have its swords again. On 301-3-6 the Faith Militant, with the seven-pointed star cut into their brows, smashed idols, poured out wine in the taverns and sacked the brothels while the City Watch looked on; in Littlefinger's house they beat a man found with a man, and Olyvar fled. On 301-3-8 Lancel's men took Loras in the Red Keep's yard. Margaery wept to Tommen, and Tommen went to the Sept to demand his release and was turned back by Sparrows at the doors while the crowd jeered him as a bastard born of incest (canon: GoT 5.04).
+refs: canon: GoT 5.03, 5.04, 5.06, 5.07

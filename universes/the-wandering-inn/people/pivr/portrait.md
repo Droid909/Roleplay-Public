@@ -1,0 +1,13 @@
+# Pivr — portrait
+type: dossier | src: canon | last: s0000 | tags: antinium, flying-antinium, revalantor, prognugator, liscor, portrait
+one-line: what Pivr, the Flying Antinium's Revalantor, is like to see, hear and endure, and how the other Antinium judge him
+
+Pivr is smaller than Tersk, the Armored Hive's Prognugator, but hard to overlook. He stands hunched, his body built for the two arms that wield the paired daggers on his belt, and on his back he carries two pairs of jade-coloured wings, which he fans out at every chance to show them off. His head bears four sets of multi-faceted eyes. He was bred to make acid: bile leaks from his mandibles when he is agitated, he can spit poison, and his breath carries its unmistakable smell. He moves constantly, striding about or fanning his wings when he is meant to stand still, and he speaks in a shrill, buzzing voice (3.23 L; 3.34; 4.13 L; Antinium Wars Pt. 4; wiki).
+
+He is proud of his Hive past reason. His Queen and her Flying Antinium are the greatest of Antinium in his eyes, he is smug about what they did in the Second Antinium War, which ended before he was made, and he will not believe an Antinium army could lose to a Goblin. He announces himself, introduces his warriors as something to be witnessed, and interrupts his betters to make announcements. He obeys his own Queen's orders over Xrn's, though Xrn commands the delegation, and pushes on even when she orders him silent. He has a gift for ignoring any question he or his Queen would rather not hear (3.23 L; 3.34; Antinium Wars Pt. 3–4).
+
+He holds Individuals in contempt and looks for faults: on meeting Klbkch his first words asked whether his Queen was breeding unauthorised forms, and before the Free Queen he belittled her four named Individuals as low-level and demanded a formal plan. When surprised, he sputters venom (3.23 L; 3.34).
+
+Yet he is brave, and he is not without feeling for other Antinium. When Xrn told how Tallis destroyed her army, the rest kept quiet and Pivr, eyes ablaze, asked how the Antinium had won. Wounded in the Free Hive's dungeon war, he came out of it subdued and asked that the Free Hive not stand against such a danger by itself (Antinium Wars Pt. 4; 4.26 M).
+
+Almost no one likes him. The Free Queen likens him to a sack of pus and daydreams of letting the Flesh Worms have him; Xrn calls him a pestilential larva, and the Grand Queen finds him as distasteful as she does; Klbkch finds him not worth the syllables of his name; Pawn is cheered to hear he failed; Xrn and Tersk count him a failure as a Revalantor. His own Queen values him: he brings her meat to eat from, and he believes she loves him, and so everyone must (3.34; 4.07; 4.13 L; 5.54; wiki).

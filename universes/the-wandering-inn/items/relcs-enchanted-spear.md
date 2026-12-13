@@ -1,0 +1,5 @@
+# Relc's enchanted spear
+type: item | src: canon | last: s0000 | tags: relc, liscor army, spear, weapon, anti-magic, embria, bearclaw, erin, tamaroth, manus, spearmaster
+one-line: Relc's enchanted anti-magic army spear
+
+Relc carried an enchanted spear as a [Sergeant] in Liscor's army, left it with the army when he joined the Watch, then wanted it back (4.12, 5620-16). Its enchanted tip shears through flesh. By 5621-3 he fights with it again (Interlude – Embria); on 5621-4-21 its tip cut a ray of Isceil's fire breath from the air (6.58). After Bearclaw's gang ambushed him off duty 5621-5-28, Embria held it and brought it to the inn at sunrise next day (Interlude – The Gecko of Illusions; 7.28). Frozen in 5621-7, Erin conjured it in her dream-world; Tamaroth absorbed it and her memory of it (8.11 E (Revised)). At 5621-8-23 Relc fights with it, an anti-magic spear; one taken from a Manus [Spearmaster] he gave the Antinium (9.00). In 5622 Amerys Retoiber destroyed it (Interlude – Halfseekers Pt. 8).

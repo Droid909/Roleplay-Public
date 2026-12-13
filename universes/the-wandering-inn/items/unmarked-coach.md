@@ -1,0 +1,5 @@
+# Unmarked Coach
+type: item | src: canon | last: s0000 | tags: underworld, djinni, karsaeu, ryoka griffin, fierre, coach, assassins guild, merlilon, circle of thorns
+one-line: a secret underworld coach, a bound Djinni's body
+
+A fast magic carriage of the underworld and Assassins' Guild: the bound Djinni Karsaeu-Dequoa's disguised body. It runs on four, six or eight wheels, flies, answers only the Unsigned Card. Its outside changes; inside, sixteen sit on neutral ground, no names, violence or theft, conjured fare; riders need approval (Interlude – Carriages and Conversations; Interlude – The Competition). Merlilon of the Circle of Thorns secretly ran it for paying riders to rival Magnolia Reinhart's carriage (Interlude – Paradigm Shift (Pt. 1)). On 5621-6-2 to 6-4 Ryoka Griffin and Fierre rode toward First Landing with the [Trapmaster Assassin] Sithorn; Fierre drank Teriarch's panacea aboard (7.37). On 6-5 he drove Ryoka, Fierre and Salamani to Reizmelt overnight, free (7.44); on 13-7, night, with Ryoka aboard, he caught Valeterisa midair (9.38 TV Pt. 2).

@@ -1,0 +1,13 @@
+# The Battle of the Redwyne Straits
+type: event | src: canon | last: s0000 | tags: reach, arbor, redwyne-straits, naval, battle, euron, silence, ironborn, redwyne, hightower, sorcery, aeron
+one-line: Euron's fleet falls on the combined Redwyne and Hightower fleet at dusk; his captives go into the sea from his prows, fire takes the Redwyne galleys from below the waterline, and the Reach's fleet is destroyed, 305-2-11
+
+date: 305-2-11; the fleets meet 305-2-9   where: the Redwyne Straits, between the Arbor and the Reach's coast   who: Euron Greyjoy on the Silence and his fleet from the Shield Islands; Aeron Damphair and Falia Flowers lashed to the Silence's prow; Lord Paxter Redwyne's fleet; Ser Baelor Hightower's Oldtown galleys
+outcome: The Redwyne fleet burns; Paxter Redwyne escapes on a single burned galley and Baelor Hightower brings home a remnant of his galleys. The Reach has no fleet, and the sea road to Oldtown and the Arbor is open to Euron.
+structure:
+- **Before.** From the Shield Islands Euron raided up the Mander (304-9-25), took Oakenshield and Lord Hewett's bastard daughter Falia Flowers as a salt wife (304-10-4), burned Ryamsport and Vinetown on the Arbor (304-10-17), raided its southern shore (304-11-10) and seized Redwyne wine cogs at sea (canon: TWOW The Forsaken). The Redwyne fleet, held in the Narrow Sea since the Blackwater, was released by Kevan and sailed for home round Dorne on 304-11-14; Lord Paxter left King's Landing by road on 305-1-5 to take command.
+- **The fleets join.** Baelor Hightower's galleys sailed from the Whispering Sound on 305-1-25. On 305-2-9 the Redwyne fleet came round the Arbor's southern cape and met them, and two hundred sail went north into the Straits after the ironborn.
+- **The prow, 305-2-10.** Euron put on Valyrian steel plate and a new iron crown, showed them to Aeron in the hold, and had Aeron and the naked, tongueless Falia lashed to the Silence's prow (canon: TWOW The Forsaken).
+- **The battle, 305-2-11.** Euron fell on the Reach's fleet at dusk. His captives were thrown into the sea from his prows, and fire took the Redwyne galleys from below the waterline as if the sea itself burned. Paxter's fleet burned.
+aftermath: Paxter came into Oldtown on one burned galley on 305-2-14, and the city learned its fleet was gone; Mace Tyrell wept for his bannerman's ships when the news reached King's Landing (305-2-18). On 305-2-24 Euron's men landed on the Arbor and took Lord Paxter's castle at Ryamsport and the vineyards from end to end. On 305-3-24 Euron's fleet entered the Whispering Sound (see siege-of-oldtown.md).
+refs: canon: TWOW The Forsaken; —

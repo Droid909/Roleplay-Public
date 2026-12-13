@@ -1,0 +1,8 @@
+# Miyazaki hostage crisis
+type: event | src: canon | last: s0000 | tags: uss-miyazaki, furies, venari-ral, starfleet-academy, war-college, starbase-j19-alpha, omega-47
+one-line: Furie pirates seize cadets on a training wreck while the Venari Ral sack Starbase J19-Alpha for Omega-47
+
+date: 3195-12-8 (SFA 1.06)   where: the *Miyazaki* in the Sector 0041 graveyard; Starbase J19-Alpha   who: Nahla Ake, Zeeren Kelrec, Charles Vance, Tomov, Caleb Mir, B'Avi, Jay-Den Kraag, SAM, Kyle Jokovich, Tarima Sadal, Genesis Lythe, Nus Braka, N'Duwo Skra
+outcome: Tomov and B'Avi killed, SAM wounded, Tarima Sadal comatose; the Furies dead; the Venari Ral take J19-Alpha's Omega-47 and weapons research; Braka becomes the most wanted man in the quadrant
+structure: Academy and War College cadets restored the *Miyazaki*'s power in record time; then N'Duwo Skra's cloaked Furies boarded, claimed salvage and demanded thirty thousand bars of latinum, blocking transport and comms. Tomov died so the cadets could seal the bridge, where SAM and B'Avi woke the ship's computer. Vance had Ake call in Nus Braka, who had driven the Furies from Sector 119: for an end to Federation dilithium to Taygeta I he told them the Furies could not bear high sound, and the *Sargasso* came from J19-Alpha with a sonic weapon. Tarima Sadal, the only link through the jamming, reached Caleb by telepathy; the cadets restarted the singularity drive. The probe showed the cloaked ship was Venari Ral: Braka and Skra were partners. B'Avi died shielding Caleb; Tarima tore out her inhibitor and her mind killed the Furies. Meanwhile six Venari Ral ships sacked the unguarded J19-Alpha and massacred its staff.
+refs: SFA 1.06, SFA 1.09

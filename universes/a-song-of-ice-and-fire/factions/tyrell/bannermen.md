@@ -1,0 +1,30 @@
+# House Tyrell — bannermen
+type: dossier | src: canon | last: s0000 | tags: tyrell, reach, bannermen, roster, highgarden
+one-line: Every house sworn to Highgarden: seat, sigil, words, its lords and heirs 281–308, and its part in Robert's Rebellion, the War of the Five Kings and the last war.
+
+The Reach is the realm's granary and its largest host: some 80,000 foot and horse at full muster, with the Redwyne fleet besides. Many Reach houses are older than the Tyrells, who were only stewards to the Gardener kings, and the Hightowers, Florents and Rowans never forget it. Cards for houses marked * are in factions/.
+
+## Great vassals
+- **Hightower*** — the Hightower at Oldtown; a white stepped tower crowned with fire on grey; We Light the Way. Lord Leyton both eras, old by 301 and rarely leaving his tower; heir Ser Baelor Brightsmile. His brother Ser Gerold, Lord Commander of the Kingsguard, dies at the Tower of Joy 283-6-17; his daughter Alerie is Mace's wife, Lynesse fled to Lys with Jorah Mormont 293. 282: Oldtown men at Ashford and the siege of Storm's End. 301–304: Renly's, then the crown's. 305: Euron takes Battle Isle; Leyton and his daughter Malora are sacrificed under the Hightower 305-4-13 and Ser Baelor is lord. 306-8-2: Baelor opens Oldtown and swears to Daenerys. 307-8-15: aye for Bran.
+- **Redwyne*** — the Arbor; a burgundy cluster of grapes on blue; Ever the Vintage. Lord Paxter both eras; heirs the twins Horas and Hobber; Desmera. 282–283: his fleet closes Storm's End. 301: Renly's. 302–305: the crown's; Paxter master of ships 304-9-10. Euron burns the Arbor's towns 304-10 and the Redwyne fleet in the Redwyne Straits 305-2-11, and takes the Arbor 305-2-24. 307: to Bran.
+- **Tarly*** — Horn Hill; a striding huntsman on green; First in Battle. Lord Randyll both eras; Samwell disinherited 297; heir Dickon. 282-5-18 beats Robert at Ashford. 301: Renly's van. 302-9-6: at the Blackwater. 304–306: the crown's; Randyll holds the crown's half of the Reach, takes Bitterbridge 305-7-19 and 306-4-17. Randyll and Dickon refuse to kneel after the Battle of the Ferry Landing and Daenerys burns them 306-5-11; Lady Melessa shuts Horn Hill. Samwell is Grand Maester from 307-8-29.
+- **Florent*** — Brightwater Keep; a fox's head in a ring of blue flowers on gold; Flourish and Bloom. Lord Alester both eras; Ser Axell, his brother, Stannis's man. 282: at the siege of Storm's End. 301-12: for Renly, then for Stannis with Selyse 302-5; Axell killed at the Blackwater 302-9-6; Tywin strips the house 302-10 and Brightwater has a Tyrell castellan; Melisandre burns Alester on Dragonstone's shore 303-5-8; Selyse hangs herself on the Kingsroad 305-6-15.
+- **Rowan*** — Goldengrove on the Mander's upper reach; a golden tree on green; Beneath the Gold, the Bitter Steel. Lord Mathis (born 250) both eras, stout and sober; his wife Bethany is a Redwyne. 282: at Ashford and Storm's End. 301: counsels Renly at Bitterbridge. 302–305: the crown's; with Mace at Storm's End 304. 305-5: goes over to Aegon with Highgarden; holds the siege lines before King's Landing 306-3-24 until Olenna sends him home 306-4-6. 307: to Bran.
+- **Oakheart*** — Old Oak; three green oak leaves on gold; Our Roots Go Deep. 282: Lord Edgerran; 301: Lady Arwyn, his widow; her son Ser Arys of the Kingsguard killed in Dorne 304-5-15. Loyal to Highgarden in every war; for Aegon 305-5 and Daenerys 306-4.
+- **Fossoway of Cider Hall*** — Cider Hall on the Mander; a red apple on gold; A Taste of Glory. Lord Caswell Fossoway both eras; his cousin Ser Tanton. **Fossoway of New Barrel**, a green apple on gold, the branch split off in 209; Ser Jon holds it 301–308 and is husband of Janna Tyrell. 282: at Ashford. 301: Renly's. 302-9-6: in the Tyrell charge at the Blackwater. 305-5: the green Fossoways go over to Aegon with Highgarden. 307: both branches swear to Bran.
+- **Ashford** — Ashford on the Cockleswent; a white chevron and sun on orange; Our Sun Shines Bright. Lord Ashford both eras; the battle of 282-5-18 is fought under his walls.
+
+## Lesser lords
+- **Mullendore** (Uplands), **Crane** (Red Lake), **Beesbury** (Honeyholt, beehives on yellow), **Caswell** (Bitterbridge on the Mander, where Renly holds his camp 302), **Cuy** (Sunflower Hall), **Costayne** (Three Towers), **Peake** (Starpike), **Merryweather** (Longtable), **Ambrose**, **Meadows** (Grassy Vale), **Bulwer** (Blackcrown), **Vyrwel** (Darkdell), **Varner**, **Graceford** (Holyhall), **Norcross**, **Osgrey** (Standfast): lords of a few hundred to two thousand; follow Highgarden in every war. Lord Owen Merryweather is Aerys's Hand to 282-4-20, exiled to Myr after.
+- **The Shield Islands**: **Hewett** (Oakenshield), **Serry** (Southshield), **Grimm** (Greyshield), **Chester** (Greenshield); the coast guard against ironborn reavers. Victarion's Iron Fleet takes all four 304-9-4 to 304-9-6, and Euron gives them to his own captains 304-9-10.
+- **Tyrell kin**: Garth the Gross, Lord Seneschal, and Moryn, Lord Commander of Oldtown's watch, Mace's uncles; both dead before 301.
+
+## The tally by war
+- **282–283**: every Reach house for Aerys; Tarly wins at Ashford; Mace and Redwyne besiege Storm's End until 283-4-20; all pardoned.
+- **301–302**: the whole Reach for Renly; after 302-5 the Florents go to Stannis and the rest to the Lannister alliance; the Blackwater 302-9-6.
+- **303–305**: crown allies; Reach grain feeds King's Landing; Euron takes the Shields, the Arbor and Battle Isle 304-9 to 305-4; the family dies in the Great Sept 305-3-9, and Highgarden goes over to Aegon 305-5; Tarly holds for Cersei.
+- **306**: Aegon dies at the Wendwater 306-4-3; Highgarden bends to Daenerys 306-4-20 and is never sacked; the Tarlys burn 306-5-11; Oldtown opens 306-8-2.
+- **307–308**: Willas feeds the realm through the Long Night and says aye for Bran 307-8-15; Garlan is master of coin.
+
+## In play
+Reach lords are courteous, well fed and keenly aware of precedence; a Rowan will tell a guest within an hour that the Tyrells were stewards. Every hall has a minstrel. Grain is spoken of the way northerners speak of snow.

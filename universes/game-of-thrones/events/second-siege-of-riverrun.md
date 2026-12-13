@@ -1,0 +1,9 @@
+# The second siege of Riverrun
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, siege, riverrun, riverlands, tully, frey, lannister, blackfish, edmure-tully, jaime, brienne
+one-line: The Blackfish retakes Riverrun; the Freys and then Jaime besiege it, and Edmure, threatened with his son's death, orders it opened; the Blackfish dies fighting
+
+date: 301-12-28 to 302-2-9 (canon: GoT 6.06–6.08)   where: Riverrun and the siege lines round it   who: Brynden Tully (the Blackfish) and the Tully garrison; Lothar Frey, Black Walder Rivers and the Frey host, with Edmure Tully as hostage; Jaime Lannister, Bronn and the Lannister host; Brienne of Tarth, Podrick Payne
+outcome: Riverrun falls 302-2-9 and the Blackfish dies; Brienne and Podrick escape by boat; Edmure goes back to the Twins in chains (302-2-12) and a Frey garrison holds the castle; Jaime cows the Blackwoods (302-3-8) and the Riverlands are quiet by autumn's end (canon: GoT 6.08, 6.10).
+structure: On 301-12-18 the Blackfish came down from the hills with Tully loyalists and took Riverrun back from its Frey garrison by night. Walder Frey raged and on 301-12-28 sent his sons back to besiege it, with Edmure to hang before the walls; the same day Tommen sent Jaime with the Lannister host (canon: GoT 6.06).
+Jaime came on 302-2-6, took the siege from Lothar, and parleyed: the Blackfish said the castle held two years' food and would cost him thousands. On 302-2-9 Brienne reached the lines, sent by Sansa for the Tully men; Jaime gave her until nightfall, and the Blackfish refused her. That night Jaime told Edmure he would catapult Edmure's infant son into the castle if he did not help. Edmure went to the gate as its lord and ordered it opened and the garrison to yield. The Blackfish sent Brienne and Podrick away by water and died fighting the Lannisters in the castle; Jaime watched Brienne row off and raised a hand (canon: GoT 6.07, 6.08).
+refs: canon: GoT 6.06, 6.07, 6.08, 6.10

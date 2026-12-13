@@ -1,0 +1,11 @@
+# Ysara Byres — portrait
+type: dossier | src: canon | last: s0000 | tags: izril, nobility, byres, merchant, silver, bloodfields, liscor, portrait
+one-line: how the Silver Merchant looks, talks and acts, and what she did at the Bloodfields
+
+Ysara is a woman in her mid-thirties who does not look like a northern noble's daughter. Her hair is indigo, a colour a [Magical Painter] keeps fresh for her; a red jade and gold earring hangs from one ear; gold vines and a silver ship are tattooed along her arm and shoulder. Her eyes are silver-brown and her hands are calloused from the sword. Until the Bloodfields she wore an ancient longsword of silver alloy with a leather-wrapped hilt and her house's silver Dragon and shield on it (1.55 R).
+
+She travels the South as a merchant, often alone, her stock in Chests of Holding: silver plate, silverware, weapons and alchemical silver. On the road in 5620-12 she rode with a mixed caravan of merchants, guards and Gnoll traders, eighteen Silverfang warriors bound for Liscor travelling ahead of it, and she was going there to see her sister Yvlon. She had once humiliated the merchant Buleth's guard leader in a duel (1.55 R).
+
+She talks plainly and warmly. When she sees a Runner heading into the Bloodfields she rides after her, tries [Hear Me Out], and when words fail she kicks and wrestles her, both of them tumbling into grass that cuts like paper. Afterward, behind a wagon, she speaks to Ryoka as one misfit to another: technically a [Lady] of a minor northern house, she knows what it is not to fit, and she warns that regrets grow; she offers to take her north. She remembers names, calling up the Silverfangs she knows with [Contact Memory] (1.55 R).
+
+In danger she gives orders and then puts herself in front. When the Bloodfields wake she has the wagons abandoned and the caravan run, and saves Buleth's face from a moth. Gashed at the collarbone and missing the web of one hand, she still calls on her house in the name of the Silver Dragon and duels a Watchertree with [Quicksilver Cut], taking a root through her sword-shoulder while Ryoka carries Claudeil out. Her heirloom blade shatters in the root, and she plants the hilt there. Claudeil, healed, is to swear on a truth stone and work off his debt to the merchants, and she decides not to go north that winter (1.55 R).

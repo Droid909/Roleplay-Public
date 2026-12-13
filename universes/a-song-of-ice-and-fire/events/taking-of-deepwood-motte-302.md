@@ -1,0 +1,10 @@
+# The taking of Deepwood Motte (302)
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, north, wolfswood, deepwood-motte, glover, ironborn, asha-greyjoy, sybelle-glover, war-of-the-five-kings
+one-line: Asha Greyjoy's ironborn storm the Glover seat of Deepwood Motte by night and take Lady Sybelle Glover and her children hostage
+
+date: 302-5-6 (canon: ACOK Theon IV)   where: Deepwood Motte, the Glovers' timber castle on a hill in the wolfswood   who: Asha Greyjoy and the crews of thirty longships, Qarl the Maid, Tris Botley; Lady Sybelle Glover, her children, and the thin garrison left while Galbart and Robett Glover were south with Robb
+outcome: The ironborn hold Deepwood Motte for two years with Lady Sybelle and her children as hostages. Asha leaves it under a garrison for the kingsmoot (304-1-28) and returns (304-3-29); Stannis takes it from her by night on 304-5-4, and she becomes his prisoner (see taking-of-deepwood-motte-304.md) (canon: ACOK Theon IV; ADWD The Wayward Bride).
+structure: At Pyke on 302-2-12 Balon gave Asha thirty longships and Deepwood Motte as her part of his war on the North. She sailed from the islands on 302-4-8 for the coast below the wolfswood (canon: ACOK Theon III).
+On the night of 302-5-6 her men came up from the shore and stormed the castle: a motte-and-bailey of timber with a log palisade, its lords and fighting men away in the Riverlands. They took it with few losses and seized Lady Sybelle Glover and her children (canon: ACOK Theon IV).
+On 302-6-16 Asha rode to Winterfell, now Theon's, with a few men and no help for him, mocked his twenty and told him a castle he could not hold was no prize, and rode back to Deepwood on 302-6-18 (canon: ACOK Theon V). She held it through 303 against the wolfswood clans and the Glover men in the hills, and laughed off Ramsay's letter and the strip of her brother's skin sent with it (303-4-2) (canon: ADWD The Wayward Bride).
+refs: canon: ACOK Theon III, IV, V; ADWD The Wayward Bride; GoT 2.08

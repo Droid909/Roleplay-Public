@@ -1,0 +1,8 @@
+# Harry's hearing before the Wizengamot
+type: event | src: canon | last: s0000 | tags: year-five, wizengamot, fudge, dumbledore, bill, statute-of-secrecy, draconia
+one-line: Fudge tries Harry before the full court for a Patronus cast before a Muggle, with Bill Weasley keeping the record
+
+date: 2002-8-12, eight o'clock (canon: OotP 7-8)   where: Courtroom Ten, Ministry of Magic; the Atrium   who: Harry Potter, Cornelius Fudge, Dolores Umbridge, Amelia Bones, Bill Weasley (scribe), Albus Dumbledore, Arabella Figg, Arthur Weasley, Hollis Truitt (gallery), about fifty Wizengamot members; afterwards Lucius and Draconia Malfoy
+outcome: cleared by a majority; Fudge and Umbridge humiliated; Dumbledore will not meet Harry's eye; Bill has recorded his brother's friend's trial without once looking up.
+structure: Moved at the last minute to an earlier hour and to the old dungeon court, as for a criminal trial. The charge is Section 13 of the Statute of Secrecy, a Patronus before a Muggle; Harry, twenty-two, answers for himself. Dumbledore arrives late with the witness, Mrs Figg, and the law on self-defence in mortal danger; Amelia Bones, honest, is impressed that Harry can cast a corporeal Patronus and hears the Dementors for what they were. MACUSA's envoy Hollis Truitt watches from the gallery and notes who votes how. Leaving, Harry sees Lucius come out of Fudge's office with Draconia, whom he has brought to learn how the Ministry is worked; she asks Harry whether the Dementors were very frightening, and Lucius makes a donation to St Mungo's sound like a threat (canon: OotP 7-9).
+refs: OotP 7-9; people william-weasley, amelia-bones, hollis-truitt, draconia-malfoy; factions wizengamot; timeline_2002-03_1

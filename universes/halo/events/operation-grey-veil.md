@@ -1,0 +1,8 @@
+# Operation GREY VEIL
+type: event | src: canon | last: s0000 | tags: grey-veil, heian, spartan-ii, odst, prophet, forerunner-ruins, 2544
+one-line: Cal-141 and four ODSTs drop on Heian to kill a minor Prophet at an ancient ruin; the Prophet dies and so does Cal
+
+date: 2544-5-13 to 2544-5-14 (canon: Halo Legends, The Babysitter)   where: Heian, a Covenant logistics world; swamp, waterfalls and ruins older than the Covenant   who: Spartan-II Cal-141; ODSTs Master Sergeant Cortez, Dutch, O'Brien (sniper), Checkman; the destroyer Kronstadt; a minor Prophet; a Jiralhanae chieftain, Sangheili Honor Guards, Unggoy
+outcome: The Prophet killed by O'Brien from over two miles; Cal and Checkman dead; Cal's helmet chip of the ruins reaches Halsey, who dates them before any human civilisation; Covenant logistics in the sector disrupted.
+structure: ONI learns a Prophet will inspect Heian's ruins; his death will cripple the sector's supply base. Kronstadt fires the team's pods; Checkman dies in the upper atmosphere. Cal pulls O'Brien's pod out of a swamp. Moving north through the ruins taking pictures, they hit an Unggoy patrol with a chieftain; Cal catches its hammer meant for O'Brien, takes its eye and throws it over a waterfall. At the sniping point, two minutes before the Prophet arrives, the chieftain returns; Cal shoves O'Brien clear and takes the hammer; Dutch kills it. They find Cal is a young woman; she orders O'Brien to take the shot, which he does; she gives Cortez her chip for Halsey and dies. Back on Kronstadt the ODSTs turn on an Army specialist who mocks her.
+refs: Halo Legends, The Babysitter; Halopedia Operation:_GREY_VEIL, Cal-141

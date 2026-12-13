@@ -1,0 +1,221 @@
+# Timeline — Middle-earth: Second Age
+type: timeline | src: canon | last: s0000 | tags: second-age, numenor, lindon, eregion, rings-of-power, last-alliance
+
+Anchor: SA 1 follows the War of Wrath's end (FA 590, `timeline_FA.md`); SA 3441 ends with Sauron's overthrow and TA 1 follows (`timeline_TA.md`). Months and days are Stewards' Reckoning numbers (calendar.json). Canon gives this age's years in Appendix B, Unfinished Tales' Númenórean lines and The Fall of Númenor's compiled chronology. `TY` = tolkiengateway Timeline/Second_Age; other refs are tolkiengateway page names. Kings of Númenor appear with sceptre-taking and death; births only for figures a scene may meet. Event entries: `events/`.
+Format: `- Y-M-D | event | where | who | src`
+
+## Lindon and the founding of Númenor (SA 1–1000)
+- 1-1-1 | Eönwë tells the Edain gathered on the Harlindon shore that the Valar will raise them a land in the sea; Elros named their lord | Harlindon | Eönwë, Elros, the Edain | canon: Silm "Akallabêth"; timeline_SA_1-32.md
+- 1-9-1 | Lindon founded: Gil-galad High King at Forlond, Círdan Lord of the Grey Havens, Galadriel and Celeborn lords of Harlindon; the Edain camped on the gulf's south shore, building ships under Círdan | Lindon, Mithlond | Gil-galad, Círdan, Elrond, Elros, Galadriel, Celeborn | TY; timeline_SA_1-32.md; events/founding-of-lindon.md
+- 2-12-5 | Eönwë sails into the West from Mithlond, his teaching of the Edain done | Mithlond | Eönwë | —
+- 20-9-1 | Half the Edain fleet launched; Edain crews trained on the gulf; Elrond goes as herald to Belegost and Nogrod | Mithlond, Ered Luin | Círdan, Elrond, Elros | —
+- 32-6-15 | The Edain sail from Mithlond following the Star of Eärendil, a hundred and fifty ships with Elvish helmsmen; landfall in the eastern firth 32-7-4 | Mithlond, Númenor | Elros, Círdan, the Edain, some Drúedain | TY; timeline_SA_1-32.md; events/voyage-to-numenor.md
+- 32-9-1 | Elros crowned Tar-Minyatur on the hill of Armenelos; the King's House begun | Armenelos | Elros | TY
+- 40-9-1 | Dwarves of the Blue Mountains begin removing to Khazad-dûm; Belegost's halls half-emptied | Khazad-dûm, Ered Luin | Durin's folk, Broadbeams and Firebeards | TY
+- 50-9-1 | Elros's tower raised in the King's House; a pair of eagles from the Meneltarma nest at its top; the first Erukyermë on the Hallow | Armenelos, Meneltarma | Elros | canon: UT "A Description of Númenor"
+- 61-9-1 | Vardamir Nólimon born, Elros's eldest; Tindómiel, Manwendil and Atanalcar after him | Armenelos | Elros, Vardamir | canon: UT "The Line of Elros"
+- 82-9-1 | The Edain's passage to Númenor ends; the Valar bid Círdan carry no more; Men left in Eriador stay | Númenor, Mithlond | Círdan, the Edain | TY
+- 100-9-1 | Rómenna's first quays and Andúnië's fishing-haven built; the Edain fill the Mittalmar and Emerië with sheep | Rómenna, Andúnië | Elros | —
+- 125-9-1 | The first white ships of the Eldar of Eressëa put in at Eldalondë with gifts of trees and flowers | Eldalondë | Elros | canon: UT "A Description of Númenor"
+- 150-9-1 | Lindon's riders clear the last Orc-holds of the northern Ered Luin | Ered Luin | Celeborn, Elrond | —
+- 192-9-1 | Amandil born, son of Vardamir | Armenelos | Vardamir, Amandil | canon: UT "The Line of Elros"
+- 225-9-1 | Celebrimbor's forges at Forlond teach Dwarves of Belegost the Noldor's glass-craft; the road over the Ered Luin repaired | Forlond, Ered Luin | Celebrimbor | —
+- 250-9-1 | Númenor's first ships of their own building sail the island's coasts; none yet cross to Middle-earth | Rómenna | the Edain | —
+- 275-9-1 | Green-elves of the old seven rivers pass east over the mountains into Eriador in numbers | Lindon, Eriador | the Laiquendi | —
+- 300-9-1 | Celebrían born to Galadriel and Celeborn at Harlond | Harlond | Galadriel, Celeborn, Celebrían | people/celebrian.md
+- 325-9-1 | Oropher and Harlindon's Sindar grow cold toward Forlond; many build homes in the beech-woods south of Harlond, away from the Noldor | Harlindon | Oropher | —
+- 350-9-1 | Elendil born, son of Amandil, later Tar-Elendil | Armenelos | Elendil (Tar-Elendil) | canon: UT "The Line of Elros"
+- 375-9-1 | Elros grants the Bëorian and Hadorian houses their lands across the six regions; the Hyarastorni and Emerië settled | Númenor | Elros | —
+- 400-9-1 | Elros, past 450, still rides the island; the Council of the Sceptre meets yearly at Armenelos | Armenelos | Elros | —
+- 442-9-1 | Elros dies aged 500 and is laid in the Noirinan; Vardamir takes and at once yields the sceptre; Tar-Amandil King | Armenelos, Noirinan | Elros, Vardamir, Tar-Amandil | TY
+- 471-9-1 | Vardamir dies | Armenelos | Vardamir | canon: UT "The Line of Elros"
+- 500-9-1 | Sauron stirs again in the East; Morgoth-worship spreads among Men | Middle-earth, the East | Sauron | TY
+- 521-9-1 | Silmariën born, eldest child of Elendil the King's Heir | Armenelos | Silmariën | TY
+- 543-9-1 | Meneldur born, son of Elendil | Armenelos | Meneldur | canon: UT "The Line of Elros"
+- 575-9-1 | Rumour of a dark lord in the East reaches Lindon from Dwarves of Khazad-dûm; Gil-galad sends Elrond to the Misty Mountains to look | Lindon, Khazad-dûm | Gil-galad, Elrond | —
+- 590-9-1 | Tar-Elendil King | Armenelos | Tar-Elendil, Silmariën | TY
+- 600-9-1 | Vëantur's ship Entulessë makes the first Númenórean landfall at Mithlond; Men of Eriador meet the crew at the Tower Hills | Mithlond, Emyn Beraid | Vëantur, Gil-galad, Círdan | TY
+- 603-9-1 | Tar-Amandil dies | Armenelos | Tar-Amandil | canon: UT "The Line of Elros"
+- 625-9-1 | Silmariën weds Elatan of Andúnië | Andúnië | Silmariën, Elatan | canon: UT "The Line of Elros"
+- 630-9-1 | Valandil born, son of Silmariën, first Lord of Andúnië | Andúnië | Silmariën, Valandil | TY
+- 650-9-1 | Vëantur sails to Mithlond every few years; Númenórean grain and wine traded for Elvish glass at the south quays | Mithlond | Vëantur | —
+- 675-9-1 | Lindon's Noldor and the Dwarves of Khazad-dûm open trade on the old road through Eriador; mithril first seen in Forlond | Eriador, Forlond | Celebrimbor, Durin's folk | —
+- 700-9-1 | Aldarion born to Meneldur and Almarian, Vëantur's daughter; Galadriel and Celeborn cross the mountains and dwell by Lake Nenuial, lords of the Elves of Eriador | Armenelos, Nenuial | Meneldur, Aldarion, Galadriel, Celeborn | canon: UT "Concerning Galadriel and Celeborn"
+- 725-9-1 | Aldarion's first voyage to Mithlond with Vëantur; home in 727; friendship with Gil-galad and Círdan begins | Mithlond | Aldarion, Vëantur, Gil-galad | TY; events/voyages-of-aldarion.md
+- 735-9-1 | Aldarion sails south past the Gwathló to the Bay of Belfalas; home 739 with Gil-galad's gifts for Meneldur | Gwathló, Belfalas | Aldarion | TY
+- 740-9-1 | Tar-Meneldur King; Silmariën passed over by the old law | Armenelos | Tar-Meneldur | TY
+- 750-6-1 | Eregion founded by Noldor out of Lindon near the West-gate of Khazad-dûm for the mithril; Ost-in-Edhil begun; Galadriel and Celeborn come down from Nenuial to it; Oropher crosses the mountains to Greenwood and is taken as king at Amon Lanc | Eregion, Greenwood | Galadriel, Celeborn, Celebrimbor, Oropher | TY
+- 750-9-1 | Aldarion founds the Guild of Venturers, its hall the ship Eämbar off Rómenna | Rómenna | Aldarion | TY
+- 751-9-1 | Tar-Elendil dies | Armenelos | Tar-Elendil | canon: UT "The Line of Elros"
+- 771-9-1 | Erendis born in the Westlands | Mittalmar | Beregar, Erendis | canon: UT "Aldarion and Erendis"
+- 775-9-1 | Eregion's friendship with Khazad-dûm sworn; a road built from Ost-in-Edhil to the West-gate | Eregion, Khazad-dûm | Celebrimbor, Galadriel, Durin's folk | canon: Silm "Of the Rings of Power"
+- 800-6-1 | Aldarion proclaimed King's Heir at a spring feast in Armenelos, where Erendis first sees him; he sails at once and founds Vinyalondë at the Gwathló mouth | Armenelos, Vinyalondë | Aldarion, Meneldur, Erendis | TY; places/lond-daer/800_883.md
+- 806-9-1 | Aldarion home, and away again; back 816 | Armenelos, Vinyalondë | Aldarion | events/voyages-of-aldarion.md
+- 824-9-1 | Aldarion sails against Meneldur's wish; Erendis grieves | Rómenna | Aldarion, Erendis | events/voyages-of-aldarion.md
+- 829-9-1 | Aldarion returns to find Rómenna's yards closed by Meneldur's order and sails again with three ships for fourteen years | Rómenna | Aldarion, Meneldur | canon: UT "Aldarion and Erendis"
+- 843-9-1 | Aldarion home; Vinyalondë found overthrown by the sea and plundered; the yards reopened | Rómenna, Vinyalondë | Aldarion | canon: UT "Aldarion and Erendis"
+- 858-9-1 | Aldarion betrothed to Erendis | Armenelos | Aldarion, Erendis | TY
+- 863-9-1 | Aldarion sails on a voyage of six years in Hirilondë; Vinyalondë wholly ruined | Rómenna, Vinyalondë | Aldarion | canon: UT "Aldarion and Erendis"
+- 869-9-1 | Aldarion home; the first shadow on the voyages to Middle-earth | Armenelos | Aldarion, Meneldur | TY
+- 870-6-15 | Aldarion weds Erendis in spring | Armenelos | Aldarion, Erendis | TY
+- 873-9-1 | Ancalimë born | Armenelos | Aldarion, Erendis, Ancalimë | TY
+- 877-9-1 | Aldarion sails in Hirilondë against Erendis's will | Rómenna | Aldarion, Erendis | canon: UT "Aldarion and Erendis"
+- 882-9-1 | Aldarion returns after five years with Gil-galad's letter of the shadow in the East; Erendis has gone to Emerië with Ancalimë; they part | Armenelos, Emerië | Aldarion, Erendis, Gil-galad | TY
+- 883-9-1 | Tar-Aldarion King; Meneldur abdicates | Armenelos | Tar-Aldarion | TY
+- 892-9-1 | Ancalimë proclaimed Heir; the law changed to admit the eldest child | Armenelos | Tar-Aldarion, Ancalimë | TY
+- 900-9-1 | Amdír's queen sails West from Mithlond with an Orc-arrow's wound that will not heal | Lórinand, Mithlond | Amdír | people/amdir.md
+- 925-9-1 | Tar-Aldarion's ships carry timber, men and shipwrights to Lindon; his works at Vinyalondë begun again and gnawed by the sea | Lindon, Vinyalondë | Tar-Aldarion, Gil-galad | canon: UT "Aldarion and Erendis"
+- 942-9-1 | Tar-Meneldur dies | Armenelos | Meneldur | canon: UT "The Line of Elros"
+- 950-9-1 | Oropher moves his people north from Amon Lanc to be farther from the Dwarves and from Lórinand | Greenwood | Oropher | people/oropher.md
+- 975-9-1 | Ancalimë lives at Emerië and Hyarastorni, mocking her suitors; Erendis ages alone | Emerië | Ancalimë, Erendis | canon: UT "Aldarion and Erendis"
+- 985-9-1 | Erendis drowns at Rómenna | Rómenna | Erendis | TY
+- 1000-6-1 | Sauron, alarmed by Númenor's growing power, chooses Mordor and begins Barad-dûr | Mordor | Sauron | TY
+- 1000-9-1 | Ancalimë weds Hallacar son of Hallatan | Emerië | Ancalimë, Hallacar | TY
+- 1003-9-1 | Anárion born, son of Ancalimë | Armenelos | Ancalimë, Anárion | canon: UT "The Line of Elros"
+- 1025-9-1 | Lindon's riders find Orc-hosts gathering in the Misty Mountains under a new will | Misty Mountains | Elrond | —
+- 1050-9-1 | Sauron's Orcs and Men of the East labour at Barad-dûr and the Morannon; Khazad-dûm closes its East-gate at night | Mordor, Khazad-dûm | Sauron, Durin's folk | —
+- 1075-9-1 | Tar-Ancalimë first Ruling Queen; Aldarion resigns the Sceptre | Armenelos | Tar-Ancalimë, Tar-Aldarion | TY
+- 1098-9-1 | Tar-Aldarion dies | Armenelos | Aldarion | TY
+- 1100-9-1 | Tar-Ancalimë lets the havens in Middle-earth lapse and sends Gil-galad no aid; Vinyalondë a ruin tended by a few Venturers | Armenelos, Vinyalondë | Tar-Ancalimë | canon: UT "Aldarion and Erendis"
+- 1125-9-1 | Eregion's smiths at the height of their craft; Celebrimbor lord of the Mírdain | Ost-in-Edhil | Celebrimbor | —
+- 1150-9-1 | The road from Ost-in-Edhil to the West-gate paved; Elf and Dwarf masons work it side by side | Eregion | Celebrimbor, Durin's folk | —
+- 1174-9-1 | Súrion born, son of Anárion | Armenelos | Anárion, Súrion | people/tar-surion.md
+- 1175-9-1 | Narvi, a mason of twenty-four, begins the West-gate doors with Celebrimbor | West-gate of Khazad-dûm | Narvi, Celebrimbor | people/narvi.md
+
+## The Rings and the War with Sauron (SA 1200–1701)
+- 1195-7-1 | The Doors of Durin finished by Narvi, with Celebrimbor's ithildin | West-gate of Khazad-dûm | Narvi, Celebrimbor | people/narvi.md
+- 1200-6-1 | Annatar, Lord of Gifts, comes to Lindon and is refused by Gil-galad and Elrond; turned from the West-gate on Narvi's counsel, he goes to Eregion and is welcomed by the Gwaith-i-Mírdain | Lindon, Ost-in-Edhil | Sauron (Annatar), Gil-galad, Elrond, Celebrimbor | TY; systems/rings-of-power.md
+- 1200-9-1 | Númenóreans begin building lasting havens on the coasts | Lond Daer, the coasts | Númenóreans | TY
+- 1280-9-1 | Tar-Anárion King | Armenelos | Tar-Anárion | TY
+- 1350-9-1 | The Mírdain set aside Galadriel and Celeborn; Galadriel and Celebrían go through Khazad-dûm to Lórinand; Celeborn will not pass under the mountain and stays in Ost-in-Edhil; Celebrimbor leads the smiths alone | Eregion, Lórinand | Galadriel, Celebrían, Celeborn, Celebrimbor | UT
+- 1394-9-1 | Tar-Súrion King | Armenelos | Tar-Súrion | TY
+- 1430-9-1 | Durin III King in Khazad-dûm | Khazad-dûm | Durin III | people/durin-iii.md
+- 1500-4-1 | The Great Rings begun in the House of the Mírdain under Annatar; the first of the Seven finished at loëndë, the Nine in Úrimë, the last of the Seven in Yavannië; Annatar departs for Mordor Yavannië 12; Celebrimbor gives the first of the Seven to Durin III at the West-gate, Ringarë 1; the Nine and six of the Seven kept in the treasury | Ost-in-Edhil, West-gate | Celebrimbor, the Gwaith-i-Mírdain, Sauron, Durin III | TY; timeline_SA_1500-1501.md; events/forging-of-the-rings.md
+- 1556-9-1 | Tar-Telperiën Queen | Armenelos | Tar-Telperiën | TY
+- 1574-9-1 | Tar-Súrion dies | Armenelos | Tar-Súrion | people/tar-surion.md
+- 1590-9-1 | Celebrimbor alone completes the Three: Vilya, Nenya, Narya | Ost-in-Edhil | Celebrimbor | TY
+- 1600-6-1 | Sauron forges the One in Orodruin; Barad-dûr complete; Celebrimbor perceives him and the Elves take off their rings; Celebrimbor seals six of the Seven in a hidden vault; Sauron proclaims himself openly | Orodruin, Barad-dûr, Eregion | Sauron, Celebrimbor | TY
+- 1600-9-1 | Glorfindel returns from the West; the Blue Wizards Rómestámo and Morinehtar come east | Lindon, the East | Glorfindel, Rómestámo, Morinehtar | TY
+- 1605-9-1 | Sauron gathers armies in the East for Eriador; the two Blue Wizards work against him there | the East | Sauron, the Blue Wizards | TY
+- 1693-9-1 | War of the Elves and Sauron begins; the Three hidden; Celebrimbor gives Vilya and Narya to Gil-galad and Nenya to Galadriel | Eregion, Lindon, Lórinand | Celebrimbor, Gil-galad, Galadriel | TY
+- 1695-6-15 | Sauron's host passes Calenardhon and the Gap and turns north on Eregion, a force left at Tharbad; Celeborn's sortie beats the first wave and falls back on Ost-in-Edhil; Gil-galad sends Elrond with a host and asks Númenor for aid | Eregion, Tharbad, Lindon | Sauron, Celeborn, Elrond, Gil-galad | War_of_the_Elves_and_Sauron
+- 1697-6-15 | Ost-in-Edhil falls; Celebrimbor's last stand at the House of the Mírdain; Calimdur slain at the treasury door and the Nine taken; Celebrimbor captured and under torment yields the six of the Seven, not the Three; slain by arrows and his body borne as Sauron's banner | Ost-in-Edhil | Celebrimbor, Sauron | War_of_the_Elves_and_Sauron; events/sack-of-eregion.md
+- 1697-8-1 | Durin III's Dwarves and Amroth's Elves strike Sauron's rear; Elrond escapes north and founds Imladris; the Doors of Durin shut; Eregion laid waste | Khazad-dûm, Imladris, Eregion | Elrond, Durin III, Amroth, Sauron | War_of_the_Elves_and_Sauron
+- 1699-9-1 | Sauron overruns Eriador save Imladris, besieged, and Lindon behind the Lhûn | Eriador | Sauron, Elrond, Gil-galad, Círdan | TY
+- 1700-3-15 | Minastir's great fleet under Ciryatur enters the Gulf of Lhûn; a squadron sent on to Lond Daer; the Lhûn crossed 3-25 | Mithlond, the Lhûn | Ciryatur, Gil-galad, Círdan | canon: App. B; UT; timeline_SA_1700-1702.md
+- 1700-4-20 | Sauron beaten at Sarn Ford; the siege of Imladris lifted; his retreat burns Minhiriath and Enedwaith | Sarn Ford, Minhiriath | Gil-galad, Ciryatur, Elrond, Sauron | UT
+- 1700-6-15 | Battle of the Gwathló at Tharbad: Ciryatur in front, the Lond Daer force in the rear; Sauron's host destroyed, he escapes east with his bodyguard | Tharbad, the Gwathló | Ciryatur, Gil-galad, Sauron | UT; events/battle-of-the-gwathlo.md
+- 1701-6-1 | Sauron's last companies broken on the Entwash in eastern Calenardhon; he flees into Mordor; Eriador free | Calenardhon, Mordor | Gil-galad, Ciryatur, Sauron | TY
+- 1701-9-1 | First Council of the Wise and of the Elves at Imladris: Imladris the eastern stronghold; Vilya to Elrond, vice-regent in Eriador; Narya to Círdan; Galadriel and Celeborn go to Belfalas | Imladris | Gil-galad, Elrond, Círdan, Galadriel, Celeborn, Ciryatur | UT; events/first-council-of-the-wise.md
+- 1701-12-5 | Ciryatur home; Númenor keeps garrisons at Lond Daer and a stone fort at Tharbad | Armenelos, Lond Daer, Tharbad | Ciryatur, Tar-Telperiën, Minastir | —
+- 1702-11-1 | Minastir begins his tower on the hill of Oromet to watch the West | Oromet | Minastir | UT
+- 1714-9-1 | Durin III dies | Khazad-dûm | Durin III | people/durin-iii.md
+- 1725-9-1 | Elves sail West from Mithlond in numbers after the war; Lindon thinner, Imladris busier; Eressëan ships still come to Andúnië | Mithlond, Imladris, Andúnië | Círdan, Elrond | —
+- 1731-9-1 | Telperiën yields the Sceptre and dies; Tar-Minastir King | Armenelos | Tar-Minastir, Tar-Telperiën | UT
+- 1750-9-1 | Númenórean farms and forts spread along the coasts of Minhiriath and Enedwaith; coastal Men taught and fed, and taxed | Lond Daer, the coasts | Tar-Minastir | —
+- 1775-9-1 | Sauron, quiet toward the West, gathers the Men of Rhûn and Harad under him; Mordor's forges rekindled | Mordor, Rhûn, Harad | Sauron | Silm "Akallabêth"
+
+## Númenor's pride (SA 1800–3261)
+- 1800-9-1 | Númenor begins founding dominions on the coasts, not only havens; Sauron extends his power east; the shadow first falls on Númenor; Atanamir born | Lond Daer, the coasts, Mordor | Tar-Minastir, Sauron | canon: App. B
+- 1825-9-1 | Sauron begins to give the Nine to mighty Men: kings of the East and South, sorcerers, and three great lords of Númenor | Mordor, the East | Sauron | Silm "Of the Rings of Power"
+- 1850-9-1 | Ciryatan, King's Heir, presses for a war-fleet and strongholds; Minastir grieves for the Eldar and watches from Oromet | Armenelos, Oromet | Tar-Minastir, Ciryatan | UT
+- 1869-9-1 | Ciryatan forces his father to yield; Tar-Ciryatan King; a great royal fleet built | Armenelos | Tar-Ciryatan, Tar-Minastir | UT
+- 1873-9-1 | Tar-Minastir dies | Armenelos | Tar-Minastir | UT
+- 1900-9-1 | Ciryatan's ships bring wealth out of Middle-earth; coastal Men pay tribute in gold, grain and labour | the coasts, Rómenna | Tar-Ciryatan | UT
+- 1925-9-1 | Númenórean ships seldom call at Mithlond; Gil-galad's letters to Armenelos grow cool and few | Lindon, Armenelos | Gil-galad, Tar-Ciryatan | —
+- 1950-9-1 | Sauron's dominion fixed over Rhûn and Harad; Men there worship him as king and god | Rhûn, Harad | Sauron | Silm "Akallabêth"
+- 1975-9-1 | Númenórean captains first use the great haven of Umbar for ships bound to Harad | Umbar | Númenóreans | —
+- 2000-9-1 | Imladris and Lindon at peace and quiet; Elrond's house a place of lore; Galadriel and Celeborn at Edhellond | Imladris, Lindon, Edhellond | Elrond, Gil-galad, Galadriel | —
+- 2029-9-1 | Tar-Atanamir the Great King; Ciryatan yields | Armenelos | Tar-Atanamir, Tar-Ciryatan | UT
+- 2035-9-1 | Tar-Ciryatan dies | Armenelos | Tar-Ciryatan | UT
+- 2050-9-1 | Atanamir speaks openly against the Ban and the Doom of Men; great tombs begin to rise in Armenelos | Armenelos | Tar-Atanamir | Silm "Akallabêth"
+- 2075-9-1 | Messengers from the Valar come to Númenor; Atanamir and most of his people refuse their counsel | Armenelos | Tar-Atanamir | Silm "Akallabêth"
+- 2100-9-1 | Eressëan ships come more seldom; the Elf-friends and the King's folk begin to stand apart | Andúnië, Armenelos | Tar-Atanamir | UT
+- 2125-9-1 | Tribute-lords of Númenor rule wide coastlands of Harad; Sauron draws back inland before them | Harad, the coasts | Tar-Atanamir, Sauron | —
+- 2150-9-1 | Atanamir keeps the Prayers in form only; Ancalimon, the Heir, sits in Council at a hundred and sixty | Armenelos, Meneltarma | Tar-Atanamir, Ancalimon | —
+- 2175-9-1 | Wraiths seen in Middle-earth: Ring-bearing kings who no longer die and no longer quite live | the East, Harad | the Nine | —
+- 2200-9-1 | Atanamir, old and failing, will not yield the Sceptre | Armenelos | Tar-Atanamir | UT
+- 2221-9-1 | Tar-Atanamir dies in his dotage, first king to refuse to yield; Tar-Ancalimon King | Armenelos | Tar-Atanamir, Tar-Ancalimon | UT
+- 2251-9-1 | The King's Men forsake the Elven tongues; the Faithful become a party apart under the Lords of Andúnië; the Nazgûl first appear | Númenor; Middle-earth | Tar-Ancalimon, the Nine | TY
+- 2280-9-1 | Umbar made a great fortress of Númenor | Umbar | Tar-Ancalimon | TY; places/umbar/second-age.md
+- 2300-9-1 | Faithful ships sail to Lindon to speak with the Elves, and south seeking a haven of their own | Mithlond, Anduin | the Faithful | UT
+- 2325-9-1 | Faithful captains choose the Sirith's mouth on Anduin; the first quays and a hall | Pelargir | the Faithful | —
+- 2350-9-1 | Pelargir built, chief haven of the Faithful | Pelargir | the Faithful | TY; places/pelargir/second-age.md
+- 2375-9-1 | Umbar's lords take tribute from Near Harad; Pelargir trades fairly with the Men of Lebennin | Umbar, Pelargir | — | —
+- 2386-9-1 | Tar-Ancalimon dies; Tar-Telemmaitë King, lover of silver, who sends ever for mithril | Armenelos | Tar-Telemmaitë | UT
+- 2425-9-1 | The King's Men build tombs and seek elixirs; the Faithful honour the Valar quietly in the west of the island | Armenelos, Andúnië | — | —
+- 2475-9-1 | Sauron's Nine ride openly in the East; Mordor's power grows behind the Ephel Dúath | Mordor | Sauron, the Nine | —
+- 2526-9-1 | Tar-Telemmaitë dies; Tar-Vanimeldë Queen, who cares for music, not rule | Armenelos | Tar-Vanimeldë | UT
+- 2575-9-1 | Herucalmo, the Queen's husband, rules in her name | Armenelos | Herucalmo, Tar-Vanimeldë | UT
+- 2637-9-1 | Vanimeldë dies; Herucalmo seizes the sceptre as Tar-Anducal over their son | Armenelos | Tar-Anducal, Alcarin | UT
+- 2657-9-1 | Tar-Anducal dies; Tar-Alcarin King | Armenelos | Tar-Alcarin | UT
+- 2700-9-1 | Númenórean forts line the coasts from Lond Daer to Umbar; Pelargir stays apart | the coasts | Tar-Alcarin | —
+- 2737-9-1 | Tar-Calmacil King, a great captain who wins wide coastlands; the King's Men call him Ar-Belzagar | Armenelos | Tar-Calmacil | UT
+- 2775-9-1 | Calmacil's armies push inland from Umbar and the southern havens | Harad | Tar-Calmacil | UT
+- 2798-9-1 | Sauron withdraws from the coasts before Númenor's might | Middle-earth | Sauron | TY
+- 2825-9-1 | Tar-Ardamin (Ar-Abattârik) King | Armenelos | Tar-Ardamin | UT
+- 2850-9-1 | The White Tree neglected in the King's court; the Faithful tend its fruits in Andúnië | Armenelos, Andúnië | — | —
+- 2875-9-1 | Elves of Eressëa come now only secretly to Andúnië's shore | Andúnië | the Faithful | Silm "Akallabêth"
+- 2899-9-1 | Ar-Adûnakhôr King, first to take a royal name in Adûnaic, "Lord of the West"; Elvish shunned at court; the Faithful persecuted | Armenelos | Ar-Adûnakhôr | UT; Silm "Akallabêth"
+- 2925-9-1 | Adûnakhôr's spies watch Andúnië; Eressëan ships cease | Andúnië | Ar-Adûnakhôr | Silm "Akallabêth"
+- 2960-9-1 | The Elven tongues no longer taught; the Faithful speak them only at home | Númenor | Ar-Adûnakhôr | TY
+- 2962-9-1 | Ar-Zimrathôn King | Armenelos | Ar-Zimrathôn | UT
+- 3000-9-1 | The Meneltarma's Prayers seldom kept; tribute-ships fill Rómenna and Umbar | Númenor, Umbar | Ar-Zimrathôn | —
+- 3033-9-1 | Ar-Sakalthôr King | Armenelos | Ar-Sakalthôr | UT
+- 3035-9-1 | Inziladûn born, son of Gimilzôr and Inzilbêth of Andúnië's house | Armenelos | Inziladûn | UT
+- 3044-9-1 | Gimilkhâd born, Inziladûn's brother | Armenelos | Gimilkhâd | UT
+- 3075-9-1 | Inzilbêth teaches her elder son Elvish and the old ways in secret; Gimilkhâd is his father's | Armenelos | Inzilbêth, Inziladûn, Gimilkhâd | Silm "Akallabêth"
+- 3102-9-1 | Ar-Gimilzôr King; the Faithful moved from the west to Rómenna and watched | Armenelos, Rómenna | Ar-Gimilzôr | UT; Silm "Akallabêth"
+- 3117-9-1 | Míriel born; Elves forbidden Númenor and their tongues outlawed | Armenelos | Ar-Gimilzôr, Míriel | TY
+- 3118-9-1 | Pharazôn born, son of Gimilkhâd | Armenelos | Ar-Pharazôn | UT
+- 3119-9-1 | Elendil born | Rómenna | Amandil, Elendil | TY
+- 3150-9-1 | Gimilzôr would leave the Sceptre to Gimilkhâd; the law of Elros forbids it | Armenelos | Ar-Gimilzôr, Gimilkhâd | Silm "Akallabêth"
+- 3177-9-1 | Tar-Palantir King, taking a Quenya name again; he repents, restores the Faithful's honour and tends the White Tree; Gimilkhâd's party rises; civil strife; the prophecy of the Tree and the Line | Armenelos | Tar-Palantir, Gimilkhâd | TY; Silm "Akallabêth"
+- 3200-9-1 | Tar-Palantir climbs Minastir's tower on Oromet to look for a sail from the West; none comes | Oromet | Tar-Palantir | Silm "Akallabêth"
+- 3209-9-1 | Isildur born | Rómenna | Elendil, Isildur | TY
+- 3219-9-1 | Anárion born | Rómenna | Elendil, Anárion | TY
+- 3225-9-1 | Pharazôn leads Númenor's wars in Middle-earth and wins great wealth and fame | the coasts, Harad | Pharazôn | Silm "Akallabêth"
+- 3243-9-1 | Gimilkhâd dies; Pharazôn comes home and gives gifts freely, and the people love him | Armenelos | Gimilkhâd, Pharazôn | UT; Silm "Akallabêth"
+- 3255-9-1 | Tar-Palantir dies of grief; Pharazôn weds Míriel against her will and seizes the sceptre as Ar-Pharazôn | Armenelos | Ar-Pharazôn, Tar-Míriel | TY
+- 3258-6-1 | Sauron names himself King of Men and threatens to drive Númenor into the sea; Ar-Pharazôn arms three years | Mordor, Armenelos | Sauron, Ar-Pharazôn | Silm "Akallabêth"
+- 3261-14-10 | Ar-Pharazôn lands at Umbar and marches seven days to a hill; his heralds summon Sauron; Sauron's servants desert him | Umbar | Ar-Pharazôn, Sauron | TY; timeline_SA_3262-3265.md
+
+## The Downfall (SA 3262–3320)
+- 3262-3-15 | Sauron comes down to the hill and humbles himself; taken hostage | Umbar | Sauron, Ar-Pharazôn, Amandil | Silm "Akallabêth"; timeline_SA_3262-3265.md; events/capture-of-sauron.md
+- 3262-7-6 | Sauron brought to Armenelos in the King's triumph and lodged in the King's tower | Armenelos | Sauron, Ar-Pharazôn | TY; timeline_SA_3262-3265.md
+- 3265-2-1 | Sauron the King's counsellor; Amandil put out of the Council and withdraws to Rómenna 3265-4-1 | Armenelos, Rómenna | Sauron, Ar-Pharazôn, Amandil | Silm "Akallabêth"; timeline_SA_3262-3265.md
+- 3270-9-1 | Pharazôn worships Melkor in secret, then openly; most of the people follow him; the Meneltarma forsaken | Armenelos | Ar-Pharazôn, Sauron | Silm "Akallabêth"
+- 3277-9-1 | Sauron urges the felling of Nimloth; the King holds back, remembering Tar-Palantir's word that the line ends with the Tree; Amandil tells Elendil the tale of the Two Trees | Armenelos, Rómenna | Sauron, Ar-Pharazôn, Amandil, Elendil | Silm "Akallabêth"
+- 3280-14-20 | Isildur goes in disguise by night into the King's Court and takes a fruit of Nimloth; wounded escaping, near death; Amandil plants the fruit in secret | Armenelos, Rómenna | Isildur, Amandil | Silm "Akallabêth"; events/fruit-of-nimloth.md
+- 3280-16-1 | Nimloth felled; its wood kept for the altar | Armenelos | Ar-Pharazôn, Sauron | Silm "Akallabêth"
+- 3281-6-1 | The sapling puts out its first leaf and Isildur, long abed, rises healed | Rómenna | Isildur, Amandil | Silm "Akallabêth"
+- 3285-1-1 | The Temple on Armenelos's hill finished, round, five hundred feet high, its silver dome soon black with smoke; the first fire lit with Nimloth's wood; sacrifice of Men to Melkor begins, the Faithful first | Armenelos | Sauron, Ar-Pharazôn | Silm "Akallabêth"
+- 3290-9-1 | Sickness, untimely death and madness in Númenor; Númenórean lords make war on the coasts for slaves and sacrifice; the Faithful of Pelargir alone deal justly | Númenor, the coasts | Ar-Pharazôn | Silm "Akallabêth"
+- 3299-9-1 | Elendur born to Isildur | Rómenna | Isildur, Elendur | HoMe XII
+- 3310-9-1 | Pharazôn, feeling old age, hears Sauron: the Undying Lands can be taken; the Great Armament begun | Armenelos, Rómenna | Ar-Pharazôn, Sauron | TY
+- 3316-6-1 | Amandil bids Elendil ready ships with the Faithful and hold off the east coast, then sails west with three servants from Rómenna to plead with the Valar, and is not seen again | Rómenna | Amandil, Elendil | TY; Silm "Akallabêth"
+- 3317-12-1 | Clouds like eagles of the Lords of the West come out of the west at evening; the King's Men are afraid and then harden | Númenor | Ar-Pharazôn | Silm "Akallabêth"
+- 3318-9-1 | Lightning breaks the Temple's dome; Sauron stands on its pinnacle unharmed; the Meneltarma smokes; Meneldil born to Anárion, the last Man born in Númenor | Armenelos, Rómenna | Sauron, Anárion, Meneldil | Silm "Akallabêth"; HoMe XII
+- 3319-7-21 | Ar-Pharazôn sails west with the Armament; Elendil's nine ships lie off the east coast, the Faithful aboard | Rómenna, Belegaer | Ar-Pharazôn, Elendil, Isildur, Anárion | Silm "Akallabêth"
+- 3319-8-30 | After thirty-nine days Ar-Pharazôn lands in Aman and camps by Túna | Aman | Ar-Pharazôn | Silm "Akallabêth"
+- 3319-9-1 | The Valar lay down their guardianship; the Armament swallowed, the host buried under falling hills; Númenor sinks with Míriel on the Meneltarma's slope; Sauron's body destroyed, his spirit flees to Mordor; Elendil's nine ships driven east with the palantíri, Narsil, the sapling of Nimloth and the Ring of Barahir | Aman, Númenor, Belegaer | Ar-Pharazôn, Tar-Míriel, Sauron, Elendil, Isildur, Anárion | TY; events/downfall-of-numenor.md
+- 3319-14-15 | Elendil's four ships land in Lindon; Isildur's three and Anárion's two driven south into Anduin | Lindon, Anduin | Elendil, Isildur, Anárion, Gil-galad | Silm "Of the Rings of Power"
+
+## The Realms in Exile (SA 3320–3429)
+- 3320-9-1 | Arnor founded at Annúminas under Elendil, High King; Gondor under Isildur and Anárion with Osgiliath between Minas Ithil and Minas Anor; the sapling of Nimloth planted before Isildur's house in Minas Ithil; Umbar's King's Men hold apart | Annúminas, Osgiliath, Minas Ithil | Elendil, Isildur, Anárion | TY
+- 3320-14-1 | Sauron, a spirit of hatred, takes up the One in Barad-dûr and makes himself a new form, terrible to see | Barad-dûr | Sauron | Silm "Akallabêth"
+- 3325-9-1 | The seven Stones set: Annúminas, Amon Sûl, Elostirion on the Tower Hills, Osgiliath, Minas Ithil, Minas Anor, Orthanc; Gil-galad builds Elostirion for Elendil to look West | Arnor, Gondor | Elendil, Gil-galad, Isildur, Anárion | Silm "Of the Rings of Power"
+- 3330-9-1 | Herumor and Fuinur, King's Men lords, rise among the Haradrim and serve Sauron | Harad | Herumor, Fuinur | Silm "Of the Rings of Power"
+- 3335-9-1 | The King of the Mountains swears allegiance to Isildur on the Stone of Erech | Erech | Isildur | RotK "The Passing of the Grey Company"
+- 3339-9-1 | Aratan born to Isildur | Minas Ithil | Isildur, Aratan | HoMe XII
+- 3379-9-1 | Ciryon born to Isildur | Minas Ithil | Isildur, Ciryon | HoMe XII
+- 3400-9-1 | Sauron's strength regathered; Orcs and Easterlings fill Mordor; the Ephel Dúath's passes watched from Minas Ithil | Mordor, Minas Ithil | Sauron, Isildur | —
+
+## The Last Alliance (SA 3429–3441)
+- 3429-6-1 | Sauron attacks Gondor and takes Minas Ithil, burning the White Tree; Isildur escapes with his wife, his sons and a seedling of the Tree down Anduin and sails north to Elendil; Anárion holds Osgiliath and drives the enemy back into the mountains | Minas Ithil, Osgiliath | Sauron, Isildur, Anárion | TY; Silm "Of the Rings of Power"; events/sauron-takes-minas-ithil.md
+- 3430-6-1 | Last Alliance of Elves and Men sworn by Gil-galad and Elendil at Annúminas; Valandil born to Isildur at Imladris | Annúminas, Imladris | Gil-galad, Elendil, Isildur, Valandil | TY
+- 3431-6-1 | Gil-galad and Elendil march east to Imladris; the hosts muster and arm there three years | Imladris | Gil-galad, Elendil, Elrond, Círdan, Isildur | TY
+- 3434-6-1 | The host crosses the Misty Mountains and marches down Anduin, joined by Oropher's and Amdír's Silvan Elves and a host out of Khazad-dûm; Anárion's Gondorians join from the south | Anduin, Dagorlad | Gil-galad, Elendil, Oropher, Amdír, Thranduil, Anárion | Battle_of_Dagorlad
+- 3434-8-1 | Battle of Dagorlad: the Silvan charge before the signal, Oropher slain, Amdír's half driven into the marsh; months of fighting; the Black Gate forced 3434-14-1; the Alliance enters Mordor and besieges Barad-dûr | Dagorlad, Cirith Gorgor, Gorgoroth | Gil-galad, Elendil, Elrond, Isildur, Anárion, Oropher, Amdír, Thranduil, Sauron | TY; events/battle-of-dagorlad.md
+- 3440-9-1 | Anárion slain by a stone from the Tower | Barad-dûr | Anárion | TY
+- 3441-9-1 | Sauron comes out; combat on Orodruin's slopes; Elendil and Gil-galad slain, Narsil broken; Isildur cuts the Ring from Sauron's hand and keeps it as weregild against Elrond's and Círdan's counsel; the Second Age ends | Orodruin, Barad-dûr | Sauron, Gil-galad, Elendil, Isildur, Elrond, Círdan | TY; events/siege-of-barad-dur.md

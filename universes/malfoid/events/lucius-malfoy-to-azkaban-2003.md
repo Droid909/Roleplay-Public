@@ -1,0 +1,8 @@
+# Lucius Malfoy to Azkaban, June 2003
+type: event | src: malfoid | last: s0000 | tags: year-five, lucius, malfoy-family, azkaban, draconia, nott, second-war
+one-line: taken at the Department of Mysteries, Lucius Malfoy goes to Azkaban with Nott Senior and Crabbe senior, and his daughter hears it at breakfast
+
+date: 2003-6-19 to 2003-6-20 (canon: OotP 38; HBP 2)   where: the Ministry; the Great Hall; Azkaban; Malfoy Manor; the Hogwarts Express   who: Lucius Malfoy, Nott Senior, Crabbe senior, Avery, Macnair, Mulciber; Draconia Malfoy, Narcissa Malfoy, Theodore Nott, Vivienne Crabbe, Greer Goyle; Cornelius Fudge; Voldemort; Harry Potter
+outcome: the Malfoys' power in the Ministry is broken; Voldemort turns his anger at the failure on Lucius's family, which leads to Draconia's Mark and task in July; Draconia and Nott, betrothed, both have fathers in Azkaban; on the train home Draconia tells Harry he will pay for it.
+structure: Dumbledore rounds up the Death Eaters in the Death Chamber; with Fudge's own eyes on Voldemort there is no Ministry friend left to save them, and they are sent to Azkaban, now guarded by wizards. At breakfast on 2003-6-19 an owl from Narcissa tells Draconia her father was taken; Nott and Vivienne have the same news. The Slytherin table watches her, and she finishes her breakfast. On 2003-6-28 she, Vivienne and Greer try to ambush Harry on the Express and are hexed into slugs by Ernie, Hannah and Anthony Goldstein. At the Manor on 2003-6-30 the west wing is full, her aunt is in the house, and her mother does not sleep (canon: OotP 38; HBP 2).
+refs: OotP 38; HBP 2; people lucius-malfoy, draconia-malfoy, narcissa-malfoy, theodore-nott; places azkaban, malfoy-manor; events battle-of-the-department-of-mysteries; timeline_2002-03_2

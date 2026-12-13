@@ -1,0 +1,214 @@
+# Timeline — Warhammer 40,000: the Great Crusade's early centuries, 29799–29989
+type: timeline | src: canon | last: s0000 | tags: warhammer-40k, timeline, great-crusade, primarchs, legions, rangdan, monarchia, lost-legions, ultramar
+
+Anchor: see timeline.md (absolute Terran years; Imperial date check.fraction.year.M). Covers the Crusade's first two centuries after the Treaty year: the Primarchs found one by one and given their Legions, the Second and Eleventh Legions lost and expunged, Monarchia, the Pilgrimage, the Rangdan Xenocides and the long build-up of the Imperium. A line a year, more where the record is thick. The opening and the Treaty year are in timeline_unification.md; from 29990 the story runs month by month in timeline_crusade_29990-29999.md, then timeline_crusade_30000.md.
+Format: `- Y-M-D | event | where | who | src`
+
+## The Emperor's Crusade (29799–29814)
+- 29799-1-1 | The Crusade's first full year: eight expeditions push past twenty light-years; the Emperor leads the First Expedition coreward | the Sol neighbourhood | the Emperor | —
+- 29800-1-1 | Mars delivers its promised fleet; the expeditions number twenty, each built round a Legion force | Mars; the expeditions | the Mechanicum | —
+- 29801-1-1 | Gryphonne IV, a lost forge world, found and bound to Mars under the Treaty's terms | Gryphonne IV | the Mechanicum | —
+- 29802-1-1 | The Legions take their first recruits from compliant worlds; the Terran-born begin to be a minority in the younger Legions | the expeditions | the Legions | —
+- 29803-1-1 | The first Ork empire met on the eastern rim; the XVI Legion loses a third of a Chapter breaking its outer moon | the eastern rim | the Luna Wolves | —
+- 29804-1-1 | Knight houses on a lost feudal world swear their engines to Mars; the Questor Mechanicus pacts begin | Segmentum Solar | the Mechanicum, the Knight houses | canon: Imperial Knights
+- 29805-1-1 | The Imperial Army's Solar Auxilia formed from Terra's best-drilled regiments, void-armoured for hard worlds | Terra | the Imperial Army | canon: Solar Auxilia
+- 29806-1-1 | The Emperor faces an Aeldari corsair fleet for the first time and drives it off at a dead world's edge | the Segmentum Solar | the Emperor, the Aeldari | —
+- 29807-1-1 | A century of tithe begins to flow: Terra's hives fed by grain-ships for the first time since Old Night | Terra | the Administratum | —
+- 29808-1-1 | Malcador's Council of the Palace takes up Terra's government while the Emperor is at war | Terra | Malcador | canon: Council of Terra
+- 29809-1-1 | The I Legion fights a ten-year war against the machine-cults of a lost colony cluster; its Hexagrammaton of six wings takes shape | Segmentum Solar | the I Legion | canon: The Lion
+- 29810-1-1 | Two hundred worlds in compliance; the Astronomican's beacon reaches the first ten thousand light-years | the galaxy | the Great Crusade | —
+- 29811-1-1 | The Hrud migrations met; an Army corps lost in a single year to their entropy | Segmentum Solar | the Imperial Army, the Hrud | —
+- 29812-1-1 | The Emperor stops at Terra long enough to see the Palace's new walls; Valdor's Custodes keep the Imperial Dungeon | Imperial Palace | the Emperor, Constantin Valdor | —
+- 29813-1-1 | The Emperor's psyker-sense points him toward Cthonia, a mined-out world in the Segmentum Solar | the First Expedition | the Emperor | —
+- 29814-1-1 | The First Expedition's last campaign without a Primarch: three worlds of the Gloriana Gap brought in | the Segmentum Solar | the Emperor | —
+
+## The first sons (29815–29861)
+- 29815-1-1 | Horus found on Cthonia, the first Primarch recovered; the Emperor gives him the XVI Legion, the Luna Wolves | Cthonia | the Emperor, Horus | canon: Horus Lupercal
+- 29816-1-1 | Horus fights at the Emperor's side and learns war from him; for years they are each other's only kin | the First Expedition | the Emperor, Horus | canon: Horus Rising
+- 29817-1-1 | Horus and the Emperor break the Cthonian sector's last pirate-lords; Horus learns the Legion's ways from its Terran captains | Cthonia sector | Horus, the Emperor | —
+- 29818-1-1 | Cthonia becomes the Luna Wolves' recruiting world; its gang-children fill the Legion's ranks | Cthonia | Horus | canon: Horus Rising
+- 29819-1-1 | Mars founds its first forge world beyond Sol under Crusade escort; Titan Legios multiply | Segmentum Solar | the Mechanicum | —
+- 29820-1-1 | Horus takes command of his own expedition; the Luna Wolves' Mournival custom begins among his first captains | the Luna Wolves' expedition | Horus | —
+- 29821-1-1 | An Eldar craftworld warns the First Expedition off a maiden world; the Emperor withdraws rather than fight | Segmentum Solar | the Emperor, the Aeldari | —
+- 29822-1-1 | The Lion found on Caliban with Luther beside him; he takes the I Legion | Caliban | Lion El'Jonson, Luther | canon: Descent of Angels
+- 29823-1-1 | Luther, too old for full ascension, is changed in part and made the Lion's second; Caliban's knightly Order joins the Legion | Caliban | Luther, Lion El'Jonson | canon: Descent of Angels
+- 29824-1-1 | The Lion reforms the I Legion: Terran Hexagrammaton and Caliban's knightly ways joined; the Legion takes the name Dark Angels | the I Legion's fleet | Lion El'Jonson, Merir Astelan | canon: Descent of Angels
+- 29825-1-1 | The Dark Angels' first campaign under the Lion: a machine-heresy cluster burned in a season | Segmentum Obscurus | Lion El'Jonson | —
+- 29826-1-1 | The Emperor and Horus clear the Ork Overlord Ghorz from the Sandri cluster | Sandri cluster | the Emperor, Horus | —
+- 29827-1-1 | The Luna Wolves pass their first hundred compliances under Horus | the Luna Wolves' expedition | Horus | —
+- 29828-1-1 | The Administratum's first census of the Crusade: three hundred worlds, eleven billion souls | Terra | the Administratum | —
+- 29829-1-1 | Leman Russ found on Fenris after the Emperor beats him in a feast-hall duel; the VI Legion is his | Fenris | Leman Russ | canon: Leman Russ
+- 29830-1-1 | The Space Wolves' first campaign under Russ: Ork moons purged at Ghorrakh | Segmentum Obscurus | Leman Russ | —
+- 29831-1-1 | Russ rebuilds the VI Legion on Fenris's death-tests; the Vlka Fenryka, Wolf Lords and Great Companies replace the Terran orders | Fenris | Leman Russ | canon: Space Wolves
+- 29832-1-1 | The Imperial Army raises its first Titan-supported corps; the Mechanicum's maniples march beside Army regiments | the expeditions | the Imperial Army, the Legio Titanicus | —
+- 29833-1-1 | Mars counts ten forge worlds under the Treaty; the Mechanicum's Explorator fleets go out with every expedition | Mars | the Mechanicum | —
+- 29834-1-1 | The Emperor and Horus part to lead separate fleets; Horus's expedition goes rimward | the Segmentum Solar | Horus | —
+- 29835-1-1 | Fulgrim found on Chemos; the III Legion, nearly destroyed by a gene-seed accident, rebuilt as the Emperor's Children | Chemos | Fulgrim | canon: Fulgrim
+- 29836-1-1 | The Emperor's Children fight beside the Emperor himself, two hundred of them, until their numbers grow | the First Expedition | Fulgrim | canon: Fulgrim
+- 29837-1-1 | The Emperor's Children win their first independent compliance under Fulgrim; their numbers pass ten thousand | Segmentum Solar | Fulgrim | —
+- 29838-1-1 | Gorro: the Ork warlord Gorro's boyz cut through to the Emperor's side; Horus throws himself into the gap and saves his father | Gorro | Horus, the Emperor | canon: Horus Rising
+- 29839-1-1 | After Gorro Horus is the Emperor's first general; the Legions take his orders when the Emperor is absent | the expeditions | Horus | —
+- 29840-1-1 | The Imperial Navy is formed out of the expeditions' mixed fleets; the first Lord Admirals named | Terra | the Imperial Navy | —
+- 29841-1-1 | The Lion's Dark Angels fight beside the Imperial Army in the Sorbis wars and spend Army lives freely | Segmentum Obscurus | Lion El'Jonson | —
+- 29842-1-1 | The Legions number between ten and twenty thousand each, the I Legion largest | the galaxy | the Legions | —
+- 29843-1-1 | A Rogue Trader charts the Medusa cluster's storm-belt and reports a giant among its clans | Medusa cluster | the Rogue Traders | —
+- 29844-1-1 | The Imperial Army's Lord Commanders win the right to keep regiments on worlds the Legions leave | the galaxy | the Imperial Army | —
+- 29845-1-1 | Ferrus Manus found on Medusa; the X Legion becomes the Iron Hands | Medusa | Ferrus Manus | canon: Ferrus Manus
+- 29846-1-1 | Fulgrim and Ferrus meet on Medusa and become sworn brothers | Medusa | Fulgrim, Ferrus Manus | canon: Fulgrim
+- 29847-1-1 | The Iron Hands rebuild on Medusa's clan-ways; Ferrus burns the weak out of his Legion | Medusa | Ferrus Manus | canon: Iron Hands
+- 29848-1-1 | Jaghatai Khan found on Chogoris; the V Legion rides with him | Chogoris | Jaghatai Khan | canon: Jaghatai Khan
+- 29849-1-1 | The White Scars learn the Khan's speed; Terran officers who cannot ride the steppe are sent away | Chogoris | Jaghatai Khan | canon: Scars
+- 29850-1-1 | Perturabo found on Olympia, adopted son of its tyrant Dammekos; the IV Legion becomes the Iron Warriors | Olympia | Perturabo | canon: Angel Exterminatus
+- 29851-1-1 | The Iron Warriors' first sieges under Perturabo; his Legion's walls are better than any other | Segmentum Solar | Perturabo | —
+- 29852-1-1 | Horus's Luna Wolves take the Kalidus worlds; the first Cthonian-born captains rise in the Legion | Segmentum Solar | Horus | —
+- 29853-1-1 | Ferrus Manus and the Emperor's Children take the Gorgon worlds' last xenos-hold | Segmentum Obscurus | Ferrus Manus, Fulgrim | —
+- 29854-1-1 | Perturabo, angered at his Legion's flaws, decimates the IV Legion | the Iron Warriors' fleet | Perturabo | canon: The Crimson Fist
+- 29855-1-1 | The Crusade's front reaches the Halo Stars' edge on the north; the first expeditions go beyond | the northern fringe | the expeditions | —
+- 29856-1-1 | Konrad Curze found on Nostramo; the VIII Legion becomes the Night Lords | Nostramo | Konrad Curze | canon: Konrad Curze
+- 29857-1-1 | Curze's first compliances: a governor's family hanged in public, and the world quiet for ever after | Segmentum Ultima | Konrad Curze | canon: Night Lords
+- 29858-1-1 | Sanguinius found on Baal Secundus; the IX Legion becomes the Blood Angels; their gene-flaw is hidden | Baal | Sanguinius | canon: Sanguinius
+- 29859-1-1 | Horus and Sanguinius fight together for the first time; the two become close | the Luna Wolves' expedition | Horus, Sanguinius | canon: Horus Rising
+- 29860-1-1 | Two thousand worlds in compliance; the Administratum's governors outnumber the Legions | the galaxy | the Administratum | —
+- 29861-1-1 | Roboute Guilliman found on Macragge as consul; the XIII Legion's Ultramarines | Macragge | Roboute Guilliman | canon: Roboute Guilliman
+
+## The Legions whole (29862–29905)
+- 29862-1-1 | Rogal Dorn found on Inwit; he brings the Emperor a fleet, the Phalanx among it, and the VII Legion becomes the Imperial Fists | Inwit | Rogal Dorn | canon: Rogal Dorn
+- 29863-1-1 | Dorn's fleet joins the Emperor's; the Phalanx becomes the Imperium's greatest warship | the First Expedition | Rogal Dorn | canon: Imperial Fists
+- 29864-1-1 | Ultramar's realm takes shape: Guilliman brings neighbouring systems in by treaty and roads | Ultramar | Roboute Guilliman | canon: Ultramar
+- 29865-1-1 | Sanguinius's Blood Angels purge xenos from Baal's neighbours; Baal's tribes give their sons to the Legion | Baal system | Sanguinius | —
+- 29866-1-1 | The Luna Wolves' Terran veterans, Iacton Qruze among them, begin to be outnumbered by Cthonians | the Luna Wolves | Iacton Qruze | canon: Horus Rising
+- 29867-1-1 | The Emperor's Children and Luna Wolves meet at the Carollis campaign; Fulgrim and Horus first fight together | Segmentum Solar | Fulgrim, Horus | —
+- 29868-1-1 | Mars counts thirty forge worlds bound by the Treaty; the Explorator fleets go with every Legion | Mars | the Mechanicum | —
+- 29869-1-1 | Horus and Russ campaign together in the north; their friendship lasts | Segmentum Obscurus | Horus, Leman Russ | —
+- 29870-1-1 | Vulkan found on Nocturne after the forging contest; the XVIII Legion becomes the Salamanders | Nocturne | Vulkan | canon: Vulkan
+- 29871-1-1 | Vulkan rebuilds the XVIII Legion on Nocturne's seven sanctuary cities | Nocturne | Vulkan | canon: Salamanders
+- 29872-1-1 | Lorgar found on Colchis at the head of the Covenant's faith, Kor Phaeron at his side; the XVII Legion becomes the Imperial Heralds, later the Word Bearers | Colchis | Lorgar, Kor Phaeron | canon: The First Heretic
+- 29872-4-1 | Perturabo leads the newly raised 33rd Grand Battalion of the Iron Warriors into its first fight, against Orks alongside Imperial Fists; he judges its new officers as it fights and holds up the Fists to his sons as the rival to measure against | an Ork-held world of the Crusade | Perturabo | canon: The Lords of Terra "Stone and Iron"
+- 29873-1-1 | The Word Bearers' first compliances: whole worlds made to worship the Emperor as a god | the XVII Legion's expedition | Lorgar, Kor Phaeron | canon: The First Heretic
+- 29874-1-1 | The Word Bearers' compliances are slow and thorough: every world must build temples to the Emperor | the XVII Legion's expedition | Lorgar | canon: The First Heretic
+- 29875-1-1 | Ultramar's fleets take the Ultramar cluster's last pirate lord; the realm passes fifty worlds | Ultramar | Roboute Guilliman | —
+- 29876-1-1 | The Iron Hands and Emperor's Children fight together in the Medusa cluster | Medusa cluster | Ferrus Manus, Fulgrim | —
+- 29877-1-1 | The Imperial Fists build their first Crusade fortress on a border world; Dorn's walls become a standard | Segmentum Solar | Rogal Dorn | —
+- 29878-1-1 | The Night Lords' compliances run on terror: governors flayed, cities taught to fear | Segmentum Ultima | Konrad Curze | canon: Night Lords
+- 29879-1-1 | The Iron Hands and Salamanders fight together for the first time | Segmentum Obscurus | Ferrus Manus, Vulkan | —
+- 29880-1-1 | Magnus found on Prospero; the XV Legion, wasting from flesh-change, is saved by his arts and becomes the Thousand Sons | Prospero | Magnus | canon: A Thousand Sons
+- 29880-6-1 | Angron taken from Nuceria on the eve of his slave army's last battle, the Butcher's Nails in his skull; the XII War Hounds become the World Eaters | Nuceria | Angron, the Emperor | canon: Betrayer
+- 29881-1-1 | Angron kills the War Hounds' Terran commanders and takes the Nails into his Legion | the XII Legion's fleet | Angron | canon: Betrayer
+- 29882-1-1 | Magnus brings the Thousand Sons into the Crusade; Prospero's cults are founded within the Legion | Prospero | Magnus | canon: A Thousand Sons
+- 29883-1-1 | The World Eaters' first war under Angron; they take a world in a day and lose a tenth of themselves | Segmentum Pacificus | Angron | canon: Betrayer
+- 29884-1-1 | Mortarion found on Barbarus; the XIV Legion becomes the Death Guard | Barbarus | Mortarion | canon: Mortarion
+- 29885-1-1 | Calas Typhon, Terran-born, made First Captain of the Death Guard | the XIV Legion's fleet | Calas Typhon, Mortarion | canon: The Flight of the Eisenstein
+- 29886-1-1 | The Death Guard drop their Terran ways for Barbarus's; Mortarion forbids psykers in his Legion | Barbarus | Mortarion | canon: Death Guard
+- 29887-1-1 | The Second Primarch and his Legion fight their last war on record; the Imperium names neither | the galaxy | the II Legion | canon: The Primarchs
+- 29888-1-1 | The Imperial Army's Militia system begins: compliant worlds keep their own defence forces under Imperial oath | the galaxy | the Imperial Army | canon: Imperialis Militia
+- 29889-1-1 | Corax found leading the miners' revolt on Lycaeus, renamed Deliverance; the XIX Legion becomes the Raven Guard | Deliverance | Corvus Corax | canon: Deliverance Lost
+- 29890-1-1 | Corax takes the XIX Legion's command and turns it to his ways | Deliverance | Corvus Corax | —
+- 29891-1-1 | Ferrus Manus and Vulkan on campaign together; Ferrus's clans take Salamanders smiths into their forges | Segmentum Obscurus | Ferrus Manus, Vulkan | —
+- 29892-1-1 | The Council of Terra founds the Officio of the Crusade's logistics; tithe-fleets run on schedule | Terra | Malcador | —
+- 29893-1-1 | The Lion's Dark Angels take the Hellfire Worlds; the Dreadwing purges their weapons-forges | Segmentum Obscurus | Lion El'Jonson | —
+- 29894-1-1 | Horus's Luna Wolves pass a thousand compliances; their Cthonian captains rise | the Luna Wolves | Horus | —
+- 29895-1-1 | The White Scars' brotherhoods scatter along the eastern rim, hunting Orks for years at a time | the eastern rim | Jaghatai Khan | canon: Scars
+- 29896-1-1 | The Legions grow with the Crusade; the XIII passes a hundred thousand Legionaries | Ultramar | Roboute Guilliman | —
+- 29897-1-1 | Kharn, a Terran officer of the War Hounds, takes the Nails and becomes Angron's equerry | the XII Legion's fleet | Kharn, Angron | canon: Betrayer
+- 29898-1-1 | The Imperial Fists hold a breach for six months on a Hrud world; Dorn's name for endurance is made | Segmentum Solar | Rogal Dorn | —
+- 29899-1-1 | The Emperor sees the Crusade's centenary near and gives the Primarchs the right to found their own expeditions | the galaxy | the Emperor | —
+- 29900-1-1 | A century of Crusade: some five thousand worlds in compliance; the Astronomican lights most of the galaxy | the galaxy | the Great Crusade | —
+- 29901-1-1 | Each Primarch's Legion takes its own expeditions; the Emperor leads less and less in the field | the galaxy | the Primarchs | —
+- 29902-1-1 | The II Legion is struck from every record on the Emperor's order; its survivors pass into other Legions | the galaxy | the II Legion | canon: Lost Legions
+- 29903-1-1 | The Imperial Army raises the Solar Auxilia's first void-armoured cohorts for the hardest worlds | Terra | the Imperial Army | canon: Solar Auxilia
+- 29904-1-1 | The Emperor seeks the last missing sons; an Alpha Legion sergeant's report of twin giants reaches him | the galaxy | the Emperor | —
+- 29905-1-1 | Alpharius and Omegon, the last Primarchs, reunited with the XX Legion; their world is never named | — | Alpharius, Omegon | canon: Legion
+- 29905-6-1 | Ezekyle Abaddon born on Cthonia, firstborn of a gang-lord | Cthonia | Ezekyle Abaddon | canon: Abaddon
+- 29906-1-1 | The Alpha Legion takes its first independent campaigns; no other Legion knows where it is | the galaxy | Alpharius | canon: Legion
+
+## The long middle (29906–29956)
+- 29907-1-1 | The Alpha Legion trains against the Ultramarines in war-games; the twins win and let it be known | Ultramar | Alpharius, Roboute Guilliman | canon: Legion
+- 29908-1-1 | Mars's Explorators find an STC fragment on a dead world; Mars's forges double their tank output | Mars | the Mechanicum | —
+- 29909-1-1 | Ultramar reaches its first hundred worlds | Ultramar | Roboute Guilliman | canon: Ultramar
+- 29910-1-1 | Horus and Sanguinius fight side by side against a Hrud warren-world | Segmentum Pacificus | Horus, Sanguinius | —
+- 29911-1-1 | Dorn's Imperial Fists put the Phalanx into the Crusade's van; Dorn's siege-craft makes him the Emperor's fortifier | the Imperial Fists' expedition | Rogal Dorn | canon: Imperial Fists
+- 29912-1-1 | The Space Wolves' Great Companies range across a hundred systems; the Wolf Lords answer only to Russ | Segmentum Obscurus | Leman Russ | canon: Space Wolves
+- 29913-1-1 | Sanguinius frees the hives of a xenos-ruled cluster; Baal's angels become the most loved of the Legions | Segmentum Pacificus | Sanguinius | —
+- 29914-1-1 | The Raven Guard's raptors win their first decisive night-war | Segmentum Obscurus | Corvus Corax | —
+- 29915-1-1 | The Iron Warriors broken into garrison detachments across their conquests for the first time | the galaxy | Perturabo | canon: Angel Exterminatus
+- 29916-1-1 | The Death Guard sit beneath a poisoned world's clouds for a year and take it without a single Army loss | Segmentum Ultima | Mortarion | —
+- 29917-1-1 | Magnus's Thousand Sons hunt lost knowledge as much as enemies; Prospero's libraries swell | Prospero | Magnus | canon: A Thousand Sons
+- 29918-1-1 | The White Scars' brotherhoods ride the eastern rim without contact for years | the eastern rim | Jaghatai Khan | canon: Scars
+- 29919-1-1 | The XI Legion's last campaign; its Primarch is never named again | the galaxy | the XI Legion | canon: The Primarchs
+- 29919-1-1 | Abaddon, fourteen, kills his father and his father's guards rather than kill his own friends; he lives in exile among Cthonia's tunnels | Cthonia | Ezekyle Abaddon | canon: Abaddon
+- 29920-1-1 | Mortarion's Death Guard take a fortress of xenos-sorcerers with gas and grinding attrition | Segmentum Ultima | Mortarion | —
+- 29920-1-1 | Hastur Sejanus and Syrakul find Abaddon after he outlives a rival gang's ambush and bring him into the Luna Wolves | Cthonia | Hastur Sejanus, Ezekyle Abaddon | canon: Abaddon
+- 29921-1-1 | The Night Lords' terror spreads; Curze's Legion recruits from Nostramo's criminals | Nostramo | Konrad Curze | canon: Night Lords
+- 29921-1-1 | Abaddon is made a Space Marine on Luna and swears to Horus, who gives him a coin | Luna | Ezekyle Abaddon, Horus | canon: Abaddon
+- 29922-1-1 | The XI Legion is struck from the records; two empty plinths stand in the Hall of Victories | Terra | the XI Legion | canon: Lost Legions
+- 29923-1-1 | The World Eaters lose more Legionaries than any other Legion in a decade's fighting | Segmentum Pacificus | Angron | —
+- 29924-1-1 | Corax rebuilds the XIX Legion around Deliverance's recruits; the Raven Guard learn the shadow-war | Deliverance | Corvus Corax | canon: Deliverance Lost
+- 29925-1-1 | The Iron Warriors bled again by garrison duty; Perturabo's bitterness grows | the galaxy | Perturabo | canon: Angel Exterminatus
+- 29926-1-1 | Lorgar's Word Bearers build cathedral after cathedral on compliant worlds | Segmentum Ultima | Lorgar | canon: The First Heretic
+- 29927-1-1 | The Blood Angels' sons fight in perfect formation; Sanguinius refuses to tell his brothers of his Legion's thirst | Baal | Sanguinius | —
+- 29928-1-1 | Jaghatai Khan's Scars sack the Ork empire of the Rapax Reach | the eastern rim | Jaghatai Khan | —
+- 29929-1-1 | The Ultramarines and Alpha Legion compete over a frontier cluster; Guilliman wins | Segmentum Ultima | Roboute Guilliman, Alpharius | —
+- 29930-1-1 | Horus's Luna Wolves fight the Hrud on the Segmentum Solar's rim; the Legion's First Company is rebuilt round Terminator squads | Segmentum Solar | Horus | —
+- 29931-1-1 | The Dark Angels lose their Terran-born majority; Caliban's sons fill the Legion | Caliban | Lion El'Jonson | —
+- 29932-1-1 | The Luna Wolves' Mournival is formed anew round Sejanus, Torgaddon and Aximand, the Legion's four chosen captains | the Luna Wolves | Hastur Sejanus, Tarik Torgaddon, Horus Aximand | canon: Horus Rising
+- 29933-1-1 | The Imperial Navy's battlefleets are organised by segmentum for the first time | Terra | the Imperial Navy | —
+- 29934-1-1 | The Emperor's Children clear the Ork moons of the Ulgan cluster | Segmentum Tempestus | Fulgrim | —
+- 29935-1-1 | The Emperor's Children and Iron Hands share a war against the Kaeloth slavers | Segmentum Tempestus | Fulgrim, Ferrus Manus | —
+- 29935-6-1 | Piamen, a peaceful world, refuses the Imperium; the Night Lords are sent to bring it to compliance, and Curze breaks its people with terror while Captain Nivalus watches and learns | Piamen | Konrad Curze, Nivalus | canon: The Lords of Terra "A Lesson in Darkness"
+- 29936-1-1 | The Lion and Russ campaign side by side and dislike each other more each year | Segmentum Obscurus | Lion El'Jonson, Leman Russ | canon: Dulan
+- 29937-1-1 | The Thousand Sons save a world from a warp-storm by sorcery and the Wolves take note | Segmentum Obscurus | Magnus, Leman Russ | —
+- 29938-1-1 | Ultramar passes three hundred worlds; the XIII Legion is the largest | Ultramar | Roboute Guilliman | canon: Ultramar
+- 29939-1-1 | Lorgar's sermons spread through the Imperial Army; the Word Bearers' chaplains recruit among its officers | the galaxy | Lorgar | —
+- 29940-1-1 | The Emperor's Children's perfection-cult hardens; their compliance rolls are the fastest in the Crusade | Segmentum Solar | Fulgrim | canon: Fulgrim
+- 29941-1-1 | The Imperial Fists' fortress-builders garrison the Solar System's outer bastions | Sol system | Rogal Dorn | —
+- 29942-1-1 | The Night Lords drop whole cities' governors from orbit; the Council of Terra notes it and does nothing | Segmentum Ultima | Konrad Curze | canon: Night Lords
+- 29943-1-1 | The Salamanders rescue three hive cities from a falling fortress-moon | Segmentum Ultima | Vulkan | —
+- 29944-1-1 | The Thousand Sons pass the Corvidae's prophecies to Magnus; he forbids his Legion to speak of the warp to outsiders | Prospero | Magnus, Ahriman | canon: A Thousand Sons
+- 29945-1-1 | The Crusade's eastern front stalls against the Ork empires beyond the Ghoul Stars | the eastern fringe | the expeditions | —
+- 29946-1-1 | Vulkan's Salamanders turn back to save civilians at heavy cost; Vulkan refuses to leave a world to burn | Segmentum Ultima | Vulkan | canon: Vulkan
+- 29947-1-1 | Mars's Titan Legios number in the hundreds; Legio Mortis rises among them | Mars | the Mechanicum | —
+- 29948-1-1 | The Imperial Army numbers in the billions; its regiments now come mostly from compliant worlds | the galaxy | the Imperial Army | —
+- 29949-1-1 | The Death Guard and World Eaters fight a grinding siege together | Segmentum Pacificus | Mortarion, Angron | —
+- 29950-1-1 | Nine thousand worlds in compliance; the Crusade's front is a ring around the galaxy's middle | the galaxy | the Great Crusade | —
+- 29951-1-1 | The Alpha Legion makes its first secret compliance: a world taken without the people knowing who ruled it | the galaxy | Alpharius | canon: Legion
+- 29952-1-1 | Angron's World Eaters massacre a surrendered city; the Emperor reproves him and he does not listen | Segmentum Pacificus | Angron | canon: Betrayer
+- 29953-1-1 | The Raven Guard and White Scars hunt Ork raiders in the Ghoul Stars' shadow | the eastern fringe | Corvus Corax, Jaghatai Khan | —
+- 29954-1-1 | The Word Bearers' cathedral-city Monarchia rises on Khur, the most perfect of Lorgar's works | Khur | Lorgar | canon: The First Heretic
+- 29955-1-1 | The Word Bearers' Legion fleet ceases taking new worlds while Monarchia is built | Khur | Lorgar | canon: The First Heretic
+- 29956-1-1 | The Emperor sends word to Lorgar that his Legion is too slow and too pious; Lorgar does not change | Khur | the Emperor, Lorgar | canon: The First Heretic
+
+## Monarchia and the Rangdan (29957–29989)
+- 29957-1-1 | Monarchia: the Ultramarines raze Lorgar's perfect cathedral-city on Khur on the Emperor's order and the Word Bearers kneel in its ashes; Lorgar, shamed, writes the Lectitio Divinitatus | Khur | the Emperor, Lorgar, Guilliman, Kor Phaeron, Erebus | canon: The First Heretic; events/monarchia.md
+- 29958-1-1 | The Lectitio Divinitatus spreads among the Army regiments and the hive-folk; its believers hide their prayers | the galaxy | Lorgar | canon: The First Heretic
+- 29959-1-1 | The Word Bearers fight with grim fury, burning heretic worlds to atone for Monarchia | Segmentum Ultima | Lorgar | canon: The First Heretic
+- 29960-1-1 | The Rangdan Xenocides begin: the Dark Angels, Space Wolves and other Legions fight a war of extermination on the northern fringe | northern fringe | Lion El'Jonson, Leman Russ | canon: Rangdan Xenocides; events/rangdan-xenocides.md
+- 29960-6-1 | Abaddon made First Captain of the Luna Wolves at the head of the Justaerin, and takes the Mournival's fourth place | the Luna Wolves | Ezekyle Abaddon, Horus | canon: Horus Rising
+- 29961-1-1 | The Word Bearers' Pilgrimage: Lorgar leads his Legion into the Eye of Terror and, on Cadia's far side, is shown the Primordial Truth; the Legion turns to the gods in secret | the Eye of Terror | Lorgar, Erebus, Kor Phaeron, Argel Tal | canon: The First Heretic
+- 29962-1-1 | The first Rangdan slave-breeds met: human worlds bent into the xenos's servants; the Legions are ordered to burn them too | northern fringe | Lion El'Jonson | canon: Rangdan Xenocides
+- 29963-1-1 | The Word Bearers return from the Eye and keep their new faith beneath the Imperial Truth; the first warrior lodges are seeded among other Legions | the galaxy | Erebus | canon: The First Heretic
+- 29964-1-1 | The Dark Angels lose a fifth of their strength in two years of Rangdan war | northern fringe | Lion El'Jonson | canon: Rangdan Xenocides
+- 29965-1-1 | The Rangdan's psychic counterattacks drive the Crusade's front back across three sectors | northern fringe | Lion El'Jonson, Leman Russ | canon: Rangdan Xenocides
+- 29966-1-1 | The Space Wolves' Great Companies hunt the Rangdan's warp-hives; Russ's Wolves learn to fear nothing they cannot bite | northern fringe | Leman Russ | canon: Rangdan Xenocides
+- 29967-1-1 | The Army regiments of the north are bled white; the Council of Terra sends whole new levies | northern fringe | the Imperial Army | —
+- 29968-1-1 | Sanguinius's Blood Angels sent north to relieve the Dark Angels; the Rangdan's warp-psychics drive half the IX Legion's veterans into the Red Thirst | northern fringe | Sanguinius | —
+- 29969-1-1 | The Dark Angels hold the Rangdan's sector-gates while the Space Wolves strike the hives behind | northern fringe | Lion El'Jonson, Leman Russ | —
+- 29970-1-1 | The Rangdan Xenocides' worst year: entire Legion companies vanish; the records are sealed as they are written | northern fringe | the Legions | canon: Rangdan Xenocides
+- 29971-1-1 | The Sixth and First Legions quarrel over the conduct of the war | northern fringe | Lion El'Jonson, Leman Russ | —
+- 29972-1-1 | The Lion's counter-stroke: the Dark Angels burn the Rangdan's core-hives in a single campaign season | northern fringe | Lion El'Jonson | —
+- 29973-1-1 | The Rangdan's warp-psychics break; the Legions push into their core | northern fringe | the Legions | —
+- 29974-1-1 | Guilliman's Ultramarines send a host to the north to replace the bled Legions | northern fringe | Roboute Guilliman | —
+- 29975-1-1 | Corax's Raven Guard aid the Lion in the north's last hive-sweeps | northern fringe | Corvus Corax | —
+- 29976-1-1 | The Rangdan's last systems cleansed with virus-bombs | northern fringe | the Legions | canon: Rangdan Xenocides
+- 29977-1-1 | The Rangdan's last hive-ships flee into the void and are hunted down | northern fringe | the Legions | —
+- 29978-1-1 | The Rangdan broken; their worlds burned at the cost of millions of Legionaries and soldiers | northern fringe | Dark Angels, Space Wolves | canon: Rangdan Xenocides
+- 29979-1-1 | The Dark Angels and Space Wolves rebuild from new recruits; the Lion's Legion sends whole intakes to Caliban for training | Caliban; Fenris | Lion El'Jonson, Leman Russ | —
+- 29980-1-1 | Ultramar reaches four hundred worlds; Macragge's shipyards feed the Crusade | Ultramar | Roboute Guilliman | canon: Ultramar
+- 29981-1-1 | Lorgar's Gal Vorbak are first made from his Legion's chosen, bonded to daemons in secret | Colchis | Lorgar, Argel Tal | canon: The First Heretic
+- 29982-1-1 | Ahriman made Chief Librarian of the Thousand Sons | Prospero | Ahzek Ahriman | canon: A Thousand Sons
+- 29983-1-1 | Perturabo's Iron Warriors spend three years on a siege the Council's clerks call a sideshow | Segmentum Solar | Perturabo | canon: Angel Exterminatus
+- 29984-1-1 | The Emperor's webway project is first drawn up in the Imperial Dungeon; Malcador alone knows its shape | Imperial Palace | the Emperor, Malcador | canon: The Master of Mankind
+- 29985-1-1 | Horus's Luna Wolves lead the coreward expeditions; Loken, a Terran, rises in the Tenth Company | the Luna Wolves | Horus, Garviel Loken | canon: Horus Rising
+- 29986-1-1 | Russ's Wolves are given the Emperor's hidden task of watching their brothers; the other Legions call them executioners | Fenris | Leman Russ | canon: Space Wolves
+- 29987-1-1 | Corax's Raven Guard and the White Scars clear the Ghoul Stars' outer edge | the eastern fringe | Corvus Corax, Jaghatai Khan | —
+- 29988-1-1 | Rogue Traders first report Urlakk Urg's Ork empire growing in the Ullanor sector near the galactic core | Ullanor sector | the Rogue Traders | canon: Ullanor Crusade
+- 29989-1-1 | The Council of Terra counts the Crusade's two-hundredth-year targets; the Emperor plans to leave the field once the Orks of Ullanor are broken | Terra | the Emperor, Malcador | —

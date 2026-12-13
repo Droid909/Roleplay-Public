@@ -1,0 +1,9 @@
+# The Battle of the Camps
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, battle, war-of-the-five-kings, riverlands, riverrun, robb-stark, brynden-tully, tytos-blackwood, edmure-tully, andros-brax
+one-line: The night after the Whispering Wood, Robb Stark and the Blackfish fall on the leaderless Lannister siege camps around Riverrun and break the siege
+
+date: 301-11-26 (canon: AGOT Catelyn X)   where: the three Lannister camps round Riverrun: north of the Tumblestone, between the rivers, and across the Red Fork   who: Robb Stark with the Umbers and Mallisters; Brynden Tully (the Blackfish); Tytos Blackwood sallying from Riverrun; Lord Andros Brax and Ser Forley Prester commanding the camps
+outcome: The siege of Riverrun is broken. Andros Brax drowns; Forley Prester retreats in good order from the third camp to the Golden Tooth; Edmure Tully is freed from the Lannister camp. Robb's host enters Riverrun on 301-11-27 and Jaime is chained in its cells (canon: AGOT Catelyn X, XI).
+structure: Jaime had besieged Riverrun since 301-9-4 in three camps divided by the rivers (see siege-of-riverrun.md). On 301-11-25 Robb took Jaime in the Whispering Wood with part of his horse (see battle-of-the-whispering-wood.md), leaving the camps without their commander and with no warning of the northmen.
+On the night of 301-11-26 the Blackfish fell first on the camp north of the Tumblestone. Lord Andros Brax tried to get his men across the river on rafts to the next camp and drowned when they overturned. Robb with the Umbers and Mallisters took the camp between the rivers while Tytos Blackwood sallied from the castle, and the Lannister men there broke. Across the Red Fork Ser Forley Prester, with the river between him and the fighting, drew off his men in good order to the Golden Tooth. Edmure, held prisoner in the camps, was freed (canon: AGOT Catelyn X).
+refs: canon: AGOT Catelyn IX, X, XI

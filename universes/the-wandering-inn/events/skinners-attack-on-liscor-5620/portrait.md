@@ -1,0 +1,17 @@
+# Skinner's attack on Liscor — portrait
+type: dossier | src: canon | last: s0000 | tags: izril, liscor, ruins, skinner, undead, wandering-inn, portrait
+one-line: what it was like below the ruins, in Liscor's streets and on the inn's hill on 5620-12-16
+
+The day began ordinarily. Ten adventurers ate eggs and bacon at the inn, teased each other, and walked an hour across the plains to a hill where a little market had sprung up around a dark doorway big enough for two wagons. Inside, everything was dusty and the stone was old Drake work: living rooms, kitchens, a hall with an altar, and tunnels gnawed at random by diggers until the place was a maze. Light came from spells; a mage kept orbs of it floating every ten feet along the corridors she had walked. The first undead were easy (1.57 H, 1.58 H).
+
+The second floor was not. Undead came out of the walls themselves, from alcoves no one had seen, and with them Crypt Lords, tall and poisonous and clever, that tore a man apart in a moment. The adventurers fell back behind three mages' wards in a room built for cleansing corpses and counted their dead. Below that lay a hall of hundreds of coffins and a carving on the wall that read, when a spell could make sense of it, like a rhyme to frighten children: there is a thing called Skinner; do not open his door (1.58 H, 1.59 H).
+
+Those who saw him remembered him as white: a heap of dead skin, layer on layer, sliding along without legs, with two great arms and a sunken face, and eyes like rubies that made the body forget how to move. Faces they knew were in that skin. He pulled a person's skin off the way one pulls off a glove and wore it (1.59 H).
+
+At sunset Liscor saw what came out of the hill. The undead did not shamble; they ran, thousands upon thousands, a white shape dragging itself behind them faster than a horse. At the north gate fear simply took the guards, and the gate stayed open. After that the fighting was street by street in the dark, behind wagons and rubble, with the Watch Captain breathing fire until she nearly suffocated, Gnoll archers on the rooftops, an old Guildmistress with a burning spear, a Courier fighting with his feet, and dead that got up again whenever their master snapped his fingers. Seen from the inn, the sky over the city glowed red (1.60, 1.61, 1.62).
+
+Outside the walls the inn stood alone on its hill in the dark, with no help coming. What came instead were Workers, thirty or so, each of whom had chosen a name for himself from the games Erin had taught them, carrying swords, rolling pins and stones. They had no training and fought by grabbing the dead and pulling them apart. They dug a ditch around the inn between waves. One by one they died at the door, asking each other to protect her (1.60, 1.61).
+
+Inside, Erin sat frozen by Skinner's gaze, and a chess piece fell, and for a stretch of time that was no time at all she played game after game against herself until the fear was only part of the board. Then she walked out over the body of the Worker who had held the door and threw a jar of acid into the face of the thing at the bottom of the hill (1.61).
+
+The end came in the last dark hours, all at once. The ground opened and the Antinium poured out in thousands. A slim black figure with two silver swords stood over the innkeeper. Goblins came screaming down a hillside with fire and acid. When it was over, the dead turned and walked quietly back to the ruins, and the people who had lived saw grey light over a hill strewn with Workers (1.62).

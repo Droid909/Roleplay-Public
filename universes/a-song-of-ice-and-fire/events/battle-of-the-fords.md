@@ -1,0 +1,10 @@
+# The Battle of the Fords
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, battle, riverlands, red-fork, stone-mill, edmure-tully, tywin, war-of-the-five-kings
+one-line: Edmure Tully's river lords hold the fords of the Red Fork against Tywin's host for three days and throw it back from Stone Mill
+
+date: 302-7-24 to 302-7-28 (canon: ACOK Catelyn VII)   where: the fords of the Red Fork above Riverrun, chiefly the Stone Mill   who: Edmure Tully with Jason and Patrek Mallister, Tytos Blackwood, Lymond Goodbrook and the river lords; Tywin Lannister's main host from Harrenhal with Gregor Clegane
+outcome: Tywin's host is thrown back from every ford and turns away south-east. Edmure feasts a victory on 302-7-31. He has undone Robb's plan, which was to let Tywin pass west and be caught between Robb and the river lords; Tywin, turned from the west, marches to the Blackwater and joins the Tyrells in time to save King's Landing (see battle-of-the-blackwater.md).
+structure: Robb, campaigning in the west, wanted Tywin drawn out of Harrenhal and westward after him. Edmure, holding Riverrun, never had that word, and put the river lords on every ford of the Red Fork to keep the Lannisters out of the Tully lands (canon: ACOK Catelyn VII).
+Tywin's host came down to the fords on 302-7-24 and found each one held. For three days he tried crossings; the hardest fighting was at the Stone Mill, where Gregor Clegane forced the ford again and again and was thrown back each time by Lymond Goodbrook's men and Patrek Mallister's knights. On 302-7-28 Tywin gave it up and turned his host away (canon: ACOK Catelyn VII).
+Edmure sent ravens and prisoners south and west with word of his victory (302-7-30). Tywin crossed the Gods Eye country south-east (302-8-6) and crossed the Blackwater upstream on 302-8-26, turning down the south bank toward the Tyrells (canon: ACOK Tyrion XII, ACOK Tyrion XIII). When Robb came home he told Edmure what the victory had cost.
+refs: canon: ACOK Catelyn VII; ACOK Tyrion XII, ACOK Tyrion XIII; ASOS Catelyn II

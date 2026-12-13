@@ -1,0 +1,8 @@
+# Kelpien awakening
+type: event | src: canon | last: s0000 | tags: kaminar, kelpien, ba-ul, vahar-ai, red-angel, discovery
+one-line: Saru triggers vahar'ai in every Kelpien on Kaminar, ending the Ba'ul's culling; the Red Angel stops the Ba'ul's attempted genocide
+
+date: 2257-12-21 (canon: DSC 2.06)   where: Kaminar, its villages and a Ba'ul stronghold beneath a lake   who: Saru and Siranna; Pike's *Discovery* with Burnham, Tilly and Airiam; the Ba'ul; Gabrielle Burnham as the Red Angel
+outcome: every Kelpien begins vahar'ai and survives it; the Ba'ul pylons are destroyed; the Great Balance ends and the two peoples start toward a shared one
+structure: A red signal over Kaminar brings the *Discovery*. Saru, freed from fear by his own vahar'ai days before, goes home with Burnham and finds his sister Siranna a priestess. The Ba'ul demand him back; he beams himself to them. In their stronghold he learns he is the first Kelpien in two thousand years to live through the change, and the Ba'ul mean to study and kill him and Siranna. Burnham and Tilly find in the sphere's archive that 2,300 years ago changed Kelpiens were the hunters and drove the Ba'ul nearly extinct. Saru breaks free and broadcasts the sphere's tone through the Ba'ul network of village pylons, triggering vahar'ai worldwide: 63 percent of Kelpiens at once, then all. The stronghold rises from the lake; the Ba'ul charge the pylons to kill every Kelpien. Pike threatens them and targets the pylons; the Red Angel strikes first with a pulse that kills the stronghold's weapons and every pylon. The next morning villagers walk out holding their fallen ganglia.
+refs: DSC 2.06; DSC 2.14; timeline_dsc-s2_2257-2258_a.md

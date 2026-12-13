@@ -1,0 +1,14 @@
+# Reim wakes — Germina and Hellios
+type: dossier | src: canon | last: s0000 | tags: chandrar, reim, flos, orthenon, mars, gazi, trey, teresa, germina, quarass, hellios, calliope, siyal, serpent-hunters, parasol-stroll, Germina and Hellios
+one-line: 5620-14-22 to 16-29: the old vassal companies return, Flos marches on Germina and beheads the Quarass, Hellios surrenders, and the neighbours seal their borders
+
+- 13-23 to 14-21 — Reim winters: walls repaired, Rast and the refugee recruits folded into the army; Trey estranged from Teres and Flos, Mars and Orthenon no longer teaching him (4.05 K, 4.06 KM).
+- 14-22, afternoon — from a balcony Trey watches several hundred veiled Stringfolk spearmen, the Serpent Hunters, and two dozen parasol-carrying [Mages] of Parasol Stroll, former vassal companies, march in. Gazi, ordered to bring him to the throne room, disobeys: she tells him she was born a slave in Roshal and freed by Flos as a child, that Roshal has its own army, assassins and vile classes, that a [King] can remove needless classes (Flos took her [Slave], Orthenon's [Traitor], Takhatres's [Cursed Outcast]), and offers to teach him magic (4.06 KM).
+- 14-23 — Flos declares war on Germina and Hellios for the coalition's attacks on fleeing civilians and marches north at speed with Orthenon, Mars, Gazi and the twins; Venith and Maresar hold Reim (4.06 KM, Interlude – Flos).
+- The Quarass had sent a [Mage] to kill Flos, slaughtered civilians fleeing to Reim, and returned his surrender demand with the messenger's hand cut off (Interlude – Flos).
+- 15-1 onward — within six weeks of the declaration Germina falls (4.06 KM). Reim slaughters its lightly armoured army in the field; Mars kills the Quinfer, Germina's champion, in a one-minute duel; Reim floods the mud-brick capital, Ger. In the throne room the Quarass rises to speak and Flos beheads her mid-sentence; Trey stares at her body; the streets kneel and Flos's banner goes up while Orthenon oversees the surrender and Mars fights holdouts (Interlude – Flos).
+- 16-6 — at the Melissar estate in northern Izril the nobles hear that Germina is destroyed and Flos marches on Hellios (4.06 KM).
+- Hellios's army is crushed and lays down its arms; the kingdom surrenders unconditionally. Queen Calliope and Prince Siyal are held captive in their own castle, to be beheaded if they stir revolt; Orthenon is left to quell unrest in both lands (Interlude – Flos).
+- Through these weeks Gazi teaches Trey magic, [Flash] and sand arrows, and Mars and Flos train Teres toward [Blademaster] (Interlude – Flos).
+- 16-29 — Flos is back at Reim, holding the conquered lands; the neighbouring nations secure their borders and threaten war if he moves further, and the twins study the Goblin King's battles (Interlude – Flos, 6.12 K; 4.47).
+- 5621-4-10 — Calliope is forced to abdicate, with Siyal heir under occupation (6.12 K, 6.14 K).

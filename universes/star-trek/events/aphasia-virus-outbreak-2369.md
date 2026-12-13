@@ -1,0 +1,8 @@
+# Aphasia virus outbreak on Deep Space 9
+type: event | src: canon | last: s0000 | tags: deep-space-nine, epidemic, bajoran-resistance, quarantine
+one-line: a resistance weapon left in Terok Nor's replicators in 2351 wakes in 2369 and robs the station of language
+
+date: 2369-06-04 to 2369-06-05 (canon: DS9 1.05)   where: Deep Space 9; the Ilvian Medical Complex, Bajor   who: Miles O'Brien, Jadzia Dax, Julian Bashir, Benjamin Sisko, Jake Sisko, Kira Nerys, Odo, Quark, Surmak Ren, Jaheel
+outcome: Surmak Ren synthesises a cure and everyone recovers; no deaths; a Boslic freighter is destroyed.
+structure: Repairing the Ops replicator, O'Brien activates a device hidden in its pattern generator since 2351, when the resistance scientist Dekon Elig and his assistant Surmak Ren made an aphasia virus for the Cardassians of Terok Nor and never set it off. Every replicator now builds the virus into its food. O'Brien, then Dax, begins to speak gibberish and cannot understand speech or writing; Sisko quarantines the station. Quark, feeding his customers from a replicator in empty quarters on the command level, spreads it widely, and it mutates into an airborne strain. By the second day sixty percent of the station is ill; O'Brien falls into a coma with twelve hours to live; Bashir, then Sisko, succumb. Kira traces the device, finds Dekon dead and Surmak a hospital administrator, and beams him off Bajor into her runabout. The freighter captain Jaheel tries to break quarantine against locked clamps and his engines overload; Quark, immune, runs Ops while Odo releases the ship to explode clear. Surmak, reading Bashir's notes, makes the antidote.
+refs: DS9 1.05 "Babel"; timeline_ds9-s1_2369_a.md

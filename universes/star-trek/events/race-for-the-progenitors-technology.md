@@ -1,0 +1,8 @@
+# The race for the Progenitors' technology
+type: event | src: canon | last: s0000 | tags: progenitors, breen, discovery, red-directive, binary-black-holes, 3191
+one-line: Starfleet's secret hunt against couriers and then Breen for the technology that seeded life, ending in its loss beyond an event horizon
+
+date: 3191-5-3 to 3191-5-16 (canon: DSC 5.01–5.10)   where: Beta Quadrant; Q'mau; Lyrek; Trill; the ISS Enterprise's pocket; Halem'no; Federation Headquarters; the Badlands; the binary black holes   who: Burnham, Rayner, Booker, Saru, Kovich, Moll, L'ak, Ruhn, Tahal, Arisar
+outcome: the gateway thrown past a black hole's event horizon; Ruhn and L'ak dead; Moll imprisoned; the Red Directive closed and sealed
+structure: Under a Red Directive the *Discovery* hunts the five map pieces left by the 24th-century scientists, each guarded by a test: Vellek's poem at Lyrek, Jinaal's itronoks on Trill, Cho's refugee ship, Kreel's weather tower, Derex's mindscape at the Archive. Moll and L'ak lead at first, using a Krenim time bug to stall the ship six hours. After L'ak's death Moll joins Ruhn, kills him at the Archive and takes his dreadnought to the coordinates. There the *Discovery*, half-repaired, slips aboard in disguise, rams the dreadnought's shuttle bay and frees the vault; Burnham follows Moll through the portal, Booker and Culber hold it with a shuttle's tractor, Saru turns back Tahal's three dreadnoughts by bluff, and the *Discovery*, split in two, spore-jumps Ruhn's ship and Tahal's scout to the galactic barrier. Burnham meets the Progenitor's mind, refuses the stewardship's power, and the crew agrees to let it go.
+refs: DSC 5.01–5.10

@@ -1,0 +1,74 @@
+# Index — people, three-eye to tookarti
+type: index | src: canon | last: s0000 | tags: star-wars-legends, people
+<!-- one line per entry: file | aliases | one-line summary | tags | last:sNNNN -->
+three-eye.md | Three-Eye | female pirate chief who preys on RePlanetHab shipping and seizes the Maltorian mining belt once Zekk leaves for the Killiks | pirate, maltoria, replanethab, rim | last:s0000
+throgg.md | Throgg | dispossessed Tatooine moisture farmer to whom Luke gave the Lars farm | tatooine, moisture-farmer, smuggler, lars-homestead, rebellion-era | last:s0000
+thrum.md | Thrum | Fia Assistant Primate of Galantos who receives the Solos, 28 ABY | fia, galantos, politician, assistant-primate, vong-war, new-jedi-order | last:s0000
+thrynni-vae.md | Thrynni Vae | Jedi apprentice of Tresina Lobi, killed on Duro investigating CorDuro, found 26 ABY | human, jedi, apprentice, duro, corduro, port-duggan, vong-war, new-jedi-order | last:s0000
+thune.md | Thune | Human bounty huntress with a freighter that masquerades as a Star Destroyer | bounty-hunter, faceted, rebellion-era | last:s0000
+thurlow-harris.md | Thurlow Harris | Blue Squadron survivor of Yavin who gave Vader the name Skywalker under torture. | rebel alliance, pilot, blue squadron, centares, rebellion-era | last:s0000
+thuv-shinev.md | Thuv Shinev | Senator for the Tion Hegemony's 175 worlds, in the Obroa-skai debate, 25–29 ABY | human, senator, tion-hegemony, senate, new-republic, galactic-alliance, vong-war, new-jedi-order | last:s0000
+tia.md | Tia | Rebel pilot from Bestine IV who with her twin Ghia deserted to rescue Han and was forced into Jabba's games | alliance, pilot, bestine, tatooine, rebellion-era | last:s0000
+tiaan-jerjerrod.md | Moff Jerjerrod, Jerjerrod | desk-general Moff of the Quanta sector who ran construction of the second Death Star and died with it at Endor | tinnel-iv, imperial-army, moff, death-star-ii | last:s0000
+tiatkin.md | Tiatkin, Tia | Member of Lando's Commandos killed in the Radix trap, 4 ABY | landos-commandos, rebellion-era | last:s0000
+tig-fromm.md | Tiggy, Baby-Face Fromm, Fromm Junior | Sise Fromm's droid-mad son, called Tiggy, who builds the Trigon One weapons satellite to make the Fromm Gang supreme and loses it to two racers and two droids in 15 BBY | fromm-gang, ingo, annoo | last:s0000
+tig-fromm/-15-2_-15-7.md | Tig Fromm 15 BBY | the Trigon year, dated | fromm-gang, ingo | last:s0000
+tig-fromm/portrait.md | Tig Fromm portrait | presence and habits of Tig Fromm | fromm-gang | last:s0000
+tigran-jamiro.md | Tigran Jamiro | Echo Base deck officer of Hoth, later the Alliance general who lands troops at Ylesia, 28 ABY | human, general, galactic-alliance, rebel-alliance, hoth, ylesia, vong-war, new-jedi-order | last:s0000
+tigris.md | Tigris | Hethrir and Rillao's son, born without the Force, a starved nursemaid on Hethrir's worldship who is kind to the stolen children, 14 ABY | firrerre, empire-reborn, hethrirs-worldship, new-republic-era | last:s0000
+tik-tali-talosh.md | Tik Tali Talosh | harmonica musician who posed as a hunter to win an audition with the Max Rebo Band. | Tatooine, Max Rebo Band, musician, rebellion-era | last:s0000
+tika.md | Tika | Coruscant orphan used as Allana's double in her kidnapping, 40 ABY | coruscant, hapes, orphan, child | last:s0000
+tikin.md | | Quarren slave of the Dac pirates who betrays Jao to save his son and is killed by Darth Luft | quarren, dac, slavery, legacy | last:s0000
+tila-mong.md | Tila Mong | Kel Dor Mistress of the Baran Do who teaches Luke Jacen's techniques | kel-dor, baran-do, dorin, fate-of-the-jedi | last:s0000
+tilath-keer.md | Tilath Keer | Commenorian Twin Suns pilot, Twin Eleven, who carries the decoy missile against the matalok, 27 ABY | human, commenor, pilot, twin-suns-squadron, borleias, vong-war, new-jedi-order | last:s0000
+tilden-kaah.md | Tilden Kaah | Keshiri scholar on Seelah Korsin's staff who spies for the Keshiri resistance, 4985 BBY | keshiri, kesh, tahv, servant, keshiri-resistance, 4985-bby | last:s0000
+tili-qua.md | Tili Qua | Chadra-Fan Jedi Master on the three-seat Jedi Council of the Hidden Temple | jedi, new-jedi-order, chadra-fan, jedi-council, taivas, hidden-temple, legacy | last:s0000
+tilotny.md | Tilotny | Ancient playful spirit who toys with Leia and stormtroopers on a nameless world. | bedlam spirit, rebellion-era | last:s0000
+tinian-iatt-azur-jamin.md | Tinian I'att Azur-Jamin, Tinian I'att, Hellenika, Tinian | Druckenwell armaments heiress turned Chenlambec's hunt-apprentice, who bleeds the Empire by faking kills and outwitted Bossk at Lomabu III. | druckenwell, iatt-armament, bounty-hunter, weapons-expert, chenlambec, monor-ii, lomabu, rebel-sympathizer, rebellion-era | last:s0000
+tinian-iatt.md | Tinian I'att Azur-Jamin | heiress of the I'att armour firm on Druckenwell who fled with the components of a blaster-proof armour after the Empire killed her grandparents | druckenwell, armour, fugitive | last:s0000
+tinte-vos.md | Sheyf Tinté, Tinte Vos | Sheyf of the Kiffu Guardians and Quinlan Vos's aunt, who sold his parents to the Anzati and died by his hand | kiffar, kiffu, guardians, sheyf | last:s0000
+tion-medon.md | Tion Medon | centuries-old Pau'an Master of Port Administration of Pau City who served Grievous's occupation while secretly backing the resistance, and pointed Kenobi to Grievous, 19 BBY | utapau, pau-city, pau-an, resistance | last:s0000
+tionne-solusar.md | Tionne | silver-haired near-Human historian of the Jedi, one of Luke's first students, who regathers the old Order's lost lore and shields its younglings | rindao, yavin-4, new-jedi-order, new-republic-era, vong-war | last:s0000
+tionne-solusar/11-1_11-14.md | Tionne — 11-1-1 to 11-14-3 | Tionne in 11 ABY: Ossus, Exis Station, and the Praxeum | tionne-solusar, ossus, exis-station, yavin-4, jedi-praxeum, jedi-lore, period | last:s0000
+tiplar.md | Tiplar | Jedi Master and general, twin of Tiplee, shot dead by the malfunctioning clone Tup at Ringo Vinda, the first Jedi killed by an inhibitor chip, 20 BBY | mikkian, jedi-master | last:s0000
+tiplee.md | Tiplee | red-skinned Jedi Master and general, twin of Tiplar, who sees her sister shot at Ringo Vinda and is killed by Dooku at Vizsla Keep 09, 20 BBY | mikkian, jedi-master | last:s0000
+tippet.md | Tippet | Ewok warrior of Bright Tree Village, Princess Kamida's lover, who scouted the Nagai landing. | endor, ewoks, bright-tree-village, rebellion-era | last:s0000
+tirgee-benyalle.md |  | Crime boss of Kaal whom New Republic agents worked against in 6 ABY | kaal, crime-lord | last:s0000
+tito.md | Tito, Yugi | Flakax Joiner sent by the Squibs to kill Han and Leia at Lizil, who turned and killed Krafte and Seneki, 36 ABY | flakax, joiner, killiks, lizil, assassin, squibs | last:s0000
+titus-klev.md | Commander Klev | Imperial officer of Alsakan who commands the World Devastator Silencer-7 against Mon Calamari and dies when Artoo sets the machines on each other, 10 ABY | alsakan, empire, world-devastators, dac, dark-empire | last:s0000
+tiu-zax.md | Tiu Zax | Omwati Jedi Knight of Team Tauntaun, left at Thrackan's estate to spy, 40 ABY | jedi, omwati, corellia, second-galactic-civil-war | last:s0000
+tivvik.md | Tivvik | Yuuzhan Vong supreme commander of Domain Tivvik who escorts the Alpha Red ship to Sekot and fails, 29 ABY | yuuzhan-vong, warrior, supreme-commander, domain-tivvik, zonama-sekot, alpha-red, vong-war, new-jedi-order | last:s0000
+tix.md | Tix | Imperial communications officer who survived the Liquidator, Termo and Vader, then defected to the Rebels at Malagarr. | galactic-empire, imperial-navy, communications-officer, liquidator, malagarr, defector, rebellion-era | last:s0000
+tjulan-kwaad.md | Tjulan Kwaad | Yuuzhan Vong Master Shaper, lord of the disgraced Domain Kwaad, who mocks Nen Yim's plea, 26 ABY | yuuzhan-vong, shaper, master-shaper, domain-kwaad, baanu-miir, vong-war, new-jedi-order | last:s0000
+tla.md | Tla, Commander Tla | Yuuzhan Vong commander who takes Obroa-skai and backs the Elan plot, recalled with Harrar, 25 ABY | yuuzhan-vong, warrior, commander, obroa-skai, wayland, vong-war, new-jedi-order | last:s0000
+tobas-grell.md | Tobas Grell | Sarkhai senator of the Rift Alliance, Nadia's father, tortured to death aboard the Euphony in 3641 BBY | old-republic, tor, senator, sarkhai, rift-alliance | last:s0000
+tobb-jadak.md | Tobb Jadak, Captain Jadak | Republic Group pilot of the Stellar Envoy (later the Falcon), comatose 19 BBY–42 ABY, hunter of the Insignia of Unity | republic-group, pilot, millennium-falcon | last:s0000
+tobbi-dala.md | Tobbi Dala | Mandalorian resistance fighter, Fenn Shysa's lifelong friend, who died opening the City of Bone to its slaves | mandalore, mandalorian, mandalorian-protectors, resistance, rebellion-era | last:s0000
+tobias-sun.md | Tobias Sun | Human Jedi Master at the Hidden Temple who lets Deliah Blue fix his speeder bike and take him for a ride | jedi, new-jedi-order, taivas, hidden-temple, pilot, legacy | last:s0000
+tobin.md | Tobin, Colonel Tobin | Onderon colonel, Vaklu's right hand and Nihilus's go-between; twisted aboard the *Ravager* | old-republic, kotor, onderon, separatist, sith, ravager | last:s0000
+todo-360.md | Todo 360, Todo | Cad Bane's fussy techno-service droid, used as a walking bomb in the Temple raid | droid, techno-service-droid, bounty-hunter-crew, clone-wars | last:s0000
+todr-fel.md | Todr Fel | Soontir Fel's younger brother, who kills his son's kidnapper and takes his family to the New Republic in 4 ABY | corellia, fel-family, new-republic, rebellion-era | last:s0000
+todra-mayn.md | Todra Mayn | Commenorian captain of the frigate Pride of Selonia, escort of the Solos' mission, once leader of Polearm Squadron, 28 ABY | human, commenor, captain, pride-of-selonia, polearm-squadron, galantos, esfandia, vong-war, new-jedi-order | last:s0000
+tofen-vane.md | Tofen | Valahari ace who led Tofen's Raiders for the Confederacy and met his friend Anakin Skywalker over the Veil Nebula | valahari, ace-pilot, separatist, tofens-raiders | last:s0000
+tohno.md | Tohno | Masterless Padawan trained in architecture and engineering who destroys the Zaadja droid factory with herself inside | jedi-order, zaadja, engineer, saboteur | last:s0000
+tohri-challon.md | Tohri Challon, Admiral Challon | Fel-loyal admiral of the Star Destroyer Dauntless who holds the line at Agamar until the Emperor escapes, and dies with her ship and crew | fel-empire, empire-in-exile, imperial-navy, admiral, agamar, legacy | last:s0000
+toki-tollivar.md | Toki Tollivar, the Corellian Strangler, Kelven Garnatrope | Bimm Sith acolyte from Exar Kun's war turned Force-choking serial killer, killed aboard the *Chancellor Fillorean* in 3963 | old-republic, kotor, sith, serial-killer, bimm, chancellor-fillorean, 3963-bby | last:s0000
+tol-braga.md | Tol Braga | Kel Dor Jedi Master, "the conscience of the Order," whose strike team is turned by the Emperor in 3641 BBY | old-republic, tor, jedi, master, kel-dor, council, emperor | last:s0000
+tol-cressa.md | Tol Cressa | Supreme Chancellor of the Republic through the Mandalorian Wars and the Jedi Civil War, who names Revan Supreme Commander in 3962 | old-republic, kotor, republic, supreme-chancellor, senate, coruscant, 3963-bby | last:s0000
+tol-getelles.md | Moff Getelles | Moff of the Antemeridian sector who backs Seti Ashgad's Death Seed plot to take the Meridian sector and loses his fleet at Nam Chorios, 13 ABY | antemeridian-sector, imperial-remnant, moff, meridian-sector, new-republic-era | last:s0000
+tol-sivron.md | Tol Sivron | Twi'lek chief administrator of the Maw Installation who flies the Death Star prototype into a black hole in 11 ABY | ryloth, maw-installation, scientist, twilek | last:s0000
+tol-sivron/11-1_11-14.md | Tol Sivron — 11-1-1 to 11-14-3 | Tol Sivron in 11 ABY: the Maw's last months | tol-sivron, maw-installation, death-star-prototype, kessel, period | last:s0000
+tol-skorr.md | Tol Skorr, Skorr | Dooku's Dark Acolyte who shadowed Quinlan Vos's double game and was flung into Saleucami's lava by him, 19 BBY | dark-acolyte, separatists, saleucami | last:s0000
+tola-annax.md | Tola Annax | scheming Keshiri Sith Saber, Gavar Khai's second, who leads the ground hunt on Nam Chorios, follows Khai to Abeloth, and dies as the living bomb Abeloth leaves on Upekzar in 44 ABY | kesh, keshiri, lost-tribe-of-sith, sith-saber, nam-chorios, upekzar | last:s0000
+tolik-yar.md |  | Oolid senator on the New Republic Senate Council on Security and Intelligence, 25 ABY | oolid, senator, senate-council-on-security-and-intelligence, new-republic, coruscant, vong-war, new-jedi-order | last:s0000
+tolk-le-trene.md | Tolk le Trene | Lorrdian scrub nurse of Rimsoo Seven on Drongar, Jos Vondar's lover, who goes home with him to Corellia, 20 BBY | lorrdian, nurse, drongar, rimsoo | last:s0000
+tolok-naap.md |  | Yuuzhan Vong warrior on Yavin 4 who honoured the Shamed Vua Rapuung and died at his hands, 26 ABY | yuuzhan-vong, warrior, yavin-4, vong-war, new-jedi-order | last:s0000
+tolok.md | Tolok | Alderaanian aristocrat leading the refugees who reached Yavin 4 | alderaan, refugees, aristocrat, yavin-4, rebellion-era | last:s0000
+toma.md | Toma | Tall, bald leader of the Acherin resistance who sold the asteroid to Vader for a throne; killed by Raina Quill, 18 BBY | acherin, resistance, mole | last:s0000
+tomaas-azzameen.md | Tomaas Azzameen | Head of the Azzameen family firm, Rebel sympathizer, lost at Brint-wo. | twin-suns-transport, azzameen, smuggler, rebellion-era | last:s0000
+tomer-darpen.md | Darpen, Red Seven | former Red Squadron Y-wing pilot turned New Republic envoy on Adumar who goes rogue and sells out Wedge's pilots to Cartann, 13 ABY | adumar, cartann, new-republic, diplomat, red-squadron, new-republic-era | last:s0000
+tomla-el.md |  | Ho'Din healer who helped test Vergere's tears for New Republic Intelligence, 25 ABY | ho-din, healer, physician, new-republic-intelligence, coruscant, vong-war, new-jedi-order | last:s0000
+ton-phanan.md | Ton Phanan | Wraith Squadron's cynical cyborg doctor-pilot, Face Loran's best friend, killed in the Hawk-bat raids 8 ABY | rudrig, wraith-squadron, cyborg, medic, pilot, new-republic-era | last:s0000
+tona-vaal.md | Tona Vaal | Adari Vaal's son, Skyborn Rangers stable master who betrays her rising to Nida Korsin, 4975 BBY | keshiri, kesh, tahv, stable-master, skyborn-rangers, 4975-bby | last:s0000
+toob-ancher.md | Toob Ancher, none | Disfigured Corellian smuggler dying mad of the Bitter Winter disease, shot down by Drake Paulsen at his own wish. | corellia, smuggler, redcap, bitter-winter, rebellion-era | last:s0000
+tookarti.md | Tookarti | Chadra-Fan informant in Quinlan Vos's spy network on the Wheel who secretly reports to Dooku | chadra-fan, the-wheel, spy, informant, separatist-agent | last:s0000

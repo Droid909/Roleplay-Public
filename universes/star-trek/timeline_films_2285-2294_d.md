@@ -1,0 +1,148 @@
+# Timeline — Star Trek, January 2293 – December 2294 (Praxis, Khitomer, the *Enterprise-B* and the Accords' first year)
+type: timeline | src: canon | last: s0000 | tags: star-trek, tos-films, 2293, 2294, praxis, qonos, rura-penthe, khitomer, azure-nebula, enterprise-a, excelsior, enterprise-b, nexus, klingon-empire
+
+Anchor: see `timeline.md`. Praxis explodes in January 2293; Gorkon's murder, Kirk's trial and the Khitomer conference make the peace in March; the *Enterprise-A* is retired, Kirk is lost to the Nexus from the *Enterprise-B*, and through 2294 Federation aid, joint patrols and the trade commission turn the Accords into habit. Before: `timeline_films_2285-2294_c.md`; after: `timeline_between-2295-2343_a.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+## 2293
+- 2293-1-4 | Galaxy state: Gorkon rules an Empire short of energy and money; the *Excelsior* homeward bound from her survey; the *Enterprise-A* in her last months before retirement | Federation space | Gorkon, Sulu, Kirk | canon: film: The Undiscovered Country
+- 2293-1-8 | Tuvok, newly graduated from the Academy and in Starfleet only at his parents' urging, joins the *Excelsior* as a junior science officer on gamma shift, sharing quarters on Deck 7 with Valtane | USS Excelsior | Tuvok, Valtane | canon: VOY 3.02
+- 2293-1-12 | Tuvok brews Vulcan tea for Sulu's mornings; Rand teases him for chasing promotion | USS Excelsior | Tuvok, Sulu, Rand | canon: VOY 3.02
+- 2293-1-15 | Praxis, the Klingon moon that powers the Empire, explodes after overmining; Qo'noS will lose its ozone within fifty years; Sulu, logging the end of his three-year survey, turns the *Excelsior* into the shock wave; Valtane finds the source; Sulu offers aid and Brigadier Kerla refuses it | Praxis | Sulu, Valtane, Lojur, Rand, Tuvok, Kerla | canon: film: The Undiscovered Country; VOY 3.02
+- 2293-1-16 | Sulu reports Praxis to Starfleet Command; the Federation learns how deep the Klingon crisis runs | USS Excelsior | Sulu | canon: film: The Undiscovered Country
+- 2293-1-22 | Gorkon opens a secret channel to the Federation through Spock, who has been Sarek's choice to begin the talks | Qo'noS | Gorkon, Spock, Sarek | canon: film: The Undiscovered Country
+- 2293-1-29 | The *Excelsior* reaches Federation space and is held near the Klingon border | Klingon border | Sulu | canon: film: The Undiscovered Country
+- 2293-2-5 | Spock named Federation special envoy for the Klingon approach | Paris | Spock, Ra-ghoratreii | canon: film: The Undiscovered Country
+- 2293-2-12 | Klingon envoys sound out Federation terms for dismantling the Neutral Zone outposts | Klingon Neutral Zone | Spock | canon: film: The Undiscovered Country
+- 2293-2-19 | Cartwright, Valeris, Chang and the Romulan ambassador Nanclus plan to wreck the coming peace | Starfleet Command | Cartwright, Valeris, Chang, Nanclus | canon: film: The Undiscovered Country
+- 2293-2-26 | The Klingon High Council agrees to Gorkon's mission to Earth | Qo'noS | Gorkon | canon: film: The Undiscovered Country
+- 2293-3-1 | The Borg destroy the El-Aurian homeworld; its scattered survivors, Guinan among them, flee into the galaxy | El-Auria | Guinan | canon: TNG 2.16
+- 2293-3-5 | Federation agencies draw up aid plans for Qo'noS's atmosphere | Earth | — | canon: film: The Undiscovered Country
+- 2293-3-12 | The *Enterprise-A*'s senior officers are called to Starfleet Headquarters | San Francisco | Kirk | canon: film: The Undiscovered Country
+- 2293-3-15 | At Starfleet Headquarters the Commander-in-Chief tells Kirk's officers the Klingon Empire has fifty years left; Spock, as special envoy, announces Gorkon will come to Earth to talk; Cartwright warns against it; Kirk, ordered to escort Gorkon, says let them die, and later scolds Spock for volunteering him | San Francisco | Kirk, Spock, McCoy, Cartwright, Scott, Uhura, Chekov | canon: film: The Undiscovered Country
+- 2293-3-15 | The *Enterprise-A* leaves Spacedock with Valeris, Spock's protégée, volunteering at the helm | Earth Spacedock | Kirk, Valeris, Spock | canon: film: The Undiscovered Country
+- 2293-3-16 | The *Enterprise-A* meets *Kronos One*; Gorkon, Azetbur, Kerla and Chang dine aboard; Romulan ale flows, Gorkon toasts the undiscovered country, and the talk sours over human rights and Klingon pride | Klingon Neutral Zone | Kirk, Gorkon, Azetbur, Kerla, Chang, Spock, McCoy, Valeris | canon: film: The Undiscovered Country
+- 2293-3-17 | In the small hours two torpedoes that seem to come from the *Enterprise-A* cripple *Kronos One*; two boarders in Starfleet suits and magnetic boots kill Gorkon; Kirk surrenders and beams over with McCoy, who fails to save him; both are arrested | Klingon Neutral Zone | Kirk, McCoy, Gorkon, Chang, Kerla, Azetbur | canon: film: The Undiscovered Country
+- 2293-3-17 | Spock takes command and investigates; Azetbur, now chancellor, agrees to a peace conference at a secret site in one week if Kirk is not rescued; Uhura and Chekov refuse Starfleet's order home | Enterprise-A; Paris | Spock, Azetbur, Ra-ghoratreii, Kamarag, Uhura, Chekov, Valeris | canon: film: The Undiscovered Country
+- 2293-3-18 | On Qo'noS Kirk and McCoy are tried, Chang prosecuting and Colonel Worf defending; Kirk's own log is read against him; both are convicted and sent for life to Rura Penthe; Sulu, watching, signals Spock that the *Excelsior* stands ready | Qo'noS | Kirk, McCoy, Chang, Worf, Sulu | canon: film: The Undiscovered Country
+- 2293-3-18 | Sulu decides to fetch Kirk from Rura Penthe against Starfleet's orders; Tuvok protests that orders must be obeyed and is rebuked; the *Excelsior* turns for the Azure Nebula | USS Excelsior | Sulu, Tuvok, Rand | canon: VOY 3.02
+- 2293-3-19 | The *Excelsior* crosses the Azure Nebula into Klingon space; Kang's cruiser waits on the far side and offers to escort her home; Tuvok's sirillium ignition cripples Kang and the *Excelsior* runs for Qo'noS | Azure Nebula | Sulu, Kang, Tuvok, Lojur | canon: VOY 3.02
+- 2293-3-19 | Three Klingon cruisers fire on the *Excelsior*; Valtane's console explodes and he is gravely hurt in Tuvok's arms; Sulu breaks off and withdraws | Klingon space | Sulu, Valtane, Tuvok, Rand | canon: VOY 3.02
+- 2293-3-19 | Kirk and McCoy arrive on Rura Penthe, a frozen asteroid mine under a magnetic shield; the commandant boasts no one escapes | Rura Penthe | Kirk, McCoy | canon: film: The Undiscovered Country
+- 2293-3-20 | On Rura Penthe Kirk survives a brawl and Martia, a shapeshifter, offers an escape; on the *Enterprise-A* Spock and Valeris search for the boots and the assassins | Rura Penthe; Enterprise-A | Kirk, McCoy, Martia, Spock, Valeris | canon: film: The Undiscovered Country
+- 2293-3-21 | Martia leads Kirk and McCoy past the shield into a trap; the commandant kills her; Spock, steering by a viridium patch he slipped onto Kirk, and Uhura, bluffing past a listening post in broken Klingon, beam them out; Chang learns of the escape | Rura Penthe | Kirk, McCoy, Martia, Spock, Uhura, Chang | canon: film: The Undiscovered Country
+- 2293-3-21 | Burke and Samno, the crewmen who killed Gorkon, are found dead; Valeris is caught at the hidden boots; Spock forces a mind-meld and learns Cartwright, Chang and Nanclus plotted with her | Enterprise-A | Spock, Valeris, Kirk, Scott, Cartwright, Chang, Nanclus | canon: film: The Undiscovered Country
+- 2293-3-22 | Kirk and Spock own their own prejudice; Sulu gives them the conference's location, Khitomer, near the Romulan border | Enterprise-A | Kirk, Spock, Sulu | canon: film: The Undiscovered Country
+- 2293-3-24 | At Khitomer Chang's prototype Bird-of-Prey, firing while cloaked, cripples the *Enterprise-A*; the *Excelsior* arrives to share the fight; a torpedo Spock and McCoy rig to track the ship's exhaust kills Chang; Kirk saves the President from a sniper whom Colonel Worf unmasks as Colonel West of Starfleet; Cartwright is arrested | Khitomer | Kirk, Sulu, Chang, Spock, McCoy, Ra-ghoratreii, Azetbur, Cartwright, Worf, West | canon: film: The Undiscovered Country
+- 2293-3-24 | At Khitomer Spock meets the young Romulan senator Pardek; Curzon Dax sits among the Federation's negotiators | Khitomer | Spock, Pardek, Curzon Dax | canon: TNG 5.07; DS9 4.01
+- 2293-3-24 | Sulu takes leave of Kirk over Khitomer; Starfleet orders the *Enterprise-A* home to be decommissioned and Kirk sets course for the stars on her last cruise | Khitomer | Kirk, Sulu, Spock | canon: film: The Undiscovered Country
+- 2293-3-27 | The Khitomer Accords signed: the Neutral Zone outposts to be dismantled, Federation aid for the Klingon energy crisis, the cold war over; Valeris, Cartwright and Nanclus held for trial | Khitomer | Azetbur, Ra-ghoratreii, Spock, Curzon Dax | canon: film: The Undiscovered Country
+- 2293-3-31 | The *Enterprise-A* decommissioned at Spacedock; Kirk, Spock, McCoy, Uhura and Scott retire or move on; Sulu keeps the *Excelsior* | Earth Spacedock | Kirk, Scott, McCoy, Uhura, Chekov | canon: film: The Undiscovered Country
+- 2293-4-3 | Ra-ghoratreii asks Spock to join the Federation's diplomatic service | Earth | Spock, Ra-ghoratreii | novel: The Fire and the Rose
+- 2293-4-10 | The *USS Enterprise* (NCC-1701-B) is christened at Spacedock under Captain John Harriman before the press, with Kirk, Scott and Chekov as guests; Kirk meets Ensign Demora Sulu at the helm and, pressed by Harriman, gives the order to take her out | Earth Spacedock | Harriman, Kirk, Scott, Chekov, Demora Sulu | canon: film: Generations
+- 2293-4-10 | On her first run through the Sol system the half-fitted *Enterprise-B* answers two El-Aurian refugee ships caught in an energy ribbon three light-years off; she has no tractor beam until Tuesday, no torpedoes and no medical staff; the *Robert Fox* explodes with all 265 aboard | Sector 3 | Harriman, Kirk, Scott, Demora Sulu | canon: film: Generations
+- 2293-4-10 | The *Enterprise-B* beams 47 of the *Lakul*'s 150 aboard before she breaks up, Guinan and Tolian Soran among them; Chekov and two reporters tend them; Kirk rigs the main deflector to break the ship free and a lash of the ribbon tears open the deflector section; Kirk is gone, presumed dead | Sector 3 | Kirk, Harriman, Scott, Chekov, Guinan, Soran | canon: film: Generations
+- 2293-4-11 | The damaged *Enterprise-B* limps home to Spacedock | Earth Spacedock | Harriman, Scott, Chekov | canon: film: Generations
+- 2293-4-18 | Kirk's memorial at Starfleet Headquarters; Spock, McCoy, Uhura and Sulu attend; Scott files his retirement papers | San Francisco | Spock, McCoy, Scott, Sulu, Uhura | —
+- 2293-4-25 | The Nexus ribbon is charted and declared a navigational hazard | Sector 3 | — | canon: film: Generations
+- 2293-5-1 | Sulu's *Excelsior* returns to the Klingon border | Klingon border | Sulu, Tuvok | —
+- 2293-5-5 | Valeris court-martialed and sentenced to a Federation penal colony; Cartwright stripped of rank; the High Council names Chang a traitor | Earth; Qo'noS | Valeris, Cartwright, Azetbur | —
+- 2293-5-12 | Valtane returns to duty on the *Excelsior* | USS Excelsior | Valtane | canon: VOY 3.02
+- 2293-5-17 | Azetbur names Federation aid officials to her court | Qo'noS | Azetbur | —
+- 2293-5-22 | First Federation relief convoys reach Qo'noS: atmospheric processors, medical teams, food; Klingon crowds jeer the ships, and Azetbur takes the aid anyway | Qo'noS | Azetbur | novel: The Captain's Daughter
+- 2293-5-29 | Federation engineers begin to seal off Praxis's debris field | Praxis | — | —
+- 2293-6-5 | Azetbur names a council of ministers to manage the aid | Qo'noS | Azetbur | —
+- 2293-6-10 | Demora Sulu writes to her father of the Nexus rescue | Enterprise-B | Demora Sulu, Sulu | —
+- 2293-6-14 | The *Enterprise-B* returns to McKinley for the deflector and tractor systems the launch lacked; Ensign Demora Sulu, her helmsman, cited for the Nexus rescue | Earth Station McKinley | Harriman, Demora Sulu | —
+- 2293-6-21 | Neutral Zone outposts begin to be dismantled under the Accords | Klingon Neutral Zone | — | canon: film: The Undiscovered Country
+- 2293-6-28 | Uhura takes leave on Earth before her next posting | Earth | Uhura | —
+- 2293-7-5 | McCoy returns to medicine at Starfleet Medical | San Francisco | McCoy | —
+- 2293-7-9 | The *Excelsior* surveys Klingon border systems for the Accords' demilitarization commission; Ensign Tuvok in her science section | Klingon Neutral Zone | Sulu, Tuvok | canon: VOY 3.02
+- 2293-7-16 | Klingon and Federation inspectors walk each other's border outposts | Klingon Neutral Zone | — | —
+- 2293-7-23 | Spock begins his diplomatic training on Vulcan | Vulcan | Spock | novel: The Fire and the Rose
+- 2293-7-30 | Klingon hardliners speak against the Accords in the High Council | Qo'noS | Azetbur | —
+- 2293-8-2 | The Romulan Senate recalls its diplomats from Federation worlds after Nanclus's exposure; the Neutral Zone outposts go quiet | Romulus; Romulan Neutral Zone | — | —
+- 2293-8-9 | The *Enterprise-B*, refitted, sails on her first patrol | Enterprise-B | Harriman, Demora Sulu | —
+- 2293-8-16 | Federation medical teams work the worst-poisoned districts of Qo'noS | Qo'noS | — | —
+- 2293-8-23 | The *Excelsior* escorts aid ships to Qo'noS | Qo'noS | Sulu | —
+- 2293-8-27 | Guinan, settled on Earth, begins the travels that will take her across the Federation; Soran disappears into science | Earth | Guinan, Soran | canon: film: Generations
+- 2293-9-3 | Scott settles into retirement on Earth | Earth | Scott | —
+- 2293-9-10 | The *Enterprise-B* patrols near the Romulan Neutral Zone | Romulan Neutral Zone | Harriman | —
+- 2293-9-15 | The Klingon Defence Force begins its first cuts; houses that profited from war, Ja'rod's among them, grumble on the High Council | Qo'noS | Azetbur, Ja'rod | —
+- 2293-9-22 | Federation engineers start the first atmospheric processors on Qo'noS | Qo'noS | — | —
+- 2293-9-29 | The *Excelsior* carries inspectors to the dismantled outposts | Klingon Neutral Zone | Sulu, Tuvok | —
+- 2293-10-6 | Azetbur visits a Federation aid camp | Qo'noS | Azetbur | —
+- 2293-10-13 | The *Enterprise-B* takes on her full crew complement | Enterprise-B | Harriman | —
+- 2293-10-20 | First joint Klingon–Federation patrol: the *Excelsior* and a K't'inga cruiser escort ore freighters through the old Neutral Zone | Klingon border | Sulu | —
+- 2293-10-27 | Romulan ships watch the joint patrols from their side of the Zone | Romulan Neutral Zone | — | —
+- 2293-11-3 | The Accords' trade commission sets its first meeting | Qo'noS | — | —
+- 2293-11-7 | Spock leaves Vulcan for Qo'noS | Vulcan | Spock | —
+- 2293-11-11 | Spock named Federation special envoy to the Klingon Empire for the Accords' application; Sarek opens his talks with the Legarans | Qo'noS; Vulcan | Spock, Sarek | canon: TNG 3.23
+- 2293-11-18 | Spock arrives on Qo'noS | Qo'noS | Spock | —
+- 2293-11-25 | The *Enterprise-B* charts the Beta Quadrant border | Enterprise-B | Harriman, Demora Sulu | —
+- 2293-12-2 | Klingon cadets learn of the Accords in their Academy | Qo'noS | — | —
+- 2293-12-8 | Uhura, promoted commander, joins Starfleet Intelligence's analysis staff in San Francisco; Chekov goes to the *Excelsior* as Sulu's first officer | Earth; USS Excelsior | Uhura, Chekov, Sulu | novel: The Sundered
+- 2293-12-15 | The *Excelsior* in dock for refit at Spacedock | Earth Spacedock | Sulu | —
+- 2293-12-22 | McCoy keeps Christmas in Georgia | Earth | McCoy | —
+- 2293-12-29 | Year's end: the Accords hold; Qo'noS's air begins to clear; the Romulans watch and wait | Qo'noS | Azetbur | —
+
+## 2294
+- 2294-1-4 | Galaxy state: the Accords in their first year; Azetbur rules a recovering Empire; the *Excelsior* and the *Enterprise-B* patrol the old Neutral Zone; Scott retired | Federation space | Azetbur, Sulu, Harriman | —
+- 2294-1-8 | The *Excelsior* leaves Spacedock after refit | Earth Spacedock | Sulu, Chekov | —
+- 2294-1-14 | Harriman takes the *Enterprise-B* on her first deep-space cruise, rimward along the Klingon border; Demora Sulu promoted lieutenant (jg) | Klingon border | Harriman, Demora Sulu | novel: The Captain's Daughter
+- 2294-1-21 | Klingon colonists leave Praxis-blighted worlds for new ones | Klingon space | — | —
+- 2294-1-28 | Spock reports on Klingon recovery to the Federation Council | Earth | Spock | —
+- 2294-2-4 | The *Excelsior* patrols the Romulan border | Romulan Neutral Zone | Sulu | —
+- 2294-2-9 | Klingon colonists from Praxis-blighted worlds settle three new worlds by the Accords; Federation engineers terraform them | Klingon border | Azetbur | —
+- 2294-2-16 | The *Enterprise-B* surveys an unclaimed sector rimward | Enterprise-B | Harriman | —
+- 2294-2-23 | Tuvok asks Sulu for more duty in the science section | USS Excelsior | Tuvok, Sulu | —
+- 2294-2-28 | Federation freighter captains in the Triangle ask for escorts | the Triangle | — | —
+- 2294-3-3 | Pirate raiders, Orion-backed, hit Federation freighters in the Triangle; the *Excelsior* hunts them for a month | the Triangle | Sulu, Tuvok | —
+- 2294-3-10 | The *Excelsior* finds the raiders' first base | the Triangle | Sulu, Chekov | —
+- 2294-3-17 | The *Enterprise-B* reaches Starbase 24 | Starbase 24 | Harriman | —
+- 2294-3-24 | Uhura's analysts trace Orion money behind the raiders | San Francisco | Uhura | —
+- 2294-3-27 | First anniversary of the Khitomer Accords: Azetbur and President Ra-ghoratreii exchange greetings, read before the High Council and the Federation Council | Qo'noS; Paris | Azetbur, Ra-ghoratreii | —
+- 2294-3-31 | The *Excelsior* breaks the raiders in the Triangle | the Triangle | Sulu, Tuvok | —
+- 2294-4-7 | The Accords' trade commission sits on Qo'noS | Qo'noS | Spock | —
+- 2294-4-10 | First anniversary of the Nexus loss; the *Enterprise-B* lays a wreath at the site of the *Lakul* | Sector 3 | Harriman | —
+- 2294-4-17 | Klingon hardliners court the Romulans in secret | Qo'noS | — | —
+- 2294-4-24 | McCoy lectures at Starfleet Medical | San Francisco | McCoy | —
+- 2294-5-1 | The *Excelsior* patrols the Klingon border | Klingon border | Sulu | —
+- 2294-5-8 | A Klingon councillor challenges Azetbur over Federation aid | Qo'noS | Azetbur | —
+- 2294-5-15 | The *Enterprise-B* escorts aid convoys to Qo'noS | Qo'noS | Harriman | —
+- 2294-5-19 | Azetbur survives a challenge on the High Council; Klingon hardliners begin to speak of the Romulans as their true enemy | Qo'noS | Azetbur | —
+- 2294-5-26 | Spock returns to Vulcan | Vulcan | Spock | —
+- 2294-6-2 | Scott books passage on the transport *Jenolan* to retire on Norpin V | Earth | Scott | canon: TNG 6.04
+- 2294-6-9 | The *Jenolan* leaves Earth with Scott aboard | Earth | Scott, Matt Franklin | canon: TNG 6.04
+- 2294-6-16 | The *Excelsior* surveys a nebula on the border | USS Excelsior | Sulu, Tuvok | —
+- 2294-6-20 | The *Jenolan* crashes on a Dyson sphere; Scott locks himself and Ensign Franklin in the transporter buffer; Franklin's pattern degrades and Scott alone will be found, in 2369 | Dyson sphere | Scott, Matt Franklin | canon: TNG 6.04
+- 2294-6-27 | The *Jenolan* reported overdue | Earth | — | —
+- 2294-7-4 | Starfleet searches the *Jenolan*'s route and finds nothing | Federation space | — | —
+- 2294-7-8 | Starfleet ends the *Jenolan* search | Federation space | — | —
+- 2294-7-12 | The *Jenolan* declared lost with all hands; Scott's name goes on the Starfleet memorial wall | Earth | — | —
+- 2294-7-19 | Uhura, Sulu and McCoy mourn Scott in San Francisco | San Francisco | Uhura, Sulu, McCoy | —
+- 2294-7-26 | The *Enterprise-B* sails toward the Tzenkethi frontier | Enterprise-B | Harriman | —
+- 2294-8-2 | Klingon and Federation ships share a starbase for the first time | Klingon border | — | —
+- 2294-8-9 | The *Excelsior* escorts the trade commission's convoys | Klingon border | Sulu | —
+- 2294-8-16 | Romulan warbirds shadow a Federation survey ship | Romulan Neutral Zone | — | —
+- 2294-8-20 | The *Enterprise-B* nears the Tzenkethi frontier | Enterprise-B | Harriman | —
+- 2294-8-25 | The *Enterprise-B* charts the Tzenkethi frontier; first wary contact with Tzenkethi border pickets, who refuse to speak | Tzenkethi border | Harriman, Demora Sulu | novel: One Constant Star
+- 2294-9-1 | The *Enterprise-B* returns from the Tzenkethi frontier | Enterprise-B | Harriman | —
+- 2294-9-8 | Azetbur's ministers report the first clean air over the First City | Qo'noS | Azetbur | —
+- 2294-9-14 | The Cardassian Union, a military state under its Central Command, sends survey ships toward the Bajoran sector | Cardassian space | — | canon: DS9
+- 2294-9-21 | The *Excelsior* answers a Klingon colony's call for help | Klingon border | Sulu | —
+- 2294-9-28 | Federation engineers finish the second atmospheric station on Qo'noS | Qo'noS | — | —
+- 2294-10-3 | The Excelsior-class building programme accelerated: a hundred ships planned across the decade | Utopia Planitia; San Francisco Fleet Yards | — | —
+- 2294-10-10 | The *Enterprise-B* in dock at McKinley | Earth Station McKinley | Harriman | —
+- 2294-10-17 | Spock speaks for the Accords in the Federation Council | Earth | Spock | —
+- 2294-10-24 | Klingon hardliners lose a vote on the High Council | Qo'noS | Azetbur | —
+- 2294-10-31 | The *Excelsior* patrols the old Neutral Zone | Klingon Neutral Zone | Sulu | —
+- 2294-11-7 | Plague breaks out on a Klingon border colony | Klingon border | — | —
+- 2294-11-14 | The *Enterprise-B* sails again on patrol | Enterprise-B | Harriman, Demora Sulu | —
+- 2294-11-18 | Sulu's *Excelsior* answers the plague call on the Klingon colony and wins the Empire's thanks; Tuvok clashes with Sulu over Vulcan reserve | Klingon border | Sulu, Tuvok | —
+- 2294-11-25 | The colony's plague contained | Klingon border | Sulu | —
+- 2294-12-2 | Azetbur thanks Sulu's crew before the High Council | Qo'noS | Azetbur, Sulu | —
+- 2294-12-9 | Federation and Klingon cadets prepare for an exchange term | Earth; Qo'noS | — | —
+- 2294-12-16 | The *Excelsior* returns to Spacedock | Earth Spacedock | Sulu | —
+- 2294-12-21 | First Klingon officer exchange: Klingon Defence Force cadets visit Starfleet Academy for a term | Earth | Azetbur | —
+- 2294-12-28 | Year's end: Klingon cadets at the Academy for the winter; the Accords, signed in March 2293, have held through their first anniversary | Earth | — | —

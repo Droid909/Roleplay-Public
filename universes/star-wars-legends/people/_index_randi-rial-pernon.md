@@ -1,0 +1,73 @@
+# Index — people, randi to rial-pernon
+type: index | src: canon | last: s0000 | tags: star-wars-legends, people
+<!-- one line per entry: file | aliases | one-line summary | tags | last:sNNNN -->
+randi.md | Randi | Red Group pilot briefed by Wedge for the Death Star II run. | rebel-alliance, red-group, pilot, endor, rebellion-era | last:s0000
+rann-i-kanu.md | Rann, Rann I-Kanu | Jedi Padawan of Ali-Vor schooled in Theed, who broke a veermok-smuggling ring and fought in the Naboo Underground, 32 BBY | jedi, padawan, naboo, royal-house-of-learning, naboo-underground | last:s0000
+rans.md | Rans | Supreme Commander of the Republic military, captured and freed on Ilum in 3640 BBY | old-republic, tor, republic, supreme-commander, ilum | last:s0000
+ranulf-trommer.md | Ranulf Trommer | Imperial pilot sent to spy on M'haeli's governor who fell for a rebel queen and defected | m-haeli, galactic-empire, tie-pilot, rebel-alliance, rebellion-era | last:s0000
+ranulph-tarkin.md | Ranulph Tarkin | Militarist Senator of Eriadu, uncle of Wilhuff Tarkin, who raised an unsanctioned fleet against Stark and died on Troiken, 44 BBY | eriadu, seswenna, senator, tarkin-family, stark-hyperspace-war, troiken | last:s0000
+rasha-bex.md | Rasha Bex | Imperial spy who betrayed Bel Iblis's cells on Stoga and fell for the pilot she sold out | galactic-empire, spy, stoga, rebellion-era, imperial-intelligence, ahakista | last:s0000
+rasi-tuum.md | Rasi Tuum | Cathar Jedi Master at the Hidden Temple, Azlyn Rae's old master, who once killed Jariah Syn's father to save a camp of miners | jedi, new-jedi-order, cathar, jedi-master, taivas, hidden-temple, legacy | last:s0000
+raskar.md | Raskar | last pirate of Iridium, keeper of the power gem, later a bounty-chasing rival of Han's | iridium, antipose, pirates-of-iridium, bounty-hunter, rebellion-era | last:s0000
+raskta-lsu.md | Raskta Lsu | Echani Jedi Weapon Master killed on Tython 990 BBY | jedi, echani, weapon-master, tython | last:s0000
+rathleek.md | Rathleek | Whiphid spearmaster whose hunting band works Kothlis's forests and ice caps | kothlis, whiphid, hunter, rebellion-era | last:s0000
+ratobo.md | Admiral Ratobo | Bith admiral of the Alliance Fourth Fleet killed with the Peacebringer at the Second Battle of Balmorra, 40 ABY | bith, galactic-alliance, fourth-fleet, balmorra | last:s0000
+ratri-tane.md | Ratri Tane | Techno Union defector who fled to neutral Corellia with stolen circuitry plans and was brought out by Aayla Secura in 22 BBY | techno-union, defector, corellia, refugee | last:s0000
+ratts-tyerell.md | Ratts Tyerell | Aleena podracer killed in the 32 BBY Boonta Eve Classic | podracing, aleena, aleen-minor, mos-espa | last:s0000
+rav.md | Rav, Rav | Feeorin pirate of the Bloody Bones and bounty broker of Socorro, who raised Jariah Syn and Cade Skywalker and keeps them in debt, and sells them when it pays | pirate, feeorin, socorro, crimson-axe, bloody-bones, bounty, legacy | last:s0000
+ravilan-wroth.md | Ravilan Wroth | Red Sith quartermaster of the *Omen* who poisons Tetsubal and dies in the Red Sith purge, 4985 BBY | lost-tribe-of-sith, kesh, sith-species, red-sith, omen, quartermaster, 5000-bby | last:s0000
+rax-joris.md | Rax | bored Imperial warden of Dosuun who hunts his own escaped prisoners with a concussion rifle; killed by Jaden Korr, 14 ABY | dosuun, imperial-remnant, prison-warden, new-republic-era | last:s0000
+rayf-ysanna.md | Rayf, Ralf Ysanna | Ysanna hunter of Ossus, Jem's brother, one of Luke's first students in the Dark Empire war; dies at Onderon 11 ABY | ossus, ysanna, jedi, dark-empire, new-alderaan, onderon | last:s0000
+raygar.md | Raygar | Argazdan archaeologist obsessed with ancient weapons, who woke a monster in the Slave Pits of Lorrd and later tried to kill the Emperor. | argazda, archaeologist, lorrd, sith-artifacts, rebellion-era | last:s0000
+raymus-antilles.md | Captain Antilles | Alderaanian captain of the consular ship *Tantive IV*, Bail Organa's most trusted officer and Leia's protector, strangled by Vader over Tatooine | alderaan, tantive-iv, rebel-alliance, captain, royal-house-of-alderaan, dark-times | last:s0000
+raynar-thul.md | Raynar Thul, Raynar, UnuThul | Alderaanian shipping heir and Jedi student, lost at Myrkr in 27 ABY and taken by the Killiks; as UnuThul, the Prime Unu, he leads the Colony into the Swarm War; brought back by Luke in 36 ABY and slowly healed | alderaan, bornaryn-trading, myrkr, yoggoy, killiks, unu, colony, tenupe, jedi-temple, new-jedi-order, vong-war, dark-nest, fate-of-the-jedi | last:s0000
+raynar-thul/21_34.md | Raynar Thul — 22-13-5 to 34-14-3 | Raynar from the Praxeum through Myrkr to his first years as UnuThul, dated | yavin-4, tradewyn, anobis, myrkr | last:s0000
+raynar-thul/29_45.md | Raynar Thul — 35-2-1 to 44-14-3 | UnuThul's crisis, defeat and long healing, dated | yoggoy, woteba, tenupe, killiks | last:s0000
+rayt.md | Rayt | Small-time smuggler who ferries the kidnapped Winter and Tycho, tracked down by Fel and Han in 4 ABY | smuggler, starforge-station, rebellion-era | last:s0000
+raze-criminal.md | Raze, Raze of Per Lupelo | Centipede-bodied cyborg information broker of Per Lupelo who put a bomb in Wyl Tarson's skull. | per-lupelo, crime-lord, information-broker, cyborg, rebellion-era | last:s0000
+raze.md | Raze | Crime lord and friend of King Arturo who takes charge of the gang that betrayed him. | crime-lord, rebellion-era | last:s0000
+razer.md | Shakren san Jukii, Lord Razer | Kaleesh former Jedi turned Sith Lord who breaks up Imperial Intelligence and dies at Corellia | old-republic, tor, sith-empire, kaleesh, sith-lord, corellia | last:s0000
+rbann.md | Rbann | Blackhole's field agent on Vorzyd V. | vorzyd-v, empire, imperial-agent, rebellion-era | last:s0000
+rc-1013.md | RC-1013, Sarge | "Sarge", leader of the commando team Aiwha Squad, who saved the orphan Evan on Garqi and then shot General Traavis before the boy's eyes under Order 66, 19 BBY | clone-commando, aiwha-squad, garqi, order-66 | last:s0000
+reagal-eron.md | Reagal Eron | Governor's adjutant who saw Boba Fett's detonator standoff and fled to the Navy | galactic-empire, imperial-navy, adjutant, rebellion-era | last:s0000
+reck-desh.md | Reck Desh, Desh | smuggler turned Peace Brigade mercenary, Han's old partner, killed by Elan's bo'tous at Bilbringi, 25 ABY | human, smuggler, peace-brigade, mercenary, kuat, bilbringi, vong-war, new-jedi-order | last:s0000
+redd-wessel.md | General Wessel | ambitious Imperial general and Carnor Jax's partner in his bid for the throne, killed when the Emperor's Revenge is destroyed over Yinchorr, 11 ABY | imperial-army, imperial-interim-council, emperors-revenge, crimson-empire, new-republic-era | last:s0000
+rede.md | Rede, TK-70558 | Spaarti-grown commando TK-70558 who joins Squad 40 after Bry's death and kills the Jedi Borik Yelgo, 19 BBY | clone-commando, 501st-legion, spaarti, squad-40, coruscant | last:s0000
+redkihl-rokk.md | Redkihl Rokk | Huralok pirate scavenger, kept alive by tubes, killed by Han in the Death Star wreckage | pirate, hungry-ghost, huralok, yavin, rebellion-era | last:s0000
+redstar.md | Redstar, the Night Lady | Yaka pirate captain of the Night Lady who preys on Alliance shipping until Jaina and Lowbacca catch him | yaka, pirate, rim, maxsec-eight | last:s0000
+ree-yees.md | Ree-Yees | Drunken three-eyed Gran in Jabba's court who plotted with the Empire to kill Jabba. | tatooine, jabbas-palace, gran, rebellion-era | last:s0000
+reegas-vance.md | Reegas Vance | Farpoint gambler who rigged sabacc against Khedryn Faal and died in the Black Hole brawl, 41 ABY | fhost, gambler | last:s0000
+reegesk.md | Reegesk | Ranat trader of Mos Eisley, sly but fair, who took Het Nkik's power cell | tatooine, mos-eisley, chalmuns-cantina, ranat, trader | last:s0000
+reelo-baruk.md | Reelo | Rodian crime lord of Nar Shaddaa, behind a garbage-hauling front, who supplies Desann and holds Lando; killed by Kyle Katarn, 12 ABY | nar-shaddaa, bespin, crime-lord, rodian, new-republic-era | last:s0000
+reen-irana.md | Reen Irana | Pantoran spacer, sister of the dead Jedi Toro Irana, who first shoots at Mander Zuma and then hunts the tempest trade with him, 19 ABY | pantoran, hutt-space, spacer, scourge | last:s0000
+reep-tonith.md | Tonith | Separatist agent who bought banned nerve-gas grenades from Czerka on Belgaroth and escaped the clone scout Marrt | confederacy, banking-clan, arms-dealer, belgaroth | last:s0000
+reeze-duurmun.md | Reeze, Reeze Duurmun | Stellar Envoy copilot killed over Nar Shaddaa, 19 BBY | republic-group, pilot | last:s0000
+reglis-taal.md | Reglis Taal | Bounty hunter made by vengeance for his brother Philo | bounty-hunter, rebellion-era | last:s0000
+reija-momen.md | Reija Momen | Director of Praesitlyn's Intergalactic Communications Center, hostage of Tonith, killed during the rescue in 22 BBY | praesitlyn, intergalactic-communications-center, director | last:s0000
+reist.md | Reist | Sentient nightmare demon that fed Luke visions of his friends' deaths and, dying, betrayed its cruel master. | creature, demon, hallucination, lapez, rebellion-era | last:s0000
+rej-taunt.md | Rej Taunt | Askajian crime boss, owner of the Second Chance (later the Falcon); prisoner on Carcel by 43 ABY | crime-boss, askajian, nar-shaddaa | last:s0000
+rekkon.md | Rekkon | Dean at the University of Kalla who led the search for the Corporate Sector's vanished dissidents and was murdered by his own lieutenant the day he found them | corporate-sector, orron-iii, stars-end, dissidents, slicer | last:s0000
+releqy-akla.md | Releqy A'Kla, Releqy | Caamasi senator, daughter of Elegos, on Cal Omas's High Council, 28 ABY | caamasi, senator, galactic-alliance, high-council, vong-war, new-jedi-order | last:s0000
+relin-druur.md | Relin Druur | Jedi Master of 5000 BBY flung into 41 ABY with the Harbinger; fell to vengeance and destroyed it and himself | jedi-master, great-hyperspace-war, harbinger | last:s0000
+remart-sasyru.md | Sasyru | Khuiumin Survivors pilot, Tavira's consort and Corran Horn's rival, killed by Tavira after Kerilt, 11 ABY | courkrus, invids, khuiumin-survivors, pirates, new-republic-era | last:s0000
+remis-vehn.md | Remis Vehn | Peace Brigade pilot whose freighter Anakin hijacks on Yavin 4, 26 ABY | human, peace-brigade, pilot, yavin-4, vong-war, new-jedi-order | last:s0000
+reneget-vause.md | Serpent of the Void | Trandoshan pirate lord of the White Maw on Hoth, the Hunter's Blacklist kill | old-republic, tor, trandoshan, pirate, white-maw, hoth | last:s0000
+rengor-vanth.md | Rengor Vanth | Sektor 242 NewsLine reporter who interviews a hunter | journalist, sektor-242-newsline, rebellion-era | last:s0000
+renn-tharen.md | Bria's father | Corellian shipping merchant, Bria Tharen's father, who protected Han Solo from his own family and recommended him to the Imperial Academy | corellia, merchant, tharen-family, han-solo, dark-times | last:s0000
+renn-volz.md | Renn Volz | Scientist whose Ionic Ring weather ship was seized by the Empire and destroyed by his own hand. | scientist, weather-control, ionic-ring, kessel, rebellion-era | last:s0000
+renz.md | Renz | Imperial lieutenant commanding work and garrison troops on Endor, later at the shield bunker | endor, galactic-empire, imperial-officer, shield-generator, rebellion-era | last:s0000
+reson-nath.md | Reson Nath | House Paramexor hunter tried by Guild rules on an Imperial Prefect's charges | bounty-hunter, house-paramexor, denevar, rebellion-era | last:s0000
+reswa.md | Reswa | Barabel hunter, Saba Sebatyne's hatchmate, 28 ABY | barabel, barab-i, hunter, vong-war, new-jedi-order | last:s0000
+reti.md | Reti | Young pilot of Nym's Lok Revenants who fought for Naboo in 32 BBY, guided Adi Gallia through the Karthakk campaign and vanished at Nod Kartha in 22 BBY | lok-revenants, pirate, pilot, karthakk | last:s0000
+revan.md | Revan | Jedi Knight who leads the Revanchists to war against the Mandalorians, wins at Malachor V, returns as Darth Revan, and is remade by the Council in 3956 BBY | old-republic, kotor, jedi, sith, revanchists, mandalorian-wars, jedi-civil-war, 3964-bby | last:s0000
+revinal-orzik.md | Captain Orzik | captain of the Black Talon who refuses Kilran's suicide order and is executed by the strike team | old-republic, tor, sith-empire, imperial-navy, captain | last:s0000
+rex.md | CT-7567, Captain Rex | CT-7567, captain of the 501st and Anakin Skywalker's second through the Clone Wars; commander of Tano's 332nd at Mandalore, freed of his chip at Order 66 | kamino, 501st, 332nd, grand-army, clone-wars, mandalore, order-66 | last:s0000
+rex/-22-5_-19-5.md | Rex 22–19 BBY, CT-7567 | Rex's Clone Wars battle by battle: Christophsis, Teth, Rishi, Umbara, Kadavo, Onderon, the chip inquiry, Anaxes, Mandalore, Order 66, dated | 501st, 332nd, grand-army, clone-wars, mandalore, history | last:s0000
+reyataat.md | ReyaTaat, Daer'ey'ath, Reya | Chiss intelligence officer Joined to the Taat nest as its Prime on Jwlio, 35 ABY | chiss, killiks, taat, joiner, jwlio, qoribu, dark-nest | last:s0000
+reybn.md | Reybn | Lazy Imperial sergeant of the Vaal relay outpost whose quiet posting ended when Vader walked in out of the jungle. | galactic-empire, sergeant, vaal, relay-outpost, rebellion-era | last:s0000
+reynol-kosk.md | Lieutenant Kosk, Kosk | Imperial lieutenant commanding the Trogan garrison, bribed by Ferrier to attack the smugglers' meeting; killed there | trogan, imperial-army, officer | last:s0000
+rezi-soresh.md | Rezi Soresh | Ambitious Imperial commander behind the assassin X-7, who fled Vader and died at Sixela trying to remake Luke. | galactic-empire, imperial-commander, project-omega, x-7, sixela, belazura, fugitive, rebellion-era | last:s0000
+rhondi-tremaine.md | Rhondi Tremaine | Maw-born ex-spy of Daala's fleet turned Mind Walker, killed when the Sith storm Sinkhole Station | maw, maw-irregular-fleet, mind-walkers, sinkhole-station, fate-of-the-jedi | last:s0000
+rhys-dallows.md | Rhys Dallows | Young Naboo volunteer pilot who lost his mentor to the Federation's mercenaries and fought through the invasion of 32 BBY with Vana Sage and Nym | naboo, pilot, n-1, royal-naboo-security-forces, starfighter, bravo-squadron | last:s0000
+rhysati-ynr.md | Rhysati | Bespin-born Rogue pilot of Wedge's re-formed squadron, Two Flight's leader in its first mission | rogue-squadron, new-republic, pilot, bespin, coruscant, bacta-war | last:s0000
+rial-pernon.md | Rial Pernon | Eiattuan count and Plourr's cousin, betrothed from youth, who flies at her side and becomes her consort | eiattu, priamsta, nobility, pilot, rebellion-era | last:s0000

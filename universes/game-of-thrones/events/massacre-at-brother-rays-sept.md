@@ -1,0 +1,9 @@
+# The massacre at Brother Ray's sept
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, riverlands, brotherhood-without-banners, sandor-clegane, brother-ray, beric-dondarrion, thoros
+one-line: Renegades of the Brotherhood kill Brother Ray's villagers and hang him from his half-built sept; the Hound kills some of them and the Brotherhood hangs the rest
+
+date: 302-4-12 to 302-4-14 (canon: GoT 6.07, 6.08)   where: a village in the Riverlands building a sept   who: Sandor Clegane; Brother Ray and his villagers; Lem Lemoncloak and his band of outlaws; Beric Dondarrion, Thoros of Myr and the Brotherhood
+outcome: The village and Ray die; the Hound kills four of the raiders, and Beric hangs Lem and two others; the Hound joins the Brotherhood to fight the cold coming from the north and rides north with them (canon: GoT 6.08, 7.01).
+structure: Brother Ray, a septon who had once killed for a lord, found the Hound dying where Arya left him (300-9-11) and nursed him back; by 302 the Hound was working with Ray's band building a sept in a Riverlands village. On 302-4-10 three riders of the Brotherhood came and took what the village had, warning them to give more (canon: GoT 6.07).
+On 302-4-12, while the Hound chopped wood away from the village, the outlaws came back and killed everyone, hanging Ray from the frame of his own sept. The Hound found them, cut Ray down and took up his axe. On 302-4-14 he killed four of the raiders at their fire. Following the trail, he came on Beric and Thoros hanging Lem Lemoncloak and two others for the massacre, done without their leave. He kicked the blocks from under two of them and took Lem's boots. Over a meal Beric told him the Lord of Light had a purpose for him and asked him to join them against what was coming (canon: GoT 6.08).
+refs: canon: GoT 6.07, 6.08, 7.01

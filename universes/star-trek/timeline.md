@@ -1,0 +1,245 @@
+# Timeline — Star Trek (Prime)
+type: timeline | src: canon | last: s0000 | tags: star-trek, timeline, anchors
+
+Anchor: dates are Earth's Gregorian calendar, years AD (calendar.json). In the 24th century a stardate converts at 1,000 units per year from 2323: the whole thousands give the year (47xxx = 2370, 50xxx = 2373) and the remainder over 1,000 is the fraction of that year elapsed, so 47457.1 is 16 June 2370 and 50000 is 1 January 2373. A canon stardate is converted by that rule; an event without one is dated by story order. Earlier-century stardates (Kirk's era) are not converted; those events carry their canon year. An event the source gives only a year sits on a fixed day of that year.
+Format: `- Y-M-D | event | where | who | src`
+
+## Period files (full detail, at least one line per month)
+- timeline_earth-rebuilds-2064-2150_a.md — backstory to 2062 and January 2064 to December 2066: the Eugenics Wars, Carbon Creek, the Third World War, the World Reconstruction Council and the Vulcan watch.
+- timeline_earth-rebuilds-2064-2150_b.md — 2067 to 2111: Earth rebuilds; UESPA, Terra Nova, Cochrane's later years and the Boomers.
+- timeline_earth-rebuilds-2064-2150_c.md — 2112 to 2143: Cochrane's disappearance (2117), Henry Archer and the Warp Five Complex, Soong's Augments, Starfleet's charter (2135), the NX test flights.
+- timeline_earth-rebuilds-2064-2150_d.md — 2144 to 2150: the warp-five engine, United Earth (2150), the NX-01 built.
+- timeline_first-contact_2063.md — January to December 2063: Cochrane and Lily at Bozeman, the Borg and the *Enterprise-E*, the *Phoenix* and the Vulcan landing (5 April), the first year of contact; the mirror universe's first contact.
+- timeline_ent-s1_2151-2152_a.md — January to August 2151: ENT 1.01–1.10; the NX-01's launch (13 April), Klaang and the Suliban Cabal, P'Jem and the Andorians, Terra Nova.
+- timeline_ent-s1_2151-2152_b.md — September 2151 to March 2152: ENT 1.11–1.26; Daniels and the Temporal Cold War, the fall of P'Jem, Risa, the Paraagan II sabotage.
+- timeline_ent-s2_2152-2153_a.md — February to September 2152: ENT 2.01–2.12; the escape from the Suliban helix, the Romulan minefield, Klingon-squeezed colonies.
+- timeline_ent-s2_2152-2153_b.md — October 2152 to April 2153: ENT 2.13–2.26; the Weytahn ceasefire, the Tholians, Rura Penthe, the Arctic Borg, the Xindi attack on Earth (26 March 2153).
+- timeline_ent-s3_2153-2154_a.md — May to October 2153: ENT 3.01–3.09; the refit and the MACOs, Duras's death, the Delphic Expanse and the Xindi Council week by week.
+- timeline_ent-s3_2153-2154_b.md — November 2153 to March 2154: ENT 3.10–3.24; Degra's capture, Azati Prime, Zero Hour (14 February 2154), the Xindi peace.
+- timeline_ent-s4_2154-2155_a.md — February to December 2154: ENT 4.01–4.17; the homecoming, Soong's Augments, the Vulcan reformation (Kir'Shara 7 July), Babel and the Romulan drone, the Klingon Augment virus.
+- timeline_ent-s4_2154-2155_b.md — January to December 2155: ENT 4.18–4.21; the mirror *Defiant*, Terra Prime, the Coalition of Planets, the year of Romulan raids.
+- timeline_romulan-war-2156-2161.md — January 2156 to December 2161: Earth fights the Romulans alone month by month, the attack on Earth (2160-02), Cheron, the Neutral Zone treaty by subspace; the Federation's founding, the NX-01 decommissioned, the Federation Starfleet.
+- timeline_federation-2162-2255.md — February 2162 to June 2255: the Federation's first century in sparse dated lines: Vanderbilt, the *Enterprise* under April (2245) and Pike (2250), Donatu V, Tarsus IV, Saru taken off Kaminar, Rigel VII and Talos IV (2254).
+- timeline_dsc-s1_2256-2257_a.md — January to December 2256: DSC 1.01–1.08; T'Kuvma and the Binary Stars, Burnham's mutiny, the *Discovery*'s spore drive under Lorca, the war's first year.
+- timeline_dsc-s1_2256-2257_b.md — January to October 2257: DSC 1.08–1.15; Pahvo, the mirror universe while nine months pass, the fall of Starbase 1, the war's end at Qo'noS under L'Rell.
+- timeline_dsc-s2_2257-2258_a.md — November to December 2257: DSC 2.01–2.12; Pike aboard the *Discovery*, the seven signals and the Red Angel, Section 31 and Control, Boreth.
+- timeline_dsc-s2_2257-2258_b.md — January to December 2258: DSC 2.13–2.14; the battle near Xahea and the *Discovery*'s leap to the 32nd century, the *Enterprise* repaired, Tyler's Section 31.
+- timeline_snw-s1_2259.md — January to October 2259: SNW 1.01–1.10; Kiley 279, the Gorn at Finibus III, Hemmer's death, Una's arrest.
+- timeline_snw-s2_2259-2261_a.md — October 2259 to June 2260: SNW 2.01–2.09; Cajitar IV, Una's trial, Dak'Rah and J'Gal, Spock and Chapel.
+- timeline_snw-s2_2259-2261_b.md — July 2260 to July 2261: SNW 2.10; frontier routine, Chapel's departure, the Gorn strike on Parnassus Beta and the *Cayuga*'s loss.
+- timeline_snw-s3_2261-2262.md — July 2261 to September 2262: SNW 3.01–3.10; the Gorn armada turned back, the centennial, the Vezda and Batel's loss.
+- timeline_snw-s4_2262-2264_a.md — October 2262 to June 2263: SNW 4.01–4.05; the Dol'drm, the *Griffin*, Mat'Aar under Kor, Korby lost on Exo III.
+- timeline_snw-s4_2262-2264_b.md — July 2263 to December 2264: SNW 4.06–4.10; Trelane, Zeta Reticuli, the end of Pike's mission, the refit and Kirk's appointment.
+- timeline_tos-s1_2265-2267_a.md — January 2265 to June 2266: TOS season 1, first part; the galactic barrier and Mitchell's death, Mudd, the Romulans' first appearance.
+- timeline_tos-s1_2265-2267_b.md — July 2266 to March 2267: TOS season 1, second part; Talos IV, Kodos, the Gorn at Cestus III, Khan exiled, the Guardian of Forever, Organia.
+- timeline_tos-s2_2267-2268_a.md — April to December 2267: TOS 1.24, 2.01–2.15; Amok Time, the mirror universe, Nomad, Babel, the planet killer.
+- timeline_tos-s2_2267-2268_b.md — January to June 2268: TOS 2.16–2.26; Neural, the *Intrepid*'s loss, Sigma Iotia II, the M-5 disaster, 1968 Earth.
+- timeline_tos-s3_2268-2269_a.md — July to October 2268: TOS season 3, first part; Miramanee, the cloaking device theft, Triacus, Gideon.
+- timeline_tos-s3_2268-2269_b.md — November 2268 to June 2269: TOS season 3, second part; Yonada, the Tholian web, Memory Alpha, Cheron, Sarpeidon.
+- timeline_tas_2269-2270_a.md — July to December 2269: TAS 1.01–1.09; Arex and M'Ress, Spock's kahs-wan, Megas-Tu, the Shore Leave planet.
+- timeline_tas_2269-2270_b.md — January to December 2270: TAS 1.10–2.06; the Kzinti and the Slaver weapon, Kukulkan, the mission's end and the crew's scattering.
+- timeline_tos-films-2271-2284_a.md — 2271 to 2274: Kirk's admiralty and the refit *Enterprise*, V'Ger (April 2273), the second five-year mission begins.
+- timeline_tos-films-2271-2284_b.md — 2275 to 2284: the second five-year mission, Saavik from Hellguard, the Klingon cold war, Khan on Ceti Alpha V, Spacedock, Project Genesis begun.
+- timeline_films_2285-2294_a.md — January 2285 to October 2286: Khan and the Mutara Nebula, Spock's death and return, the whale probe, the *Enterprise-A*'s shakedown.
+- timeline_films_2285-2294_b.md — November 2286 to December 2288: Sybok and Sha Ka Ree, Sulu given the *Excelsior*, Lorak chancellor, Ra-ghoratreii's presidency.
+- timeline_films_2285-2294_c.md — January 2289 to December 2292: the Korvat bombing and the Albino, Sulu's survey, the Klingon succession war, Gorkon chancellor.
+- timeline_films_2285-2294_d.md — January 2293 to December 2294: Praxis, Gorkon's murder, the Khitomer Accords (March 2293), Kirk lost from the *Enterprise-B*, Scott lost on the *Jenolan*.
+- timeline_between-2295-2343_a.md — 2295 to 2311: the *Enterprise-B*, Sulu's *Excelsior* (lost 2308), the Tomed Incident and the Treaty of Algeron.
+- timeline_between-2295-2343_b.md — 2312 to 2331: the *Excelsior* found (2319), the blood oath, Klingon chancellors, the annexation of Bajor, Picard at the Academy.
+- timeline_between-2295-2343_c.md — 2332 to 2343: the *Stargazer*, the *Enterprise-C*, Omicron Theta and Data.
+- timeline_between-2344-2363_a.md — 2344 to 2354: Narendra III and the Klingon alliance, Khitomer, the Cardassian wars, Terok Nor, Jack Crusher's death.
+- timeline_between-2344-2363_b.md — 2355 to 2363: Maxia, the Talarian and Tzenkethi wars, the TNG crew's academy years, the *Enterprise-D* launched.
+- timeline_tng-s1_2364_a.md — January to June 2364: TNG season 1, first part; Farpoint, the Ferengi, Lore, the Bynars.
+- timeline_tng-s1_2364_b.md — July to December 2364: TNG season 1, second part; Yar's death, the parasite conspiracy, the Romulans' return.
+- timeline_tng-s2_2365_a.md — January to June 2365: TNG season 2, first part; Pulaski and Guinan, Moriarty, Riva, the *Lantree*.
+- timeline_tng-s2_2365_b.md — July to December 2365: TNG season 2, second part; Data's rights ruled, the *Yamato* at Iconia, the Borg at J-25, K'Ehleyr.
+- timeline_tng-s3_2366_a.md — January to June 2366: TNG season 3, first part; the Sheliak, Galorndon Core, the Barzan wormhole, the Cardassian armistice (June).
+- timeline_tng-s3_2366_b.md — July to December 2366: TNG season 3, second part; the *Enterprise-C* through the rift, Worf's discommendation, Lal, Picard made Locutus.
+- timeline_tng-s4_2367_a.md — January to June 2367: TNG season 4, first part; Wolf 359, Soong's death, K'mpec and Duras dead, Maxwell's *Phoenix*.
+- timeline_tng-s4_2367_b.md — July to December 2367: TNG season 4, second part; Satie's hearings, Gowron installed (31 December) and the Klingon Civil War.
+- timeline_tng-s5_2368_a.md — December 2367 to June 2368: TNG season 5, first part; Sela exposed, Darmok, Ro Laren, Unification and Spock on Romulus.
+- timeline_tng-s5_2368_b.md — July to December 2368: TNG season 5, second part; the *Bozeman*, the Nova Squadron cover-up, Hugh, the away team into 1893.
+- timeline_tng-s6_2369_a.md — December 2368 to June 2369: TNG season 6, first part; Scotty found, Cardassia leaves Bajor, Picard tortured by Madred, O'Brien to Deep Space 9.
+- timeline_tng-s6_2369_b.md — July 2369 to January 2370: TNG season 6, second part; Tapestry, the ancient humanoids, Kahless's clone, Thomas Riker, Lore's Borg.
+- timeline_tng-s7_2370_a.md — January to June 2370: TNG season 7, first part; Lore deactivated, the Stone of Gol, the *Pegasus*, the Cardassian treaty and the DMZ (June).
+- timeline_tng-s7_2370_b.md — July to December 2370: TNG season 7, second part; Sito's death, Dorvan V and Wesley's departure, the first Maquis, Ro defects, Devron.
+- timeline_ds9-s1_2369_a.md — May to August 2369: DS9 season 1, first part; Sisko takes the station, the wormhole and the Prophets, the Duras sisters, Quark as Nagus.
+- timeline_ds9-s1_2369_b.md — September to December 2369: DS9 season 1, second part; Opaka lost, Jeraddo, Marritza and Gallitep, Winn against Bareil.
+- timeline_ds9-s2_2370_a.md — January to June 2370: DS9 season 2, first half; the Circle's coup, Li Nalas, the Cardassian treaty and the DMZ colonists.
+- timeline_ds9-s2_2370_b.md — July to December 2370: DS9 season 2, second half; the Maquis rise, the mirror universe, Winn made Kai, the *Odyssey* lost to the Jem'Hadar.
+- timeline_ds9-s3_2371_a.md — January to June 2371: DS9 season 3, first half; the *Defiant*, the Founders found, the Obsidian Order, Thomas Riker's Maquis raid, the Bell Riots revisited.
+- timeline_ds9-s3_2371_b.md — July to December 2371: DS9 season 3, second half and *Generations*; Bareil's death, Veridian III, the Omarion Nebula, Shakaar First Minister, the Central Command overthrown.
+- timeline_ds9-s4_2372_a.md — December 2371 to June 2372: DS9 season 4, first half; the Klingon invasion of Cardassia, the Accords broken, Antwerp (March) and Leyton's coup (May).
+- timeline_ds9-s4_2372_b.md — July to December 2372: DS9 season 4, second half; the Klingon–Cardassian front, Eddington's defection, the Archanis war, Odo made solid.
+- timeline_ds9-s5_2373_a.md — January to June 2373: DS9 season 5, first half; the Martok changeling and the Klingon cease-fire, Ajilon Prime, Eddington taken.
+- timeline_ds9-s5_2373_b.md — July to December 2373: DS9 season 5, second half and *First Contact*'s 2373; Cardassia joins the Dominion, the Accords restored, the Maquis destroyed, the Borg at Sector 001, the station's fall (23 December).
+- timeline_ds9-s6_2374_a.md — January to June 2374: DS9 season 6, first half; Terok Nor, Tyra, Operation Return (24 March), Worf and Jadzia's wedding.
+- timeline_ds9-s6_2374_b.md — July to December 2374: DS9 season 6, second half; Betazed falls, the Romulans brought in (18 September), the first Battle of Chin'toka, Jadzia's death.
+- timeline_ds9-s7_2375_a.md — January to June 2375: DS9 season 7, first half and *Insurrection*; Ezri Dax, Sisko's return, Kor's death, AR-558, the Ba'ku.
+- timeline_ds9-s7_2375_b.md — July to December 2375: DS9 season 7, second half; the Breen strike Earth, Damar's rebellion, Martok chancellor, the Battle of Cardassia (22 November), the Treaty of Bajor.
+- timeline_voy-s1_2371_a.md — April to July 2371: VOY season 1, first part; the Caretaker, the crews merged under Janeway, the Kazon, Neelix and Kes, the Vidiians.
+- timeline_voy-s1_2371_b.md — August to December 2371: VOY season 1, second part; Paris on trial, Seska unmasked, Jetrel, Tuvok's Maquis class.
+- timeline_voy-s2_2372_a.md — November 2371 to May 2372: VOY season 2, first part; the 37's, the Kazon-Ogla, the dying Q, the Trabe ambush, Suder.
+- timeline_voy-s2_2372_b.md — June to December 2372: VOY season 2, second part; Naomi Wildman's birth, Tuvix, New Earth, the Kazon seize *Voyager* (28 December).
+- timeline_voy-s3_2373_a.md — January to June 2373: VOY season 3, first half; Hanon IV and the ship retaken, Seska's death, 1996 Earth and the mobile emitter, the Q civil war.
+- timeline_voy-s3_2373_b.md — July to December 2373: VOY season 3, second half; the Cooperative, Kes's backward life, the Voth, Species 8472 and the Borg alliance.
+- timeline_voy-s4_2374_a.md — December 2373 to June 2374: VOY season 4, first half; Seven of Nine severed, Kes leaves, the Year of Hell, the Hirogen relay network, Starfleet told *Voyager* survives (18 June).
+- timeline_voy-s4_2374_b.md — July to December 2374: VOY season 4, second half; letters from home, the Killing Game, the Omega molecule, the slipstream leap, *Voyager* into the Void.
+- timeline_voy-s5_2375.md — January to December 2375: VOY season 5; the Malon, the Delta Flyer, Terrasphere 8, the Devore, Seven and the Borg Queen, the *Equinox*.
+- timeline_voy-s6_2376_a.md — January to June 2376: VOY season 6, first half and the first postwar months; the Vaadwaur, Pathfinder's first contact (8 May), Fair Haven; occupied Cardassia, the Female Changeling's tribunal.
+- timeline_voy-s6_2376_b.md — July to December 2376: VOY season 6, second half and the postwar year's end; Icheb and the Borg children, Kes's return, Unimatrix Zero; Cardassia's relief accord, Bajor's membership timetable.
+- timeline_voy-s7_2377-2379_a.md — January to June 2377: VOY season 7, first part; Unimatrix Zero's end, Paris and Torres marry, the hologram revolt.
+- timeline_voy-s7_2377-2379_b.md — July to December 2377: VOY season 7, second part; Q Junior, the Doctor's holonovel ruling, Neelix leaves, Bajor joins the Federation, Admiral Janeway.
+- timeline_voy-s7_2377-2379_c.md — January 2378 to December 2379: *Voyager* home (4 January 2378), the crew scattered, Shinzon's coup, the Bassen Rift (7 November 2379) and Data's death, Riker to the *Titan*.
+- timeline_ld-s1-s2_2380-2381_a.md — January to September 2380: LD 1.01–1.07; the *Cerritos*, second contact at Galar, the Romulan truce of Tal'Aura and Donatra.
+- timeline_ld-s1-s2_2380-2381_b.md — October 2380 to February 2381: LD 1.07–2.10; the Pakled war, Shaxs's death and return, Freeman arrested.
+- timeline_ld-s3-s5_2381-2382_a.md — January to November 2381: LD 3.01–4.07; Freeman's trial, Buenamigo's plot, the Hobus warning and the Romulan evacuation begun.
+- timeline_ld-s3-s5_2381-2382_b.md — December 2381 to December 2382: LD 4.07–5.10; Nova Fleet, the quantum fissures and the multiverse portal, the *Protostar* launched and lost.
+- timeline_pro-s1_2383-2384_a.md — January to December 2383: PRO 1.01–1.08; Tars Lamora, the *Protostar*'s escape, the *Verity*'s evacuation.
+- timeline_pro-s1_2383-2384_b.md — January to July 2384: PRO 1.09–1.20; the Unwanted freed, the Living Construct, the *Protostar* destroyed (20 May 2384).
+- timeline_pro-s2_2384-2385_a.md — August to November 2384: PRO 2.01–2.17; *Voyager-A*, Gwyn on Solum, the Loom, Chakotay found on Ysida.
+- timeline_pro-s2_2384-2385_b.md — December 2384 to August 2385: PRO 2.13–2.20; Asencia's Solum, the Vau N'Akat, the Mars attack seen from the Academy, the *USS Prodigy*.
+- timeline_after-war-2385-2387.md — January 2385 to December 2387: the attack on Mars (5 April 2385) and the synth ban, the rescue cancelled and Picard's resignation, the Fenris Rangers, the Hobus supernova and the loss of Spock.
+- timeline_pic-s1_2388-2399.md — January 2388 to December 2399: a line a year or more (Coppelius, the Artifact, Nepenthe), then PIC 1.01–1.10 (26 July to 28 August 2399): Dahj and Soji, the Zhat Vash, the synth ban lifted.
+- timeline_pic-s2_2400-2401.md — January 2400 to February 2401: PIC 2.01–2.10 in the present; Picard chancellor of the Academy, the Jurati Queen, the rogue Changelings' first moves.
+- timeline_pic-s2_2024.md — April to May 2024: PIC 2.03–2.10 in the past; Los Angeles and La Barre, Guinan, Adam Soong, Renée Picard's Europa launch.
+- timeline_pic-s3_2401.md — March to December 2401: PIC 3.01–3.10; the *Titan-A* and Vadic, Jack Crusher, Data restored, Frontier Day and the last Borg Queen.
+- timeline_sto-2402-2409.md — January 2402 to January 2409: the *Enterprise-G*, the Romulan civil war and Sela's rise, J'mpok's blow against Martok, the Undine, the Klingon conquest of the Gorn, the Federation–Klingon war, Sela crowned Empress.
+- timeline_sto-vega_2409.md — February to July 2409: Virinat sacked, the Borg at Vega, the Klingon war's last hot months, D'Tan's Romulan Republic.
+- timeline_sto-new-romulus_2409-2410_a.md — July to September 2409: the Battle of Vulcan, the war on the Tal Shiar, Hakeev killed at Brea III, the True Way, the Breen.
+- timeline_sto-new-romulus_2409-2410_b.md — October 2409 to January 2410: the Dyson spheres and the Voth, the Undine attack on Sol, the Federation–Klingon armistice.
+- timeline_sto-iconian-war_2410.md — February to December 2410: the Vaadwaur war and the Delta Alliance, the Iconian War from Starbase 234 to the Battle of Sol.
+- timeline_sto-long-morning_2411-2412_a.md — January to June 2411: the Lukari and the Na'kuhl, the Temporal War and Procyon V.
+- timeline_sto-long-morning_2411-2412_b.md — July 2411 to February 2412: the Tzenkethi crusade, Martok freed, the Battle of Bajor, the Hur'q, the Dominion joins the Alliance.
+- timeline_sto-mo-kai_2412.md — March to December 2412: J'Ula's Mo'Kai, the Terran *Discovery*, the Klingon Civil War and L'Rell's chancellorship.
+- timeline_sto-mirrors_2412-2414.md — December 2412 to March 2414: the Terran Gambit and Empress Leeta, the reality vortices, the Borg King, the Aetherians, the Chimerans.
+- timeline_burn_3069-3188.md — backstory from 2450, then January 3069 to June 3188: the Temporal Wars, the Burn month by month, the Klingon diaspora, the Academy's closing (3074), Earth and Ni'Var leave (3089), the Emerald Chain, Vance as Fleet Admiral.
+- timeline_dsc-s3_3188-3189_a.md — June 3188 to May 3189: DSC season 3, first part; Burnham arrives (17 June) and spends a year as a courier beside Booker.
+- timeline_dsc-s3_3188-3189_b.md — June to September 3189: DSC season 3, second part; the *Discovery* arrives (24 June), Federation Headquarters, Su'Kal and the Burn's cause, Osyraa's death, Burnham made captain.
+- timeline_dsc-s4_3189-3190_a.md — October 3189 to January 3190: DSC season 4, first part; Rillak president, the Academy reopens (19 January), Kwejian destroyed by the Dark Matter Anomaly.
+- timeline_dsc-s4_3189-3190_b.md — February to December 3190: DSC season 4, second part; Ni'Var rejoins, Species 10-C, the DMA's strike and first contact, United Earth rejoins.
+- timeline_dsc-s5_3191.md — January to December 3191: DSC season 5; Moll and L'ak, the Breen, the race for the Progenitors' technology (May).
+- timeline_sfa-s1_3192-3196.md — January 3192 to August 3196, with the far future: the Academy's first year on the San Francisco campus under Chancellor Ake, the *Athena*, the Venari Ral; the *Discovery*'s last mission (3225) and Zora (4215).
+
+## Before the span (detail in the earlier period files above)
+- 2063-04-05 | Zefram Cochrane's *Phoenix* makes Earth's first warp flight; a Vulcan survey ship lands at Bozeman: first contact | Bozeman, Montana | Cochrane, T'Plana-Hath crew | canon: film: First Contact
+- 2064-09-01 | The World Reconstruction Council meets in Geneva under Vulcan observation; Vulcan aid without warp technology | Geneva | Solkar | —
+- 2078-03-01 | The *SS Conestoga* founds Terra Nova, Earth's first extrasolar colony | Terra Nova | — | canon: ENT 1.06
+- 2114-05-01 | The Earth Cargo Service chartered; boomer families on the warp-1.8 lanes | Earth | — | canon: ENT 1.10
+- 2117-02-14 | Cochrane dedicates the Warp Five Complex at Bozeman, then vanishes on 2117-03-01 | Bozeman | Cochrane, Henry Archer | canon: ENT 1.01; TOS 2.09
+- 2134-10-01 | Arik Soong steals nineteen Augment embryos from Cold Station 12 | Cold Station 12 | Arik Soong | canon: ENT 4.04
+- 2143-03-29 | Archer and Robinson take the NX-Beta to warp 2.5 without leave and save the NX project | Sol system | Archer, Robinson, Tucker | canon: ENT 2.24
+- 2150-07-14 | United Earth founded by the Treaty of Unification in Paris; seat San Francisco | Paris | — | canon: ENT 4.20
+- 2151-04-13 | *Enterprise* (NX-01), Earth's first warp-five ship, launched under Archer | Earth | Jonathan Archer, T'Pol | canon: ENT 1.01
+- 2153-03-26 | Xindi probe kills seven million on Earth, from Florida to Venezuela; *Enterprise* leaves for the Delphic Expanse on 2153-05-24 | Earth | Archer | canon: ENT 2.26
+- 2154-02-14 | Zero Hour: Archer destroys the Xindi weapon above Earth; *Enterprise* destroys the Sphere-Builders' spheres | Earth orbit; Delphic Expanse | Archer, T'Pol, Dolim | canon: ENT 3.24
+- 2154-07-07 | The Kir'Shara brings down V'Las and the Vulcan High Command; T'Pau's reformation begins | Vulcan | Archer, T'Pau, V'Las | canon: ENT 4.09
+- 2155-01-22 | Terra Prime's siege of Mars broken; Archer's speech saves the coalition talks | Mars; San Francisco | Archer, Paxton | canon: ENT 4.21
+- 2155-03-14 | Coalition of Planets: Earth, Vulcan, Andoria and Tellar sign the Coalition Compact | San Francisco | Archer, Soval, Shran, Samuels | novel: Kobayashi Maru
+- 2156-02-01 | Earth–Romulan War begins | Earth–Romulan border | United Earth, Romulan Star Empire | canon: ENT; TOS 1.14
+- 2160-02-10 | Romulan ships hidden in Kuiper Belt ice strike Earth; most are stopped, but warheads hit Madrid, Tunis and Mars; the allies return to the war on 2160-04-22 | Earth; Mars | Archer, Gardner, Samuels | novel: To Brave the Storm
+- 2160-10-01 | Battle of Cheron ends the Earth–Romulan War; the treaty of 2160-12-12, made by subspace without either side seeing the other, fixes the Romulan Neutral Zone | Cheron | United Earth Starfleet | canon: TOS 1.14
+- 2161-10-11 | The United Federation of Planets founded in Charter Hall, San Francisco, by Earth, Vulcan, Andoria and Tellar; the Articles of the Federation signed | San Francisco | Archer, Vanderbilt, T'Pau, Samuels | canon: ENT 4.22
+- 2161-11-20 | *Enterprise* (NX-01) decommissioned; Earth's Starfleet already the Federation Starfleet (2161-10-19), Archer its Chief of Staff | Earth orbit | Archer | canon: ENT 4.22
+- 2162-02-01 | Thomas Vanderbilt elected first President of the Federation Council | San Francisco | Vanderbilt | novel: A Choice of Futures
+- 2245-03-01 | *USS Enterprise* (NCC-1701) launched, Captain Robert April | San Francisco Fleet Yards | Robert April | canon: TAS 2.06
+- 2256-05-11 | Battle of the Binary Stars opens the Federation–Klingon War; it ends 2257-10-25 | Binary Stars | Michael Burnham, T'Kuvma | canon: DSC 1.01
+- 2261-07-04 | The Gorn strike Parnassus Beta and destroy the *Cayuga*; Pike's rescue behind Gorn lines turns a Gorn armada back at their binary star system (2261-07-08) | Parnassus Beta; Gorn space | Pike, Batel, Scott | canon: SNW 2.10; SNW 3.01
+- 2261-10-11 | Federation Day: the Federation's centennial at Starbase One | Starbase One | Pike, Spock | canon: SNW 3.02
+- 2264-03-01 | Pike's five-year mission ends; the *Enterprise* into refit; Pike made fleet captain on 2264-09-01 and Kirk named her captain | San Francisco Fleet Yards | Pike, Kirk | canon: TOS 1.11; SNW 4.10
+- 2265-01-01 | Kirk takes the *Enterprise* on its five-year mission (2265–2270) | Earth | James T. Kirk, Spock | canon: TOS
+- 2265-06-14 | The *Enterprise* crosses the galactic barrier; Gary Mitchell killed by Kirk on Delta Vega (2265-06-17) | galactic barrier; Delta Vega | Kirk, Mitchell, Dehner | canon: TOS 1.03
+- 2266-05-20 | Romulans cross the Neutral Zone and are seen for the first time; four outposts destroyed | Romulan Neutral Zone | Kirk, Romulan Commander | canon: TOS 1.14
+- 2267-03-01 | Organian Peace Treaty imposed on the Federation and Klingon Empire | Organia | Kirk, Kor | canon: TOS 1.26
+- 2267-12-14 | The planet killer destroys the *Constellation* and Commodore Decker | System L-374 | Kirk, Matt Decker | canon: TOS 2.06
+- 2268-10-01 | Kirk and Spock steal a Romulan cloaking device | Romulan space | Kirk, Spock | canon: TOS 3.02
+- 2269-01-05 | The *Defiant* lost in the Tholian web; the Tholians extend their claim | Tholian border | Kirk, Loskene | canon: TOS 3.09
+- 2270-10-01 | Kirk's five-year mission ends | Earth | Kirk, Spock, McCoy | canon: film: The Motion Picture
+- 2273-04-18 | V'Ger, the living machine grown from the probe *Voyager 6*, destroys three Klingon cruisers and Epsilon IX and reaches Earth; Kirk retakes the refit *Enterprise*; Decker joins with V'Ger and Earth is spared | Earth orbit | Kirk, Spock, Decker, Ilia | canon: film: The Motion Picture
+- 2273-04-20 | The *Enterprise*'s second five-year mission under Kirk begins; it ends 2278-04-20 and she becomes the Academy's training ship | Earth | Kirk, Spock, McCoy | canon: film: The Motion Picture; film: The Wrath of Khan
+- 2274-05-23 | Spock finds the half-Romulan child Saavik on Hellguard | Hellguard | Spock, Saavik | beta: The Pandora Principle
+- 2278-03-01 | The *USS Bozeman* vanishes in the Typhon Expanse defending Starbase 12 from a Klingon raid | Typhon Expanse | Morgan Bateson | canon: TNG 5.18
+- 2283-05-10 | Carol Marcus's Project Genesis moves to Regula I; Stage 2 succeeds 2284-04-19 | Regula I | Carol Marcus, David Marcus | canon: film: The Wrath of Khan
+- 2285-03-27 | Khan Noonien Singh dies at the Mutara Nebula; Genesis created; Spock dies, and is restored on 2285-04-15 | Mutara Nebula; Genesis planet; Vulcan | Kirk, Khan, Spock | canon: films: The Wrath of Khan, The Search for Spock
+- 2286-03-01 | The whale probe reaches Earth and begins to boil its oceans; Kirk brings humpback whales from 1986 to answer it (03-03); Kirk demoted and given the *Enterprise-A* (03-06) | Earth | Kirk, Spock, Gillian Taylor | canon: film: The Voyage Home
+- 2287-08-20 | Sybok takes the *Enterprise-A* across the Great Barrier to Sha Ka Ree and dies there | Sha Ka Ree | Kirk, Sybok, Klaa, Korrd | canon: film: The Final Frontier
+- 2290-03-14 | Sulu takes the *Excelsior* on her three-year survey | USS Excelsior | Sulu | canon: film: The Undiscovered Country
+- 2291-12-19 | Chancellor Lorak dies; Melkor's war; Gorkon becomes Chancellor 2292-05-20 | Qo'noS | Gorkon, Chang, Melkor | game: Klingon Academy
+- 2293-01-15 | Praxis explodes; Chancellor Gorkon seeks peace, and after his murder Azetbur signs the Khitomer Accords on 2293-03-27, the start of Federation–Klingon peace | Praxis; Khitomer | Gorkon, Azetbur, Kirk, Spock | canon: film: The Undiscovered Country
+- 2293-03-17 | Chancellor Gorkon murdered aboard *Kronos One*; Kirk and McCoy framed and sent to Rura Penthe | Klingon space | Gorkon, Kirk, Chang | canon: film: The Undiscovered Country
+- 2293-04-10 | *Enterprise-B* launched; Kirk lost to the Nexus | Earth orbit | Kirk, Harriman, Soran | canon: film: Generations
+- 2311-02-01 | Tomed Incident: the Romulan flagship *Tomed* falls on the Foxtrot sector, four thousand dead; the Treaty of Algeron (2311-04-02) renews the Neutral Zone and bars Federation cloaking devices; Azetbur murdered (2311-03-09) and Kaarg made Chancellor; the Romulans withdraw from contact on 2311-05-19 | Foxtrot sector; Algeron | Harriman, Vokar, Kamemor | canon: TNG 1.26, 7.12
+- 2319-06-01 | Cardassian Union annexes Bajor: fifty years of occupation, labour camps and strip mining; made a province 2328; Terok Nor built 2346 | Bajor | Cardassian Central Command | canon: DS9 1.01
+- 2319-12-20 | The *Enterprise-B* brings home Sulu and five hundred of the *Excelsior*'s crew, lost in another universe since 2308 | Odyssey star | Demora Sulu, Harriman, Sulu | novel: One Constant Star
+- 2327-07-11 | Ensign Picard stabbed through the heart by a Nausicaan at Starbase Earhart | Starbase Earhart | Picard | canon: TNG 6.15
+- 2328-01-24 | Betreka Nebula Incident opens eighteen years of Klingon–Cardassian cold war over Raknal V; Curzon Dax mediates | Betreka Nebula | Curzon Dax | canon: DS9 4.01; novel: The Art of the Impossible
+- 2332-04-01 | *Enterprise-C* (Ambassador class) launched under Rachel Garrett | Utopia Planitia | Garrett | canon: TNG 3.15
+- 2333-03-01 | Picard takes command of the *Stargazer* after its captain is killed | USS Stargazer | Picard | canon: TNG 6.15
+- 2338-02-02 | The *USS Tripoli* finds Data in the Omicron Theta colony, stripped by the Crystalline Entity on 2338-01-14 | Omicron Theta | Data | canon: TNG 1.13
+- 2344-03-01 | Battle of Narendra III: the *Enterprise-C* destroyed defending a Klingon outpost from four Romulan warbirds; the Klingon–Federation alliance treaty follows on 2344-11-01 | Narendra III | Rachel Garrett | canon: TNG 3.15
+- 2346-11-10 | Khitomer massacre by the Romulans, with shield codes from Ja'rod of Duras; Worf orphaned | Khitomer | Mogh, Worf, Ja'rod | canon: TNG 3.17
+- 2347-02-01 | Federation–Cardassian wars begin, with fighting into the 2350s and skirmishes into the 2360s; Setlik III massacre 2347-08-14 | Cardassian border | Benjamin Maxwell, O'Brien | canon: TNG 4.12
+- 2355-05-21 | Battle of Maxia; Picard abandons the *Stargazer* | Maxia Zeta | Picard | canon: TNG 1.09
+- 2357-05-16 | The Shakaar cell liberates Gallitep, the worst of the Bajoran labour camps | Gallitep, Bajor | Kira, Shakaar | canon: DS9 1.19
+- 2363-10-04 | *Enterprise-D* launched from Utopia Planitia under Picard | Utopia Planitia | Picard | canon: TNG 1.01
+- 2364-02-26 | *Enterprise-D* (Galaxy class) at Farpoint; Q's first test of humanity | Deneb IV | Picard, Riker, Data, Q | canon: TNG 1.01
+- 2364-12-26 | Romulans return after half a century, at the Neutral Zone | Romulan Neutral Zone | Picard | canon: TNG 1.26
+- 2365-10-05 | First contact with the Borg in System J-25, a Q prank | System J-25 | Picard, Q, Guinan | canon: TNG 2.16
+- 2366-06-01 | Federation–Cardassian truce | Cardassian border | — | canon: TNG 4.02
+- 2367-01-01 | Battle of Wolf 359: one Borg cube destroys thirty-nine starships and 11,000 crew; Jennifer Sisko dies aboard the *Saratoga*; Locutus freed and the cube destroyed at Earth | Wolf 359; Earth | Picard, Shelby, Sisko, Hanson | canon: TNG 4.01; DS9 1.01
+- 2367-03-31 | K'mpec dies poisoned; on 2367-04-03 Duras kills K'Ehleyr and Worf kills Duras; Gowron sole claimant | Qo'noS | Picard, Worf, Gowron, Duras | canon: TNG 4.07
+- 2367-06-06 | Maxwell's *Phoenix* raids Cardassian ships a year into the 2366 armistice; Cardassian rearmament exposed | Cardassian border | Maxwell, Macet | canon: TNG 4.12
+- 2367-12-31 | Klingon Civil War: Gowron installed; the House of Duras, armed by Sela's Romulans, rebels; Picard's tachyon blockade breaks it 2368-01-10 | Qo'noS; Klingon–Romulan border | Gowron, Worf, Lursa, B'Etor, Sela | canon: TNG 4.26–5.01
+- 2368-03-31 | Spock on Romulus for reunification; Sela's invasion of Vulcan foiled; Sarek died on 2368-03-28 | Romulus; Vulcan | Spock, Picard, Sela, Pardek | canon: TNG 5.07–08
+- 2369-04-20 | Cardassia withdraws from Bajor; the Bajoran Provisional Government asks the Federation to run Terok Nor | Bajor | Kira, Dukat, Opaka | canon: DS9 1.01
+- 2369-05-11 | Picard captured at Celtris III and tortured by Madred | Celtris III | Picard, Madred, Jellico | canon: TNG 6.10–11
+
+## The span (detail in the period files)
+- 2369-05-19 | Sisko takes command of DS9; he and Dax find the Bajoran wormhole on 2369-05-24 | Deep Space 9; Denorios Belt | Sisko, Dax | canon: DS9 1.01
+- 2370-06-28 | Federation–Cardassian treaty and the Demilitarized Zone; the Maquis rise in September | DMZ | — | canon: TNG 7.20
+- 2370-12-28 | First contact with the Dominion; the *Odyssey* destroyed | Gamma Quadrant | Sisko | canon: DS9 2.26
+- 2371-04-26 | *Voyager* swept into the Delta Quadrant | Badlands | Janeway | canon: VOY 1.01
+- 2371-08-19 | *Enterprise-D* lost at Veridian III; Kirk dies | Veridian III | Picard, Kirk | canon: film: Generations
+- 2371-10-09 | Battle of the Omarion Nebula | Omarion Nebula | Tain | canon: DS9 3.21
+- 2372-01-02 | Klingons invade Cardassia; Gowron quits the Khitomer Accords on 2372-01-03 | Cardassian space | Gowron, Martok | canon: DS9 4.01
+- 2372-03-03 | Antwerp bombing; Leyton's coup fails on 2372-05-14 | Earth | Leyton | canon: DS9 4.11–12
+- 2373-12-23 | The Dominion War opens: the Dominion takes Deep Space 9, but the minefield holds the wormhole shut, and a Federation–Klingon force destroys the Torros III shipyards | Deep Space 9; Torros III | Sisko, Dukat | canon: DS9 5.26
+- 2374-03-24 | Operation Return: Sisko's fleet retakes Deep Space 9; the Prophets erase the Dominion reinforcements in the wormhole | Deep Space 9; Bajoran wormhole | Sisko, Dukat | canon: DS9 6.06
+- 2375-11-22 | Battle of Cardassia: the Cardassian fleet turns on the Dominion; the Treaty of Bajor ends the war on 2375-11-26 | Cardassia Prime; Deep Space 9 | Sisko, Martok, Damar, Female Changeling | canon: DS9 7.25
+
+## After the span
+- 2378-01-04 | *Voyager* returns to Earth through a Borg transwarp conduit after seven years | Earth | Janeway | canon: VOY 7.25
+- 2379-11-07 | Battle of the Bassen Rift: Shinzon, who seized Romulus 2379-10-15, dies; Data dies destroying the *Scimitar* | Romulus; Bassen Rift | Picard, Shinzon, Data | canon: film: Nemesis
+- 2380-06-08 | The *USS Cerritos* (California class) makes second contact with the Galardonians; the *Cerritos* years to 2382 | Galar | Carol Freeman | canon: LD 1.01
+- 2381-03-19 | The Romulans ask the Federation to evacuate them before their sun, Hobus, goes supernova; Picard made admiral to lead it on 2381-04-10 | Romulus; Earth | Picard | canon: PIC 1.01
+- 2383-06-20 | Escaped slaves steal the lost *USS Protostar* from Tars Lamora; it is destroyed to save the fleet 2384-05-20 | Tars Lamora | Dal R'El, Gwyndala | canon: PRO 1.01, 1.20
+- 2385-04-05 | Rogue synths, hijacked by the Zhat Vash, attack Mars on First Contact Day: Utopia Planitia and the rescue armada burn, 92,143 dead; synths banned | Mars | Oh | canon: PIC 1.01
+- 2385-04-20 | Starfleet cancels the Romulan rescue; on 2385-05-10 Picard resigns | Earth | Jellico, Picard | canon: PRO 2.20; PIC 1.01
+- 2387-06-13 | The Hobus supernova destroys Romulus and Remus; on 2387-06-22 Spock contains it with red matter and is lost with Nero's *Narada* | Romulus | Spock, Nero | canon: film: Star Trek (2009); comic: Countdown
+- 2399-08-26 | Picard and the synth Soji at Coppelius; Riker claims it under Starfleet's protection; the synth ban lifted on 2399-08-27 | Coppelius | Picard, Soji, Riker | canon: PIC 1.10
+- 2401-04-16 | Frontier Day: Borg-Changeling conspiracy turns Starfleet's young against it; the last Borg Queen destroyed | Earth; Jupiter | Picard, Riker, Seven | canon: PIC 3.10
+- 2402-04-16 | The *Titan-A* rechristened *USS Enterprise* (NCC-1701-G) under Captain Seven of Nine | Earth orbit | Seven | canon: PIC 3.10
+- 2403-11-12 | Sela, back from exile, is acclaimed Praetor of the Romulan Free State at Nova Roma after Taris vanishes | Rator III | Sela, Velal | game: STO
+- 2404-03-19 | J'mpok strikes down Chancellor Martok alone in the Great Hall and takes the chancellorship; Torg, son of Kormog, carries the dying Martok off in secret and a substitute body is burned, so the Empire believes him dead until 2411 | Qo'noS | J'mpok, Martok, Torg | game: STO
+- 2405-01-20 | The Klingons invade the Gorn Hegemony to root out the Undine; on 2405-02-02 J'mpok quits the Khitomer Accords | Gorn Hegemony; Qo'noS | J'mpok | game: STO
+- 2405-05-23 | A Klingon fleet invades Korvat in the Hromi Cluster: the Federation–Klingon war begins | Korvat | J'mpok, Okeg | game: STO
+- 2406-08-17 | Gornar falls; Undine unmasked in the Gorn court; King Slathis sworn to the Empire | Gornar | Klag, Slathis, J'mpok | game: STO
+- 2408-05-13 | Sela crowned Empress of the Romulan Star Empire | Nova Roma | Sela | game: STO
+- 2409-02-15 | Battle of Vega: the Borg return; young officers take command | Vega | Va'Kel Shon, Jorel Quinn | canon: STO: Tutorial
+- 2409-05-20 | The Romulan Republic proclaimed on Dewa III under Proconsul D'Tan; recognised at Khitomer 2409-06-24 | New Romulus; Khitomer | D'Tan, Obisek | canon: STO: From the Ashes
+- 2409-08-19 | Hakeev killed on Brea III; the Tal Shiar broken; Sela towed through a gateway by an Iconian ship | Brea III | Hakeev, Sela, Obisek | canon: STO: Cutting the Cord
+- 2410-01-22 | After the Undine strike Sol and Qo'noS, the Federation and the Klingon Empire sign an armistice ending the war of 2405 | Khitomer | J'mpok, Aennik Okeg | canon: STO: A New Accord
+- 2410-04-16 | The Iconian War opens: Heralds strike Starbase 234 and New Romulus | Starbase 234; New Romulus | — | canon: STO: Blood of Ancients
+- 2410-10-11 | Battle of Sol and the end of the Iconian War: the Iconians take the World Heart and withdraw | Sol system | Kagran, Sela, Va'Kel Shon | canon: STO: Midnight
+- 2411-05-03 | Battle of Procyon V breaks the Temporal Liberation Front; Noye captured; the Alliance adopts shared rules for time travel 2411-05-18 | Procyon V (26th century); New Khitomer | Daniels, Chekov, Noye | canon: STO: Agents of Yesterday
+- 2411-12-09 | Battle of Bajor ends the Tzenkethi protomatter war; the Hur'q wake on 2411-12-10 and Odo's Dominion fleet comes through the wormhole | Bajor | Kira, Tzen-Tarrak, Odo | canon: STO: Scylla and Charybdis
+- 2412-02-12 | The Hur'q swarm having been turned back from the Founders' homeworld on 2412-02-03, the Dominion joins the Khitomer Alliance | Founders' homeworld; DS9 | Odo | canon: STO: Victory is Life
+- 2412-11-20 | Klingon Civil War: J'Ula kills J'mpok in the Great Hall; L'Rell chancellor on 2412-11-21 | Qo'noS | J'Ula, L'Rell, Martok | canon: STO: House United
+- 2413-06-13 | Battle of Earth: the Terran Emperor, talked down by his mother, abdicates over Earth and leaves with the Other, V'Ger and Ilia; Leeta takes the Terran throne on 2413-06-28 | Earth | Emperor Crusher, Leeta | canon: STO: Fujiwhara Effect
+- 2413-10-12 | The Borg King, the mirror Harry Kim, killed in fluidic space; the Aetherians' and multiversal Borg's war goes on | fluidic space | Harry Kim, Kuumaarke | canon: STO: Scorpion's Abyss
+- 3069-01-01 | The Burn: the Kelpien child Su'Kal's grief at his mother's death on Theta Zeta makes almost all dilithium go inert; most warp ships explode and the Federation shrinks | the galaxy; Verubin Nebula | Su'Kal | canon: DSC 3
+- 3074-06-01 | Starfleet Academy graduates its last class and closes; the War College trains Starfleet's officers through the long dark | Earth | — | canon: SFA 1.01
+- 3188-06-17 | Burnham arrives from 2258; the *Discovery* follows on 3189-06-24 and helps rebuild the Federation | Hima; Federation headquarters | Burnham | canon: DSC 3
+- 3190-01-19 | Starfleet Academy reopens at Federation Headquarters; Rillak unveils Archer Spacedock | Federation Headquarters | Burnham, Rillak | canon: DSC 4.01
+- 3191-05-15 | Burnham finds the Progenitors' technology and keeps it from every claimant | Progenitor world | Burnham | canon: DSC 5
+- 3195-09-01 | The Academy's first year on the old San Francisco campus opens, beside the War College, under Chancellor Ake | San Francisco | Ake, Kelrec | canon: SFA 1.02

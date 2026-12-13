@@ -1,0 +1,137 @@
+# Timeline — 303 AC: Toward Winter (Tenth to Twelfth Moon)
+type: timeline | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, timeline, ac, north, the-wall, beyond-the-wall, riverlands, westerlands, crownlands, stormlands, reach, vale, iron-islands, dorne, essos, slavers-bay, braavos, house-forrester
+
+Anchor: see timeline.md (years AC, Y-M-D). Jon is Lord Commander and Stannis winters at Castle Black with Mance caged; Cersei rules for Tommen; Roose holds Barrowton; Arya serves the House of Black and White; Tyrion is in Pentos; Bran's company nears the cave. This part covers the Lords Declarant at the Eyrie, Bran's coming to the last greenseer, Brienne's search, Varys's crossing to Pentos, Varamyr's death, Davos and Sam sailing from Eastwatch and the birth of Edmure's son (AFFC; ADWD).
+Before: timeline_303_e.md
+After: timeline_304.md
+Format: `- Y-M-D | event | where | who | src`
+
+## Tenth Moon 303
+- 303-10-1 | State, the North: Roose holds court at Barrowton and the northern lords come to him slowly or not at all; Ramsay holds the Dreadfort; Winterfell's burned walls stand empty; the ironborn keep Deepwood Motte and Torrhen's Square; first snows on the hills | the North | Roose Bolton, Ramsay, Barbrey Dustin, Asha Greyjoy | —
+- 303-10-1 | State, the Wall: Jon Snow is Lord Commander; Stannis's host of some fifteen hundred camps at Castle Black and eats the Watch's winter stores; Mance sits in a cage; Val is held in the King's Tower; thousands of free folk are penned below the Wall; Queen Selyse and Shireen wait at Eastwatch | the Wall | Jon, Stannis, Mance Rayder, Val, Melisandre, Selyse | —
+- 303-10-1 | State, beyond the Wall: the free folk who fled the battle scatter through the haunted forest; Tormund and his people make for the Frostfangs; the dead and the Others move in the snows; Bran's company climbs toward the last greenseer's hill | beyond the Wall | Tormund Giantsbane, Bran, Coldhands | —
+- 303-10-1 | State, the Riverlands: Riverrun holds under the Blackfish with Queen Jeyne inside; Ryman Frey drinks in his siege camp; the Brotherhood hangs Freys; brigands in the Hound's helm burn the villages along the Bay of Crabs | the Riverlands | Brynden Tully, Ryman Frey, Catelyn Stark, Rorge | —
+- 303-10-1 | State, the Vale: the Lords Declarant gather their men and will ride for the Eyrie; Littlefinger has Lord Nestor and Lyn Corbray; Sansa watches and learns | the Vale | Petyr Baelish, Yohn Royce, Nestor Royce, Lyn Corbray, Sansa | —
+- 303-10-1 | State, King's Landing: Cersei rules Tommen's court through her own council; the Tyrells are shut out and angry; Jaime commands the Kingsguard and trains his left hand in secret; a lordship is offered for Tyrion's head; Varys is gone | King's Landing | Cersei, Tommen, Jaime, Margaery, Mace Tyrell, Qyburn | —
+- 303-10-1 | State, the Westerlands: Tywin is entombed at Casterly Rock; Kevan keeps the Rock and the West in Lannister hands | the Westerlands | Kevan | —
+- 303-10-1 | State, the Reach: Mace Tyrell wants the Handship and is refused it; Randyll Tarly keeps the peace on the Crownlands coast for the crown | the Reach | Mace Tyrell, Randyll Tarly | —
+- 303-10-1 | State, the Stormlands: Storm's End holds for Stannis; the crown means to starve it out in the spring | the Stormlands | Gilbert Farring | —
+- 303-10-1 | State, Dorne: Oberyn is entombed; his three eldest daughters are shut in the Spear Tower and his younger ones kept at Sunspear; Doran keeps his own counsel at Sunspear | Dorne | Doran Martell, Obara Sand, Ellaria | —
+- 303-10-1 | State, the Iron Islands: Balon rules from Pyke and his reavers raid the Reach coast; Victarion keeps the Iron Fleet at Lordsport | the Iron Islands | Balon Greyjoy, Victarion Greyjoy | —
+- 303-10-1 | State, Slaver's Bay: Meereen is hungry but quiet; Daario is in Lhazar; the Brazen Beasts walk the streets; Yunkai buys sellswords and allies | Slaver's Bay | Daenerys, Skahaz mo Kandaq, Barristan | —
+- 303-10-1 | State, the Free Cities: Tyrion drinks in Illyrio's manse in Pentos; Arya serves the Many-Faced God in Braavos; Jorah rides the demon road toward Volantis | the Free Cities | Tyrion, Arya, Jorah | —
+- 303-10-1 | State, the Forrester lands: Gryff Whitehill sends ironwood to Roose at Barrowton; Ironrath stands half rebuilt under Whitehill men; Rodrik's band and Gared's Grove warriors hide in the wolfswood | the wolfswood | Gryff Whitehill, Roose Bolton, Rodrik Forrester, Gared Tuttle | —
+- 303-10-1 | State, Dragonstone: Ser Rolland Storm holds the island for Stannis with a small garrison; Queen Selyse and Princess Shireen keep the Stone Drum | Dragonstone | Rolland Storm, Selyse, Shireen | —
+- 303-10-2 | Snow falls on Castle Black; Jon sends rangers in pairs south through the Gift to count the empty holdfasts and north to watch the forest | Castle Black | Jon | —
+- 303-10-3 | Brienne and Podrick turn back from the Vale as the first snows close the foothills; she means to try Riverrun, where Sansa's uncle holds out | the Vale | Brienne, Podrick | —
+- 303-10-4 | Bran slips into Hodor to walk when the snow is too deep for the basket and Hodor whimpers in the back of his own head | beyond the Wall | Bran, Hodor | ADWD Bran I
+- 303-10-5 | Stannis tells Jon he will garrison the Nightfort and the empty castles of the Wall with his own knights; Jon tells him the Watch has not the men to hold them and will not give them away | Castle Black | Stannis, Jon | —
+- 303-10-6 | Jaime and Ser Ilyn cross swords at dawn in the yard; Ser Ilyn wins every bout and says nothing to anyone | King's Landing | Jaime, Ilyn Payne | AFFC Jaime I
+- 303-10-8 | Talia wakes in the forester's hut from a dream of a white tree with a red face in a ring of hot springs, and the snow not falling on it; Duncan tells her it was a dream | the wolfswood | Talia Forrester, Duncan Tuttle, Rodrik Forrester | —
+- 303-10-9 | The kindly man begins to teach Arya the Braavosi tongue; she is to say nothing in any other | Braavos | Arya, the kindly man | AFFC Arya I
+- 303-10-10 | Littlefinger tells Sansa the Lords Declarant are coming up the mountain with swords and that she will pour their wine and smile | the Eyrie | Petyr Baelish, Sansa | AFFC Sansa I
+- 303-10-11 | The Lords Declarant come to the Eyrie with their escorts; Yohn Royce demands Lord Robert be fostered at Runestone; Lyn Corbray draws Lady Forlorn in the High Hall and the lords back away; Littlefinger soothes them all and wins a year to put the Vale in order before they judge him; Sansa sees how he did it | the Eyrie | Petyr Baelish, Yohn Royce, Anya Waynwood, Lyn Corbray, Sansa, Robert Arryn | AFFC Sansa I
+- 303-10-11 | Hunger in the Riverlands: the smallfolk eat acorns and bark, and families walk to the gates of Maidenpool and the Twins for bread that is not given | the Riverlands | — | —
+- 303-10-12 | The Lords Declarant go down the mountain to their own castles | the Vale | Yohn Royce, Anya Waynwood | AFFC Sansa I
+- 303-10-13 | Cersei dreams of the tent of Maggy the Frog and the prophecy of her girlhood: a king she will marry, three children with gold shrouds, and the younger brother who will wrap his hands round her throat; she wakes certain it means Tyrion | King's Landing | Cersei | AFFC Cersei VIII
+- 303-10-14 | Mance's son is named by no one; Gilly nurses both boys in Maester Aemon's rooms and Melisandre looks at them | Castle Black | Gilly, Melisandre, Maester Aemon | —
+- 303-10-14 | Varys, hidden in King's Landing since Tyrion's escape, crosses the narrow sea to Pentos to meet Illyrio | Pentos | Varys, Illyrio Mopatis | —
+- 303-10-15 | Brienne and Podrick ride past a stand of oaks along the Blue Fork where Freys hang with nooses still on their necks and the word Frey cut on the bark | the Riverlands | Brienne, Podrick | —
+- 303-10-16 | Hizdahr zo Loraq comes to court with the old families' grievances and asks Daenerys to reopen the fighting pits; she refuses | Meereen | Hizdahr zo Loraq, Daenerys | —
+- 303-10-17 | The Brotherhood without Banners takes a Lannister foraging party on the kingsroad north of the Trident and the dead lady hangs them all | the Riverlands | Catelyn Stark, Thoros of Myr, Lem Lemoncloak | —
+- 303-10-18 | On the Quiet Isle the fever leaves the man the Elder Brother brought across; he is given a novice's robe and told he must be silent and dig | the Quiet Isle | Sandor Clegane, Elder Brother | AFFC Brienne VI
+- 303-10-19 | From a ridge Coldhands shows Bran's company a far hill crowned with a weirwood; he says the cave is beneath it, and that the hills between are full of the dead | beyond the Wall | Bran, Coldhands, Jojen, Meera, Hodor | ADWD Bran I
+- 303-10-20 | Margaery lets Cersei hear that she means to wed Tommen as soon as his mourning ends; Cersei tells her a king grieves a year | King's Landing | Margaery, Cersei, Tommen | —
+- 303-10-21 | Brienne and Podrick reach the siege lines before Riverrun; Ser Ryman Frey's men laugh at her and say no Stark girl is inside, only a queen and an old fish; she turns away | Riverrun | Brienne, Podrick, Ryman Frey | —
+- 303-10-22 | In Oldtown a glass candle in Archmaester Marwyn's rooms, black and twisted and cold for a hundred years, burns with a pale flame | Oldtown | Marwyn | —
+- 303-10-23 | Tyrion asks Illyrio why a cheesemonger should want a Targaryen queen; Illyrio laughs and feeds him | Pentos | Tyrion, Illyrio Mopatis | ADWD Tyrion I
+- 303-10-24 | Roose writes to the northern lords to come to Barrowton and to the wedding of his heir to Lady Arya Stark in the coming year; few answer | Barrowton | Roose Bolton | ADWD Reek III
+- 303-10-25 | Rodrik, on two sticks again and unable to ride hard or stand long in a fight, counts his strength in the wolfswood: a handful of foresters, Duncan, and the sixty warriors Gared and Josera brought from the North Grove; he plans a war of night raids, felled roads and fire instead | the wolfswood | Rodrik Forrester, Duncan Tuttle, Gared Tuttle, Josera Snow | —
+- 303-10-26 | Jon writes to the lords of the North for men and food for the Watch; the few answers that come back are polite and empty | Castle Black | Jon | —
+- 303-10-27 | Jorah reaches Volantis and drinks his silver in the Merchant's House on the river | Volantis | Jorah | —
+- 303-10-28 | Stannis has Mance's horn brought to him; Melisandre says it must be burned, and Stannis has it locked away | Castle Black | Stannis, Melisandre | —
+- 303-10-29 | Beskha and Ryon find shelter for the winter with fisherfolk on the Stony Shore who do not ask names | the Stony Shore | Beskha, Ryon Forrester | —
+- 303-10-30 | Arya learns from the waif that the black pool's water is a gift for those who come to the House to die | Braavos | Arya, the waif | AFFC Arya I
+- 303-10-31 | Cersei and Tommen's council set the king's wedding to Margaery for the first moon of the new year, when the mourning for Lord Tywin is done | King's Landing | Cersei, Tommen, Margaery, Mace Tyrell | —
+
+## Eleventh Moon 303
+- 303-11-1 | State, the North: snow lies on the wolfswood and the barrowlands; Roose winters at Barrowton and the Freys of his host grumble; Ramsay holds the Dreadfort; the ironborn hold Deepwood Motte and Torrhen's Square and are cut off from home by winter seas | the North | Roose Bolton, Ramsay, Asha Greyjoy | —
+- 303-11-1 | State, the Wall: hard frost; Stannis's host and the free-folk captives eat from the Watch's stores; Jon counts what is left and does not like the sum | the Wall | Jon, Stannis, Bowen Marsh | —
+- 303-11-1 | State, beyond the Wall: deep snow in the haunted forest; Bran's company crosses the last hills toward the cave | beyond the Wall | Bran, Coldhands | —
+- 303-11-1 | State, the Riverlands: autumn rains have turned to sleet; Riverrun holds; the Brotherhood hangs Freys; Brienne rides south for the Crownlands coast | the Riverlands | Brynden Tully, Catelyn Stark, Brienne | —
+- 303-11-1 | State, the Vale: the Lords Declarant have given Littlefinger a year; snow climbs down the mountain toward the Eyrie's lower castles | the Vale | Petyr Baelish, Sansa, Yohn Royce | —
+- 303-11-1 | State, King's Landing: Cersei rules; Tommen's wedding is set for the new year; the Mountain still lives in Qyburn's cellar; the first barefoot septons and sparrows of the war-torn country come into the city | King's Landing | Cersei, Tommen, Margaery, Qyburn | —
+- 303-11-1 | State, the West, the Reach and the Stormlands: quiet under the crown; Storm's End holds for Stannis | the Westerlands; the Reach; the Stormlands | Kevan, Mace Tyrell, Gilbert Farring | —
+- 303-11-1 | State, Dorne: Doran keeps the peace with the crown while Oberyn's daughters seethe in the Spear Tower | Dorne | Doran Martell | —
+- 303-11-1 | State, the Iron Islands: winter storms keep the longships home; Balon broods at Pyke | the Iron Islands | Balon Greyjoy, Aeron Greyjoy | —
+- 303-11-1 | State, Slaver's Bay and the Free Cities: Meereen is quiet; Tyrion is in Pentos; Arya in the House of Black and White; Jorah in Volantis | Essos | Daenerys, Tyrion, Arya, Jorah | —
+- 303-11-1 | State, the Forrester lands: first snows in the wolfswood; Gryff Whitehill keeps Ironrath with a thin garrison and Asher's head over the gate; Elaena Glenmore winters with her cousins in the Riverlands; the North Grove holds beyond the Wall under Elsera Snow | the wolfswood | Gryff Whitehill, Elaena Glenmore, Elsera Snow | —
+- 303-11-1 | State, Dragonstone: Ser Rolland Storm holds the island for Stannis; the queen waits on her lord's letters from the Wall | Dragonstone | Rolland Storm, Selyse, Shireen | —
+- 303-11-3 | Bran's company climbs the last slope to the weirwood hill; the dead burst from the snow round them; Coldhands fights them with fire and blade; Meera spears one, Summer and Hodor tear another; a child of the forest comes out of the hill with a torch and leads them in; Coldhands cannot follow, for the cave is warded against the dead | the weirwood cave | Bran, Meera, Jojen, Hodor, Summer, Coldhands, Leaf | ADWD Bran II
+- 303-11-3 | In the cave under the hill Bran meets the last greenseer, a pale man more root than flesh enthroned among the weirwood's roots with one red eye; he tells Bran he will never walk again but he will fly | the weirwood cave | Bran, Brynden Rivers | ADWD Bran II
+- 303-11-4 | Leaf tells Bran that Coldhands was killed long ago; outside, he keeps watch on the slope among the dead | the weirwood cave | Leaf, Bran, Coldhands | ADWD Bran II
+- 303-11-5 | Brienne and Podrick ride south down the river road on frozen mud for the kingsroad and the Crownlands coast, where she has heard that Ser Dontos the fool had a boat waiting on the night the king died | the Riverlands | Brienne, Podrick | —
+- 303-11-6 | Snow falls on Braavos's canals; Arya runs errands for the House to the fish market in another girl's cloak | Braavos | Arya | —
+- 303-11-8 | Stannis has the free-folk captives put to work hauling stone and timber; he asks Jon again for the Gift's empty castles | Castle Black | Stannis, Jon | —
+- 303-11-9 | Margaery, who kept Mira when she sent Sera away, makes Lady Morgryn one of her closest ladies; Mira tells her what Morgryn did and why she married him, and nothing of the wine | King's Landing | Margaery, Mira Forrester | —
+- 303-11-10 | Jojen grows quiet and pale in the cave and will not eat; Meera watches him and asks the children what they mean to do with him | the weirwood cave | Jojen, Meera, Leaf | ADWD Bran II
+- 303-11-12 | Bran learns to ride the ravens of the cave; through their eyes he sees the snows of the haunted forest from above | the weirwood cave | Bran, Brynden Rivers | ADWD Bran III
+- 303-11-12 | A Highpoint woodsman finds Duncan in the wolfswood with a message from Gwyn Whitehill for Rodrik: where her brother's timber camps lie and when their guards change; she will send more | the wolfswood | Gwyn Whitehill, Duncan Tuttle, Rodrik Forrester | —
+- 303-11-13 | Cersei and Jaime quarrel over Tyrion's escape; she suspects him and he does not deny it; she does not come to his bed | King's Landing | Cersei, Jaime | —
+- 303-11-14 | Ravens freeze in the high passes; a letter from Barrowton to the Dreadfort takes twelve days | the North | Roose Bolton, Ramsay | —
+- 303-11-15 | Kevan holds Casterly Rock for the house and writes to Cersei that the West's mines are spent and the crown's debts must be paid | Casterly Rock | Kevan, Cersei | —
+- 303-11-16 | A storm closes the high road; Littlefinger orders the Eyrie stocked for a hard winter and tells Sansa they will go down the mountain to the Gates of the Moon before the snows bury the stair | the Eyrie | Petyr Baelish, Sansa, Robert Arryn | —
+- 303-11-18 | Tyrion hides in Illyrio's cellars while word comes that the realm hunts dwarfs for Cersei's bounty | Pentos | Tyrion, Illyrio Mopatis | —
+- 303-11-19 | Gared and Josera lead the Grove's warriors in Rodrik's first raid: by night they fall on a Whitehill timber camp in the north wolfswood that Gwyn named, kill its foresters and burn the felled ironwood | the wolfswood | Gared Tuttle, Josera Snow, Rodrik Forrester | —
+- 303-11-20 | Harpy masks and slogans appear on Meereen's walls; freedmen are beaten in the alleys at night and Grey Worm doubles the Unsullied watch | Meereen | Daenerys, Grey Worm | —
+- 303-11-20 | Varamyr Sixskins, fleeing the broken free folk host, dies in the snow beyond the Wall trying to steal the spearwife Thistle's body; his self passes into his wolf | beyond the Wall | Varamyr Sixskins (dies), Thistle | ADWD Prologue
+- 303-11-21 | Brienne and Podrick cross the Trident again at the ruby ford, its ferry rimed with ice, and turn south on the kingsroad | the Trident | Brienne, Podrick | —
+- 303-11-22 | On the Quiet Isle the novice in the hood is set to dig graves for the drowned dead that the Trident brings down | the Quiet Isle | Sandor Clegane, Elder Brother | —
+- 303-11-24 | Ramsay rides from the Dreadfort with his Bastard's Boys to hunt ironborn stragglers on the coast | the North | Ramsay | —
+- 303-11-25 | Daario writes from Lhazar that the Lamb Men will trade; caravans begin to come over the hills to Meereen | Meereen | Daario, Daenerys | —
+- 303-11-26 | Jon has the Watch's master of arms train the boys from Mole's Town and the free-folk boys who will take the black | Castle Black | Jon | —
+- 303-11-27 | The Brotherhood's dead lady holds court at a hollow hill and hangs three Frey men-at-arms after Thoros asks them their names | the Riverlands | Catelyn Stark, Thoros of Myr | —
+- 303-11-28 | Jeyne Poole, dressed and taught as Arya Stark, leaves King's Landing under Lannister escort by the kingsroad and the causeway for Roose Bolton at Barrowton, to be wed to his heir | King's Landing | Jeyne Poole | —
+- 303-11-29 | Jaime trains his left hand in secret with Ser Ilyn in the godswood | King's Landing | Jaime, Ilyn Payne | AFFC Jaime I
+- 303-11-30 | Rodrik, Talia and Duncan move deeper into the wolfswood to an old forester's lodge the Whitehills do not know | the wolfswood | Rodrik Forrester, Talia Forrester, Duncan Tuttle | —
+
+## Twelfth Moon 303
+- 303-12-1 | State, the North: winter's edge; snow lies on all the North; Roose is at Barrowton and plans to move to Winterfell when it can be roofed; Ramsay hunts; the ironborn starve in their taken castles | the North | Roose Bolton, Ramsay, Asha Greyjoy | —
+- 303-12-1 | State, the Wall: Jon is Lord Commander with fewer than six hundred brothers along the whole Wall; Stannis's host winters at Castle Black; Mance is caged; the free folk are penned below the Wall | the Wall | Jon, Stannis, Mance Rayder | —
+- 303-12-1 | State, beyond the Wall: Bran lives under the hill with the last greenseer, Leaf and her kin, Meera, Jojen, Hodor and Summer; Coldhands keeps watch outside; Tormund's free folk shelter in the Frostfangs and at Hardhome | beyond the Wall | Bran, Brynden Rivers, Tormund Giantsbane | —
+- 303-12-1 | State, the Riverlands: Riverrun holds; the Freys hold the Twins and Edmure; the Brotherhood rules the roads at night; Brienne is on the coast road | the Riverlands | Brynden Tully, Walder Frey, Catelyn Stark, Brienne | —
+- 303-12-1 | State, the Vale: Littlefinger, Lord Robert and Sansa winter at the Eyrie, the stair half snowed | the Vale | Petyr Baelish, Robert Arryn, Sansa | —
+- 303-12-1 | State, King's Landing: Cersei rules; Tommen's wedding is near; the sparrows multiply in the city | King's Landing | Cersei, Tommen, Margaery | —
+- 303-12-1 | State, the rest of the south: the West, the Reach and Dorne are quiet under the crown; Storm's End holds for Stannis; the Iron Islands wait out the storms under King Balon | the south | Kevan, Mace Tyrell, Doran Martell, Balon Greyjoy | —
+- 303-12-1 | State, Essos: Daenerys rules Meereen; Yunkai arms against her; Tyrion is in Pentos; Arya serves in Braavos; Jorah is in Volantis | Essos | Daenerys, Tyrion, Arya, Jorah | —
+- 303-12-1 | State, the Forrester lands: the Whitehills hold Ironrath under Lord Gryff and Highpoint under Torrhen; Rodrik, Talia, Duncan and Gared's warriors winter in the forest and raid the timber camps; Gwyn Whitehill sends Rodrik word from Highpoint; Beskha and Ryon are on the Stony Shore; the North Grove holds beyond the Wall under Elsera; Mira is Lady Morgryn at court | the wolfswood | Rodrik Forrester, Talia Forrester, Duncan Tuttle, Gared Tuttle, Gryff Whitehill, Gwyn Whitehill, Beskha, Ryon Forrester, Mira Forrester | —
+- 303-12-1 | State, Dragonstone: Ser Rolland Storm holds the island for Stannis with Queen Selyse and Princess Shireen | Dragonstone | Rolland Storm, Selyse, Shireen | —
+- 303-12-3 | Snow comes to Barrowton deep enough to stop the wagons; Roose's Frey allies Ser Hosteen and Ser Aenys complain of the cold | Barrowton | Roose Bolton | —
+- 303-12-4 | Stannis sends Davos east from Castle Black to Eastwatch, to sail with Salladhor Saan for White Harbor and win Lord Wyman Manderly to his cause | Castle Black | Stannis, Davos | —
+- 303-12-5 | Brienne and Podrick come to Rosby again, having ridden in a great circle, and take the coast road for Duskendale; she has no word of Sansa | Rosby | Brienne, Podrick | —
+- 303-12-6 | Cersei moves Tommen's council meetings to her own rooms and fills them with her men; Lord Harys Swyft agrees with all she says | King's Landing | Cersei, Harys Swyft, Qyburn | —
+- 303-12-8 | Talia dreams of the white tree again and of a bridge of ice falling; she tells Rodrik this time | the wolfswood | Talia Forrester, Rodrik Forrester | —
+- 303-12-8 | In the Lord Commander's solar Jon orders Sam to Oldtown to forge a maester's chain and take Maester Aemon south with him, away from the red woman's fires, with Gilly and a babe; Sam begs to stay and Jon calls him a craven until he obeys | Castle Black | Jon, Sam, Maester Aemon | AFFC Samwell I
+- 303-12-9 | Gilly weeps that she must leave her own son behind and carry Mance's boy as hers; Sam does not understand until later | Castle Black | Gilly, Sam | AFFC Samwell I
+- 303-12-10 | Melisandre tells Jon she has seen skulls in her fires, and daggers in the dark, and him | Castle Black | Melisandre, Jon | —
+- 303-12-10 | Davos sails from Eastwatch with Salladhor Saan's fleet, sent by Stannis to win White Harbor | Eastwatch-by-the-Sea | Davos, Salladhor Saan | ADWD Davos I
+- 303-12-10 | Sam, Maester Aemon, Gilly with the babe and the singer Dareon ride out of Castle Black for Eastwatch in a wagon, with Black Jack Bulwer's rangers as escort | Castle Black | Sam, Maester Aemon, Gilly, Dareon, Jack Bulwer | AFFC Samwell I
+- 303-12-12 | Dolorous Edd says that when the free folk eat the last of the salt beef they will start on the brothers, and that he would be the stringy one | Castle Black | Dolorous Edd, Jon | —
+- 303-12-12 | Brienne and Podrick come to Duskendale and take a room by the harbor to ask the fishermen after a fool and a girl | Duskendale | Brienne, Podrick | —
+- 303-12-13 | Bran sees his father as a boy in Winterfell's godswood through the weirwood's eyes and calls to him; the last greenseer pulls him back and tells him the past cannot hear him | the weirwood cave | Bran, Brynden Rivers | ADWD Bran III
+- 303-12-15 | Daenerys judges petitioners in the Great Pyramid; Drogon is seen far off over the hills and comes no closer | Meereen | Daenerys, Missandei, Barristan, Drogon | —
+- 303-12-16 | The waif tests Arya with lies and she learns to see them | Braavos | Arya, the waif | —
+- 303-12-18 | Roslin Frey bears Edmure's son at the Twins; Walder Frey keeps the boy as a hold on Edmure and on Riverrun | the Twins | Roslin Frey, Edmure, Walder Frey | —
+- 303-12-19 | Mira hears from a northern ironwood factor that Rodrik Forrester is alive in the wolfswood, that he killed Ludd Whitehill with his own hand, and that the Whitehills hunt him; Morgryn hears it too | King's Landing | Mira Forrester, Rickard Morgryn | —
+- 303-12-20 | Barefoot sparrows of the Faith gather in Flea Bottom and preach against the court's sins; Cersei and Margaery are cold to each other at court | King's Landing | Cersei, Margaery | —
+- 303-12-20 | Sam, Gilly and her babe, Maester Aemon and Dareon sail from Eastwatch on the Blackbird for Braavos | Eastwatch | Sam, Gilly, Maester Aemon, Dareon | AFFC Samwell II
+- 303-12-21 | Ironborn at Torrhen's Square eat their horses; Dagmer Cleftjaw sends to Deepwood Motte for food and Asha has none to spare | Torrhen's Square | Dagmer Cleftjaw, Asha Greyjoy | —
+- 303-12-22 | Jojen tells Meera he has dreamed his own death in the cave and that it is the way it must be | the weirwood cave | Jojen, Meera | —
+- 303-12-22 | Mira sends north by the same factor a purse from her husband's coin and a letter for Rodrik: Lord Tarwick's word still stands to buy Forrester ironwood, and she will sell whatever his foresters cut from the half of the forest Ramsay never gave away | King's Landing | Mira Forrester, Garibald Tarwick | —
+- 303-12-24 | Stannis's host winters at Castle Black; Jon teaches Stannis's men what the North's snows do to horses | Castle Black | Jon, Stannis | —
+- 303-12-24 | A storm in the Bite scatters Salladhor's ships; Salladhor quits Stannis's service and leaves Davos to row ashore on the Three Sisters | the Bite | Davos, Salladhor Saan | ADWD Davos I
+- 303-12-26 | Littlefinger keeps Sansa at his side as he writes letters to Gulltown and the Fingers and tells her a man who writes many letters is never alone | the Eyrie | Petyr Baelish, Sansa | —
+- 303-12-27 | Sylvi, no longer guarded, walks the North Grove's hot springs with Elsera and asks after Gared's march; Elsera says he went where his oath sent him | the North Grove | Sylvi, Elsera Snow | —
+- 303-12-28 | Illyrio tells Tyrion that in the new year he will travel east with friends on the river to meet his queen | Pentos | Illyrio Mopatis, Tyrion | ADWD Tyrion I
+- 303-12-30 | Brienne has asked every fisherman in Duskendale after Ser Dontos and learned only that no fool hired a boat there; Podrick sharpens Oathkeeper for her | Duskendale | Brienne, Podrick | —
+- 303-12-31 | Malcolm Branfield writes a letter for the North that he cannot send, and keeps it | Meereen | Malcolm Branfield | —

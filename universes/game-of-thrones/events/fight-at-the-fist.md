@@ -1,0 +1,10 @@
+# The Fight at the Fist
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, battle, fist-of-the-first-men, nights-watch, white-walkers, wights, mormont, sam
+one-line: The white walkers and their dead overrun Lord Commander Mormont's great ranging on the Fist of the First Men; a few dozen of three hundred survive
+
+date: 299-9-30 to 299-10-1 (canon: GoT 2.10, 3.01)   where: the Fist of the First Men, a ringfort on a steep hill above the haunted forest beyond the Wall   who: Jeor Mormont, Samwell Tarly, Grenn, Dolorous Edd, Rast and some three hundred men of the Night's Watch; Ghost; the white walkers and an army of wights
+outcome: The ranging is destroyed; Mormont leads a few dozen survivors back toward the Wall, reaching Craster's Keep 299-11-5; no raven goes to Castle Black. Mance's host finds the Fist empty of bodies, the horses laid in a spiral, on 299-11-5 (canon: GoT 3.01, 3.03).
+structure: Mormont had marched north in 298-9 with three hundred men to find Benjen Stark and learn what Mance Rayder was gathering. He camped on the Fist, a strong old ring of stones on a hill, and sent Qhorin Halfhand's rangers, Jon among them, into the Frostfangs. Sam was set to keeping the ravens (canon: GoT 2.03, 2.10).
+On 299-9-30 Sam, Grenn and Edd were foraging below the hill when they heard three horn blasts, the signal for white walkers. In a sudden blizzard Sam hid behind a rock as a white walker on a dead horse led hundreds of the dead past him up the hill and looked at him without killing him. That night the dead came over the stones in the storm and the Watch's ring of fire and steel broke. Through the night the brothers fought in small knots, most of them killed and raised (canon: GoT 2.10, 3.01).
+At dawn on 299-10-1 Ghost dragged down a dead man going for Sam and Mormont burned it. The Old Bear gathered the survivors, berated Sam for sending no raven, and turned south through the snow, Rast ordered on pain of death to keep Sam moving (canon: GoT 3.01, 3.02).
+refs: canon: GoT 2.03, 2.10, 3.01, 3.02, 3.03

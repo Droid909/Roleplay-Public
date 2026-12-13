@@ -1,0 +1,13 @@
+# Bloodtear Pirates — portrait
+type: dossier | src: canon | last: s0000 | tags: pirates, seas, bloodtear, drowned-people, gnolls, portrait
+one-line: what the Bloodtear Pirates are like ashore, at the table and in a sea fight
+
+Ashore, a Bloodtear crew is the most cheerful table in a pirate port. In the Hanging Bait at Runsblud they drink with whoever has nerve: a Gnoll captain with a harpoon and a Drake city he hates behind him; a Drowned jellyfish woman whose face looks half melted, who offers newcomers a handshake with her wet venom-filled arm to see what they do. Take it, as Ceria Springwalker did with her skeletal hand, and you are a friend. Insult a friend of theirs and someone dies before the drinks are finished, and a feud begins that a city's ruler has to bargain over. (8.53 FH; wiki)
+
+They are mixed in a way few crews are: Humans and half-Elves, Gnolls in a ship crewed almost wholly by Gnolls, Drowned folk with shark or jellyfish or clam in them, Dullahans, a Selphid captain, a Dorhmin boy with finned hands who plays the trumpet, a Dullahan warlord's runaway daughter whose crew is half Vampires. No one is better than anyone else aboard except at killing. The new ones are Newbloods until they have proved it. (wiki)
+
+They have rules, and keep them: no killing children, no killing their own without reason, no foul things. What they admire is courage: a Waterbear swimming alone across an ocean with a cure in her arms gets a toast, and the ships chasing her are driven off. They hold a grudge against the Bloodfeast Raiders, founded by a man they threw out as too bloodthirsty, for taking their name and outgrowing them in fame. (wiki)
+
+At sea they look like merchants until the black flag with its bleeding skull goes up. Then they sing, half chant and half Skill, about flags of no quarter and blood in the water and the sky, and the song itself makes them stronger. They do not take prisoners. They pick fights for the joy of it, against Gold-rank teams or whole navies. In their last year they had something worse: a ghost's gift that let them take what the dead had been, their classes and luck and time and gold, and they harried the Terandrian fleet for two days with a hunger that baffled the Terandrians, cutting down nobles and knights and letting the sailors live. (wiki; 9.70 Pt. 1–3)
+
+Their admirals were the hardest of them. Bloodyhands Rosech, Admiral of the 1st Armada, threw Yvlon Byres off his deck with a Skill and fought an Innkeeper to a standstill with his arm burning away; he died when he saw that his adopted son had taken a prince's destiny. Maxy of the *Longshot Gamble*, red-curled, sailing under a name not her own, came through the Night alive. (wiki)

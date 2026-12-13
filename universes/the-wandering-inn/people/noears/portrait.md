@@ -1,0 +1,15 @@
+# Noears — portrait
+type: dossier | src: canon | last: s0000 | tags: goblin, mage, lightning, flooded-waters-tribe, portrait
+one-line: what Noears is like: the hidden mind, the crude lightning, the wry tongue
+
+Noears is a small, bald Goblin, and the first thing anyone sees is the lack of ears: two ragged holes on either side of his head, cut away by his own kind when he once tried to stand proud. His grin shows gaps where teeth are missing. He does not look like a fighter, and for years in Tremborag's mountain he made sure he did not look like anything at all: a drooling, unfocused simpleton, a weak [Spellcaster] the Hobs ignored, while he listened to every plan, rumour and complaint spoken in front of him. When he finally lets Rags see the real face, it is a sudden change from slack and vacant to sharp and piercing, and the first thing he offers her is advice. (3.28 G; 5.31 G)
+
+He talks in short, dry phrases, often with a shrug in them, as if every road were bad and the joke were on everyone. He reads, which few Goblins can, and he hoards knowledge: maps stolen from Tremborag's war room, the names and habits of the region's tribes, which monsters breed where, how northern cities fight. He gives his Chieftain the facts plainly and lets her decide. (3.29 G; 3.31 G; 5.19 G)
+
+His magic is his own invention. No one taught him; he worked out lightning by feel, and he teaches it the same way, describing charge gathering in the air, held and then let go, to a wagon of eager Goblin students who mostly exhaust themselves. Trained mages find his spells ugly: twisted, wasteful, inefficient. But they hit hard. He kills a town's [Mage], a mocking Watch Captain, game for a starving tribe, and keeps boulders off a city wall for an hour on four mana potions. He wraps himself in a crackle of charged air to keep swamp insects off, and at a party he fills a room with coloured lights. (5.19 G; 5.20 G; 5.23 G; 5.31 G; 5.59)
+
+He likes the good things of Human life: wine and other drink, comforts looted from caravans, and big Hob women. He shares his liquor freely. In the Wandering Inn he bites into fresh bread for the first time and his eyes roll back with pleasure. He can be grimly funny about his own mutilation: asked about his ears by an Antinium, he explains the two-copper bounty adventurers earn for Goblin ears, then gives a Human [Knight] two gold coins as "ear money", and calls it fair. (4.39 G; 5.50 G; 5.59)
+
+Under pressure he is steady. When Reiss turns on Rags he forms a pike line and duels the giant Eater of Spears with lightning; when the tribe breaks he helps lead what is left of it across the country to Liscor; in the last battle he climbs to the wrecked top floor of the inn and uses its stored magic to wipe out the enemy's mages, staying there under the counter-fire until it kills him. (5.56 G; 5.58; 5.62)
+
+To Tremborag's Hobs he was a fool. To Rags he is the cleverest of her lieutenants and her best caster. To the Humans hunting the tribe he is worth singling out: raiders search the tents for him. (3.28 G; 5.23 G; 5.47 G)

@@ -1,0 +1,10 @@
+# The murder of Kevan Lannister
+type: event | src: canon | last: s0000 | tags: event, kings-landing, red-keep, kevan-lannister, pycelle, varys, aegon, regency, assassination
+one-line: Varys kills Grand Maester Pycelle and the regent Kevan Lannister in the Red Keep, so that the realm stays weak for Aegon
+
+date: 304-12-18   where: Pycelle's chambers in the Red Keep, King's Landing   who: Kevan Lannister, regent for Tommen; Grand Maester Pycelle; Varys and his little birds
+outcome: Kevan and Pycelle die; the regency falls to Mace Tyrell as Hand with no regent named; Cersei is let out of her rooms to sit beside her son (ADWD Epilogue).
+structure: Kevan had taken the regency 304-9-10 after Cersei's arrest, with Mace as Hand, and had started to mend what Cersei had broken: peace with the Faith, the Iron Bank answered, the Tyrells kept in hand. On 304-12-15 word came that Storm's End had fallen to Aegon; Mace wanted to march, and Kevan told him to wait for spring and the trials. On 304-12-16 Kevan wrote to the Iron Bank, Casterly Rock and Riverrun, thinking the realm could be mended in a year. On 304-12-17 he visited Cersei, who was meek and asked to see Tommen, and told her she would go home to Casterly Rock after her trial (ADWD Epilogue).
+On the snowy night of 304-12-18, after his last council, Kevan was called to Pycelle's chambers by a forged summons. He found the Grand Maester dead at his table, his skull broken. Varys, back in the Red Keep in secret, shot Kevan with a crossbow and, as he died, told him he had been too good a regent: he was healing the realm, and it must be weak for Aegon. Varys's little birds finished him with their knives (ADWD Epilogue).
+aftermath: The bodies were found in the morning, and the castle said the Tyrells or Tyrion had done it. Mace took up the rule 304-12-21 with Randyll Tarly, and let Qyburn back on the council at Cersei's asking. Cersei stood by Tommen, shorn, with Ser Robert Strong behind her at Kevan's rites in the Great Sept on 304-12-23. Jaime heard of it at Pennytree 304-12-28. Within three moons Cersei had burned the Great Sept.
+refs: ADWD Epilogue

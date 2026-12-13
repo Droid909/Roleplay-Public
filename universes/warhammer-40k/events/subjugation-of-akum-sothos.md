@@ -1,0 +1,8 @@
+# Subjugation of Akum-Sothos
+type: event | src: canon | last: s0000 | tags: akum-sothos, unsighted-kings, luna-wolves, space-wolves, iron-warriors, raven-guard, horus, corax, leman-russ, perturabo, gate-forty-two, 30000
+one-line: Four Legions storm the citadel of the xenos-possessed Unsighted Kings; Corax's forlorn hope carries Gate Forty-Two at the cost of his Terran veterans
+
+date: 30000-8-15 (canon: Horus Heresy Book 3 – Extermination)   where: the Akum-Sothos Cluster, a once-compliant cluster risen in revolt; the walled citadel of its rulers   who: Horus and the Luna Wolves; Leman Russ and the Space Wolves; Perturabo and the Iron Warriors; Corvus Corax and the Raven Guard, with his Terran-born veterans; the Unsighted Kings, the cluster's xenos-possessed rulers
+outcome: The Unsighted Kings killed by Horus and the cluster's people freed; thousands of the Raven Guard's Terran-born legionaries dead before the walls.
+structure: The cluster, brought into compliance years before, rises again under rulers whose bodies are worn by xenos minds. Horus, newly Warmaster, sends four Legions at it together. The storm of the Unsighted Kings' citadel stalls against its gates and walls. Corax takes the forlorn hope himself, leading his Terran veterans, the last of the Legion's original recruits, against Gate Forty-Two, and carries it. The other Legions pour through the breach; Horus reaches the Unsighted Kings and kills them, and the possessed hold on the population breaks. The Raven Guard's Terran core is bled white in the assault.
+refs: Horus Heresy Book 3 – Extermination; timeline_crusade_30000.md

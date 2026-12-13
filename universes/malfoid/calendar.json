@@ -1,0 +1,108 @@
+{
+  "name": "Gregorian (real-world) calendar",
+  "gregorian": true,
+  "months": [
+    {
+      "name": "January",
+      "days": 31
+    },
+    {
+      "name": "February",
+      "days": 28
+    },
+    {
+      "name": "March",
+      "days": 31
+    },
+    {
+      "name": "April",
+      "days": 30
+    },
+    {
+      "name": "May",
+      "days": 31
+    },
+    {
+      "name": "June",
+      "days": 30
+    },
+    {
+      "name": "July",
+      "days": 31
+    },
+    {
+      "name": "August",
+      "days": 31
+    },
+    {
+      "name": "September",
+      "days": 30
+    },
+    {
+      "name": "October",
+      "days": 31
+    },
+    {
+      "name": "November",
+      "days": 30
+    },
+    {
+      "name": "December",
+      "days": 31
+    }
+  ],
+  "seasons": [
+    {
+      "name": "winter",
+      "months": [
+        12,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "spring",
+      "months": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "summer",
+      "months": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "name": "autumn",
+      "months": [
+        9,
+        10,
+        11
+      ]
+    }
+  ],
+  "weekdays": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+  ],
+  "times_of_day": [
+    "dawn",
+    "morning",
+    "midday",
+    "afternoon",
+    "evening",
+    "night",
+    "small hours"
+  ],
+  "format": "{weekday} {day} {month} {year}",
+  "epoch_note": "Real Gregorian dates (AD), leap years and true weekdays; Y-M-D is the real date, e.g. 1991-9-1 = Sunday 1 September 1991 (canon: the books follow real years, Lexicon 'Making the Calendar Fit'). Every event carries its canon date: Voldemort's fall Saturday 1981-10-31; Harry's first year 1991-92; the Battle of Hogwarts Saturday 1998-5-2; the epilogue Friday 2017-9-1. Seasons are meteorological British seasons. School year: 1 September to late June, with Christmas and Easter holidays; Hogwarts takes children the September after they turn eleven, for seven years (canon)."
+}

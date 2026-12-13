@@ -1,0 +1,8 @@
+# Battle of Kattada
+type: event | src: canon | last: s0000 | tags: kattada, haleoda, leia-organa, tantive-iv, alderaan, rebel-alliance, ralltiir
+one-line: Leia Organa's first command: Kattadans and Alderaanian troops storm an Imperial landing party's trenches at Haleoda spaceport
+
+date: 0-3-9 to 0-3-10 (canon: Empire 5–6)   where: Haleoda spaceport, Kattada   who: Leia Organa, Raymus Antilles, Basso, Mia Ikova and her father, Kattadan Guards against Commander Karg and Lieutenant Spilik
+outcome: Imperial patrol wiped out or captured, its *Sentinel*-class landing craft stripped and hidden before the next patrol; Ikova and Karg dead; Leia an enemy of the Empire in fact
+structure: Leia came to Kattada from Ralltiir to ask Mia Ikova to run supplies to the Ralltiir underground. Karg's landing craft set down beside the *Tantive IV* with orders from Vader to arrest Leia anywhere off Alderaan. His troopers killed two Kattadan guards and shot Ikova; Leia ordered the corvette's guns to fire. Spilik pulled the troopers back behind the landing craft's shields, while the *Tantive IV*'s gunners scorched Karg as he drew on Leia and shot away the craft's landing gear and comm array so no word reached Fleet Command. Ikova died aboard; Karg, dying, demanded a bacta tank. Basso told Leia that soldiers die and leaders must accept it. At night the Kattadans and Alderaanians dug in and traded fire by muzzle flash, then charged the Imperial trenches; it came to hand-to-hand; Spilik fell to a sniper and his men surrendered. Antilles kept Leia at the command post, a symbol too valuable to lose.
+refs: Empire 5–6; Mia_Ikova; Basso

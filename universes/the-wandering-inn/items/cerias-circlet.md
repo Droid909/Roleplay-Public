@@ -1,0 +1,5 @@
+# Ceria's circlet
+type: item | src: canon | last: s0000 | tags: ceria springwalker, putrid one, village of the dead, revine, runsblud, savere, relic, circlet, mind, horns of hammerad, invisible
+one-line: the Putrid One's relic circlet, worn by Ceria Springwalker
+
+The Putrid One's relic mind circlet. It shifts shape (bone and ice, gold crown, silver band), is invisible when worn and reads worthless to [Detect Magic]. It gives Archmage intelligence, doubled thought, more mana, the death half of the Frostmarrow Behemoth, [Message] detection, dream shields and true-reading on truth stones; no physical boost. Its power, Freedom, frees the wearer from conscience. Revine held it from 5621-8-10; on 8-14 her decoy was stolen, the real one on her head (8.53 FH, 8.57 H, 8.58 PFH). Ceria lied about it to shrink others' shares (9.36 HO; 9.49). Willful, it hasted horses in the Trial of Shields, then tried to flee. Yvlon threw it on 5621-14-20 (9.64 BH); Bograms failed to steal it 14-31 (9.69 H Pt. 1–2).

@@ -1,0 +1,12 @@
+# Griffon Hunt — history
+type: dossier | src: canon | last: s0000 | tags: izril, adventurers, gold-rank, griffon-hunt, halrac, ulrien, briganda, nameless-heights, history
+one-line: Griffon Hunt from its founding by two ex-soldiers to the eve of Liscor's dungeon, to 5620-12
+
+- before 5612 — Halrac Everam and Ulrien Sparson serve together as soldiers, Ulrien on the shield, fighting Drakes in the Bloodfields and Antinium in the Antinium Wars; their call "Walls hold" is answered "while we do"; Halrac also adventures, and knows Ulrien from Bronze rank (2.31, 3.42; wiki)
+- 5612-14-3 — after too many comrades die, the two leave the army and found Griffon Hunt, a tracking and monster-hunting team (3.42; wiki)
+- 5612 on — founding members include Briganda Rishaw, a [Shield Maiden], the ranger Elm and the half-Elf Cassielle; the team hunts Griffins with a breed of hunting dog called the griffon, and a woman of the team, later dead, names it for the dogs; outsiders hear "Griffin Hunt" (2.26, 3.32; wiki)
+- before 5619 — Gold-rank, the most renowned Griffin-slaying team of northern Izril (5.40; 7.40 ER; wiki)
+- 5619 — a colony of hundreds of Griffins, migrants from Terandria after a great mating season, ravages the Nameless Heights, the hills and valleys of north-eastern Human Izril, destroying farms and villages and attacking cities; the local armies and other adventurers fail; Halrac and Ulrien hire Typhenous and Revi Cotton for the cull; the team poisons the nests and kills over two hundred Griffins, but Typhenous's plague spell, the wrong one, escapes and kills almost all livestock in the region and sickens three cities and many settlements; thousands die, and it is remembered as the Griffin Plague (5.39, 5.40; 7.40 ER; wiki)
+- after the cull — fined, banned in places for using the Screaming Falls method, nearly stripped of Gold; Briganda, Elm, Cassielle and other members leave, at least three in all; Halrac, Ulrien, Revi and Typhenous stay to rebuild the name. Ulrien and Halrac both approved the spell and Typhenous cast it; Ulrien had already warned Typhenous about the contacts of his past. The team settles its obligations to outsiders but has nothing left to repay the three who left (5.39, 5.40, 6.16; wiki)
+- 5619 — Typhenous and Revi become full members, less than two years before 5621 (5.05)
+- 5620-12-20 — news of Liscor's dungeon spreads; Griffon Hunt sets out on a thousand-mile ride, day and night (2.24 T)

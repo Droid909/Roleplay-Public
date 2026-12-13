@@ -1,0 +1,170 @@
+# Timeline — 305 AC: Shireen, the Tower of Joy and Rickon home (Sixth to Eighth Moon)
+type: timeline | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, timeline, ac, north, the-wall, beyond-the-wall, riverlands, vale, iron-islands, reach, crownlands, stormlands, dorne, westerlands, essos, braavos, slavers-bay
+
+Anchor: see timeline.md (years AC, Y-M-D). Cersei reigns over a city without a Sept, Aegon holds the Stormlands with Dorne and Highgarden behind him and Tarly holds Horn Hill for the crown; Stannis marches south from Winterfell; Jon rules the North; Jaime is on the road from Riverrun; Daenerys builds a fleet at Meereen; Arya serves the House of Black and White. This part covers Shireen's burning and Stannis's turn back north, Daario's treason, Arya leaving Braavos and coming to the Twins, Jaime's return to King's Landing, Mira's flight north, Bran's vision of the Tower of Joy, Rickon brought home by Davos, Aegon's march on King's Landing and Marwyn's arrival in Meereen (ADWD, TWOW, GoT 6.03, 6.10).
+Before: timeline_305_b.md
+After: timeline_305_d.md
+Format: `- Y-M-D | event | where | who | src`
+
+## Sixth Moon 305
+- 305-6-1 | State, King's Landing: the queen's last child is dead and the city whispers that the gods have taken them all; Cersei drinks; the pyromancers' carts move by night | King's Landing | Cersei, Qyburn | —
+- 305-6-1 | State, the Crownlands: Aegon's outriders cross the Wendwater into the kingswood unopposed; the crown's men fall back toward the Blackwater | the Crownlands | — | —
+- 305-6-1 | State, the Stormlands: Aegon gathers his host at Storm's End: the Golden Company, the Dornish, the storm lords; Tyrell grain comes east on the Roseroad's southern tracks | the Stormlands | Aegon, Jon Connington, Anders Yronwood | —
+- 305-6-1 | State, Dorne: the Darkstar is hunted through the Red Mountains and not found; Dorne mourns the princess it held two years | Dorne | Gerold Dayne, Doran | —
+- 305-6-1 | State, the Reach: Highgarden and Horn Hill call their banners against each other; Garlan's knights ride against the Tarlys' outriders on the Mander | the Reach | Olenna, Willas Tyrell, Garlan Tyrell, Randyll Tarly | —
+- 305-6-1 | State, the North: snow; Stannis's host is on the Kingsroad above the Neck; Jon rules from Winterfell; Sansa keeps the castle's stores | the North | Stannis, Jon, Sansa | —
+- 305-6-1 | State, the Wall: Edd and Mance share the Wall's defence; free folk man the castles beside the brothers | the Wall | Dolorous Edd, Mance Rayder | —
+- 305-6-1 | State, beyond the Wall: the dead come to the Wall at the Shadow Tower and turn back from it | beyond the Wall | — | —
+- 305-6-1 | State, the Forrester lands: Ironrath's hall is roofed; Gwyn Whitehill holds Highpoint sworn to Ironrath; Rodrik sends ironwood to White Harbor for spear shafts | the wolfswood | Rodrik Forrester, Gwyn Whitehill | —
+- 305-6-1 | State, the Riverlands: Jaime has left for King's Landing; Ser Daven Lannister commands at Riverrun with Emmon Frey and Lady Genna; the Twins are sullen; the Brotherhood is gone | the Riverlands | Daven Lannister, Emmon Frey, Genna Lannister, Walder Frey | —
+- 305-6-1 | State, the Vale: quiet; Robert Arryn fits less without Petyr's sweetsleep, says Maester Colemon | the Vale | Robert Arryn, Colemon, Nestor Royce | —
+- 305-6-1 | State, the Iron Islands and the Shields: Euron holds Battle Isle, the Arbor and the Shields; his ships go home to Pyke loaded with Arbor gold and Oldtown's harbour stores | the Iron Islands | Euron Greyjoy | —
+- 305-6-1 | State, Oldtown: Baelor Hightower holds the city; the green beacon burns every night; the Citadel's grey sheep say Sam Tarly was a thief and a deserter | Oldtown | Baelor Hightower | —
+- 305-6-1 | State, Slaver's Bay: Meereen builds ships and gathers grain; Yunkai is the queen's; the Dothraki who will not cross ride back to the grass; Hizdahr is a prisoner, Daario a captain without a war | Meereen | Daenerys, Tyrion, Daario | —
+- 305-6-1 | State, the Free Cities: Moqorro sails for Volantis; Volantis's two halves each want the dragon queen on their side | Volantis | Moqorro, Benerro | —
+- 305-6-1 | State, Braavos: Arya, an acolyte, is not trusted with gifts since Raff | Braavos | Arya, the kindly man | —
+- 305-6-4 | Ser Balon Swann brings Myrcella home to King's Landing in a cloth-of-gold shroud; Cersei sees her face for the first time since she sent her away and screams for an hour | the Red Keep | Balon Swann, Cersei, Myrcella | —
+- 305-6-4 | A great storm closes on Stannis's host on the Kingsroad in the Barrowlands, short of the Neck; the snow stops the march and horses die in the night | the Kingsroad | Stannis, Selyse, Shireen, Melisandre | —
+- 305-6-4 | Melessa Tarly gives Sam his grandfather's horse and a sword he will not use, and tells him his father must never know he came | Horn Hill | Melessa Tarly, Sam | —
+- 305-6-4 | Daenerys tells Daario he will stay in Meereen as its captain and governor when she sails; he asks why he cannot come and she tells him Westeros will want a queen who marries | Meereen | Daenerys, Daario | —
+- 305-6-6 | Myrcella is laid with Tommen and Joffrey in the Red Keep's sept; Cersei says Maggy's prophecy is fulfilled to the last child and the rest of it will be hers to break | the Red Keep | Cersei, Qyburn, Robert Strong | —
+- 305-6-6 | Gared Tuttle and Josera Snow march the Grove's surviving warriors, some forty, north from Ironrath for the North Grove, with ironwood spears and a cart of grain from Rodrik: the warriors were bound to the Grove by Cotter's heart and only lent to the war, the dead are massing on the Grove, and south of the Wall Gared is a deserter with a noose waiting | Ironrath | Gared Tuttle, Josera Snow, Rodrik Forrester | —
+- 305-6-8 | Stannis's sellswords grumble that they will leave unless they eat; Melisandre tells Stannis the Lord of Light asks for king's blood | the Kingsroad | Stannis, Melisandre | —
+- 305-6-8 | Euron raids the Mander's mouth again; the Shields' new lords send him the last of the Reach's barley they hold | the Shield Islands | Euron Greyjoy | —
+- 305-6-8 | Daario drinks with his Stormcrows and sounds out the Shavepate's Brazen Beasts and some of the Yunkish shipwrights on the harbour | Meereen | Daario, Skahaz mo Kandaq | —
+- 305-6-10 | Arianne rides with Aegon through the rainwood to Griffin's Roost to see Connington's lands; Connington stays at Storm's End and hides his hand | the rainwood | Arianne, Aegon, Jon Connington | —
+- 305-6-10 | Jaime's company passes Harrenhal and the burned towns of the Kingsroad in thin snow and leaves the Riverlands behind; on the road he hears all of what the Sept was | the Riverlands | Jaime, Ilyn Payne, Addam Marbrand | —
+- 305-6-11 | Stannis sits with Shireen over her book a last time | the Kingsroad | Stannis, Shireen | —
+- 305-6-11 | Moqorro reaches Volantis and goes to Benerro in the Red Temple; the red priests promise the queen the slaves' ships | Volantis | Moqorro, Benerro | —
+- 305-6-12 | Stannis gives Shireen to Melisandre's fire on the Kingsroad above the Neck; Selyse begs too late | the Kingsroad | Stannis, Shireen (dies), Melisandre, Selyse | —
+- 305-6-13 | The storm breaks and the sun comes out on the snow | the Kingsroad | Stannis | —
+- 305-6-14 | Half the host, the sellswords foremost, deserts with the horses at night | the Kingsroad | Stannis | —
+- 305-6-14 | Sandor crosses the Trident at the ruby ford on Stranger and rides south down the Kingsroad behind Jaime's company | the Riverlands | Sandor Clegane | —
+- 305-6-14 | The kindly man sets Arya a gift: an old woman of the Purple Harbour whose son has paid to have her die so he can have her house | Braavos | Arya, the kindly man | —
+- 305-6-15 | Selyse hangs herself from a tree beside the road | the Kingsroad | Selyse (dies), Stannis | —
+- 305-6-17 | Selwyn Tarth, the Evenstar, sends his oath to Aegon from Tarth with ships | Storm's End | Selwyn Tarth, Aegon | —
+- 305-6-17 | Stannis turns his remnant back north: the war in the south is not his any longer, and the Wall is where a king's duty is plain; Melisandre goes with him | the Kingsroad | Stannis, Melisandre | —
+- 305-6-17 | Arya watches the old woman, a widow who feeds the cats of the quay, and finds nothing in her that needs killing | Braavos | Arya | —
+- 305-6-18 | Sam, Gilly and the boy leave Horn Hill north by the hill roads toward the Westerlands' borders, keeping away from the armies on the Roseroad | Horn Hill | Sam, Gilly | —
+- 305-6-18 | At night Stormcrows and bought men fire the horse transports and the Iron Fleet's ships at the quays, to keep the queen in Meereen; Grey Worm's Unsullied and the ironborn put out the fires and save all but nine ships; Barristan takes Daario at the harbour gate with a torch in his hand | Meereen | Daario, Grey Worm, Barristan, Wulfe One-Ear | —
+- 305-6-19 | Before Daenerys Daario says he did it for love, so she would stay; she remembers the House of the Undying, the third treason, and has him put in a cell beneath the Great Pyramid; the Stormcrows who fired the ships are hanged | Meereen | Daenerys, Daario, Barristan, Tyrion | —
+- 305-6-20 | The Magnar of Skagos takes the White Harbor silver and lets Rickon go; a Manderly galley waits in the ice-free cove at Kingshouse | Skagos | Davos, Rickon | —
+- 305-6-21 | Mira pays a Braavosi master for passage to White Harbor and a Braavosi bill on the Iron Bank for the rest of Morgryn's gold | King's Landing | Mira Forrester | —
+- 305-6-21 | Daenerys gives the Stormcrows to a new captain and the harbour to the ironborn and Unsullied to guard | Meereen | Daenerys, Grey Worm | —
+- 305-6-23 | Arya tells the old widow her son wants her dead and to leave the city; the widow takes ship for Lorath | Braavos | Arya | —
+- 305-6-24 | Mira sails from King's Landing on the Braavosi ship, in a cloak and hood among the fishwives, the last of the Forresters to leave the south | Blackwater Bay | Mira Forrester | —
+- 305-6-25 | Arya goes back to the House and tells the kindly man she is Arya Stark of Winterfell and is going home; he tells her the god has had Raff's life of her and will have hers one day, and lets her go | the House of Black and White | Arya, the kindly man, the waif | —
+- 305-6-26 | Bran watches the Others at the Fist through a raven's eye and feels the cold notice him | the Three-Eyed Raven's cave | Bran | —
+- 305-6-26 | Arya takes Needle from its hiding place at the Ragman's Harbor and lodges with Brusco's household while she looks for a ship west | Braavos | Arya, Brusco | —
+- 305-6-28 | Jaime rides into King's Landing with a hundred men, Ser Ilyn Payne and Ser Addam Marbrand, three moons after the Sept, and goes first to the pyromancers' guildhall, not to his sister; Cersei receives him as Ser Jaime and leaves Ser Robert Strong as Lord Commander | the Red Keep | Jaime, Ilyn Payne, Addam Marbrand, Cersei, Robert Strong | —
+- 305-6-28 | Euron sends a captured Hightower galley with a mute crew south round Dorne for the Narrow Sea, to bring him word of the dragon queen | Battle Isle | Euron Greyjoy | —
+- 305-6-28 | Elaena Glenmore rides into Ironrath from the Riverlands with her father's men from Rillwater Crossing; Rodrik meets her at the rebuilt gate | Ironrath | Elaena Glenmore, Rodrik Forrester, Lord Glenmore | —
+- 305-6-29 | Daenerys has the burned ships hauled out and rebuilt; Tyrion puts the cost at two months | Meereen | Daenerys, Tyrion | —
+
+## Seventh Moon 305
+- 305-7-1 | State, King's Landing: Jaime is back and Cersei does not trust him; Robert Strong guards her door; the city's walls are manned by gold cloaks and the crown's levies; the pyromancers' guild has made more fire in a year than in the late king's reign | King's Landing | Cersei, Jaime, Robert Strong, Qyburn, Hallyne | —
+- 305-7-1 | State, the Crownlands: the kingswood is Aegon's outriders' country; Bronzegate and Felwood have knelt to him; the Crownlands' lords between the Wendwater and the Blackwater send their wives and grain north | the Crownlands | — | —
+- 305-7-1 | State, the Stormlands: the Stormlands are Aegon's but for a few Marcher castles; his host gathers on the Wendwater with Tyrell grain behind it | the Stormlands | Aegon, Jon Connington | —
+- 305-7-1 | State, Dorne: Dorne is at war with the crown in name; its spears are with Aegon; Doran rules from Sunspear and sends his galleys to the Stepstones to watch for the dragon queen | Dorne | Doran | —
+- 305-7-1 | State, the Reach: Highgarden for the dragon, Horn Hill for the queen; the ironborn hold Oldtown's harbour and Battle Isle; the Reach's harvest of 304 is the realm's last, and both sides want it | the Reach | Olenna, Willas Tyrell, Randyll Tarly | —
+- 305-7-1 | State, the North: winter; Stannis's broken host marches north again on the Kingsroad; Jon rules from Winterfell; the Vale's knights winter there | the North | Jon, Stannis, Yohn Royce | —
+- 305-7-1 | State, the Wall: Edd and Mance hold the Wall; the dead test it and fail | the Wall | Dolorous Edd, Mance Rayder | —
+- 305-7-1 | State, beyond the Wall: the dead are many in the haunted forest | beyond the Wall | — | —
+- 305-7-1 | State, the Forrester lands: Ironrath works its ironwood for the king; Elaena Glenmore is at Ironrath again | the wolfswood | Rodrik Forrester, Elaena Glenmore | —
+- 305-7-1 | State, the Riverlands: Daven Lannister holds Riverrun; the Freys hold the Twins and fear the North; famine in the smallfolk's villages, and the septs feed whom they can | the Riverlands | Daven Lannister, Walder Frey, Arya | —
+- 305-7-1 | State, the Vale: the Vale's knights are sworn to Jon, King in the North, at Sansa's word; Nestor Royce sends grain from Gulltown to White Harbor | the Vale | Nestor Royce, Robert Arryn | —
+- 305-7-1 | State, the Iron Islands and the Shields: Euron's realm runs from Pyke to Battle Isle; Erik Ironmaker sends men south and grumbles; the Reader keeps to Ten Towers | the Iron Islands | Euron Greyjoy, Erik Ironmaker, Rodrik Harlaw | —
+- 305-7-1 | State, Oldtown: blockaded; Baelor Hightower writes to Queen Cersei and to Lady Olenna for help and gets none | Oldtown | Baelor Hightower | —
+- 305-7-1 | State, Slaver's Bay: Meereen's shipwrights rebuild the burned transports; Daario is in a cell; the queen's host drills to embark; grain comes in from Lhazar by caravan | Meereen | Daenerys, Tyrion, Grey Worm | —
+- 305-7-1 | State, the Free Cities: Volantis is ruled outside the Black Wall by the freedmen and the Red Temple; the Old Blood within the wall begin to treat | Volantis | Benerro, Moqorro | —
+- 305-7-1 | State, Braavos: Arya, no longer of the House, waits on a ship for the Westerosi coast | Braavos | Arya | —
+- 305-7-1 | Word that Stannis burned his daughter and turned back north reaches the Riverlands and the Stormlands | the Riverlands | — | —
+- 305-7-2 | Davos sails from Skagos with Rickon, Osha and Shaggydog | Skagos | Davos, Rickon, Osha, Shaggydog | —
+- 305-7-3 | A Volantene trader taken off the Arbor tells Euron that his brother Victarion is dead at Meereen, burned by the horn he blew, and that the dragon queen lives and has three dragons; Euron laughs | Battle Isle | Euron Greyjoy | —
+- 305-7-4 | Jaime walks the Red Keep's cellars by night and finds the pyromancers' new jars stacked where the late king's were, under the Hand's tower and the throne room; he says nothing | the Red Keep | Jaime | —
+- 305-7-4 | Arya sails from Braavos on a Braavosi trading galley bound for the Saltpans and Maidenpool, Needle under her cloak | Braavos | Arya | —
+- 305-7-6 | Sandor rides into King's Landing's Mud Gate among the starving smallfolk and vanishes into Flea Bottom | King's Landing | Sandor Clegane | —
+- 305-7-7 | Jon rides out to Castle Cerwyn and the Hornwood lands to see the winter stores himself and returns with promises of oats and salt fish | the North | Jon | —
+- 305-7-8 | Aegon names Jon Connington Hand of the King at Storm's End before the lords; Connington kneels with his right hand gloved | Storm's End | Aegon, Jon Connington | —
+- 305-7-8 | Mira Forrester lands at White Harbor from King's Landing on a Braavosi ship, a widow with her dead husband's coin and Braavosi paper | White Harbor | Mira Forrester | —
+- 305-7-8 | A ship from Braavos brings word to Meereen that the North has crowned Jon Snow, Ned Stark's bastard, King in the North after a battle at Winterfell | Meereen | Daenerys, Tyrion, Jorah, Malcolm Branfield | —
+- 305-7-9 | Malcolm Branfield hears in the same news that the Forresters have their castle back, and goes out to the terrace alone | Meereen | Malcolm Branfield | —
+- 305-7-10 | Sam's wagon crosses into the Westerlands' hills by the old road west of the Reach, where Lannister foragers stop him and let a black brother pass | the Westerlands | Sam, Gilly | —
+- 305-7-12 | Word reaches Storm's End that Stannis burned his daughter on the Kingsroad above the Neck, that his sellswords left him and his queen hanged herself, and that he has gone north to the Wall; Connington says the road to King's Landing is open | Storm's End | Aegon, Jon Connington, Harry Strickland, Arianne | —
+- 305-7-12 | Bran goes back through the weirwood to a red tower in the Dornish hills, before the war: he sees Prince Rhaegar and Lyanna Stark wed before a heart tree by a septon who was not of the Faith's fashion, and her joy | the Three-Eyed Raven's cave | Bran, Brynden Rivers | —
+- 305-7-12 | The Old Blood of Volantis yield the Black Wall's gates to the freedmen on Moqorro's terms, which bear the queen's seal: no slave in the city, and the old families keep their lives and half their wealth | Volantis | Moqorro, Benerro | —
+- 305-7-14 | Davos lands at White Harbor with Rickon; Wylis Manderly greets the boy in the Merman's Court | White Harbor | Davos, Rickon, Wylis Manderly | —
+- 305-7-14 | Rodrik Forrester weds Elaena Glenmore before the heart tree in Ironrath's godswood, keeping the betrothal of 302 that Mira's forged letter saved; Lord Glenmore gives her away, Gwyn Whitehill comes from Highpoint as Ironrath's bannerman, and Talia sings; Glenmore is joined to Forrester | Ironrath | Rodrik Forrester, Elaena Glenmore, Lord Glenmore, Gwyn Whitehill, Talia Forrester, Ryon Forrester, Beskha, Duncan Tuttle | —
+- 305-7-15 | Jaime asks Cersei to make peace with the Tyrells and send the West's men home; she tells him he is a coward and a cripple and has no voice at her council | the Red Keep | Jaime, Cersei | —
+- 305-7-16 | Daenerys has the Unsullied and the Dothraki practise loading horses onto the rebuilt transports in the harbour; three horses in ten panic and must be blindfolded | Meereen | Daenerys, Grey Worm, Aggo | —
+- 305-7-18 | Davos leaves White Harbor with Rickon, Osha and Manderly knights for Winterfell | White Harbor | Davos, Rickon, Osha | —
+- 305-7-18 | Arya Stark comes ashore at the Saltpans from Braavos, with Needle at her hip and a name she has kept, and walks west for the Twins | the Saltpans | Arya | —
+- 305-7-18 | Euron sends his heaviest ships home to Pyke for refitting with Arbor oak and Oldtown's iron; shipwrights on Pyke build scorpions for his decks | Pyke | Euron Greyjoy, Erik Ironmaker | —
+- 305-7-19 | Tarly's knights take Bitterbridge on the Mander and burn the Tyrell grain barges there, cutting the Roseroad between Highgarden and the east | Bitterbridge | Randyll Tarly | —
+- 305-7-19 | Bran sees the fight at the Tower of Joy: his father and six friends against Ser Arthur Dayne and Ser Gerold Hightower; Howland Reed stabs Dayne from behind; Ned runs up the tower at a woman's scream; Lyanna, dying in blood, names her son Aegon and makes Ned promise to keep him from Robert | the Three-Eyed Raven's cave | Bran, Eddard Stark, Lyanna Stark, Arthur Dayne, Howland Reed | GoT 6.03; GoT 6.10
+- 305-7-20 | Arya rides west from the Saltpans on a bought horse, through villages hollow after two winters of war | the Riverlands | Arya | —
+- 305-7-20 | Jorah's greyscale reaches his shoulder; he goes on serving at the queen's door in gloves and a long sleeve | Meereen | Jorah, Daenerys | —
+- 305-7-21 | Bran tells Meera what he has seen; Meera says her father has kept that secret all his life | the Three-Eyed Raven's cave | Bran, Meera Reed | —
+- 305-7-23 | Garlan Tyrell drives the Tarly men out of Bitterbridge after four days' fighting in the town; the bridge is held for Highgarden but the grain is ash | Bitterbridge | Garlan Tyrell | —
+- 305-7-24 | Mira Forrester rides from White Harbor for Winterfell and Ironrath with hired guards | White Harbor | Mira Forrester | —
+- 305-7-24 | Daenerys rides Drogon with Tyrion on Viserion over the bay; Rhaegal follows them for the first time | Meereen | Daenerys, Tyrion, Drogon, Viserion, Rhaegal | —
+- 305-7-26 | Arya comes to the crossroads inn and finds Gendry at the forge; he tells her the Lady of the Brotherhood was her mother, raised from the river, and that the Tarth woman gave her an end; Arya sits alone a long time | the crossroads inn | Arya, Gendry, Willow Heddle | —
+- 305-7-26 | Sam crosses the Red Fork's headwaters into the Riverlands under falling snow | the Riverlands | Sam, Gilly | —
+- 305-7-27 | Cersei has the gold cloaks seize the city's private granaries; merchants who hide grain are hanged at the Mud Gate | King's Landing | Cersei, Qyburn | —
+- 305-7-27 | Arya asks Gendry to come north with her; he says he is no lord's man and stays at his forge | the crossroads inn | Arya, Gendry | —
+- 305-7-28 | Stannis's remnant comes back up the Kingsroad to the Wintertown below Winterfell, some fifteen hundred men | Winterfell | Stannis, Melisandre | —
+- 305-7-28 | Hizdahr asks to see Daenerys and swears he never held the Harpy's leash; she does not believe him and leaves him where he is | Meereen | Hizdahr, Daenerys | —
+- 305-7-30 | Aegon's host musters at the Wendwater: the Golden Company, the Dornish, the storm lords and a column of Reach knights sent by Highgarden, some twenty-five thousand | the Wendwater | Aegon, Jon Connington, Harry Strickland, Anders Yronwood | —
+- 305-7-30 | Baelor Hightower's men try to retake Battle Isle by night from the city side and are thrown back into the bay | Oldtown | Baelor Hightower | —
+- 305-7-31 | Brown Ben Plumm signs the Second Sons to the queen for the crossing, for Westerosi land when she wins | Meereen | Brown Ben Plumm, Tyrion | —
+
+## Eighth Moon 305
+- 305-8-1 | State, King's Landing: the queen knows the dragon is coming; the walls are manned; fire is carried to the gates by night in clay jars | King's Landing | Cersei, Qyburn, Hallyne, Robert Strong | —
+- 305-8-1 | State, the Crownlands: Aegon's host musters to march; the Crownlands lords' villages between the Wendwater and the Blackwater empty | the Crownlands | — | —
+- 305-8-1 | State, the Stormlands: Storm's End is left with a garrison under Ser Franklyn Flowers; Arianne goes with the host | Storm's End | Franklyn Flowers, Arianne | —
+- 305-8-1 | State, Dorne: Doran sends more spears up the Boneway; the Water Gardens are closed in mourning | Dorne | Doran | —
+- 305-8-1 | State, the Reach: Olenna and Tarly fight a winter war of raids along the Mander and the Roseroad; the Reach's villages burn their own stores rather than leave them | the Reach | Olenna, Randyll Tarly, Garlan Tyrell | —
+- 305-8-1 | State, the North: Stannis's remnant camps below Winterfell on its way to the Wall; Rickon Stark is on the road from White Harbor; the North's granaries are counted and found short | the North | Stannis, Jon, Rickon | —
+- 305-8-1 | State, the Wall: Edd and Mance hold the Wall; the dead mass in the forest north of Castle Black | the Wall | Dolorous Edd, Mance Rayder | —
+- 305-8-1 | State, beyond the Wall: Coldhands warns the singers the dead are gathering toward the cave | beyond the Wall | Coldhands, Leaf | —
+- 305-8-1 | State, the Forrester lands: Ironrath is Forrester again and Highpoint sworn to it under Gwyn Whitehill; Elaena is Lady of Ironrath; ironwood carts go to White Harbor's yards | the wolfswood | Rodrik Forrester, Elaena Glenmore, Gwyn Whitehill | —
+- 305-8-1 | State, the Riverlands: the Twins and Riverrun hold for the Iron Throne; Daven Lannister plans to march home west; Arya rides toward the Twins | the Riverlands | Daven Lannister, Walder Frey, Arya | —
+- 305-8-1 | State, the Vale: snow in the valleys; Robert Arryn at the Gates of the Moon; the Vale's lords left at home think of what the North owes them | the Vale | Robert Arryn, Nestor Royce | —
+- 305-8-1 | State, the Iron Islands and the Shields: Euron's new ships are launched at Pyke; his captains are called to Battle Isle | the Iron Islands | Euron Greyjoy | —
+- 305-8-1 | State, Oldtown: blockaded and hungry; refugees from the Arbor and the Mander die of fever in the poor quarters | Oldtown | Baelor Hightower | —
+- 305-8-1 | State, Slaver's Bay: Meereen's harbour holds the Iron Fleet's ships, the captured Volantene galleys and the rebuilt transports; the host trains to embark | Meereen | Daenerys, Tyrion | —
+- 305-8-1 | State, the Free Cities: Volantis is a free city in name and deed; Benerro's priests send ships to carry the dragon queen | Volantis | Benerro | —
+- 305-8-1 | State, Braavos: the Iron Bank hears Aegon will march on King's Landing and that Stannis has lost the North; it weighs who will pay | Braavos | Tycho Nestoris | —
+- 305-8-1 | In the snowy woods north of the Trident a great she-wolf leads a pack round Arya's fire; Arya knows Nymeria and calls her, and the wolf looks at her a long time and goes back to her pack | the Riverlands | Arya, Nymeria | —
+- 305-8-3 | Jon sends grain and furs down to Stannis's camp and tells him the Wall will take him for the winter; Stannis answers that he will go there and hold it | Winterfell | Jon, Stannis | —
+- 305-8-4 | Gared's column comes home, eight weeks through the snow, through the Black Gate and across the frozen lake to the North Grove, and Elsera takes them in | the North Grove | Gared Tuttle, Josera Snow, Elsera Snow, Sylvi | —
+- 305-8-6 | Aegon's host crosses the Wendwater at the bridge and fords and marches into the kingswood in snow | the Wendwater | Aegon, Jon Connington, Arianne | —
+- 305-8-6 | Sam reaches the inn at Stone Mill on the Red Fork and finds it shut; the innkeeper's widow feeds them for a song from Gilly | the Riverlands | Sam, Gilly | —
+- 305-8-6 | Penny tells Tyrion she will cross with him, because a dwarf in Meereen without him is a slave again | Meereen | Penny, Tyrion | —
+- 305-8-8 | Arya comes to the Twins in sleet and asks for work at the kitchen door under a common name; the cook takes her on to carry water and turn spits | the Twins | Arya | —
+- 305-8-10 | Davos rides into Winterfell with Rickon Stark, Osha and Shaggydog; Sansa runs to her brother; Jon kneels to him in the snow | Winterfell | Davos, Rickon, Osha, Shaggydog, Jon, Sansa | —
+- 305-8-11 | Davos goes down to Stannis's camp and learns from the men there that Shireen burned; he confronts Stannis, who does not deny it, and Davos leaves his service | Winterfell | Davos, Stannis, Melisandre | —
+- 305-8-11 | Daenerys sits in judgment on the last Sons of the Harpy taken by the Shavepate; she has them beheaded in the plaza | Meereen | Daenerys, Skahaz mo Kandaq | —
+- 305-8-12 | Aegon's van fights the crown's rearguard of Crownlands levies at a burned holdfast in the kingswood and scatters it | the kingswood | Tristan Rivers, Rolly Duckfield | —
+- 305-8-12 | Jon gives Rickon Winterfell and its lordship before the lords and keeps the crown only until the winter ends; the lords accept it, for now; Davos enters King Jon's service | Winterfell | Jon, Rickon, Sansa, Davos, Wyman Manderly | —
+- 305-8-14 | Stannis marches north from Winterfell for the Wall with his remnant and Melisandre | Winterfell | Stannis, Melisandre | —
+- 305-8-14 | Arya learns from the kitchen women that Edmure Tully died in the cells in the fifth moon and that his boy lives in Lady Roslin's rooms | the Twins | Arya, Roslin Frey | —
+- 305-8-15 | Ser Daven Lannister leaves Riverrun to Emmon Frey and marches the western host home to Casterly Rock before the snows of the Goldroad close | Riverrun | Daven Lannister, Emmon Frey, Genna Lannister | —
+- 305-8-17 | The queen's council sets the sailing for the Eleventh Moon, when the Lhazareen grain is in and the new hulls are ready | Meereen | Daenerys, Tyrion, Barristan, Grey Worm | —
+- 305-8-18 | Aegon's host comes out of the kingswood onto the Blackwater's south bank opposite the city; from Aegon's camp the Red Keep's towers stand white with snow | the Blackwater Rush | Aegon, Jon Connington, Arianne | —
+- 305-8-18 | Through the Eyrie's weirwood Bran sees Lysa Arryn, years ago, pour tears of Lys into Jon Arryn's cup at Petyr Baelish's urging, and Petyr later push Lysa through the Moon Door | the Three-Eyed Raven's cave | Bran, Brynden Rivers | —
+- 305-8-20 | Bran writes to Sansa, and Bloodraven sends the letter by one of his ravens: what he saw of Littlefinger and Jon Arryn, with things only Bran could know | the Three-Eyed Raven's cave | Bran, Brynden Rivers | —
+- 305-8-20 | Euron hears from a merchant captain that the pretender Aegon marches on King's Landing from Storm's End with the Golden Company and Dorne behind him | Battle Isle | Euron Greyjoy | —
+- 305-8-21 | Cersei watches the dragon banners from the Red Keep's walls; she sends Qyburn to Hallyne to ready every cache | the Red Keep | Cersei, Qyburn, Hallyne | —
+- 305-8-22 | Littlefinger tells Sansa the North should be hers, not a bastard's or a child's, and that Harry the Heir would wed her and give her the Vale's swords to make it so | Winterfell | Petyr Baelish, Sansa | —
+- 305-8-22 | Arya serves in the great hall of the Twins and watches Walder Frey: his meals, his chair, which sons he trusts, where Black Walder and Lame Lothar sleep | the Twins | Arya, Walder Frey, Black Walder Frey, Lothar Frey | —
+- 305-8-24 | Euron's captains gather at Battle Isle; he tells them they sail for King's Landing to take a queen and a throne | Battle Isle | Euron Greyjoy | —
+- 305-8-24 | Archmaester Marwyn lands in Meereen from a Summer Islands swan ship; he tells Daenerys of Maester Aemon, of the grey sheep of the Citadel who killed the last dragons, and that he has come to serve her | Meereen | Marwyn, Daenerys, Tyrion | —
+- 305-8-25 | The Golden Company builds rafts and gathers fishing boats from the south bank's villages to cross the Rush above the city | the Blackwater Rush | Harry Strickland, Jon Connington | —
+- 305-8-26 | Bran's raven comes to Winterfell; Sansa reads it alone, then shows Jon | Winterfell | Sansa, Jon | —
+- 305-8-26 | Marwyn looks at Jorah's arm, says the greyscale is past cutting, and gives him a salve for the pain | Meereen | Marwyn, Jorah | —
+- 305-8-28 | Sam comes to Riverrun's gates and asks for a night's shelter; Lady Genna feeds a black brother and asks him the news of Oldtown | Riverrun | Sam, Gilly, Genna Lannister | —
+- 305-8-29 | Jaime asks Hallyne, privately, how many caches he has; Hallyne lies and Jaime knows it | the Red Keep | Jaime, Hallyne | —
+- 305-8-29 | Marwyn lights a glass candle in the Great Pyramid and shows Daenerys what it shows him of Westeros: snow, and a wall of ice | Meereen | Marwyn, Daenerys | —
+- 305-8-30 | Mira Forrester reaches Ironrath; Talia and Ryon meet her at the gate, and Rodrik, on his cane, weeps | Ironrath | Mira Forrester, Rodrik Forrester, Elaena Glenmore, Talia Forrester, Ryon Forrester | —
+- 305-8-30 | Arya steals a blade from the kitchen and learns the path from the cells to Black Walder Frey's rooms | the Twins | Arya, Black Walder Frey | —

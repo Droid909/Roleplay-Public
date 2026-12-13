@@ -1,0 +1,8 @@
+# Battle of Kal'Shebbol
+type: event | src: canon | last: s0000 | tags: new-republic, kal-shebbol, kathol-sector, kentor-sarne, darkstryder, pages-commandos, farstar, 8-aby
+one-line: a New Republic task force and Page's Commandos take Moff Kentor Sarne's capital; Sarne escapes into the Kathol sector with alien DarkStryder technology
+
+date: 8-5-1   where: Kal'Shebbol, Kathol sector, Outer Rim: the Imperial Government Complex and its underground hangar; the system's space   who: Lieutenant Judder Page and Page's Commandos (pathfinder Lilla Dade, Keleman Ciro, Kaiya Adrimetrum), the Defel Kl'aal; a New Republic task force; Moff Kentor Sarne and his fleet
+outcome: Kal'Shebbol liberated and given a New Republic governor (Monjai); Sarne and much of his fleet escape; the half-refitted corvette Renegade is taken and sent after him as the FarStar
+structure: After Sarne's raids into the Minos Cluster with strange weapons, the New Republic, too stretched for a siege of a fortified continent under a planetary shield, sends a fast strike. Lilla Dade scouts three days ahead and finds, with Kl'aal, a tunnel breached when a DarkStryder "firespray" module killed its testers. As the fleet arrives the commandos enter the complex; Kaiya Adrimetrum's team frees the prisoners while Page's team makes for the hangar and Sarne's Carrack cruiser Ambition. Sarne stuns them with an alien artifact and escapes; Ciro recovers and drops the shields; Sarne's fleet withdraws into the sector. Page wins leave to pursue, and a mixed crew of New Republic personnel and Kal'Shebbol civilians takes the FarStar out under Ciro.
+refs: The DarkStryder Campaign "The Saga Begins"; fandom Battle_of_Kal'Shebbol, FarStar (via archivum)

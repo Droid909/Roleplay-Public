@@ -1,0 +1,5 @@
+# FarStar
+type: item | src: canon | last: s0000 | tags: farstar, cr90, corvette, kathol-sector, kentor-sarne, darkstryder, new-republic-era
+one-line: Corellian CR90 corvette, once the Republic's Freedom's Messenger and Sarne's Renegade, that hunts Moff Sarne through the Kathol sector in 8 ABY
+
+150 m CR90 built c. 52 BBY as the Chandrilan diplomatic ship Freedom's Messenger; warship in the Clone Wars, crashed at Ord Torrenze; salvaged by the Empire as Renegade under Kentor Sarne. Sarne's secret refit at Kal'Shebbol (hangar, three docking arms, better sensors, armour and targeting) was unfinished when the New Republic took it on 8-5-1. Carries eight X-wings, four Defender fighters, the freighter Muvon and an Aegis shuttle; six double turbolaser turrets; crew about fifty plus a hundred droids; three months' consumables. Captains: Keleman Ciro, then Kaiya Adrimetrum. Hyperdrive improved to class 1 at Tanquilla Beach. Destroyed 8-13-18, crashing onto Sarne's garrison on Kathol (canon: fandom FarStar; The DarkStryder Campaign).

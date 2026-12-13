@@ -1,0 +1,28 @@
+{
+  "name": "Earth Standard calendar (Gregorian, years AD) with Starfleet stardates",
+  "months": [
+    {"name": "January", "days": 31},
+    {"name": "February", "days": 28},
+    {"name": "March", "days": 31},
+    {"name": "April", "days": 30},
+    {"name": "May", "days": 31},
+    {"name": "June", "days": 30},
+    {"name": "July", "days": 31},
+    {"name": "August", "days": 31},
+    {"name": "September", "days": 30},
+    {"name": "October", "days": 31},
+    {"name": "November", "days": 30},
+    {"name": "December", "days": 31}
+  ],
+  "seasons": [
+    {"name": "Winter", "months": [12, 1, 2]},
+    {"name": "Spring", "months": [3, 4, 5]},
+    {"name": "Summer", "months": [6, 7, 8]},
+    {"name": "Autumn", "months": [9, 10, 11]}
+  ],
+  "weekdays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+  "times_of_day": ["dawn", "morning", "midday", "afternoon", "evening", "night"],
+  "format": "{day} {month} {year}",
+  "gregorian": true,
+  "epoch_note": "Real Gregorian dates, years AD (2373 = the year the Dominion War opens). Stardates of the 24th century run 1,000 units per Earth year from 2323: stardate 47000.0 is 1 January 2370 at 00:00, 48000.0 is 1 January 2371, and so on; the decimal part of the thousand is the fraction of the year elapsed (stardate 51247 = 30 March 2374). Scene headers give the Earth date; logs and orders also carry the stardate. Seasons are Earth's Northern Hemisphere; ships and stations keep Federation Standard time and have no seasons."
+}

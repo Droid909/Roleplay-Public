@@ -1,0 +1,8 @@
+# Omega-47 crisis
+type: event | src: canon | last: s0000 | tags: omega-47, venari-ral, federation, uss-athena, ukeck, betazed, trial-of-the-federation
+one-line: Nus Braka walls the Federation in with Omega-47 mines and puts it on trial; cadets disarm the mines
+
+date: 3196-6-10 to 3196-6-28 (SFA 1.09, SFA 1.10)   where: Sector 953; Ukeck; the Federation border; the *Athena*   who: Nus Braka, Nahla Ake, Anisha Mir, Caleb Mir, Jett Reno, the Doctor, SAM, Jay-Den Kraag, Tarima Sadal, Genesis Lythe, Darem Reymi, Charles Vance
+outcome: the mines are neutralized; Braka's would-be cartel deserts him; Braka and his Venari Ral are arrested
+structure: Braka detonated one Omega-47 particle in empty Sector 953, killing warp travel there for millions of years, and Starfleet pulled its ships home (3196-6-10). Cadets who had fled to Ukeck for Caleb's mother were rescued by the *Athena* (3196-6-27), which split to escape and found Federation space ringed by mines able to shred 80,000 cubic light-years, kill 160 billion on 240 worlds, and controlled by one fail-safe signal. Braka boarded the hidden saucer and took Ake and Anisha; the Doctor faked its destruction. In the captured atrium Braka broadcast a "trial of the Federation" to non-member worlds, Anisha as judge. Reno and the cadets learned from the Doctor's broken speech that fewer rubin particles and stronger gluon bonds would stabilize Omega-47; Tarima located Braka; Caleb joined the trial to buy time, and he and Ake showed that Braka's colony burned from his father's own strontium weapon. His allies left; his detonation failed under SAM's algorithm; Vance's fleet arrived and took him.
+refs: SFA 1.09, SFA 1.10

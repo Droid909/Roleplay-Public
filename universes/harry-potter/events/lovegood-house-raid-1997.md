@@ -1,0 +1,8 @@
+# The Lovegood house, 1997
+type: event | src: canon | last: s0000 | tags: year-seven, lovegood, deathly-hallows, death-eaters, ottery-st-catchpole
+one-line: Xenophilius Lovegood tells the three the tale of the Deathly Hallows, then summons Death Eaters to trade Harry for his captive daughter
+
+date: 1997-12-28 (canon: DH 20–21; Lexicon)   where: the Rookery, the Lovegoods' tower house on the hill outside Ottery St Catchpole   who: Xenophilius Lovegood, Harry Potter, Ron Weasley, Hermione Granger, Selwyn, Travers
+outcome: the house half wrecked; Selwyn and Travers see Harry, proving the Ministry's hunt is real; Xenophilius to Azkaban; the three carry away the Hallows.
+structure: The three climb to a tall black cylinder of a house, a giant rook against the sky. Xenophilius, unshaven and nervous, sits them among printing presses and a mounted horn he calls a Crumple-Horned Snorkack's, which Hermione knows is an Erumpent horn. He draws the triangle-circle-line sign, reads them the Tale of the Three Brothers, and explains the Elder Wand, the Resurrection Stone and the Cloak of Invisibility. Harry notices the dust in Luna's room and her painted ceiling of friends' faces: no one has slept there for days. Xenophilius confesses the Death Eaters took Luna and he has sent for them. A Stunner meant for Harry hits the horn, which explodes; the house splits. Hermione keeps Ron hidden, so the Weasleys stay safe, lets Selwyn and Travers glimpse Harry so they will believe Xenophilius, and Disapparates the three from the rubble (canon: DH 20–21).
+refs: DH 20–21; people xenophilius-lovegood, luna-lovegood, selwyn, travers; places ottery-st-catchpole

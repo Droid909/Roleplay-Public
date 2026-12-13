@@ -1,0 +1,115 @@
+# Timeline — Game of Thrones: Dunk and Egg, the road years (210 AC)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, dunk-and-egg, ashford, dorne, great-spring-sickness, blackfyre, timeline, standfast
+Anchor: see timeline.md (years AC, Y-M-D). Aerys I reigns among his books with Bloodraven as Hand; Dunk, a hedge knight, and his squire Egg, Prince Aegon in secret, are on the road after Dorne. Covers 210-1 to 210-12: their year as hedge knight and squire through Dorne, the Prince's Pass, the Reach, Oldtown and the Marches, until they swear to Ser Eustace Osgrey of Standfast as the drought begins (D&E: The Hedge Knight, The Sworn Sword). Every week has at least one line.
+Before: timeline_dunk-and-egg.md (209). After: timeline_dunk-and-egg_211-212.md (211 to 212).
+Sides: the crown (Daeron II, then Aerys I, Bloodraven, Maekar at Summerhall) against the Blackfyre exiles (Bittersteel in Tyrosh, the dead pretender's sons, the half-pardoned lords who knelt in 196). Shared ground in systems/targaryen-age.md.
+Travel used here: a hedge knight with a squire, a warhorse and a second horse or mule, 20–25 miles a day, less when the knight is mending (Ashford to the Boneway 12 days by the Marches; Ashford to the Prince's Pass 9 days; Ashford to King's Landing 12 days for a knight, 14 for a funeral cart; Ashford to Summerhall 5 days; the inn south of Ashford a day's ride; Sunspear to the Prince's Pass 24 days by the sand road; Standfast to Coldmoat half a day). Ravens take a day or two.
+Seasons: summer, dry from 210-8, the drought of 211 beginning.
+Format: `- Y-M-D | event | where | who | src`
+
+## 210 AC: the road years
+- 210-1-1 | State, the realm: Aerys I in his library, Bloodraven governs; Maekar at Summerhall; Aerion in Lys | King's Landing; Summerhall; Lys | Aerys I, Bloodraven, Maekar, Aerion | —
+- 210-1-1 | State, the Reach: a mild wet start to the year; good grain in the stores; bandits on the Roseroad; Lady Rohanne, thrice widowed, refuses suitors | the Reach | Rohanne Webber | —
+- 210-1-1 | State, the Marches and Dorne: peace; Dornish trade in the Marcher markets; Ser Lyonel Baratheon's tourneys draw the hedge knights east | the Marches | Lyonel Baratheon | —
+- 210-1-1 | State, the exiles and the west: Bittersteel's sellswords drill in the Disputed Lands; the ironborn hold the western sea | Tyrosh; the Iron Islands | Bittersteel | —
+- 210-1-4 | Dunk and Egg ride east on the Roseroad past ox-carts bound for King's Landing | the Roseroad | Dunk, Egg | —
+- 210-1-8 | Dunk and Egg ride the Roseroad toward Bitterbridge, Dunk refusing to go near King's Landing | the Roseroad | Dunk, Egg | —
+- 210-1-12 | Dunk shaves for the Bitterbridge lists and has Egg scrub Thunder's coat | the Roseroad | Dunk, Egg | —
+- 210-1-17 | At Bitterbridge Dunk rides in the hedge tourney for Lord Caswell's feast and wins two tilts before he is unhorsed | Bitterbridge | Dunk, Egg | —
+- 210-1-21 | Dunk ransoms back his horse at Bitterbridge with all his winnings and a promise of service | Bitterbridge | Dunk, Egg | —
+- 210-1-25 | Dunk and Egg guard a Bitterbridge wool merchant's wagons west to Highgarden | the Reach | Dunk, Egg | —
+- 210-1-29 | The wool wagons lose a wheel on the Mander road; Dunk lifts the axle while Egg fits it | the Reach | Dunk, Egg | —
+- 210-2-3 | At Highgarden's gates Dunk sees Lord Tyrell's hunt ride out and keeps to the ditch | Highgarden | Dunk, Egg | —
+- 210-2-7 | Paid at Highgarden's gates, Dunk buys Egg a second pair of boots and himself a new rope swordbelt | Highgarden | Dunk, Egg | —
+- 210-2-11 | Dunk and Egg leave Highgarden's road and turn down the Mander with a mummer's troupe, asking after Tanselle again | the Reach | Dunk, Egg | —
+- 210-2-12 | Egg turns ten on the road; the mummers give him a honeycake | the Reach | Egg | —
+- 210-2-15 | The mummers play the trial at Ashford with a straw giant for Dunk; Egg laughs until he cries and Dunk leaves before the end | the Reach | Dunk, Egg | —
+- 210-2-19 | Bloodraven sends men to Starpike to count Lord Peake's levies; Peake swears he keeps the king's peace | Starpike | Bloodraven, Gormon Peake | —
+- 210-2-23 | Dunk and Egg leave the mummers at Ashford's river and ride for Oldtown | the Reach | Dunk, Egg | —
+- 210-2-27 | Dunk and Egg ride the Honeywine south toward Oldtown, Egg wanting to see his brother Aemon at the Citadel | the Reach | Dunk, Egg | —
+- 210-3-2 | They see the Hightower's beacon across the Honeywine from a day away | the Reach | Dunk, Egg | —
+- 210-3-6 | In Oldtown Egg finds his brother Aemon, twelve and at his studies, and they keep a few days at the Citadel's gate-house; Aemon gives Egg books and keeps his secret | Oldtown | Egg, Aemon, Dunk | D&E: The Sworn Sword
+- 210-3-12 | A year from Ashford, Egg makes Dunk light a candle in Oldtown's Starry Sept for Baelor | Oldtown | Dunk, Egg | —
+- 210-3-14 | Dunk and Egg ride back up the Honeywine out of Oldtown; Dunk spends his last stag on a ferry | the Reach | Dunk, Egg | —
+- 210-3-18 | Back up the Honeywine they guard a wine-merchant's barge to its landing | the Reach | Dunk, Egg | —
+- 210-3-22 | Bittersteel holds the Blackfyre exiles and his sellswords together in the Disputed Lands on Tyroshi coin | the Disputed Lands | Bittersteel | —
+- 210-3-26 | Dunk and Egg reach the Mander and seek work at a lord's ferry | the Mander | Dunk, Egg | —
+- 210-3-30 | Dunk hires on with a Reach lord's steward escorting a dowry to Horn Hill | Horn Hill | Dunk, Egg | —
+- 210-4-1 | State, the realm: Aerys and Bloodraven raise the crown's taxes on wine and wool; the Faith grumbles at the Hand's sorcery | King's Landing | Aerys I, Bloodraven | —
+- 210-4-1 | State, the Reach: spring sowing done; the rivers full; Lady Rohanne draws a new ditch from the Chequy Water to fill Coldmoat's moat | Coldmoat | Rohanne Webber | —
+- 210-4-1 | State, the Marches: Lord Peake holds Starpike with half the knights he once had; the Marcher lords feud over pasture | Starpike | Gormon Peake | —
+- 210-4-1 | State, the exiles: Daemon Blackfyre's son Daemon, 17, dreams of a dragon hatching at a wedding and tells Bittersteel; Bittersteel does not believe him | Tyrosh | Daemon II Blackfyre, Bittersteel | —
+- 210-4-5 | The dowry train climbs the Horn Hill road through the forests; Dunk guards its strongbox by night | Horn Hill | Dunk, Egg | —
+- 210-4-9 | At Horn Hill Dunk spars in the yard with Tarly knights and is beaten by one half his size | Horn Hill | Dunk | —
+- 210-4-13 | Paid at Horn Hill, Dunk lets Egg choose the road; Egg chooses east | Horn Hill | Dunk, Egg | —
+- 210-4-17 | Dunk and Egg leave Horn Hill for the Marches | the Marches | Dunk, Egg | —
+- 210-4-21 | They cross into the Marches by the Nightsong road | the Marches | Dunk, Egg | —
+- 210-4-25 | Ironborn longships burn a Reach coastal village near the Arbor; Lord Redwyne calls out his galleys | the Arbor | — | —
+- 210-4-29 | A ditch knight at a Marcher crossroads demands toll; Dunk pays it rather than fight on a broken shield | the Marches | Dunk, Egg | —
+- 210-5-3 | At Blackhaven Lord Dondarrion's household, Ser Manfred among them, will not have Dunk at table; Egg is furious | Blackhaven | Dunk, Egg, Manfred Dondarrion | —
+- 210-5-7 | Dunk and Egg leave Blackhaven's town for the east | the Marches | Dunk, Egg | —
+- 210-5-11 | Dunk and Egg ride through Summerhall's woods without seeing the palace | the Marches | Dunk, Egg | —
+- 210-5-15 | Egg looks long toward Summerhall's towers from a ridge and says nothing | the Marches | Dunk, Egg | —
+- 210-5-19 | A spring tourney at Storm's End; Ser Lyonel Baratheon greets Dunk as a friend and seats him at his table | Storm's End | Lyonel Baratheon, Dunk, Egg | —
+- 210-5-23 | Dunk feasts at Lyonel's table and hears him curse Bloodraven, the bastard Hand | Storm's End | Dunk, Egg, Lyonel Baratheon | —
+- 210-5-27 | Dunk loses his tilt in the Storm's End lists to a Swann knight and pays his ransom with a month's work | Storm's End | Dunk | —
+- 210-5-31 | The Swann knight takes Thunder as forfeit until Dunk has worked his month | Storm's End | Dunk | —
+- 210-6-4 | Dunk works off his ransom guarding Swann wagons to Stonehelm | Stonehelm | Dunk, Egg | —
+- 210-6-8 | Stonehelm's steward sets Dunk to guard the Swann wagons back to Storm's End | Stonehelm | Dunk, Egg | —
+- 210-6-12 | The summer turns hot; the Wendwater runs lower than any year men remember | the Marches | — | —
+- 210-6-16 | Thunder is returned to Dunk, the month worked | Storm's End | Dunk | —
+- 210-6-20 | Aerion writes from Lys asking his father to let him come home; Maekar refuses | Lys; Summerhall | Aerion, Maekar | —
+- 210-6-24 | Dunk and Egg cross the Marches west in high heat, riding at dawn and dusk | the Marches | Dunk, Egg | —
+- 210-6-28 | Dunk and Egg come back west across the Marches to the Reach | the Marches | Dunk, Egg | —
+- 210-7-1 | State, the realm: high summer; Aerys and Bloodraven at King's Landing; the court's lords complain they never see the king | King's Landing | Aerys I, Bloodraven | —
+- 210-7-1 | State, the Reach: hot and dry; the first wells fail in the north of the Reach; Ser Eustace at Standfast counts his villages' wheat | Standfast | Eustace Osgrey | —
+- 210-7-1 | State, the west: the ironborn raid the Reach and westerlands coasts; Lord Lannister's fleet hunts them | Lannisport | — | —
+- 210-7-1 | State, the exiles: Bittersteel's sellswords take Tyroshi contracts in the Disputed Lands | the Disputed Lands | Bittersteel | —
+- 210-7-5 | Dunk and Egg come over the Mander into Lord Rowan's lands | the Reach | Dunk, Egg | —
+- 210-7-9 | Dunk and Egg reach Goldengrove; Lord Rowan's steward hires Dunk for a month against bandits on the Mander road | Goldengrove | Dunk, Egg, Lord Rowan | —
+- 210-7-13 | Dunk rides with Lord Rowan's men along the Mander road, hunting the bandit band | the Reach | Dunk, Lord Rowan | —
+- 210-7-17 | Dunk and Lord Rowan's men hang three bandits at a crossroads | the Reach | Dunk, Lord Rowan | —
+- 210-7-21 | Lord Rowan's steward pays Dunk his month and some over | Goldengrove | Dunk | —
+- 210-7-25 | Dunk and Egg leave Goldengrove's service | Goldengrove | Dunk, Egg | —
+- 210-7-29 | They take the river road north from Goldengrove, the corn browning in the fields | the Reach | Dunk, Egg | —
+- 210-8-2 | The rains fail for a full moon; the Reach's corn stands short | the Reach | — | —
+- 210-8-6 | Egg reads Dunk a septon's sign at a dry well asking the Mother for rain | the Reach | Dunk, Egg | —
+- 210-8-10 | Dunk and Egg cross the Mander by ferry at a low ford and the water barely wets Thunder's knees | the Mander | Dunk, Egg | —
+- 210-8-14 | Dunk and Egg sleep in a burned-out mill with three other hedge knights, all looking for work | the Reach | Dunk, Egg | —
+- 210-8-18 | Egg writes his father a letter from a sept, telling him only that they are well | the Reach | Egg | —
+- 210-8-22 | Egg asks Dunk to teach him the lance at the quintain in a village square | the Reach | Dunk, Egg | —
+- 210-8-26 | At a Reach market Dunk buys bread at twice last year's price | the Reach | Dunk, Egg | —
+- 210-8-30 | Dunk pays a smith to beat out Thunder's thrown shoe | the Reach | Dunk, Egg | —
+- 210-9-3 | Ser Bennis of the Brown Shield, a sour hedge knight, has served Ser Eustace Osgrey at Standfast for some years and is his only sword | Standfast | Bennis, Eustace Osgrey | D&E: The Sworn Sword
+- 210-9-7 | Dunk guards a grain wagon north through the dry fields to a lord's storehouse | the Reach | Dunk, Egg | —
+- 210-9-11 | Lady Rohanne Webber takes Coldmoat's levies to the Chequy Water to clear her ditches; Osgrey men watch from across the stream | the Chequy Water | Rohanne Webber, Eustace Osgrey | —
+- 210-9-15 | The Chequy Water thins to a ribbon in Coldmoat's ditches; Ser Lucas Inchfield doubles the moat watch | Coldmoat | Lucas Inchfield | —
+- 210-9-19 | Dunk and Egg cross the Osgrey villages north of the Mander; Egg reads the chequy lion on the old boundary stones | the Reach | Dunk, Egg | —
+- 210-9-23 | At a sept in Dosk Egg reads the chequy lion's old charters painted on the walls | Dosk | Dunk, Egg | —
+- 210-9-27 | Lord Rowan sends word to his bannermen to hold their grain against a lean year | Goldengrove | Lord Rowan | —
+- 210-10-1 | State, the realm: a thin harvest; Bloodraven sends ravens bidding lords store grain; bread dearer in every city | King's Landing | Bloodraven, Aerys I | —
+- 210-10-1 | State, the Reach: the harvest half what it was; smallfolk leave their villages for the towns; streams shrink to trickles | the Reach | — | —
+- 210-10-1 | State, the Marches: the Marcher lords quarrel over wells; Lord Peake visits other lords who fought for the black dragon in 196 | Starpike | Gormon Peake | —
+- 210-10-1 | State, the exiles: Bittersteel and Lord Peake write to each other through a Tyroshi merchant | Tyrosh | Bittersteel, Gormon Peake | —
+- 210-10-5 | Lord Rowan's bailiffs drive smallfolk off the roads back to their villages | the Reach | Lord Rowan | —
+- 210-10-9 | Dunk and Egg serve a hedge lord at a harvest fair, guarding the scales | the Reach | Dunk, Egg | —
+- 210-10-13 | Dunk and Egg ride by Ashford meadow; the elm still holds Arlan's penny | Ashford | Dunk, Egg | —
+- 210-10-17 | A hedge tourney at Ashford; Dunk does not ride, and stands at the edge of the meadow where Baelor died | Ashford | Dunk, Egg | —
+- 210-10-21 | Dunk and Egg leave Ashford northwest with the first cold wind | the Reach | Dunk, Egg | —
+- 210-10-25 | Dunk and Egg ride north toward the Mander's upper reaches, looking for service before the cold | the Reach | Dunk, Egg | —
+- 210-10-29 | A village innkeep tells Dunk that an old knight at Standfast wants a sword for his tower | the Reach | Dunk, Egg | —
+- 210-11-2 | At Standfast Ser Eustace Osgrey takes Dunk on as a sworn sword for meat, a roof and a pair of hens a month; Egg squires and does the chores | Standfast | Dunk, Egg, Eustace Osgrey, Bennis | D&E: The Sworn Sword
+- 210-11-6 | Egg learns to wring a hen's neck and pluck it for Ser Eustace's table | Standfast | Egg | —
+- 210-11-10 | Eustace shows Dunk the Little Lion's shield and tells him of the Osgreys who were Kings of the Marches and lords of Coldmoat | Standfast | Eustace Osgrey, Dunk | D&E: The Sworn Sword
+- 210-11-14 | Bennis teaches Dunk the Osgrey bounds and sneers at him for a fool | Standfast | Dunk, Bennis | —
+- 210-11-18 | Dunk rides the Osgrey villages, Dosk, Wat's Wood and Bennis's ploughed fields, with Bennis | Standfast | Dunk, Bennis | D&E: The Sworn Sword
+- 210-11-22 | Ser Eustace tells Dunk of the Little Lion's death in battle against the Lannister king, his shield still hanging in the hall | Standfast | Eustace Osgrey, Dunk | D&E: The Sworn Sword
+- 210-11-26 | Lady Rohanne's fourth betrothal falls through; her cousin Ser Wendell Webber starts to count her days aloud | Coldmoat | Rohanne Webber, Wendell Webber | —
+- 210-11-30 | Dunk and Egg walk the stream to the Coldmoat border; the castle's towers and red spider banners show beyond Wat's Wood | the Chequy Water | Dunk, Egg | —
+- 210-12-4 | No rain for a second moon; the Chequy Water low between its banks | the Chequy Water | — | —
+- 210-12-8 | Sam Stoops, Ser Eustace's old servant, shows Egg the Osgrey cellars, near empty | Standfast | Egg, Sam Stoops | D&E: The Sworn Sword
+- 210-12-12 | Egg cooks and mucks out at Standfast and plays at the Osgrey villages with the children | Standfast | Egg | —
+- 210-12-16 | Egg reads Ser Eustace the old songs of the chequy lion by the fire | Standfast | Egg, Eustace Osgrey | —
+- 210-12-20 | Bloodraven names a new master of laws; the court is his | King's Landing | Bloodraven | —
+- 210-12-24 | Bennis pinches a village girl in Dosk and the villagers curse him behind his back | Dosk | Bennis | —
+- 210-12-28 | Ser Eustace sits in his solar drinking his last wine and telling Dunk of his dead sons | Standfast | Eustace Osgrey, Dunk | D&E: The Sworn Sword

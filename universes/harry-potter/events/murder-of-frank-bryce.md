@@ -1,0 +1,8 @@
+# The murder of Frank Bryce
+type: event | src: canon | last: s0000 | tags: year-four, voldemort, pettigrew, nagini, little-hangleton, riddle-house
+one-line: the old Muggle gardener of the Riddle House overhears Voldemort and Pettigrew plotting Harry's capture and is killed; Harry wakes with his scar burning
+
+date: 1994-8-20, small hours (canon: GoF 1-2)   where: the Riddle House, the big empty manor on the hill above Little Hangleton; Harry's bedroom at Privet Drive   who: Frank Bryce, Voldemort, Peter Pettigrew, Nagini; Harry Potter (in a dream)
+outcome: Frank Bryce dead by the Killing Curse; Voldemort's plan, a faithful servant at Hogwarts, Harry taken, is set; Harry writes to Sirius about the scar, and Sirius comes back to Britain.
+structure: Frank, seventy-seven, lame from the war, still keeps the garden of the house where the Riddles were found dead in 1943; the village has always believed he killed them. Unable to sleep for his leg, he sees a light in an upstairs window and goes up with his old key and his torch, thinking boys have broken in. Outside the door he hears a cringing man called Wormtail and a high cold voice in the chair by the fire talking of Bertha Jorkins, killed after she gave up what they needed; of a faithful servant already at Hogwarts; of using Harry Potter and of killing again. A huge snake slides past Frank's legs into the room and reports to the chair in hissing speech that an old Muggle is at the door. The chair is turned toward him. Frank sees what sits in it, and a flash of green light ends him. At Privet Drive Harry wakes with his scar burning, having seen it all in a dream (canon: GoF 1-2).
+refs: GoF 1-2, 33; people frank-bryce; places little-hangleton; timeline_1994-95_1

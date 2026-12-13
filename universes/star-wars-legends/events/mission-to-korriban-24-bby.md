@@ -1,0 +1,8 @@
+# Mission to Korriban (24 BBY)
+type: event | src: canon | last: s0000 | tags: korriban, granta-omega, jenna-zan-arbor, darra-thel-tanis, ferus-olin, jedi-quest, sith, 24-bby
+one-line: eight Jedi hunt Omega and Zan Arbor into the Valley of the Dark Lords; Darra dies, Omega dies, Ferus leaves the Order
+
+date: -24-5-1   where: Korriban: the spaceport, the old Sith academy, the Valley of the Dark Lords   who: Obi-Wan Kenobi, Anakin Skywalker, Siri Tachi, Ferus Olin, Soara Antana, Darra Thel-Tanis (dies), Ry-Gaul, Tru Veld; Granta Omega (dies), Jenna Zan Arbor; Teluron Thacker; a Trade Guild army; a Sith Lord unseen
+outcome: Omega killed when his overheated E-Web explodes; Zan Arbor escapes; the Council drops its plan to knight Padawans early; Ferus resigns; Tru ends his friendship with Anakin
+structure: The Council sends four teams to arrest Omega and Zan Arbor and means to knight Ferus early as a test. Anakin bets Ferus he finds Omega first. The informant Thacker shows a Trade Guild force settled on Korriban, then sells the Jedi to the local security; their cruisers are sabotaged and blow up. Battle droids hit Anakin and Ferus in the old academy; Tru is wounded and his saber damaged and gives it to Ferus to mend. A holo shows a Sith Lord meeting Omega here. In the Valley a tuk'ata and Korriban's dead attack; when Tru's saber fails, Ferus swaps with him; Darra throws herself in front of Ferus and Omega's bolt kills her. Omega blinds Kenobi and fires an E-Web and wrist rockets; Kenobi overloads the E-Web and it kills Omega. On Coruscant Ferus, blamed for not reporting the saber, leaves (canon: Jedi Quest: The Final Showdown).
+refs: Jedi Quest: The Final Showdown; people/darra-thel-tanis.md; people/ferus-olin.md

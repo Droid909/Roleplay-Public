@@ -1,0 +1,71 @@
+# Index — people, samuel-tomas-gillespee to selby-jarrad
+type: index | src: canon | last: s0000 | tags: star-wars-legends, people
+<!-- one line per entry: file | aliases | one-line summary | tags | last:sNNNN -->
+samuel-tomas-gillespee.md | Gillespee | veteran smuggling chief, Karrde's old friend, driven out of retirement on Ukio by Thrawn and into the Smugglers' Alliance, 9 ABY | ukio, trogan, bilbringi, smugglers-alliance, smuggler | last:s0000
+samuel-tomas-gillespee/9-7_9-14.md | Samuel Tomas Gillespee — 9-7 to 9-14 | Gillespee from the fall of Ukio to Bilbringi | ukio, trogan, bilbringi, smugglers-alliance, smuggler, period | last:s0000
+san-hill.md | San Hill | Muun chairman of the InterGalactic Banking Clan, Separatist Council member, the banker who made Grievous; killed on Mustafar 19 BBY | intergalactic-banking-clan, muun, muunilinst, separatists, separatist-council | last:s0000
+sanda.md | Sanda | Lemo's partner and co-leader of the Lemo and Sanda gang of Arcan IV, sharper than the man she rides with. | arcan-iv, keyorin, criminal, gang-leader, rebellion-era | last:s0000
+sanjay-rash.md | Sanjay Rash | young usurper king of Onderon, a Separatist puppet who takes the throne from Dendup and is killed by his own droid general, 20 BBY | onderon, separatist, king | last:s0000
+sannah.md | Sannah | young Melodie of Yavin 8, strong in the Force, brought back to the Praxeum by Anakin and Tahiri in 22 ABY | melodie, yavin-8, jedi-praxeum, junior-jedi-knights, vong-war, new-jedi-order | last:s0000
+sano-sauro.md | Sano Sauro | corrupt, careful Senator of Eeropha, open enemy of the Jedi; paid for Granta Omega's schooling and ran Bog Divinian | senate, coruscant, eeropha, anti-jedi, granta-omega | last:s0000
+santor.md | Santor | Human male, leader of Shawken after the Imperials fled. | rebellion-era, shawken | last:s0000
+sanya.md | Sanya | AgriCorps worker who helped the Republic fight on Ukio and then chased a saboteur through Coruscant's skylanes | agricorps, ukio, coruscant, civilian | last:s0000
+sapha.md | Sapha | Droma's sister, a Ryn captive aboard the yammosk carrier Crèche, freed at Fondor, 25 ABY | ryn, gyndine, creche, fondor, captive, vong-war, new-jedi-order | last:s0000
+sarasu-taalon.md | Sarasu Taalon | Keshiri High Lord of the Lost Tribe who comes for Vestara Khai, makes a truce with Luke to hunt Abeloth, is changed by the Pool of Knowledge, and dies at Vestara's hand on Pydyr, 44 ABY | kesh, tahv, keshiri, lost-tribe-of-the-sith, sith, high-lord, the-maw, pydyr, fate-of-the-jedi | last:s0000
+sarcev-quest.md | Quest | Dark Jedi who taught Carnor Jax and won him the Council and the Guard; tortured and dumped on Nar Shaddaa after Jax dies, 11 ABY | dark-jedi, imperial-interim-council, nar-shaddaa, crimson-empire, new-republic-era | last:s0000
+sardonne-sardon.md | Sardonne Sardon | Lorrdian lawyer briefly co-counsel for Tahiri Veila, 44 ABY | lorrdian, lawyer | last:s0000
+sardoth.md | Sardoth, none | Iktotchi Jedi turned Dark Jedi and Imperial Jedi-hunter, Raze's agent on Ahakista, killed by Vader. | iktotchi, dark-jedi, ahakista, rebellion-era | last:s0000
+sarge.md | Sarge | clone commando sergeant, sole survivor of his squad's mission to recover a package for the Chancellor on Ord Mantell | clone-commando, ord-mantell | last:s0000
+sariss.md | the Prophetess | blonde Dark Jedi called the Prophetess, Cronal's daughter and Yun's teacher, Jerec's most capable servant, killed by Kyle Katarn in the Valley of the Jedi 5 ABY | dark-jedi, prophets-of-the-dark-side, dromund-kaas, tatooine, ruusan, valley-of-the-jedi | last:s0000
+sariyah-budan.md | Sariyah Budan | Koorivar boss of the Sungrazer cooperative, which mines comets with Crucible slaves | old-republic, kotor, slaver, sungrazer, koorivar, 3963-bby | last:s0000
+sarkkin.md | Sarkkin | Wookiee navigator of the explorer Pythea, killed when Panha rams a Vong cruiser, 25 ABY | wookiee, explorer, navigator, pythea, artorias, vong-war, new-jedi-order | last:s0000
+sarkli.md | Sarkli | Piett's nephew, a Rebel pilot who flew with Luke and Wedge, then deserted to the Empire on Ralltiir and fought Wedge on Geonosis. | galactic-empire, defector, traitor, ralltiir, bakura, geonosis, piett-family, rebellion-era | last:s0000
+sarl-random.md | Sarl Random | Cloud City droid who exposes EV-9D9 | droid, cloud-city, rebellion-era | last:s0000
+sarn-shild.md | Moff Shild | Moff of the sectors bordering Hutt Space, who moves to crush Nar Shaddaa in 4 BBY; his fleet is bought and beaten, and he kills himself rather than answer for it | empire, moff, hutt-space, nar-shaddaa, dark-times | last:s0000
+sarna.md | Sarna | Human queen of Drogheda and Lando's old lover; hired him to crush a pro-democracy rising and was exiled when it won. | rebellion-era, drogheda | last:s0000
+saro.md | Saro, Lady Saro | High Priestess of Atoa in the Ghost Nebula who seduced Garoche Tarkin, tormented Vader with visions of Padmé, and died under his rubble, 19 BBY | atoa, ghost-nebula, atoans, priestess, force-user | last:s0000
+sarro-xaj.md | Xaj | Jedi Knight killed on Tython 990 BBY | jedi, tython | last:s0000
+sashal.md | Sashal, Lady Sashal, High Lady Sashal | petite Keshiri Lady of the Circle of Lords, Abeloth's warmest advocate, who learns from Vestara who the Jedi queen is and dies with her Sith in the Jedi Temple in 44 ABY | kesh, keshiri, lost-tribe-of-sith, circle-of-lords, coruscant, jedi-temple | last:s0000
+sasso.md | Sasso | Rodian Caluula resistance guide killed at the yammosk's minshal, 29 ABY | rodian, caluula, resistance, guide, vong-war, new-jedi-order | last:s0000
+satal-keto.md | Satal Keto | Tetan heir who founds the Krath, seizes Empress Teta with Sith magic and dies by Ulic's hand, 3997 BBY | old-republic, krath, sith, empress-teta | last:s0000
+sate-pestage.md | Sate Pestage | Palpatine's longtime fixer, Grand Vizier of the Empire, who runs the bureaucracy and the Emperor's door; Interim-Emperor after Endor, strangled on Ciutric 5 ABY | coruscant, galactic-empire, palpatine, ciutric, dark-times | last:s0000
+satele-shan.md | Satele Shan | Padawan of eighteen who escapes the fall of Korriban in 3681 BBY with the warning that starts the war; later the youngest Grand Master | old-republic, tor, jedi, padawan, shan-family, korriban, alderaan, grand-master, 3681-bby | last:s0000
+satine-kryze.md | Duchess Satine | Duchess of Mandalore, pacifist leader of the New Mandalorians and the Council of Neutral Systems; Obi-Wan's old love; murdered by Maul 20 BBY | mandalore, sundari, new-mandalorians, council-of-neutral-systems | last:s0000
+sauk.md | | Mon Calamari refugee engineer, Ania Solo's best friend, AG-37's ship's engineer | mon-calamari, dac, refugee, engineer, legacy | last:s0000
+saul-karath.md | Saul Karath | Republic admiral of the Mandalorian Wars who defects to Revan, burns Telos and dies aboard the Leviathan | old-republic, kotor, republic-navy, admiral, sith, courageous, leviathan, 3964-bby | last:s0000
+saulis-pau.md | Saulis Pau, Pau | Cyborg Imperial Army veteran turned bounty hunter who takes only Imperial contracts | feris-city, bounty-hunter, cyborg, imperial-army, rebellion-era | last:s0000
+saun-dann.md | Saun Dann | Human trader on Kashyyyk, friend to Chewbacca's family | trader, kashyyyk, alliance-sympathizer, rebellion-era | last:s0000
+savage-opress.md | Savage | Nightbrother made a monster by Nightsister magic; Dooku's acolyte, then Maul's apprentice; killed by Sidious on Mandalore 20 BBY | dathomir, mandalore, sith, confederacy | last:s0000
+savan.md | Savan, Azool | Xizor's niece, who wages the Black Sun civil war in human disguise to seize the syndicate; captured on Hurd's Moon in 4 ABY | falleen, black-sun, vigo, coruscant, hurds-moon, rebellion-era | last:s0000
+savara-two.md | Savara Two | Columi-Human clone of Vestara grown by Marvid Qreph, killed by Luke in the monolith | clone, columi, force-sensitive | last:s0000
+saw-gerrera.md | Saw Gerrera | Onderon rebel, Steela's older brother, a fiery self-made leader whose sister's death in the liberation of Iziz hardens him, 20 BBY | onderon, rebels, partisan | last:s0000
+sawj-luzo.md | Sawj Luzo, the Luzo brothers (with Flen) | Younger of the Luzo brothers, Venn's Sith enforcers | old-republic, lost-tribe, sith, kesh, 3960-bby | last:s0000
+sayar-dun-la.md | Sayar Dun'La, Sayar Dun'la | Bothan Jedi healer who keeps Admiral Stazi alive after he is shot aboard his own flagship | jedi, new-jedi-order, bothan, healer, legacy | last:s0000
+saychel.md | Saychel | New Republic Intelligence officer at the Bagsho medical facility who hands Elan and Vergere to Showolter, 25 ABY | human, nri, intelligence, nim-drovis, bagsho, vong-war, new-jedi-order | last:s0000
+sayer-mon-neela.md | Sayer Mon Neela, Mon Neela | Former Republic barrister general turned Alliance strategist | alliance, strategist, horob, carosi-xii, rebellion-era | last:s0000
+saz.md | Saz, Captain Saz, Blackmoon One | Captain leading Blackmoon Squadron at Selvaris and Mon Calamari, 29 ABY | pilot, blackmoon-squadron, galactic-alliance, selvaris, mon-calamari, vong-war, new-jedi-order | last:s0000
+scamp.md | Scamp | Young thief of Solay's streets. | rebellion-era, solay | last:s0000
+scarcheek-and-longnose.md | Scarcheek, Longnose, the hit-Squibs | two Squib assassins sent to kill Jaina on Tenupe, caught by the Mollom and spared, 36 ABY | squibs, assassins, tenupe, swarm-war | last:s0000
+scarlet-hark.md | Scarlet Hark | Alliance covert agent of many identities who spent a year undercover on Cioran and hunted the K'kybak relay with Han Solo. | alliance, spy, agent, cioran, seymarti, oolan, rebellion-era | last:s0000
+schurk-heren.md | Heren Schurk, the captain, Captain Heren | Yarkora smuggler-captain of the freighter Uhumele who carries Dass Jennir and Bomo Greenbark out of New Plympto and keeps his crew together through the first year of the Empire | uhumele, smuggler, yarkora, dark-times | last:s0000
+schurk-heren/-19-6_-19-13.md | Schurk-Heren 19 BBY | dated lines, New Plympto breakout to the Kestavel ambush | uhumele, history | last:s0000
+schurk-heren/portrait.md | Schurk-Heren portrait | presence, voice and habits of the Uhumele's captain | uhumele, portrait | last:s0000
+scorch.md | Scorch; RC-1262 | RC-1262, Delta Squad's demolitions man and joker | clone-commando, delta-squad, demolitions, republic-commando | last:s0000
+scorpio.md | SCORPIO | self-improving AI of Iokath who guarded the Star Cabal's vault on Belsavis and joins Cipher Nine | old-republic, tor, droid, ai, star-cabal, belsavis | last:s0000
+scuppa.md | Scuppa | Jabba's captain and deputy, carrying an acid bomb Jabba implanted as insurance; eaten by Princess Nampi in 5 BBY | jabba, crime, captain, dark-times | last:s0000
+sebolto.md | Sebolto | Dug death-stick kingpin of Malastare, the Bando Gora's supplier; dies in his own vat, 32 BBY | malastare, dug, crime-lord, death-sticks, bando-gora | last:s0000
+sebulba.md | Sebulba | Dug podracer, the Outer Rim's champion and cheat, beaten by Anakin Skywalker at the Boonta Eve Classic, 32 BBY | tatooine, mos-espa, malastare, dug, podracing | last:s0000
+sechel.md | Sechel | Nyriss's pureblood aide and ex-Imperial Intelligence slicer; killed by Scourge 3950 | old-republic, tor, sith-empire, dromund-kaas, aide, slicer | last:s0000
+sedriss.md | Sedriss QL, Qaga Lok, the Executor | Sedriss QL, the reborn Emperor's Executor and commander of the Dark Side Adepts, destroyed with Ood Bnar on Ossus in 10 ABY | byss, balmorra, ossus, dark-side-adepts | last:s0000
+sedriss/10-1_10-9.md | Sedriss — 10-1-1 to 10-9-14 | Sedriss's last year: the Emperor's Executor, his Shadow Hand campaign, Balmorra, and his death on Ossus | sedriss, byss, vjun, balmorra, ossus, dark-side-adepts, operation-shadow-hand, dark-empire, period | last:s0000
+seef.md | Seef | Yuuzhan Vong intendant and villip mistress of the Sunulok who becomes Tsavong Lah's mate, 27 ABY | yuuzhan-vong, intendant, villip, sunulok, tsavong-lah, vong-war, new-jedi-order | last:s0000
+seek-ryontarr.md | Seek Ryontarr | Old Republic Gotal Jedi who leads the Mind Walkers at Sinkhole Station | gotal, jedi-knight, mind-walkers, sinkhole-station, fate-of-the-jedi | last:s0000
+seelah-korsin.md | Seelah Korsin | Devore's widow who marries his killer, purges the Red Sith and leads her son's failed coup, 5000–4975 BBY | lost-tribe-of-sith, kesh, tahv, sith, 5000-bby | last:s0000
+seer-clone.md | Seer | bald clone of Lumiya, prophet of the clone Community, devoured by Mother, 41 ABY | clone, community, lumiya, prophet | last:s0000
+seevee.md | SeeVee, C-V | Platt Okeefe's yes-no labor droid | droid, asp-7, last-chance, rebellion-era | last:s0000
+seff-hellin.md | Seff Hellin | fair-haired Jedi Knight raised in the Shelter with the Horn children, struck by the impostor madness in 43 ABY; hides, raids the Isard prison for Valin, is captured and cured by Cilghal and Tekli | coruscant, jedi-temple, new-jedi-order, shelter, fate-of-the-jedi | last:s0000
+seha-dorvald.md | Seha Dorvald | red-haired Coruscant undercity girl found by Jacen Solo, once his informant in the Temple, who turns on him, helps Kyle Katarn hunt him, then as Octa Ramis's apprentice and a Knight works against Daala, 40–44 ABY | coruscant, lower-city, jedi-temple, new-jedi-order, jedi-knight, second-galactic-civil-war, fate-of-the-jedi | last:s0000
+sek-nos-rath.md | Sek'nos Rath, Seki | Glory-hungry Sith Je'daii who falls to the dark side killing Trill, 25,792 BBY | tython, je'daii, journeyer, ranger, sith-species, dawn-of-the-jedi | last:s0000
+sekot.md | Sekot, Zonama Sekot's mind, Sekot the living planet | the mind of the living planet Zonama Sekot, seed of the first Yuuzhan'tar; tests the Jedi, fights Shimrra and carries the defeated Vong away, 28–29 ABY | zonama-sekot, living-planet, ferroans, boras, unknown-regions, yuuzhan-vong, potentium, vong-war, new-jedi-order | last:s0000
+sekot/25_29.md | Sekot — 28-10-8 to 29-6-29 |  Sekot from its discovery by Luke's party to its departure with the Yuuzhan Vong, dated | zonama-sekot, living-planet, ferroans, unknown-regions, yuuzhan-vong, vong-war, new-jedi-order, period | last:s0000
+selby-jarrad.md |  | New Republic agent of the Verkuyl operation, 7-10-2 | new-republic-intelligence, agent, verkuyl | last:s0000

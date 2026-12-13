@@ -1,0 +1,7 @@
+# Hunt for Stavin Thaal
+type: event | src: canon | last: s0000 | tags: wraith-squadron, lecersen-conspiracy, vandor-3, kuratooine, coruscant, galactic-alliance-security
+one-line: Wraith Squadron's secret campaign to prove General Thaal a Lecersen conspirator, ending in his arrest and the fall of Maddeus
+date: 44-11-24 to 44-14-2 (—)   where: Coruscant, Vandor-3, Imperial space, Kuratooine   who: Garik Loran, Bhindi Drayson, Voort saBinring, Sharr Latt and the Wraiths; Stavin Thaal, Borath Maddeus, the Pop-Dogs
+outcome: Thaal and Maddeus imprisoned; Bhindi Drayson dead; Loran heads Galactic Alliance Security with Wraith Squadron as his secret unit
+structure: Maddeus hired Face to rebuild the Wraiths; Face raised two teams without telling each of the other. Drayson's team hijacked an Army hauler on Coruscant, seeded Vandor-3 with spy droids, and took an Imperial patrol ship to bait Thaal, losing it to Voyce Evlen's Starhook. Face survived a bombing and let himself be thought dead. At Glitterby Base under Thaal's animal exhibit both teams found his arms trade, freed the forger Usan Joyl and were hunted to Mount Lyss station, where Drayson died and Voort took command; Wedge and Tycho flew them out. On Kuratooine false gems, a kidnapped singer and a fake Ton Phanan exposed Thaal, remade as Thadley Biolan, as an "impostor"; he was arrested in a Kura City plaza. Maddeus freed him; Face trapped them both.
+refs: canon: X-Wing: Mercy Kill

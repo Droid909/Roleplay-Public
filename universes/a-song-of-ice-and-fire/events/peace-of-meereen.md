@@ -1,0 +1,12 @@
+# The peace of Meereen
+type: event | src: canon | last: s0000 | tags: event, meereen, slavers-bay, temple-of-the-graces, daenerys, hizdahr-zo-loraq, yunkai, hostages, fighting-pits, galazza-galare, daario-naharis
+one-line: Daenerys signs peace with the Yunkish lords on Hizdahr's terms: the fighting pits reopen, the slave trade stands outside Meereen, Hizdahr is to be king, and hostages are exchanged
+
+date: 304-4-20 to 304-7-30   where: the Great Pyramid and the Temple of the Graces, Meereen   who: Daenerys; Hizdahr zo Loraq; Yurkhaz zo Yunzak and the Wise Masters of Yunkai; Galazza Galare, the Green Grace; Barristan Selmy; Daario Naharis, Jhogo, Hero and Admiral Groleo as hostages
+outcome: The killing in the streets stops and the war is called over; the Yunkish host stays camped outside the walls with Meereen's hostages, and the slave markets reopen at the city's edge (ADWD Daenerys VII, VIII).
+structure: The Green Grace had counselled Daenerys on 304-2-11 to take a Ghiscari husband of the old blood, and named Hizdahr. On 304-4-20 he asked for her hand, promising that with a Ghiscari king beside her the Harpy would lay down his knives. On 304-4-22 she said she would marry him if Meereen had ninety days without a killing. That night the Sons of the Harpy stopped killing (ADWD Daenerys V).
+On 304-6-12, with the Yunkish host before the walls, Hizdahr brought their terms: they would lift the siege and go home if Meereen reopened the fighting pits, let the slave trade run at Yunkai and Astapor, and made Hizdahr king (ADWD Daenerys VII). On 304-7-22 the ninetieth day passed without a killing, and she accepted him before her court.
+On 304-7-26 Daenerys and the Yunkish lords signed the peace in the Temple of the Graces on those terms, with hostages to be exchanged until the Yunkai went home. Daario spent that night in her bed and begged to be sent to kill the Yunkish lords; she refused (ADWD Daenerys VII, VIII).
+On 304-7-28 Meereen sent Daario, Jhogo, the Unsullied officer Hero and Admiral Groleo of Pentos to the Yunkish camp, and the kin of Yunkish and Volantene lords came into the Great Pyramid in exchange. From 304-7-30 Yunkish lords crossed the bridges to feast and to buy slaves at the reopened markets, Barristan watching with his hand on his sword (ADWD Daenerys VIII).
+aftermath: Daenerys married Hizdahr 304-8-30. The siege was never lifted; the Yunkai held their hostages through the winter and killed Groleo (304-12-28).
+refs: ADWD Daenerys V, VII, VIII

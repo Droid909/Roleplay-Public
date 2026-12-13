@@ -1,0 +1,8 @@
+# Operation: WOLFE
+type: event | src: canon | last: s0000 | tags: reach, castle-base, blue-team, banished, keepers-of-the-one-freedom, viery-militia, created, 2559
+one-line: Blue Team retrieves Halsey's cryobins from CASTLE Base while the Banished open the portal that brings Atriox home
+
+date: 2559-10-7 to 2559-10-12 (canon: Halo: Shadows of Reach)   where: Reach: the Highland Mountains, Arany Basin, Logistics Base Gödöllő, New Mohács, CASTLE Base and the Menachite portal beneath it   who: Blue Team (John-117, Fred-104, Kelly-087, Linda-058) in GEN3 armour; Special Crew (Stella Mukai, Eznik Van Houte, Maks Chapov, dies); Viery Militia (Colonel Sasa Boldisar, Dr. Somogy); Sarah Palmer and 120 Spartan-IVs from the Infinity; Escharum, Castor, Inslaan 'Gadogai, Deukalion, Ballas; Veta Lopis and the Ferrets; Atriox
+outcome: Halsey gets the three cryobins (her cloned brains, from which she makes the Weapon) and a SWORD Base lockbox; the Banished open the portal and Atriox returns; the Keepers and the Ferrets steal his Lich to the Ark; both sides leave before a Guardian arrives and Reach falls under Cortana; the militia keep the Arany Basin.
+structure: 10-7 the Owl is shot down; Banshees wound John and Fred; Linda is separated. 10-8 to 10-9 the militia shelter them and demand help. 10-11 tunnel raid on New Mohács. 10-12 Palmer's drop breaks the counter-attack; Chapov dies at the crash near CASTLE; Blue Team follows the Banished dig shaft down; Kelly passes Kalmiya's subroutine ("Whateverittakes"); Fred meets Veta; the portal opens; 1845 lift-off to the Infinity.
+refs: Halo: Shadows of Reach; Halo: From the Soil to the Stars; Halopedia Operation:_WOLFE

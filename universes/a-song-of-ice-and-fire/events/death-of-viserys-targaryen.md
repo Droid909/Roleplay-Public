@@ -1,0 +1,9 @@
+# The death of Viserys Targaryen
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, vaes-dothrak, dothraki, targaryen, viserys, drogo, daenerys, dosh-khaleen
+one-line: On the night of the heart ceremony in Vaes Dothrak, Viserys draws his sword on Daenerys and Drogo crowns him with molten gold
+
+date: 301-8-1, night (canon: AGOT Daenerys V)   where: the feast hall of Khal Drogo's khalasar, Vaes Dothrak   who: Viserys Targaryen; Daenerys, Khal Drogo, Ser Jorah Mormont, Qotho, Irri; the crones of the Dosh Khaleen
+outcome: Viserys dies; Daenerys is the last Targaryen in the east, and sees that he was no dragon, for fire does not kill a dragon. The crones' prophecy of the stallion who mounts the world makes her unborn son Rhaego the hope of the khalasar, and Robert's order of 301-7-22 to kill her stands.
+structure: Viserys had sold his sister to Drogo for an army that never came. On the road he threatened her for giving him orders and was whipped back to walk behind the khalasar (301-6-5); in Vaes Dothrak he came drunk into her tent and called her a horselord's slut, and she struck him with her belt (301-7-16) (canon: AGOT Daenerys III, AGOT Daenerys IV).
+On 301-8-1 Daenerys ate a raw stallion's heart before the Dosh Khaleen. The crones foretold the stallion who mounts the world, and she named her child Rhaego. At the feast that night Viserys came drunk and uninvited, drew his sword in the sacred city where no blade may be bared, and threatened to cut the child out of her unless Drogo gave him the crown he had been promised. Drogo agreed to give him a golden crown. His bloodriders held Viserys while a pot of gold belts melted on the fire, and Drogo poured it over his head. Daenerys watched, and felt no grief (canon: AGOT Daenerys V).
+refs: canon: AGOT Daenerys III, AGOT Daenerys IV, AGOT Daenerys V

@@ -1,0 +1,12 @@
+# Regrika Blackpaw in Liscor — aftermath
+type: dossier | src: canon | last: s0000 | tags: izril, liscor, wandering-inn, az-kerash, venitra, ijvani, brunkr, ulrien, griffon-hunt, halfseekers, krshia, ryoka, zel-shivertail, ilvriss, teriarch, aftermath
+one-line: 5620-16-20 to 16-21: the pyre, the Gnolls' verdict, Ryoka's telling, Teriarch's apology and the Necromancer's reckoning
+
+- 16-20, midday — in his castle Az'kerash, behind a wall of bodies, strips the burnt Venitra of first place and rebukes Ijvani, gives Kerash her authority, notes his scrolls are burnt, and turns to the Goblins as the new plague; he sees Ryoka as Teriarch's weakness (4.31).
+- 16-20, night — Brunkr and Ulrien are burned in white oiled shrouds outside Liscor with no priest; the Gnolls lay Brunkr's sword, shield, armour and a clear stone, and Ulrien goes stripped of gear by Gold-rank custom; Mrsha moans and Erin lays a yellow faerie flower; Krshia and Halrac light the pyres and the adventurers send magic skyward. At the inn Erin gives free food and sleeps on the kitchen floor, reaching [Magical Innkeeper] Level 32 with [Inn: Reinforced Structure] (4.31).
+- 16-21, just after dawn — Erin has found Ryoka's letter blaming herself; Ryoka says she was threatened and went for help, and Erin asks her to leave for a day (4.31).
+- Morning — Griffon Hunt leaves the inn but stays in the city, leaderless; Halrac vows to learn who Regrika serves; Revi, clumsily stitched, says Ulrien chose to help. Jelaqua, who has lost over half a team before, needs a new body; the Halfseekers stay (4.31).
+- Krshia still calls Ryoka a friend of the Gnolls but asks not to see her for a while; the Gnolls spread word across the continent that Regrika Blackpaw is a traitor, since Gnolls do not murder each other outside war or true quarrel (4.31).
+- In a warded room at the Tailless Thief Ryoka tells Ilvriss the Necromancer killed Periss and would come for him, and he collapses; Zel had already deduced illusions. She names Az'kerash, his servants and hidden castle and suggests Magnolia; Zel begins digging into Regrika's record, which starts from nowhere a few years back (4.31, 4.38, 4.47).
+- Midday — Teriarch, in human form, apologises; he thinks Ivolethe's spirit survives, banished by the faerie King for a thousand years or ten thousand, and will not fight Az'kerash or the Goblins. The Goblin Lord's drums sound from the south and horns blow on the walls (4.31).
+- Afternoon — Ryoka runs north from Celum; Lyonette and Mrsha move through the door while Ishkr boards up the inn (4.31).

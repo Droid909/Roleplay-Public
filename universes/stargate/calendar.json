@@ -1,0 +1,28 @@
+{
+  "name": "Gregorian calendar (Earth civil reckoning, years AD)",
+  "gregorian": true,
+  "months": [
+    {"name": "January", "days": 31},
+    {"name": "February", "days": 28},
+    {"name": "March", "days": 31},
+    {"name": "April", "days": 30},
+    {"name": "May", "days": 31},
+    {"name": "June", "days": 30},
+    {"name": "July", "days": 31},
+    {"name": "August", "days": 31},
+    {"name": "September", "days": 30},
+    {"name": "October", "days": 31},
+    {"name": "November", "days": 30},
+    {"name": "December", "days": 31}
+  ],
+  "seasons": [
+    {"name": "Winter", "months": [12, 1, 2]},
+    {"name": "Spring", "months": [3, 4, 5]},
+    {"name": "Summer", "months": [6, 7, 8]},
+    {"name": "Autumn", "months": [9, 10, 11]}
+  ],
+  "weekdays": [],
+  "times_of_day": ["dawn", "morning", "midday", "afternoon", "evening", "night"],
+  "format": "{day} {month} {year}",
+  "epoch_note": "Years are ordinary Earth years AD; the year number is the real one (1997 = the year Stargate Command is founded and Children of the Gods takes place; the film's events fall in 1996). Months and lengths are the Gregorian calendar's. With gregorian true, dates are real: leap years have 29 February (1996, 2000, 2004, 2008) and calendar.py counts them. Weekdays are left out of calendar.json; a scene that needs one takes it from the real Gregorian date (look it up). Deep-time years are BC, written negative in timeline lines (-3000-4-10 = 10 April 3000 BC, no year 0), Gregorian months run backward; headers read 10 April 3000 BC. Seasons are Northern Hemisphere (Colorado); off-world seasons are whatever the place entry says. Date form in scene headers: 27 July 1997."
+}

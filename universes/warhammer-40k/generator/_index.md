@@ -1,0 +1,17 @@
+# Index — generator
+type: index | src: canon | last: s0000 | tags: warhammer-40k, generator
+<!-- one line per entry: file | aliases | one-line summary | tags | last:sNNNN -->
+encounters-rumours.md | rumours, complications, tavern talk | d20 rumours for each era and a d20 complications table | generator, rumours, complications | last:s0000
+encounters.md | encounter tables, what's happening now, hive scenes, voidship scenes, war zone | d20 tables of what is happening now in hives, voidships, countryside, cities and war zones, with era swaps | generator, encounters | last:s0000
+names-astartes.md | Space Marine names, Legion names, Chogorian, Fenrisian, Nostraman, Medusan, epithets, new Chapter names | Marine name banks by recruiting culture, titles and epithets, patterns for naming a new Chapter | generator, naming, astartes | last:s0000
+names-chaos.md | warband names, daemon names, true names, cult names, renegade epithets, traitor regiments | naming renegades, warbands, daemons, cults and traitor forces by era and god | generator, naming, chaos | last:s0000
+names-imperial.md | human names, hive names, noble names, void-born, regiment names, Sororitas names, Inquisitor names, Administratum clerks | naming Imperial humans by world and calling, Army and Guard regiments by era, church, clerks and Inquisitors | generator, naming, imperium | last:s0000
+names-mechanicus.md | tech-priest names, skitarii codes, servitor names, Titan names, Legio names, Knight houses, forge worlds | naming tech-priests, skitarii, servitors, Titans, Legios, Knights, houses and forge worlds | generator, naming, mechanicus | last:s0000
+names-xenos.md | Aeldari names, Drukhari names, Harlequin masques, Ork names, T'au names, Necron names, Votann names, hive fleet names | naming rules, syllable banks and ready names for every xenos race | generator, naming, xenos | last:s0000
+npcs.md | stock NPCs, archetypes, quirks, remembrancer, iterator, Legion serf | sixteen stock Imperial characters by role and era with look, voice and want, and a d20 quirk table | generator, npcs | last:s0000
+prices.md | prices by era, pennies, wages, black market, barter, Nihilus barter, weapon prices | coin by era, everyday, arms, augmetic and passage prices, wages, black market, M42 barter | generator, prices, money | last:s0000
+regiments-and-chapters.md | regiment generator, Chapter generator, Legio generator, Knight house generator, founding | roll tables to build a Guard or Army regiment, a Chapter or Legion force, a Titan Legio and a Knight house | generator, regiments, chapters, titans, knights | last:s0000
+ships.md | ship names, Navy classes by era, merchant ships, rogue trader ships, Chaos ship names, ship quirks | Navy classes by era, naming, merchant, Astartes, Mechanicus, xenos and Chaos ships, feel aboard | generator, ships | last:s0000
+warbands-and-cults.md | warband generator, cult generator, genestealer cult stages, traitor guard | roll tables for a traitor warband, a cult, a Genestealer Cult and a traitor regiment, by era | generator, chaos, cults | last:s0000
+worlds-trouble.md | what's wrong on this world, world hooks, d100 trouble | a d100 table of what is wrong on a world, with era replacement tables | generator, worlds, hooks | last:s0000
+worlds.md | world generator, world types, tithe grade by type, governance, sector names, world names | world-type table, tithe grades, population and governance, sector and world naming, by era | generator, worlds, tithe | last:s0000

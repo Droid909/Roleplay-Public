@@ -1,0 +1,8 @@
+# Battle of Vahaba
+type: event | src: canon | last: s0000 | tags: new-republic, vahaba, zsinj, iron-fist, rogriss, stellar-web, interdictor, solo-fleet, 8-aby
+one-line: Solo and the Imperial admiral Rogriss spring a joint trap on Zsinj in the Vahaba belt; Zsinj breaks out when Rogriss must dodge a ramming Star Destroyer
+
+date: 8-3-21 (canon: GrS 43:2:28)   where: Vahaba asteroid belt   who: Han Solo (Mon Remonda) and most of his fighters; Teren Rogriss aboard the Interdictor Stellar Web, guarded by the New Republic Star Destroyers Crynyd and Skyhook; Zsinj (Iron Fist), Red Gauntlet, Serpent's Smile; Gara Petothel aboard the Iron Fist
+outcome: Zsinj escapes; Serpent's Smile destroyed; Red Gauntlet surrenders and is taken; Rogriss departs on good terms; the Iron Fist's jump ends at Selaggis instead of with its fleet
+structure: Gara Petothel, now Zsinj's analyst as Kirney Slane, names Vahaba as Solo's next stop and tells the Wraiths. Face Loran wins the loan of an interdictor from Rogriss with a promise that two Star Destroyers will guard it; only its essential crew know whom they fight beside. When the Iron Fist enters the belt the Stellar Web pins it; Zsinj, true to his rule never to fight where the enemy chooses, tries only to break the trap, sending the Red Gauntlet and Serpent's Smile at the interdictor. The Serpent's Smile loses its bridge and is locked on a ramming course and abandoned; Rogriss holds until the last moment, then reverses his gravity projectors to shove it away, freeing Zsinj to jump. Slane's droid Tonin has changed the Iron Fist's destination.
+refs: X-wing: Solo Command, final chapters; fandom Battle_of_Vahaba, Teren_Rogriss (via archivum)

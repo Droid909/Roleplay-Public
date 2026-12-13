@@ -1,0 +1,12 @@
+# The Lords Declarant
+type: event | src: canon | last: s0000 | tags: event, vale, runestone, eyrie, lords-declarant, littlefinger, yohn-royce, anya-waynwood, lyn-corbray, sansa-stark, robin-arryn
+one-line: Six great lords of the Vale swear at Runestone to be rid of Littlefinger, climb to the Eyrie to take Lord Robert from him, and go home having given him a year
+
+date: 303-9-8 to 303-10-12   where: Runestone; the High Hall of the Eyrie   who: Yohn Royce of Runestone (Bronze Yohn), Anya Waynwood, Symond Templeton, Horton Redfort, Gilwood Hunter, Benedar Belmore; Petyr Baelish, Lord Protector; Lyn Corbray; Nestor Royce; Sansa Stark (as Alayne); Robert Arryn
+outcome: The Lords Declarant leave Littlefinger as Lord Protector and give him a year to set the Vale in order before they judge him; he keeps Lord Robert at the Eyrie; no blood is shed (AFFC Sansa I).
+structure: After Lysa's death (303-7-15) Littlefinger ruled the Vale for her son. On 303-9-8 Bronze Yohn called the Vale's great lords to Runestone. Lady Anya Waynwood and Lords Templeton, Redfort, Hunter and Belmore swore with him to defend Lord Robert and to remove the Lord Protector; they called themselves the Lords Declarant (AFFC Sansa I).
+Littlefinger moved first. On 303-9-11 he made Lord Nestor Royce, Bronze Yohn's cousin and High Steward, hereditary keeper of the Gates of the Moon, and Nestor went home bound to him. On 303-10-10 he told Sansa the lords were coming up the mountain with swords and that she would pour their wine and smile (AFFC Sansa I).
+On 303-10-11 the Lords Declarant came to the Eyrie with their escorts. Bronze Yohn demanded that Lord Robert be fostered at Runestone. Ser Lyn Corbray, whom Littlefinger had quietly bought, drew his Valyrian sword Lady Forlorn in the High Hall, and the lords backed away from bloodshed. Littlefinger soothed each in turn, pleaded poverty and loyalty, and won a year to put the Vale in order before they judged him. Sansa watched how it was done (AFFC Sansa I).
+On 303-10-12 the lords went down the mountain to their own castles.
+aftermath: Littlefinger used the year, which ran out 304-10-11 with the passes shut and the reckoning put off, and the winter after it to tie Harrold Hardyng, Anya Waynwood's ward and Robert's heir, to Alayne (the tourney of the Winged Knights, 304-12). The Vale host he gathered came north under Sansa and Bronze Yohn in 305.
+refs: AFFC Sansa I

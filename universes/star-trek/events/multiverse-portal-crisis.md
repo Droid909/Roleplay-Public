@@ -1,0 +1,8 @@
+# Multiverse portal crisis
+type: event | src: canon | last: s0000 | tags: quantum-fissures, multiverse, anaximander, relga, starbase-80, cerritos
+one-line: quantum fissures spread through 2382 until a soliton-driven rift near the Klingon border is turned into a permanent portal to other realities
+
+date: 2382-4 to 2382-11-20 (LD 5.01–5.10)   where: Federation and Klingon space; a rift near the Klingon border; Starbase 80   who: the *Cerritos* under Carol Freeman; William Boimler's *Anaximander*; Lily Sloane's *Beagle*; Relga (d.); Ma'ah and Malor; Starfleet Command
+outcome: the rift stabilised as a permanent portal; Starbase 80 towed there as the base for exploring the multiverse, Freeman supervising; Relga's fleet given to Ma'ah.
+structure: From spring 2382 quantum fissures opened across Federation space, dropping ships and crews of other realities (a parallel *Cerritos*, a microscopic *Endeavour*, a purple *Enterprise*) and pulling ships through. The *Cerritos* sealed many and found them artificial. In other realities the *Anaximander* traced them to Lily Sloane's explorers, whose drive left twin rifts; a stolen *Beagle* exploded in a rift (2382-11-2), and William Boimler steered the resulting soliton wave into the prime universe. Starfleet sent the *Cerritos*. Relga, chasing Ma'ah, followed her into the possibility field around the rift, where matter took other possible forms; her crew became proto-Klingons and her ship was lost. Rutherford fed rift energy to the warp core, and the gluonic beam, widened on Malor's advice, turned the rift into a stable portal (2382-11-3).
+refs: LD 5.01, LD 5.03, LD 5.07, LD 5.09, LD 5.10

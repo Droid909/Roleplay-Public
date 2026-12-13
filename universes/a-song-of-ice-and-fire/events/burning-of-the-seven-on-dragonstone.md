@@ -1,0 +1,10 @@
+# The burning of the Seven on Dragonstone
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, dragonstone, rhllor, faith-of-the-seven, stannis-baratheon, melisandre, cressen, lightbringer, war-of-the-five-kings
+one-line: Melisandre burns the Seven on Dragonstone's shore and Stannis draws a burning sword from the pyre; the same day he sends the letter that names Joffrey a bastard
+
+date: 302-1-12 (canon: ACOK Davos I)   where: the shore below Dragonstone   who: Stannis Baratheon, Melisandre of Asshai, Queen Selyse, Ser Axell Florent and the queen's men; Davos Seaworth and his son Matthos; Maester Cressen (dead three days before)
+outcome: Stannis takes the red god as his own and claims the crown. His letter reaches every lord in the realm from 302-1-18 and spreads the truth of Cersei's children; most lords burn it or ignore it. The Seven's septon on Dragonstone and many of the old faith begin to resent the queen's men (canon: ACOK Davos I).
+structure: Stannis had left the capital for Dragonstone on 301-2-10 with Jon Arryn's secret, and since Ned's death had sat brooding on his island while Robb and Renly claimed crowns. Selyse brought him Melisandre, the red priestess. On 302-1-9 old Maester Cressen, set aside for her, poisoned a cup at the feast, drank from it himself and passed it to her; she drank unharmed and he died at the table while Patchface sang (canon: ACOK Prologue).
+On 302-1-12 the wooden Seven were pulled from the castle sept and heaped on the shore and burned. Melisandre named the fire the light of R'hllor; Stannis walked into the pyre and drew out a sword, burning red, that she called Lightbringer, the sword of Azor Ahai reborn. Axell Florent and the queen's men cheered (canon: ACOK Davos I).
+The same day Stannis wrote the letter that named Joffrey, Tommen and Myrcella the children of Jaime and Cersei and himself the rightful king. Davos counselled alliance with Robb or Renly and was not heard (canon: ACOK Davos I). The ravens flew on 302-1-18.
+refs: canon: ACOK Prologue; ACOK Davos I; GoT 2.01

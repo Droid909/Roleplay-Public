@@ -1,0 +1,11 @@
+# The exile of Jorah Mormont
+type: event | src: canon | last: s0000 | tags: event, meereen, slavers-bay, daenerys, jorah-mormont, barristan-selmy, exile, queensguard, varys
+one-line: After Meereen falls, Daenerys takes back Barristan Selmy into her Queensguard and sends Jorah Mormont into exile for spying on her for Varys
+
+date: 303-5-26 to 303-6-6   where: the camp before Meereen; the Great Pyramid of Meereen   who: Daenerys; Jorah Mormont; Barristan Selmy (once Arstan Whitebeard); Daario Naharis
+outcome: Barristan is forgiven and named to the Queensguard 303-6-5; Jorah is banished from Meereen on pain of death 303-6-6 and rides west alone; Daenerys forbids Daario to kill him and weeps for him afterward (ASOS Daenerys VI).
+structure: Before Meereen on 303-5-26 Jorah told Daenerys that the old squire Arstan Whitebeard was Ser Barristan Selmy, once Lord Commander of Robert's Kingsguard. Barristan owned it and answered that Jorah had informed on her to Varys in her first year in exile, in return for a royal pardon. Daenerys sent both men from her sight and gave them the most dangerous work of the siege: the band of picked Unsullied and freedmen that went in through the sewers by night (303-6-1) and armed the slaves (ASOS Daenerys V).
+Meereen fell on 303-6-2, and the masters were nailed up the next day (see the fall of Meereen). On 303-6-5 the two knights came before her in the Great Pyramid. Barristan knelt, asked pardon for the lie of his false name and was forgiven, and she named him to her Queensguard. Jorah would not beg: he said he had served her well since, that he loved her, and that she owed him pardon rather than he owed her contrition (ASOS Daenerys VI).
+On 303-6-6 she ordered him gone from the city by dawn, on pain of death if he returned. He rode out of the Great Pyramid's gate alone, heading west. Daario offered to follow him and kill him on the road, and she forbade it, then wept alone (ASOS Daenerys VI).
+aftermath: Jorah went west to Volantis and the Rhoyne, meaning to buy his way back into her favour with a gift; in 304-2 he seized Tyrion Lannister at Selhorys to bring to her. Jorah's informing was the treason for gold that the House of the Undying foretold.
+refs: ASOS Daenerys V, VI

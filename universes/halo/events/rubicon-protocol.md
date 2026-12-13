@@ -1,0 +1,8 @@
+# The Rubicon Protocol
+type: event | src: canon | last: s0000 | tags: zeta-halo, installation-07, rubicon-protocol, spartan-iv, guerrilla, banished, 2560
+one-line: With the last FOB gone, the surviving Spartans order every UNSC survivor on Zeta Halo to stop or slow the Banished by any means
+
+date: declared 2560-3-3; in force through 2560-6 (canon: Halo Infinite audio log Scattered 01; Halo: The Rubicon Protocol ch. 21)   where: Zeta Halo, the fragmented arcs and the Red Zone   who: Spartans Bertold Vettel, Vedrana Makovich, Theodore Sorel (who declare it), Bonita Stone, Nina Kovan, Tomas Horvath; Marines; unofficial squads: the boat crew, the Gravediggers, Hatetriox; later John-117
+outcome: No organised UNSC command survives, but the cells bleed the Banished: Stone steals and spoils the Conspectus data (4-26), the boat crew frees Pyre and sends the ring's coordinates home (5-14), Makovich and Sorel delay the Conservatory dig for three weeks. Most of its Spartans die. John-117 invokes it on 6-3 to wreck the leaderless Banished.
+structure: After the Reverie falls (2-2) survivors are hunted, tortured at the Tower and set to the Trials of Atriox; the Banished use stolen dog tags to lure them. On 3-3 Vettel, Makovich and Sorel, with a few dozen Marines, take up the order. Cells raid supply runners, towers and bridges, keep a word-of-mouth kill board, and hijack haulers (Jaide and Rosado at Annex Ridge). Vettel goes after Griffin at the Tower (4-29) and is lost; Makovich and Sorel die in the Conservatory (5-15).
+refs: Halo: The Rubicon Protocol; Halo Infinite Scattered logs; Halopedia Rubicon Protocol, Battle for Zeta Halo

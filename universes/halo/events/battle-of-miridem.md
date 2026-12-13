@@ -1,0 +1,8 @@
+# Battle of Miridem
+type: event | src: canon | last: s0000 | tags: miridem, inner-colonies, third-fleet-of-glorious-consequence, halsey, spartan-ii, glassing, 2544
+one-line: Two weeks of siege on Miridem end in its glassing; Sheila-065 dies and Halsey is captured, which leads to WARM BLANKET
+
+date: 2544-5-6 to 2544-5-22 (canon: Halopedia Battle of Miridem)   where: Miridem, Inner Colonies   who: Vice Admiral Berlin Tursk's fleet; Spartan-IIs on evacuation duty, Sheila-065 among them; M9 Wolverines; Dr Catherine Halsey; Supreme Commander Luro 'Taralumee's Third Fleet of Glorious Consequence; Major Thel 'Lodamee's battalion of nearly three thousand
+outcome: Miridem glassed; Sheila-065 killed; Halsey captured; 'Lodamee's battalion destroyed in his absence; the survivors scatter, some to Minister; Operation WARM BLANKET and then Operation IRON FIST follow.
+structure: The Third Fleet arrives in early May and besieges the world, killing nearly every evacuation ship before it clears the gravity well; Tursk's fleet and the ground forces hold for over two weeks. 5-18: Sheila escorts Halsey to the evacuation craft BL-9400493; 'Lodamee's battalion catches them and he kills Sheila; Halsey boards. Judging that she matters, 'Lodamee leaves his battalion with a small strike force and runs the craft down at the system's edge with an interceptor; all aboard but Halsey are killed. 5-22 the fleet glasses Miridem and leaves to meet the Fleets of Furious Retribution and Rigorous Prayer, held at Ascon by a magnetic anomaly. Tursk sends Lucius Jiron's prowler after it.
+refs: Halopedia Battle_of_Miridem, Thel 'Lodamee, Sheila-065

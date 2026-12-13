@@ -1,0 +1,11 @@
+# Ijvani — portrait
+type: dossier | src: canon | last: s0000 | tags: undead, chosen, azkerash, skeleton mage, portrait
+one-line: what Ijvani, the black-boned skeleton mage, is like to see, hear and travel with
+
+Ijvani is a skeleton, but not a white one and not a rotten one. Her bones shine black, coated in metal like iron, so that she weighs far more than her slight frame suggests, and runes of destruction carved into them glow along her limbs. In the hollow sockets of her grinning skull two golden flames burn, and they dim almost to nothing when her master names her failure. Most of the time none of this shows: she goes wrapped in a cloak spun from shadow that hides her from sight and blows alike, and what people see is a dark shadow of no clear shape with a staff in its hand. (3.22 L, 4.18, 4.31, 4.49)
+
+Her voice is the first thing that unsettles anyone who hears it, a wet, hollow whisper, hissing and echoing, recognisably a woman's. She can wear another face entirely: for days in Liscor she was a quiet, purple-scaled Drake mage at a Gnoll hero's side, polite under questioning, and only Pisces, shaking her hand, felt something wrong. The mask slipped at table, where food went straight through her and she teleported it outside, and at the inn's bone steak, which she loved. (3.22 L, 4.28, 4.29)
+
+She is vain, dry and sharper than her companion. She calls herself the greatest skeleton ever to walk the earth, because her master made her so, and she needles Venitra freely: told Venitra they were lost, pointed one way to Liscor, then admitted she had lied and pointed the other. She knows her limits and says them: she needs a quarry to track by magic and cannot read a map, and Kerash should have come instead. When Venitra killed Brunkr she called it unnecessary, then cleaned up after her. When Venitra brooded that their master had lost at chess twice, Ijvani pointed out that he had won once. (4.11, 4.18, 4.28)
+
+Under her master's eye she is entirely his. Az'kerash speaks and acts through her, plays chess with her hands, and when he rebukes her she trembles before him. In a fight she is a battery of destruction, all lightning, fire, stone and runes, without regard for the sleepers in the houses she burns. (4.28, 4.30, 4.31)

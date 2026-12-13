@@ -1,0 +1,8 @@
+# Battle of New Romulus (2410)
+type: event | src: canon | last: s0000 | tags: iconian-war, new-romulus, starbase-234, lae-nas-iii, heralds, romulan-republic
+one-line: the Iconian War's opening day: Heralds strike New Romulus and destroy Starbase 234 and the Preserver archive; the Alliance loses a quarter of its fleet
+
+date: 2410-4-16 to 2410-4-18 (STO: Blood of Ancients)   where: New Romulus (Dewa system); Starbase 234; Lae'nas III   who: the Heralds, T'Ket, M'Tara; the Alliance under Kagran, Tom Paris's *Mercury*, Kererek, D'Tan
+outcome: New Romulus held; Starbase 234 destroyed after evacuation; the Preserver archive destroyed; a quarter of the Alliance fleet lost
+structure: The Alliance war council on Earth Spacedock names Kagran its leader against the Iconians; mid-meeting Herald fleets come out of gateways at New Romulus and Starbase 234, the station standing between the Iconians and the Republic's capital. The bulk of the fleet goes to New Romulus under Tom Paris; the rest to Starbase 234, which breaks the first wave, evacuates its civilians in the second and is boarded through gateways and destroyed in the third. On New Romulus Heralds take most of the capital; Allied ground forces retake the Isha Forest, the Hwael Ruins and the ruined temple, and T'Ket kills a group of Republic officers with one blow. An Allied admiral follows Heralds through the planet's gateway to Lae'nas III (4-17), where M'Tara kills a woken Preserver and a dreadnought levels the archive. The Heralds withdraw; at the Republic flotilla Kererek tells the leaders the war may not be won but will be fought (4-18).
+refs: STO: Blood of Ancients; timeline_sto-iconian-war_2410.md; events/iconian-war.md

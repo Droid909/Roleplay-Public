@@ -1,0 +1,8 @@
+# Destruction of the Eye of Palpatine
+type: event | src: canon | last: s0000 | tags: belsavis, pzob, eye-of-palpatine, callista, roganda-ismaren, new-republic-era
+one-line: Luke, trapped aboard a dreadnought woken after thirty years, frees its captives; Cray Mingla and Nichos Marr destroy it short of Belsavis, and Callista lives again in Cray's body, 12 ABY
+
+date: 12-3-3   where: the Pzob asteroid field; the Belsavis system; Plawal   who: Luke, Cray Mingla (dies), Nichos Marr (destroyed), C-3PO, Triv Pothman, Callista; Han, Leia, Chewbacca; Roganda and Irek Ismaren
+outcome: the Eye destroyed before it could burn the hidden Jedi citadel on Belsavis; Callista reborn without the Force; the Ismarens' plot with the Ancient Houses broken
+structure: The Eye of Palpatine, a dreadnought built to wipe out Jedi refuges, was stopped in the Moonflower Nebula on -18-11-30 by the Altisian Jedi Callista and Geith Eris; Geith died and Callista's mind lodged in its gunnery computers (events/sabotage-of-the-eye-of-palpatine.md). Irek Ismaren woke it. Its ruling mind, the Will, kept the old orders and gathered a "boarding party" of conditioned Gamorreans, Jawas, Talz, Kitonak and Tuskens. Luke, crash-landed off Pzob with Cray and Nichos (12-2-16), woke aboard (12-2-17), kept his mind, met Callista (12-2-23), and organised the captives' escape in transports while Jawas stripped the ship. On Belsavis Leia recognised Roganda in Plawal (12-2-26) and drove the conspirators off. Cray, accepting that the droid Nichos was only a copy, stayed aboard with him and destroyed the Eye; her body went to Callista (canon: Children of the Jedi; Jedipedia Palpatines_Auge).
+refs: Children of the Jedi; timeline_new-republic_12-15.md

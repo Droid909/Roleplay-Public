@@ -1,0 +1,9 @@
+# Brienne and the Hound
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, vale, bloody-gate, duel, brienne-of-tarth, sandor-clegane, arya, podrick
+one-line: Brienne of Tarth finds Arya with the Hound in the Vale foothills, fights him for her and leaves him broken on the slope; Arya slips away from both
+
+date: 300-9-9 to 300-9-10 (canon: GoT 4.10)   where: the foothills of the Mountains of the Moon near the Bloody Gate   who: Brienne of Tarth, Podrick Payne; Sandor Clegane; Arya Stark
+outcome: The Hound is left with his leg broken, his ear bitten off and his old bite festering; Arya takes his silver and leaves him to die (300-9-10); Brienne loses Arya; Arya walks to the coast and buys passage to Braavos with Jaqen's coin. On 300-9-11 Brother Ray finds the Hound and nurses him back (canon: GoT 4.10, 6.07).
+structure: Brienne had sworn to Catelyn to bring her daughters home, and Jaime had given her the sword Oathkeeper and sent her after Sansa. Hot Pie told her on 300-7-15 that Arya lived and rode with the Hound, and she and Pod turned for the Vale. The Hound had brought Arya to the Bloody Gate to sell her to Lysa only to find Lysa dead, and turned away to wander the foothills with a wound festering in his neck (canon: GoT 4.07, 4.08).
+On 300-9-9 Brienne came on Arya alone near the rocks. Pod knew the Hound. Brienne told Arya she served her mother and asked her to come; the Hound would not give her up, and Arya would not choose. Brienne and the Hound fought on the hillside, sword against sword and then with hands and rocks; she bit off his ear and knocked him over a ledge, where he lay with his leg broken. When Brienne looked for Arya she was gone, hidden among the rocks. Next day Arya found him and he begged her to kill him; she took his silver and walked away (canon: GoT 4.10).
+refs: canon: GoT 4.07, 4.08, 4.10, 6.07

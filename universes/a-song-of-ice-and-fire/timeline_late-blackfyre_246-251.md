@@ -1,0 +1,201 @@
+# Timeline — Game of Thrones: Aegon V and the dragon eggs (246–251 AC)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, blackfyre, aegon-v, duncan-the-tall, jenny-of-oldstones, storms-end, reforms, timeline
+Anchor: see timeline.md (years AC, Y-M-D). Covers 246-1 to 251-12: Steffon Baratheon's birth (246), Barristan the Bold unmasked at Blackhaven (247), the Laughing Storm's death (247), Aegon V's turn to dragon lore and the pyromancers' first failed egg (248), Summerhall rebuilt as the summer court, Bloodraven's Watch dwindling, Luthor Tyrell and Olenna wed (251). Every moon has at least two dated events besides the State lines, most weeks one; State lines at moons 1, 4, 7 and 10. The era opens in timeline_blackfyre.md (196); shared ground in systems/targaryen-age.md.
+Before: timeline_late-blackfyre_240-245.md (240 to 245). After: timeline_late-blackfyre_252-256.md (252 to 256).
+Sides: the crown (Aegon V, his Kingsguard under Ser Duncan the Tall, the smallfolk who love him) against the great lords who guard their old rights; the Blackfyre exiles and the Golden Company across the Narrow Sea against both.
+Seasons: winter to 246-9; spring 246-10 to 249-12; summer 250-1 onward.
+Travel used here: King's Landing to Storm's End 10 days for a lord's party, 3 by sea; King's Landing to Riverrun 18 days; Riverrun to Oldstones 5 days; King's Landing to Summerhall 13 days; King's Landing to Highgarden 18 days; King's Landing to Castle Black some 40 days by the kingsroad; Tyrosh to Storm's End 4 days by sea.
+Format: `- Y-M-D | event | where | who | src`
+
+## 246 AC
+- 246-1-1 | State, the realm: winter; storms close Blackwater Bay; no tourneys; lords snowed in and quiet; the king at his books in his solar, reading Valyrian | the realm | Aegon V | —
+- 246-1-10 | Rhaelle near her time at Storm's End | Storm's End | Rhaelle | —
+- 246-1-24 | Winter's second year; Aegon V rides Flea Bottom and sees the hunger himself | King's Landing | Aegon V | —
+- 246-2-14 | Steffon Baratheon is born at Storm's End to Ormund, heir of Storm's End, and Princess Rhaelle | Storm's End | Steffon, Ormund Baratheon, Rhaelle | TWOIAF
+- 246-2-28 | Steffon's naming; Ser Duncan the Tall rides to Storm's End for it | Storm's End | Steffon, Dunk | —
+- 246-3-15 | Ser Duncan the Tall leads two Kingsguard and a hundred gold cloaks against outlaws in the Kingswood and hangs thirty | the Kingswood | Dunk | —
+- 246-3-29 | Aegon V's justices are given back half their circuit on Ormund's word | the Red Keep | Aegon V, Ormund Baratheon | —
+- 246-4-1 | State, the realm: winter thinning; roads open south of the Neck; the Golden Company fighting for Volantis on the Rhoyne | the realm | — | —
+- 246-4-12 | Lord Tytos lends Lord Reyne of Castamere another thousand dragons and asks for nothing in writing | Casterly Rock | Tytos | —
+- 246-4-26 | The Golden Company buys ships in Tyrosh; Maelys sails in the first | Tyrosh | Maelys | —
+- 246-5-11 | Aegon V tries his forest-preserve tax again; the council and the great lords' letters refuse it | the Red Keep | Aegon V | —
+- 246-5-25 | Shaera nurses Jaehaerys on Dragonstone; Aerys, two, plays with a dragon's skull | Dragonstone | Shaera, Jaehaerys, Aerys | —
+- 246-6-18 | Prince Jaehaerys is down with a chest fever for a moon on Dragonstone and comes up from it weaker | Dragonstone | Jaehaerys | —
+- 246-6-29 | Prince Duncan and Jenny winter at Summerhall's half-built works | Summerhall | Duncan the Small, Jenny | —
+- 246-7-1 | State, the realm: the cold breaking; lords hunting again; the Wall quiet; Storm's End feasting its new heir | the realm | — | —
+- 246-7-13 | Aegon V's council refuses the forest tax again; the king says he is tired | the Red Keep | Aegon V | —
+- 246-7-27 | Ser Duncan the Tall is sixty; the Kingsguard give him a cake | the Red Keep | Dunk | —
+- 246-8-19 | Bloodraven's ravens warn of Blackfyre agents buying swords in Tyrosh; the king doubles the watch on the Narrow Sea coasts | Castle Black; the Red Keep | Bloodraven, Aegon V | —
+- 246-8-31 | The Golden Company fights in Tyroshi pay | the Disputed Lands | Maelys | —
+- 246-9-14 | The king orders new works at Summerhall, the castle where he was born, to make it the court's summer seat | Summerhall | Aegon V | —
+- 246-9-28 | White ravens fly: spring | Oldtown | — | —
+- 246-10-1 | State, the realm: white ravens: spring; the Reach plants; Prince Duncan and Jenny overseeing the masons at Summerhall | the realm | Duncan the Small, Jenny | —
+- 246-10-12 | Aegon V rides to Summerhall to see the works | Summerhall | Aegon V | —
+- 246-10-26 | Summerhall's new hall is framed; Aegon walks its stones with Ser Duncan | Summerhall | Aegon V, Dunk | —
+- 246-11-12 | A spring tourney at Bitterbridge; Prince Duncan wins it | Bitterbridge | Duncan the Small | —
+- 246-11-26 | Bloodraven's Watch sends rangers north again after the winter | Castle Black | Bloodraven | —
+- 246-12-8 | Aegon V names Barristan Selmy's father to the Marcher watch on the Boneway | Harvest Hall | Aegon V, Barristan Selmy | —
+- 246-12-16 | The court keeps the year's end at Summerhall | Summerhall | Aegon V | —
+
+## 247 AC
+- 247-1-1 | State, the realm: spring; the realm at peace; the king's hair white at 47, Ser Duncan grey at 61; the Stormlands and Riverlands loyal; the Reach and the West going their own way | the realm | Aegon V, Dunk | —
+- 247-1-1 | Gregor Forrester born at Ironrath, son of Lord Thorren Forrester | Ironrath | Gregor Forrester, Thorren Forrester | —
+- 247-1-10 | Aegon V plans a progress through the Marches; the Marcher lords are glad | the Red Keep | Aegon V | —
+- 247-1-24 | Prince Duncan and Jenny ride ahead to Summerhall | Summerhall | Duncan the Small, Jenny | —
+- 247-2-17 | Aegon V rides a progress through the Dornish Marches with Prince Duncan and the Kingsguard | the Dornish Marches | Aegon V, Duncan the Small, Dunk | —
+- 247-2-28 | Aegon V's progress at Nightsong; Lord Caron feasts him | Nightsong | Aegon V | —
+- 247-3-10 | Aegon V's progress at Harvest Hall; Barristan, ten, steals into the armoury | Harvest Hall | Aegon V, Barristan Selmy | —
+- 247-3-20 | Tourney at Blackhaven for the king: Barristan Selmy, 10, rides as a mystery knight in borrowed armour; Prince Duncan unhorses and unmasks him, and the boy is called Barristan the Bold | Blackhaven | Barristan Selmy, Duncan the Small, Aegon V | TWOIAF
+- 247-3-31 | Aegon V's progress at Blackhaven; Barristan is sent home with his helm | Blackhaven | Aegon V, Barristan Selmy | —
+- 247-4-1 | State, the realm: spring rains; good planting; the Golden Company in Myr; the Wall short of four hundred men | the realm | — | —
+- 247-4-14 | Aegon V's progress at Summerhall; the court plays in the half-built halls | Summerhall | Aegon V | —
+- 247-4-28 | Aegon V's progress home along the Kingsroad | the Kingsroad | Aegon V | —
+- 247-5-8 | Lord Lyonel Baratheon, the Laughing Storm, dies at Storm's End; Ormund is lord and Rhaelle his lady | Storm's End | Lyonel Baratheon, Ormund Baratheon, Rhaelle | —
+- 247-5-22 | Rhaelle and Ormund lay Lyonel in the crypts; Ormund is Lord of Storm's End | Storm's End | Rhaelle, Ormund Baratheon | —
+- 247-6-14 | Ser Duncan the Tall rides to Storm's End to see his old friend into the crypts | Storm's End | Dunk | —
+- 247-6-28 | Ser Duncan the Tall comes home from Storm's End quiet | the Red Keep | Dunk | —
+- 247-7-1 | State, the realm: high spring; trade flows through the Stepstones; the Wall's rangers find ice on the Milkwater at midsummer | the realm | — | —
+- 247-7-12 | The Golden Company in Tyroshi pay against Lys | the Disputed Lands | Maelys | —
+- 247-7-26 | Aegon V reads in the library at night, as his uncle Aerys did; the court notices | the Red Keep | Aegon V | —
+- 247-8-23 | Ser Duncan the Tall tells the king he does not like pyromancers | the Red Keep | Dunk, Aegon V | —
+- 247-8-30 | Aegon V calls pyromancers of the Alchemists' Guild to the Red Keep to tell him what they know of dragon eggs | the Red Keep | Aegon V | —
+- 247-9-15 | Bloodraven writes that the cold beyond the Wall is moving south a little each year | Castle Black | Bloodraven | —
+- 247-9-29 | Aegon V asks Maester Aemon by raven what he knows of dragon eggs; Aemon answers carefully | Castle Black | Aegon V, Aemon | —
+- 247-10-1 | State, the realm: harvest good; the lords prosper and stop quarrelling with the king, who has stopped pressing them | the realm | — | —
+- 247-10-13 | Prince Daeron, nineteen, refuses a marriage the queen proposes | the Red Keep | Daeron, Betha | —
+- 247-10-27 | Tywin, five, at Casterly Rock sees his father laughed at and does not laugh | Casterly Rock | Tywin, Tytos | —
+- 247-11-22 | Lords of the Westerlands mock Lord Tytos to his face at a Lannisport feast; he laughs with them | Lannisport | Tytos | —
+- 247-11-30 | The pyromancers are given a hall below the Red Keep for their work | the Red Keep | Aegon V | —
+- 247-12-14 | The king has maesters translate the Valyrian scrolls on dragons from the Red Keep's library | the Red Keep | Aegon V | —
+- 247-12-28 | The court keeps the year's end; the king talks of dragons at table | the Red Keep | Aegon V | —
+
+## 248 AC
+- 248-1-1 | State, the realm: spring; the treasury full; the realm at peace; Duncan and Jenny at Summerhall; Jaehaerys and Shaera on Dragonstone | the realm | — | —
+- 248-1-11 | The pyromancers ask for a dragon egg to try; Aegon V gives them one | the Red Keep | Aegon V | —
+- 248-1-25 | Ser Duncan the Tall tells the king the pyromancers are fools; the king laughs | the Red Keep | Dunk, Aegon V | —
+- 248-2-14 | The king hunts in the Kingswood with Ser Duncan the Tall, the two of them sleeping out under the trees as on the road | the Kingswood | Aegon V, Dunk | —
+- 248-2-28 | Aegon V and Ser Duncan come home from the Kingswood; the king is cheerful | the Red Keep | Aegon V, Dunk | —
+- 248-3-10 | In the Alchemists' Guildhall the pyromancers try to wake a dragon egg in a hearth of wildfire; the shell cracks, and it is dead stone | King's Landing | Aegon V | —
+- 248-3-24 | Aegon V grieves the dead egg and orders the pyromancers to keep trying | the Red Keep | Aegon V | —
+- 248-4-1 | State, the realm: spring; good planting; Dorne trading; the West lax under Tytos | the realm | — | —
+- 248-4-14 | Prince Duncan and Jenny ride to Summerhall to live | Summerhall | Duncan the Small, Jenny | —
+- 248-4-28 | Bloodraven writes to the king that the Watch's ranks are fewer than a thousand | Castle Black | Bloodraven | —
+- 248-5-13 | Duncan and Jenny make Summerhall their home; singers come from across the Marches | Summerhall | Duncan the Small, Jenny | —
+- 248-5-27 | Summerhall's singers' hall is opened with a feast; the Marcher lords come | Summerhall | Duncan the Small, Jenny | —
+- 248-6-7 | Barristan, eleven, squires for a Marcher knight at a tourney at Stonehelm | Stonehelm | Barristan Selmy | —
+- 248-6-21 | The Golden Company fights for Lys in the Disputed Lands; Maelys, 17, kills his first man | the Disputed Lands | Maelys | —
+- 248-7-1 | State, the realm: high spring; the harvest promises well; the Wall restocked | the realm | — | —
+- 248-7-12 | The king's council asks for money for the royal fleet; there is none | the Red Keep | Aegon V | —
+- 248-7-26 | The Golden Company takes a Lysene contract | Lys | Maelys | —
+- 248-8-16 | A tourney at Harrenhal; Ser Duncan the Tall serves as judge | Harrenhal | Dunk | —
+- 248-8-30 | Ser Duncan the Tall judges Harrenhal's lists and unhorses no one | Harrenhal | Dunk | —
+- 248-9-12 | Aerys, 4, and Rhaella, 3, brought to court for the first time; Aerys bites a page | the Red Keep | Aerys, Rhaella | —
+- 248-9-26 | Shaera and Jaehaerys bring the children to court for the winter; Aerys plays with fire in a hearth | the Red Keep | Shaera, Jaehaerys, Aerys | —
+- 248-10-1 | State, the realm: a gentle autumn rain over the spring harvest; the Reach's barns full; the Golden Company in Lysene pay | the realm | — | —
+- 248-10-12 | The pyromancers ask for more gold; Aegon V gives it | the Red Keep | Aegon V | —
+- 248-10-26 | Bloodraven's First Ranger is lost beyond the Wall | beyond the Wall | Bloodraven | —
+- 248-11-8 | Bloodraven names a new First Ranger after the last is lost beyond the Wall | Castle Black | Bloodraven | —
+- 248-11-22 | Bloodraven's new First Ranger leads forty men north | beyond the Wall | Bloodraven | —
+- 248-12-6 | Prince Daeron goes back to Oldtown | Oldtown | Daeron | —
+- 248-12-18 | The court keeps the year's end in King's Landing | King's Landing | Aegon V | —
+
+## 249 AC
+- 249-1-1 | State, the realm: spring; the king 49 and tired of fighting his lords; the crownlands and the Stormlands loyal; Riverrun and Highgarden correct and cold; Casterly Rock lax under Tytos; Dorne trading; Bloodraven's Watch holding with too few men | the realm | Aegon V, Tytos, Bloodraven | —
+- 249-1-1 | State, across the sea: the Golden Company in Lysene pay in the Disputed Lands; Maelys Blackfyre, 18, the biggest man in the company, with a second small head the size of a fist growing from his neck | the Disputed Lands | Maelys | TWOIAF: Maelys I Blackfyre
+- 249-1-12 | Aegon V keeps the winter court thin; the queen asks him to rest | the Red Keep | Aegon V, Betha | —
+- 249-1-26 | Bloodraven's new First Ranger comes home with half his men and tales of empty villages | Castle Black | Bloodraven | —
+- 249-2-16 | Aegon V rides with the court to Summerhall for the spring; the new hall is roofed | Summerhall | Aegon V, Duncan the Small, Jenny | —
+- 249-2-27 | Ser Duncan the Tall rides ahead to Summerhall to ready it for the court | Summerhall | Dunk | —
+- 249-3-7 | Jenny's singers play the court into Summerhall's new hall for the first time | Summerhall | Jenny, Duncan the Small | —
+- 249-3-21 | Ser Duncan the Tall breaks up a brawl between Jenny's singers and a Fell knight who calls her a witch | Summerhall | Dunk, Jenny | —
+- 249-3-28 | Aegon V shows Summerhall's new cellars to his pyromancers | Summerhall | Aegon V | —
+- 249-4-1 | State, the realm: spring rains; good planting in the Reach; the Marches quiet; the Narrow Sea open | the realm | — | —
+- 249-4-13 | Barristan, twelve, rides in the squires' mêlée at Summerhall and is knocked down by a Dondarrion squire twice his weight | Summerhall | Barristan Selmy | —
+- 249-4-27 | Lord Ormund Baratheon brings Steffon, 3, to Summerhall to meet his grandfather the king | Summerhall | Ormund Baratheon, Steffon, Rhaelle, Aegon V | —
+- 249-5-5 | Lord Ormund and Rhaelle ride home to Storm's End with Steffon | Storm's End | Ormund Baratheon, Rhaelle, Steffon | —
+- 249-5-19 | The court returns to King's Landing | King's Landing | Aegon V | —
+- 249-5-28 | The Golden Company's captain-general takes Lysene pay; Maelys, eighteen, commands a hundred | the Disputed Lands | Maelys | —
+- 249-6-11 | Tytos Lannister lends the crown gold to buy Pentoshi grain against a lean year; the lords of the West grumble at the waste | Casterly Rock | Tytos | —
+- 249-6-25 | Aegon V asks Tytos's grain fleet to sail to Oldtown first; Tytos agrees to everything | the Red Keep | Aegon V, Tytos | —
+- 249-7-1 | State, the realm: the spring harvest in; the West's bannermen borrowing from the Rock and paying nothing; the Wall's rangers find a free folk village emptied, its people gone north | the realm | Bloodraven | —
+- 249-7-10 | Ser Duncan the Tall teaches Aerys, five, to hold a wooden sword; Aerys cries when he is struck | the Red Keep | Dunk, Aerys | —
+- 249-7-24 | Prince Daeron, 21, refuses a second match the queen proposes; he keeps company with his sworn shield and goes nowhere without him | the Red Keep | Daeron, Betha | —
+- 249-8-13 | The Golden Company sacks a Disputed Lands town for Lys; Maelys leads the storm of the gate | the Disputed Lands | Maelys | —
+- 249-8-28 | Aegon V gives Prince Daeron a ship of his own; Daeron sails it to Oldtown with his sworn shield | Oldtown | Aegon V, Daeron | —
+- 249-9-9 | The king's circuit justices make their twelfth year's circuit; they ride with fewer knights and lords ignore them more | the realm | — | —
+- 249-9-23 | Bloodraven's rangers find a free folk village dead in the snow with blue eyes | beyond the Wall | Bloodraven | —
+- 249-10-1 | State, the realm: spring's last moons; full barns; Dorne sends envoys to court; snow already at Castle Black | the realm | — | —
+- 249-10-15 | Aegon V asks his maesters for the Valyrian scroll on dragon wakening again | the Red Keep | Aegon V | —
+- 249-10-30 | Aerys, 5, and Rhaella, 4, are brought to live at the Red Keep with their parents | the Red Keep | Aerys, Rhaella, Jaehaerys, Shaera | —
+- 249-11-7 | Rhaella, four, cries for her mother on her first night in the Red Keep | the Red Keep | Rhaella | —
+- 249-11-21 | Bloodraven takes sixty brothers to Hardhome to trade for furs and finds it abandoned | Hardhome | Bloodraven | —
+- 249-12-5 | Bloodraven comes back from Hardhome and writes to the king that the free folk have gone north and not south | Castle Black | Bloodraven, Aegon V | —
+- 249-12-17 | The court keeps the year's end in the Red Keep | the Red Keep | Aegon V | —
+
+## 250 AC
+- 250-1-1 | State, the realm: white ravens: summer; the Reach and Riverlands planting double; the Stormlands loyal under Ormund; the West slack; the Golden Company in Myr | the realm | Ormund Baratheon | —
+- 250-1-13 | Aegon V asks Ormund to plan his fiftieth name day tourney | the Red Keep | Aegon V, Ormund Baratheon | —
+- 250-1-27 | Barristan, thirteen, rides to King's Landing to squire in the lists | King's Landing | Barristan Selmy | —
+- 250-2-13 | Aegon V marks his fiftieth name day with a tourney in King's Landing; Ser Duncan the Tall rides in the mêlée at 64 and is the last man horsed | King's Landing | Aegon V, Dunk | —
+- 250-2-27 | After the tourney Aegon V gives his knights a feast of hedge knight's food, salt beef and hard bread | the Red Keep | Aegon V, Dunk | —
+- 250-3-12 | The Golden Company in Myrish pay against Lys; Maelys takes a Lysene standard | the Disputed Lands | Maelys | —
+- 250-3-14 | Prince Duncan and Jenny go to Oldstones for the spring and stay three moons | Oldstones | Duncan the Small, Jenny | —
+- 250-3-26 | Prince Duncan wins a tourney at Duskendale; Jenny's favour on his arm | Duskendale | Duncan the Small, Jenny | —
+- 250-4-1 | State, the realm: summer; trade booming through the Stepstones; Highgarden hosts a great tourney; the Wall quiet | the realm | — | —
+- 250-4-9 | Highgarden's great summer tourney; Luthor Tyrell wins the mêlée with his mace | Highgarden | Luthor Tyrell | —
+- 250-4-25 | Tourney at Highgarden for Olenna Redwyne's coming of age; she is 16, sharp-tongued, and frightens her betrothed Luthor Tyrell | Highgarden | Luthor Tyrell, Olenna Redwyne | —
+- 250-4-30 | Aegon V names new justices; there are four of them | the Red Keep | Aegon V | —
+- 250-5-21 | Aerys, six, pushes Rhaella in the Red Keep's fountain; Ser Duncan pulls her out | the Red Keep | Aerys, Rhaella, Dunk | —
+- 250-5-22 | Maelys Blackfyre, 19, beats three knights of the Golden Company in a single afternoon in the training yard; the company begins to call him its prince | the Disputed Lands | Maelys | —
+- 250-6-11 | Tywin, eight, at the Rock tells his father's steward the gold is gone; the steward laughs | Casterly Rock | Tywin | —
+- 250-6-18 | The king's council lets the circuit justices' commissions lapse in the Reach | the Red Keep | Aegon V | —
+- 250-6-25 | Bloodraven's rangers bring the king a white-eyed head in a jar of salt | Castle Black | Bloodraven | —
+- 250-7-1 | State, the realm: summer heat; a great harvest; the realm's granaries full; Lord Tytos's debts grow | the realm | Tytos | —
+- 250-7-16 | Aegon V shows the jar to his council; they say a sickness of the north | the Red Keep | Aegon V | —
+- 250-7-29 | Duncan and Jenny come back to court; Jenny brings her dwarf friend of the woods again | the Red Keep | Duncan the Small, Jenny, the Ghost of High Heart | —
+- 250-7-30 | The Golden Company's captain-general dies in Myr; a Myrish captain is chosen | Myr | — | —
+- 250-8-20 | Summer heat in King's Landing; the court goes to Summerhall | Summerhall | Aegon V | —
+- 250-8-23 | Ser Duncan the Tall inspects Summerhall's new walls for the king | Summerhall | Dunk | —
+- 250-9-15 | A raven from Castle Black: Bloodraven asks for five hundred men; the king sends two hundred | Castle Black | Bloodraven, Aegon V | —
+- 250-9-17 | Aegon V talks with Jenny's woods witch at Summerhall all night; Ser Duncan stands at the door | Summerhall | Aegon V, the Ghost of High Heart, Dunk | —
+- 250-10-1 | State, the realm: high summer; a great harvest gathered; Dorne and the Reach at peace on the Marches; the Golden Company encamped in the Disputed Lands | the realm | — | —
+- 250-10-8 | The court comes back from Summerhall | the Kingsroad | Aegon V | —
+- 250-10-24 | Prince Jaehaerys falls ill again with fever; he rises after a moon, thinner | the Red Keep | Jaehaerys | —
+- 250-10-29 | Barristan, thirteen, squires for Lord Swann's son at Stonehelm | Stonehelm | Barristan Selmy | —
+- 250-11-17 | Tywin Lannister, 8, already reads his grandfather's ledgers and is ashamed of his father's debts | Casterly Rock | Tywin, Tytos | —
+- 250-11-19 | Prince Daeron comes home from Oldtown for the year's end | the Red Keep | Daeron | —
+- 250-12-10 | Bloodraven writes that he means to range himself in the spring after next | Castle Black | Bloodraven | —
+- 250-12-20 | The court keeps the year's end at Summerhall | Summerhall | Aegon V | —
+- 250-12-24 | The court keeps the year's end; Aegon V tired | the Red Keep | Aegon V | —
+
+## 251 AC
+- 251-1-1 | State, the realm: summer; the king at peace with his lords by giving up what they hated; the Golden Company in Myrish pay; the Wall manned at a third of its strength | the realm | — | —
+- 251-1-13 | Aegon V keeps the winter court; Ormund holds the council in his absence | the Red Keep | Aegon V, Ormund Baratheon | —
+- 251-1-27 | Olenna Redwyne, seventeen, rides from the Arbor for her wedding | the Arbor | Olenna Redwyne | —
+- 251-2-17 | Barristan Selmy, 14, squires for a Marcher knight and wins the squires' mêlée at a tourney at Stonehelm | Stonehelm | Barristan Selmy | —
+- 251-2-28 | Barristan wins the squires' tilts at Stonehelm; Lord Swann gives him a horse | Stonehelm | Barristan Selmy | —
+- 251-3-12 | Steffon, five, is given Aerys's old pony and rides it into the sept | the Red Keep | Steffon | —
+- 251-3-26 | Steffon Baratheon, 5, is sent to court to be raised with Aerys | the Red Keep | Steffon, Aerys | —
+- 251-4-1 | State, the realm: high summer; a drought in Dorne; the Reach prosperous; the Stepstones busy | the realm | — | —
+- 251-4-12 | Luthor Tyrell weds Olenna Redwyne at Highgarden; the king sends gold plate and does not come | Highgarden | Luthor Tyrell, Olenna Redwyne | —
+- 251-4-19 | Aegon V receives Dornish envoys asking grain; he sends it | the Red Keep | Aegon V | —
+- 251-4-26 | At the Highgarden wedding Olenna tells Luthor's mother she is in charge now; she is | Highgarden | Olenna Redwyne, Luthor Tyrell | —
+- 251-5-10 | Ser Duncan the Tall sets out north for the Wall | the Kingsroad | Dunk | —
+- 251-5-30 | Ser Duncan the Tall goes north with letters for his brother at the Wall from the king, and visits Bloodraven and Aemon at Castle Black | Castle Black | Dunk, Bloodraven, Aemon | —
+- 251-6-11 | Ser Duncan, Bloodraven and Maester Aemon sit together at Castle Black, the three men who knew Ashford | Castle Black | Dunk, Bloodraven, Aemon | —
+- 251-6-25 | Bloodraven shows Ser Duncan the Wall from the top and speaks of a ranging he means to make himself | Castle Black | Bloodraven, Dunk | —
+- 251-7-1 | State, the realm: harvest heavy; the realm calm; the Wall uneasy | the realm | — | —
+- 251-7-3 | Ser Duncan rides south from Castle Black with a letter for the king; Bloodraven does not say goodbye | Castle Black | Dunk, Bloodraven | —
+- 251-7-17 | Ser Duncan returns south | the kingsroad | Dunk | —
+- 251-7-31 | Aegon V reads Bloodraven's letter and puts it with the other | the Red Keep | Aegon V | —
+- 251-8-14 | Ser Duncan the Tall comes home to King's Landing | the Red Keep | Dunk | —
+- 251-8-28 | The king opens the Red Keep's yard to petitioners every fortnight, as he did in his first years | the Red Keep | Aegon V | —
+- 251-9-12 | The Golden Company's captain-general falls in battle in the Disputed Lands; Maelys commands the survivors back to the camp | the Disputed Lands | Maelys | —
+- 251-9-26 | Barristan, fourteen, rides in the Stonehelm mêlée and breaks a lance on a knight | Stonehelm | Barristan Selmy | —
+- 251-10-1 | State, the realm: summer's height; Dorne fed; harvests in; the Golden Company electing a new captain | the realm | — | —
+- 251-10-8 | Maelys refuses to bow to the new captain-general and is beaten for it; he does not fall down | the Disputed Lands | Maelys | —
+- 251-10-22 | The Golden Company elects a Lysene captain over Maelys's head; Maelys bides his time | the Disputed Lands | Maelys | —
+- 251-11-13 | Prince Daeron goes to Oldtown to study at the Citadel | Oldtown | Daeron | —
+- 251-11-27 | Aerys, seven, and Steffon fight with sticks in the yard; Ser Duncan lets them | the Red Keep | Aerys, Steffon, Dunk | —
+- 251-12-10 | Prince Duncan and Jenny keep the year's end at Summerhall | Summerhall | Duncan the Small, Jenny | —
+- 251-12-19 | The court keeps the year's end in the Red Keep | the Red Keep | Aegon V | —

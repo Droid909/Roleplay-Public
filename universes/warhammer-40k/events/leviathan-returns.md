@@ -1,0 +1,8 @@
+# Leviathan returns
+type: event | src: canon | last: s0000 | tags: leviathan, tyranids, hive-fleet, imperium-sanctus, ultramar, blood-angels, dark-angels, 41111, 41112
+one-line: Hive Fleet Leviathan rises again from below the galactic plane and breaks worlds across the Imperium
+
+date: 41111-1-1 to 41112-12-31 (canon: Leviathan)   where: Segmentum Tempestus, Ultima, Ultramar's rim, Imperium Nihilus   who: Hive Fleet Leviathan; Guilliman; Dante; the Lion; the Ultramarines, Blood Angels and Dark Angels
+outcome: The war continues at 41112's end.
+structure: Return (41111-1): Leviathan rises from below the galactic plane again, not in tendrils but in a single vast sweep, its Shadow in the Warp blotting out astropathy and Navigators' sight ahead of it; the first worlds in its path in southern Tempestus go silent before any warning reaches anyone. Sweep (41111-10): its swarms break worlds across Imperium Sanctus; Imperial commanders learn to fortify worlds in depth and burn their own biomass rather than feed it. Ultramar (41112-4): its tendrils reach Ultramar's rim; Guilliman's Primaris Chapters fight on worlds whose populations are evacuated or burnt. Nihilus (41112-7): the Blood Angels under Dante and the Dark Angels with the Lion lead the war against its splinters north of the Rift. Hive Fleet Leviathan meets Necron pylons in the Pariah Nexus, where the Stilling and the Shadow in the Warp meet. What soldiers see: skies of spore-mist, the ground moving with gaunts, bio-titans on the horizon, the sea and atmosphere stripped away in the last days of a world.
+refs: Leviathan; Codex Tyranids; factions/tyranids/hive-fleets.md

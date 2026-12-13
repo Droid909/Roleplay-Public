@@ -1,0 +1,10 @@
+# The death of Maester Aemon
+type: event | src: canon | last: s0000 | tags: event, narrow-sea, cinnamon-wind, maester-aemon, aemon-targaryen, samwell-tarly, gilly, kojja-mo, xhondo, oldtown, marwyn, daenerys, prophecy
+one-line: Maester Aemon dies on the Cinnamon Wind bound for Oldtown, having learned of Daenerys and her dragons and told Sam the prophecy was wrong in the man
+
+date: 304-3-10 to 304-5-11   where: Braavos; the Cinnamon Wind in the Narrow Sea; Oldtown   who: Maester Aemon (Aemon Targaryen); Samwell Tarly; Gilly and the babe; Xhondo, Kojja Mo and Quhuru Mo of the Cinnamon Wind; Archmaester Marwyn; Alleras
+outcome: Aemon dies at sea 304-3-27 aged a hundred and two; his body is kept in a cask of rum and brought to Oldtown; his last words go to Marwyn through Sam (AFFC Samwell IV, V).
+structure: Aemon, Sam and Gilly sailed from Eastwatch 303-12-20 for Oldtown, where Jon Snow sent Aemon to be safe from Melisandre's fires. The old man sickened in the winter crossing and they were held in Braavos from 304-1-10. On 304-3-10 the Summer Islander Xhondo pulled Sam out of a canal after his fight with Dareon, and on 304-3-11 told Aemon the sailors' tales of a silver queen with three dragons in Slaver's Bay. Aemon wept that he should be with her and told Sam the prophecy had been wrong in the man: the prince that was promised was a princess, Daenerys. The Cinnamon Wind's captain Quhuru Mo agreed to take them to Oldtown (AFFC Samwell III).
+They sailed from Braavos 304-3-14. On 304-3-27, as the ship ran south through the Narrow Sea, Aemon died. Sam sang him to his rest, and the Summer Islanders kept the body in a cask of rum (AFFC Samwell IV).
+aftermath: After the death Sam and Gilly lay together, and Kojja Mo told him the Summer Isles honour love, not vows. The ship traded at Tyrosh and Lys and reached Oldtown 304-5-10. On 304-5-11 Alleras the Sphinx brought Sam to Archmaester Marwyn, in whose tower a glass candle burned; Marwyn heard of Aemon and the dragons, warned Sam to keep silent before the grey sheep, and told him to forge his chain fast (AFFC Samwell V). Marwyn himself sailed to Daenerys in 305.
+refs: AFFC Samwell III, IV, V

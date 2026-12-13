@@ -1,0 +1,23 @@
+{
+  "name": "Gregorian calendar (Earth reckoning, kept by the UNSC on every colony)",
+  "months": [
+    {"name": "January", "days": 31},
+    {"name": "February", "days": 28},
+    {"name": "March", "days": 31},
+    {"name": "April", "days": 30},
+    {"name": "May", "days": 31},
+    {"name": "June", "days": 30},
+    {"name": "July", "days": 31},
+    {"name": "August", "days": 31},
+    {"name": "September", "days": 30},
+    {"name": "October", "days": 31},
+    {"name": "November", "days": 30},
+    {"name": "December", "days": 31}
+  ],
+  "seasons": [],
+  "weekdays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+  "times_of_day": ["dawn", "morning", "midday", "afternoon", "evening", "night"],
+  "format": "{day} {month} {year}",
+  "gregorian": true,
+  "epoch_note": "Years are Earth years AD; the year number is the real one (first contact with the Covenant at Harvest falls in February 2525; the Fall of Reach in August 2552). Real Gregorian dates, leap years included, weekdays computed. Every human world and ship keeps Earth's calendar and the 24-hour clock in Military Time (Zulu on ships); a colony's local day and seasons are in its place entry. Seasons are left empty because they differ by world. Scene header form: 3 February 2525. Covenant reckoning (Ages, cycles, units) is in universe.md and is never used for headers."
+}

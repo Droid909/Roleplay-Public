@@ -1,0 +1,8 @@
+# The Second Task, February 1995
+type: event | src: canon | last: s0000 | tags: year-four, triwizard, black-lake, merpeople, gillyweed
+one-line: an hour beneath the lake to recover what each champion will most miss; Harry frees two hostages and is placed second for moral fibre
+
+date: 1995-2-24, half past nine in the morning (canon: GoF 26)   where: the Black Lake; stands on the far bank; the merpeople's village on the lake bed   who: Harry Potter, Cedric Diggory, Fleur Delacour, Viktor Krum; hostages Ron Weasley, Cho Chang, Hermione Granger, Gabrielle Delacour; judges Dumbledore, Maxime, Karkaroff, Bagman, Percy Weasley for Crouch; Dobby; the merchieftainess Murcus; grindylows
+outcome: Cedric first, Harry second (tied with Cedric on the running total), Krum third, Fleur last; Harry's rescue of Gabrielle earns Fleur's lasting gratitude.
+structure: The egg's song, heard underwater in the prefects' bathroom in January, warns that what was taken returns only within the hour. Harry searches the library for weeks and finds nothing; at the last moment Dobby, who overheard the false Moody, brings gillyweed from Snape's stores. Hostages are enchanted asleep and tied to a stone merperson statue. Cedric and Fleur use Bubble-Head Charms, Krum a half-made shark transfiguration; grindylows drive Fleur out. Harry waits to see every hostage collected and frees Gabrielle when Fleur never comes, threatening the merpeople with his wand. He surfaces last with two. The judges confer with Murcus in Mermish; Dumbledore's urging and Bagman's speech on moral fibre carry the marks; Karkaroff gives low (canon: GoF 25-27).
+refs: GoF 25-27; places black-lake

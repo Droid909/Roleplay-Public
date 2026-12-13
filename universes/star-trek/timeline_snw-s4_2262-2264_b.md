@@ -1,0 +1,104 @@
+# Timeline — Star Trek, July 2263 – December 2264 (Strange New Worlds season 4, second half; the end of Pike's mission, the refit and Kirk's appointment)
+type: timeline | src: canon | last: s0000 | tags: star-trek, strange-new-worlds, 2263, 2264, enterprise, pike, kirk, farragut, starbase-one, starbase-7, elysian-kingdom, klingons, orions, san-francisco-fleet-yards
+
+Anchor: see `timeline.md`. Pike's five-year mission runs into its last months: the slipstream disaster, Reeger's hunt and the Elysian Kingdom thin his crew, the ship comes home in March 2264 for refit, the crew scatters, and Kirk is chosen to take her out. Before: `timeline_snw-s4_2262-2264_a.md`; after: `timeline_tos-s1_2265-2267_a.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+## 2263
+- 2263-7-1 | M'Benga, doubting his place in Starfleet, asks Phil Boyce, the ship's interim surgeon of 2254, to come back as beta-shift doctor; Chapel thinks of leaving with him, and he chides her for keeping one foot out the door | Enterprise | M'Benga, Boyce, Chapel | canon: SNW 4.06
+- 2263-7-5 | Boyce takes up the beta shift in sickbay; the *Enterprise* sets course for Starbase 7 | Enterprise | Boyce, M'Benga | —
+- 2263-7-10 | Bound for Starbase 7, on the fifth day of the duty roster minutes before the alpha shift's end, the navigation computer fails to warn of a slipstream wormhole; its neutrino current seizes the *Enterprise* and drags her toward breakup; gravity and dampers fail, much of the engineering crew is killed, and the deuterium is irradiated | Enterprise | Pike, Ortegas, Scott | canon: SNW 4.06
+- 2263-7-10 | Within the hour: M'Benga is nearly cut in two by an operating table; Boyce, acting chief medical officer, orders Chapel to leave him and she refuses; Scott, with Cadet A'Sha beaming him to and from a Jefferies tube, works from a transporter room while Pelia, trapped in her quarters, talks him through the ion pod and his nerves | Enterprise | M'Benga, Boyce, Chapel, Scott, A'Sha, Pelia | canon: SNW 4.06
+- 2263-7-10 | Chapel's idea saves the ship: Spock spacewalks to the ion pod with La'an's help to find strong-force neutrinos, Scott gathers them with the Bussard collectors to remake the fuel, and Ortegas breaks the ship free into stable warp; Chapel uses the same neutrinos to save M'Benga | Enterprise | Chapel, Spock, La'an, Scott, Ortegas, M'Benga | canon: SNW 4.06
+- 2263-7-12 | The crew mourns its engineering dead in the shuttlebay; Chapel asks Pike for a permanent posting aboard the *Enterprise* | Enterprise | Pike, Chapel, Scott | canon: SNW 4.06
+- 2263-7-17 | The *Enterprise* limps into Starbase 7 for repairs and replacement engineers; Boyce stays on as beta-shift doctor | Starbase 7 | Pike, Pelia, Boyce | —
+- 2263-7-24 | Galaxy state: the Klingons hold the frontier worlds they took, Mat'Aar's escaped families resettled behind the Federation line; the Orions keep to the Rigel lanes | Federation space | — | —
+- 2263-7-31 | The *Enterprise* leaves Starbase 7 with a half-new engineering department; Scott drills the new hands himself | Starbase 7; Enterprise | Scott, Pelia | —
+- 2263-8-7 | Uhura frets over A'Sha, who keeps her distance and calls the ship chaotic | Enterprise | Uhura, A'Sha | canon: SNW 4.01, SNW 4.07
+- 2263-8-14 | Trelane casts the crew into a soap opera of his own making: Pike believes a shuttle accident has taken his memory, and finds a grown daughter he never had; Uhura confides her fear of leading A'Sha astray | Enterprise | Pike, Uhura, La'an, Trelane | canon: SNW 4.07
+- 2263-8-16 | Trelane's supervisor approves his study of feeling and lifts the spell; everyone remembers it all, and Pike logs that the emotions it made them face were real | Enterprise | Pike, Trelane | canon: SNW 4.07
+- 2263-8-21 | The Gorn border quiet; Starfleet sends no ships past the warning buoys, and the Gorn send none back | Gorn frontier | — | —
+- 2263-8-28 | An unknown ship with an advanced cloak strikes the Federation colony at Vaardan without warning and kills five million, among them Admiral Simon Reeger's wife and two daughters | Vaardan | Reeger | canon: SNW 4.08
+- 2263-9-4 | Reeger, hailed since the Klingon War as the hero of Zeta Reticuli, finds a trail of gamma rays from the killer ship's impulse engines and begins the hunt | Starfleet Command | Reeger | canon: SNW 4.08
+- 2263-9-11 | The *Enterprise* takes station over an M-class moon on a busy Federation trade route | trade route | Pike | canon: SNW 4.08
+- 2263-9-17 | Lieutenant Commander Kirk, on his way back to the *Farragut*, stops aboard for a checkup from M'Benga, and in truth to talk with La'an for the first time since the *Griffin* | Enterprise | Kirk, M'Benga, La'an | canon: SNW 4.08
+- 2263-9-18 | Pike, Uhura and A'Sha answer an SOS on the moon Sigma-287D and are taken by Andorian mercenaries under Turr, who stabs A'Sha with a toxic crystal; aboard, Reeger commandeers the *Enterprise* to chase the cloaked ship and makes Kirk, the senior officer aboard, his acting first officer | Sigma-287D; Enterprise | Pike, Uhura, A'Sha, Turr, Reeger, Kirk | canon: SNW 4.08
+- 2263-9-19 | Reeger readies to kill over five thousand people on a planet to reach the ship; Kirk refuses, is relieved and held, stuns La'an and escapes; with his brother Sam he learns that their father George was the true hero of Zeta Reticuli; he doses Reeger with cordrazine and the admiral confesses on the bridge; M'Benga declares him unfit and La'an stuns him; on the moon Uhura feigns compliance, kills most of the mercenaries and saves A'Sha | Enterprise; Sigma-287D | Kirk, Sam Kirk, Reeger, M'Benga, La'an, Uhura, A'Sha | canon: SNW 4.08
+- 2263-9-20 | The cloaked ship has escaped; M'Benga takes the blame for the drugging to shield Kirk's career; Pike refuses Reeger's demand to arrest him and leaves it to Starfleet; Reeger leaves vowing the ship's next victims are on Kirk; M'Benga tells Kirk what Reeger did to his father; Uhura receives a field promotion to lieutenant junior grade; Chapel accuses M'Benga of using the affair to quit | Enterprise | M'Benga, Kirk, Pike, Reeger, Uhura, Chapel | canon: SNW 4.08
+- 2263-9-27 | At Starbase One A'Sha leaves Starfleet and goes home to Vulcan | Starbase One | A'Sha, Uhura | canon: SNW 4.08
+- 2263-10-4 | Kirk rejoins the *Farragut* as a full commander | *Farragut* | Kirk | —
+- 2263-10-11 | Starfleet's inquiry into the *Enterprise* affair stays closed; Reeger keeps his rank and M'Benga keeps his post | San Francisco | Reeger, M'Benga | —
+- 2263-10-16 | The Federation and the Klingons sign a border protocol; neither side honours it for long | Klingon border | — | —
+- 2263-10-20 | Klingon D7s test the new border protocol along the line; Starfleet logs each crossing and answers none | Klingon border | — | —
+- 2263-10-24 | La'an asks Kirk out, and the two spend an evening of drinks and dancing on shore leave | starbase | La'an, Kirk | canon: SNW 4.09
+- 2263-10-31 | The *Enterprise* represents Starfleet at the wedding of a Benzite dignitary; La'an keeps her darker side away from her friends | Benzite space | La'an, Pike | canon: SNW 4.09
+- 2263-11-5 | M'Benga clears La'an for duty; the ship finds a flat, disc-shaped M-class world whose air blocks every scan; the landing party finds the Elysian Kingdom of Rukiya's storybook alive, peopled by doubles of the crew, and M'Benga ties it to the Jonisian Nebula entity of 2259 | Elysian Kingdom | La'an, M'Benga, Pike, Pelia | canon: SNW 4.09
+- 2263-11-6 | Queen Neve shuts Pike's party inside paintings and holds Pelia as the duchess-author; La'an plays her double, Princess Thalia, beside Prince Dashing, Kirk's masked double; at a ball the two women trade their darkest traits; Neve drinks the potion, becomes a dragon and attacks the *Enterprise*; La'an and Thalia stop her, Neve is beamed aboard, and Thalia becomes queen | Elysian Kingdom | La'an, Neve, Thalia, Pelia, Pike | canon: SNW 4.09
+- 2263-11-7 | Pelia stays behind to fly the Kingdom, which is a ship, and study it; Scott becomes acting chief engineer; La'an comes home at peace with herself, with Thalia's dog, Runa | Elysian Kingdom; Enterprise | Pelia, Scott, La'an | canon: SNW 4.09
+- 2263-11-14 | Scott runs engineering on his own for the first time and sleeps in the Jefferies tubes for a week | Enterprise | Scott | —
+- 2263-11-21 | Starfleet Command sets the end of the *Enterprise*'s five-year mission for early 2264 and plans her refit at the San Francisco Fleet Yards | San Francisco | April | —
+- 2263-11-28 | The *Farragut* trades scans with a Klingon D7 across the line for six hours; neither ship fires | Klingon border | Kirk | —
+- 2263-12-5 | Scott begins asking Uhura out; she turns him aside, her mind on her future | Enterprise | Scott, Uhura | canon: SNW 4.10
+- 2263-12-11 | Pike's crew counts the last months of the five-year mission; Una takes the conn on long survey watches | Enterprise | Pike, Una | —
+- 2263-12-18 | Uhura leaves the ship for a Starfleet Protocols refresher course at a starbase | starbase | Uhura | canon: SNW 4.10
+- 2263-12-25 | The crew keeps a quiet Christmas in deep space; Pike cooks for his senior staff a last time on the mission | Enterprise | Pike, Una, Spock | —
+
+## 2264
+- 2264-1-1 | Galaxy state: the Klingon cold war hard along the demarcation line, Mat'Aar still occupied, the Gorn border closed, the Romulans unseen | Federation space | — | —
+- 2264-1-8 | Uhura returns from the refresher course in time for a rare survey: the *Enterprise* waits at the edge of a white hole to send in a listening probe | white hole | Uhura, Pike | canon: SNW 4.10
+- 2264-1-15 | Pulses from the white hole entangle Uhura with her future self, a communications officer under Kirk in late 2265; she lives through an erased timeline in which Scott died at his console and the Midwives, star-like beings outside time, hold the ship in tractor beams; with her future self, Kirk and Chapel she learns a breech space-born infant is stuck between a black hole of late 2265 and this white hole, and the two Uhuras send drones in to turn it | white hole | Uhura, Scott, Kirk, Chapel, Spock | canon: SNW 4.10
+- 2264-1-16 | The infant is born; the Midwives undo the entanglement and the changed time, Scott lives, and only Uhura remembers; she resolves to live in the present and gives Scott his chance | Enterprise | Uhura, Scott | canon: SNW 4.10
+- 2264-1-22 | Scott and Uhura begin a quiet, casual romance, which she keeps out of sight | Enterprise | Scott, Uhura | canon: SNW 4.10
+- 2264-1-29 | The *Enterprise* starts her last patrol of the mission along the Klingon and Gorn frontiers | frontier | Pike, Una | —
+- 2264-2-5 | M'Benga, unsettled since Reeger, takes his first long leave on Vulcan | Vulcan | M'Benga | canon: SNW 4.10
+- 2264-2-12 | Last survey sweep along the Gorn and Klingon frontiers; the *Enterprise* turns for home | frontier | Pike | —
+- 2264-2-19 | The crew writes its last mission reports; Spock files five years of survey data with the Federation Science Council | Enterprise | Spock | —
+- 2264-2-26 | The *Enterprise* reaches the Sol system after the last leg of her mission | Sol system | Pike | —
+- 2264-3-1 | Pike's five-year mission ends; the *Enterprise* docks at the San Francisco Fleet Yards for refit | San Francisco Fleet Yards | Pike, Una, Spock | canon: SNW 4.10
+- 2264-3-8 | Pike reports to April at Starfleet Command; the mission's classified files, from the Dol'drm to the *Griffin*, go to the vaults and Division 12 | San Francisco | Pike, April | —
+- 2264-3-15 | The crew takes its first long leave in years; Pike goes home to his Montana cabin | Montana, Earth | Pike | —
+- 2264-3-22 | Una visits Starfleet Command to discuss a command of her own | San Francisco | Una | —
+- 2264-3-29 | Spock stays at the yards to oversee the new science and sensor fit | San Francisco Fleet Yards | Spock | —
+- 2264-4-1 | Elias Sandoval's agricultural colony of 150 sets out from Earth for Omicron Ceti III; the Berthold rays that bathe the planet are discovered only after they have gone | Omicron Ceti III | Sandoval, Leila Kalomi | canon: TOS 1.24
+- 2264-4-5 | Chapel takes leave on Earth and weighs her permanent posting against a medical degree; a second Starfleet search of Exo III has found nothing, and she chooses to stay a nurse aboard the *Enterprise* in the hope that a starship on the frontier will find Korby | Earth | Chapel, Korby | —
+- 2264-4-9 | Yard crews strip the *Enterprise* to her frame for the refit; her stores and shuttles go ashore | San Francisco Fleet Yards | Spock, Scott | —
+- 2264-4-15 | The Romulan Neutral Zone outposts, Earth Outposts 2 to 8, are rebuilt on asteroids and moons with new sensors; they hear nothing from Romulus | Romulan Neutral Zone | — | —
+- 2264-4-22 | The Klingon Houses rotate new D7s to the frontier; Starfleet answers with more patrols, not more ships | Klingon border | — | —
+- 2264-4-29 | Ortegas is offered a flight instructor's post at Starfleet Academy | San Francisco | Ortegas | canon: SNW 4.10
+- 2264-5-6 | Uhura and Scott hold onto each other as the crew breaks up, knowing it may not last | San Francisco | Uhura, Scott | canon: SNW 4.10
+- 2264-5-13 | The Federation Council funds a ring of new deep-space stations along the Klingon claim line | San Francisco | — | —
+- 2264-5-20 | The *Enterprise* refit begins: new bridge, new phasers; Pike's crew scatters, Una to her own command and La'an off the ship, Uhura to the communications centre of Starbase 6 while the ship is in the yards; Spock, Scott and Chapel stay | San Francisco Fleet Yards | Pike, Una, La'an, Spock, Uhura, Scott, Chapel | —
+- 2264-5-27 | Ortegas leaves the *Enterprise* to teach flight at the Academy and is promoted captain | Starfleet Academy | Ortegas | canon: SNW 4.10
+- 2264-6-1 | Carter Winston, engaged to Anne Nored, disappears when his one-man ship, crippled by a meteor storm, crashes on Vendor; a Vendorian nurses him until he dies and takes his form and memories | Vendor | Carter Winston, Anne Nored | canon: TAS 1.06
+- 2264-6-3 | Scott, the youngest engineer at the yards, argues the new warp core's specifications with the yard's designers and wins | San Francisco Fleet Yards | Scott | —
+- 2264-6-10 | Orion pirates take a freighter off Rigel; a Starfleet escort recovers its crew | Rigel sector | — | —
+- 2264-6-17 | Deep Station K-7 is commissioned near Sherman's Planet, one parsec from the Klingon claim line, a trading post and patrol base | Deep Station K-7 | — | —
+- 2264-6-24 | M'Benga spends more of his leave on Vulcan, studying Vulcan medicine | Vulcan | M'Benga | canon: SNW 4.10
+- 2264-7-1 | Starfleet Command reviews candidates for the refitted *Enterprise*; Pike is consulted | San Francisco | Pike, April | —
+- 2264-7-8 | Galaxy state: the Klingon cold war near its height, the frontier worlds a quiet contest; the Tholians shut their borders to survey ships | Federation space | — | —
+- 2264-7-15 | Kirk, first officer of the *Farragut*, wins the fleet's notice by holding a Klingon border standoff without a shot | Klingon border | Kirk | —
+- 2264-7-22 | Pike recommends Kirk for the *Enterprise* | San Francisco | Pike, Kirk | —
+- 2264-7-29 | The refit's hull work ends; the new bridge module is lowered into place | San Francisco Fleet Yards | Scott | —
+- 2264-8-5 | Kirk is called to Starfleet Command for interview | San Francisco | Kirk, April | —
+- 2264-8-12 | A Starfleet survey lists Organia, a backward neutral world on the Klingon border, as strategically vital; neither power has touched it | Organia | — | —
+- 2264-8-19 | The Klingons press for survey rights on unclaimed worlds near the border; Federation diplomats stall | Klingon border | — | —
+- 2264-8-26 | Spock agrees to stay aboard as science officer under the new captain | San Francisco Fleet Yards | Spock | —
+- 2264-9-1 | Pike made fleet captain; Kirk chosen for the *Enterprise*; Spock stays on as science officer | Earth | Pike, Kirk, Spock | canon: TOS 1.11
+- 2264-9-8 | Kirk comes aboard to walk the refit with Pike | San Francisco Fleet Yards | Kirk, Pike | —
+- 2264-9-15 | Kirk, promoted captain at thirty-one, the youngest in the fleet, picks his officers: Gary Mitchell at the helm, Lee Kelso at navigation, Mark Piper as surgeon | Earth | Kirk, Mitchell, Kelso, Piper | canon: TOS 1.03
+- 2264-9-22 | Scott made the *Enterprise*'s chief engineer | San Francisco Fleet Yards | Scott, Kirk | —
+- 2264-9-29 | Kirk keeps his distance from his new crew, giving up his first name on duty | Enterprise | Kirk | canon: SNW 4.10
+- 2264-10-3 | Kirk, with Mitchell, travels to Starbase 6 to interview officers for the *Enterprise* | Starbase 6 | Kirk, Mitchell | —
+- 2264-10-7 | A solar storm drives every ship within parsecs into Starbase 6 for five days; Kirk, Mitchell, Uhura and Ortegas pass them at poker, and Kirk teaches Uhura to bluff until no one can read her | Starbase 6 | Kirk, Mitchell, Uhura, Ortegas | canon: SNW 4.10
+- 2264-10-14 | Starfleet plants an outpost on Cestus III under Commodore Travers, a frontier colony nobody knows lies inside space the Gorn claim | Cestus III | Travers | canon: TOS 1.18
+- 2264-10-21 | The *Enterprise*'s new phaser banks are test-fired at the yards | San Francisco Fleet Yards | Scott | —
+- 2264-10-28 | Kirk's officers report aboard and take up their posts | Enterprise | Kirk, Spock, Mitchell, Kelso | —
+- 2264-11-4 | The *Farragut*, Kirk's old ship, takes up his border patrol | Klingon border | — | —
+- 2264-11-10 | The *Enterprise* leaves drydock and runs her trials around the Sol system under Kirk | Sol system | Kirk, Scott | —
+- 2264-11-17 | Trial warp runs at the edge of the system; Scott tunes the new core | Sol system | Scott, Kirk | —
+- 2264-11-24 | The *Enterprise* returns to the yards for final fitting after her trials | San Francisco Fleet Yards | Kirk | —
+- 2264-12-1 | Galaxy state: the Klingon cold war at its peak, the Organians unknown, the Romulans still unseen | Federation space | — | —
+- 2264-12-8 | Starfleet Command issues Kirk's orders: a five-year mission of exploration from the new year | San Francisco | Kirk | —
+- 2264-12-15 | The crew comes aboard for the last time before departure | Enterprise | Kirk, Spock | —
+- 2264-12-22 | Pike, as fleet captain, takes up his new desk at Starfleet Command | San Francisco | Pike | —
+- 2264-12-29 | The *Enterprise* stands ready in orbit to leave on 2265-01-01 | Earth orbit | Kirk, Spock, Scott | —

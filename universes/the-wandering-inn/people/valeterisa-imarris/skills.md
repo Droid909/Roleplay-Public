@@ -1,0 +1,46 @@
+# Valeterisa Imarris — classes and Skills
+type: dossier | src: canon | last: s0000 | tags: wistram, archmage, izril, fissival, mage, imarris, skills
+one-line: Valeterisa's class, title, Skills, spells and possessions
+
+## Class and title
+- Class consolidation [Student] → [Scholar] → [Mage] (9.15 VM).
+- Level 23 on leaving the Draconae Scholarium at fifteen; Level 35 on graduating from Wistram (9.14 VM).
+- 5613-11: reaches Level 50 and consolidates into [Grand Magus of Mind and Studies], her only class, gaining [Parallel Thoughts]; levels twice more that year, then gains nothing for eight years (9.14 VM; 9.15 VM).
+- Level 52 in 5621-9; Level 54 on 5621-9-17 after lifting Fissival, with three new Skills (9.14 VM; 9.15 VM).
+- [Grand Magus of Mind and Studies] 57 later (Interlude – Halfseekers Pt. 8).
+- Title [A Glimpse of Magic's Truth] (Interlude – Halfseekers Pt. 8).
+
+## Skills
+[Arcane Discovery] (weekly), [Barrier: Arcane Spellguard], [Barrier: Crystalline Defense], [Create Automagic Spell], [Dimensional Note Storage], [Empowered Casting], [Expanded Range], [Eyes of Magical Truth] (a title Skill), [Fixed Spell], [My Mana Runs Thick as Blood], [Parallel Thoughts] (also called [Parallel Thinking]), [Prepare Spell: (Spell)] (used with [Valmira's Opener]), [Reinforce Spell], [Rush Spell], [Speed Spell], [Supreme Spellcraft], [Synchronize Spell] (7.41; 9.15 VM; 9.38 TV; 10.04 V; 10.59 T; Interlude – Halfseekers Pt. 8; wiki).
+- [Parallel Thoughts] splits her mind into numbered thought-processes, normally twenty-two (#1 Life Support, #2–5 Main, #8 Common Sense, #9 Reflexes, #22 Miscellaneous), under strain thirty-nine and then fifty-one; it kept her lost for eight years, and from 5621-13 she is weaning herself off it (9.38 TV Pt. 1, Pt. 2; 9.48).
+- [My Mana Runs Thick as Blood] makes her mana denser and more efficient; [Arcane Discovery (Weekly)] brings a weekly flash of insight; [Conjure Midnight Familiar] summons familiars, which once took a ten-day ritual each. All three came at Level 54 (9.15 VM; 9.38 TV Pt. 1, Pt. 2; 10.29 M).
+- She avoids [Clear Emotions] now, since feeling brought her levels back (9.38 TV Pt. 1).
+
+## Spells
+Spells she is shown casting from her waking in 5621 onward (7.41–10.59 T; wiki). She reads every known script, can alter, scribe and link spells and convert one kind of mana to another, and prefers [Levitation] to [Flight], which costs more and which she hates (9.14 VM; 9.15 VM; 9.38 TV Pt. 1). Her favourite Archmage in history is Valmira (10.04 V).
+- Her own spells: [Valeterisa's Complex Seeker Projectiles], Tier 4 but harder than most Tier 5–6 spells, patented at the Scholarium in her youth; [Network Teleport], patented in Fissival on 5621-9-16, which jumps two dozen paces inside the city along its network; [Display Memories: Factoid], a variant of [Recall Memory] that shows memories as text above people; [Valeterisa's Comet], [Valmira's Comet] without the heat, invented on 5621-13-8 to fire herself and cargo across country, and its imperfect form, which threw 131 Draugr at the Solstice; [Valeterisa's Lightning Catchers] (9.15 VM; 9.38 TV Pt. 1, Pt. 2; 9.66; wiki).
+- [Restoration], the Healer of Tenbault's Tier 6 spell, which she copies from Hekusha's notes, given her at Molten Stone on 5621-7-27: three casts a day, four when linked with Montressa; it will not work twice on the same wounds, and it strains against magical ones (8.46 G; 9.14 VM; 9.41 Pt. 3).
+- Teleportation: her own sigils across Izril, a private two-person rune with a hundred-mile range, and [Long Range Teleportation] circles; her life's project is rediscovering [Automatic Spellcasting], codename "Automaton" (9.14 VM; 9.38 TV Pt. 2).
+- Tier 0: [Water Spray].
+- Tier 1: [Arrow of Light], [Frozen Winds].
+- Tier 2: [Flame Jet], [Sticky Webs], [Stone Dart].
+- Tier 3: [Dome of Air], [Dome of Heat], [Fireball], [Karas Duststorm], [Lightning Bolt], [Message].
+- Tier 4: [Arcane Barrier], [Chain Lightning], [Deathbolt], [Double Fast Fireball], [Earthen Bulwark], [Earthen Spire], [Flame Strike], [Forcewall], [Haste], [Invisibility], [Invisible Silent Sickle], [Ice Spike Spray], [Lion's Strength], [Ray of Electrocution], [Ray of Incineration], [Shattering Stone Lance], [Siege Fireball], [Spear of Light], [Valeterisa's Complex Seeker Projectiles].
+- Tier 5: [Five-fold Arcane Barrier], [Grand Lightning], [Personal Levitation], [Valmira's Comet].
+- Tier 6: [Restoration], [True Sight].
+- Other spells: [Absorb Mana], [Accelerate Spell: (Spell)], [Alter Spell], [Analysis], [Anchor Spell: Self], [Appraisal], [Arcane Disjunction], [Arrows of Flame], [Autocast], [Aura Binding: (Spell)], [Bat's Ears], [Bind Spell], [Blue Lightning], [Body of Diamond], [Bound Fireball], [Bound Spell: (Spell)], [Burning Floor], [Burst Arrows of Light], [Burst of Air], [Calm], [Calm Emotions], [Capture Image], [Caustic Acid Orb], [Caustic Acid], [Cleanse], [Complete Silence], [Create Mana: Death], [Create Mana: Earth], [Darkness], [Darkness Pool], [Detect Aura], [Detect Life], [Detect Poison], [Detect Truth], [Delayed Spell: (Spell)], [Diffuse Trajectory], [Directed Spell: (Spell)], [Dispel Illusion], [Dispel Magic], [Dual Cast: (Spell)], [Earthshape] / [Earthshaping], [Empowered Spell: (Spell)], [Enhanced Flame Spray], [Enhanced Spell: (Spell)], [Expand Spell], [Fast Levitation], [Featherfall], [Field of Suppression], [Firestorm], [Flight] / [Fly], [Floods of Garrh Marsh], [Fourfold Arcane Barrier], [Frostbite Wave], [Furry Spiders], [Ghostly Presence], [Gravity Anchor], [Greater Fire Resistance], [Groundswim], [Gust of Air], [Halt Spell], [Hiccup Removal], [High-Speed Flight], [Howl of the Blizzard], [Hundredfold Arrows of Light], [Hurricane of Darkness], [Insanity], [Invisible Spectrum], [Invisible Spell], [Lesser Teleport], [Levitation] / [Levitate], [Lightform Platform, Dais], [Lightning Ward], [Localize Spell], [Localized Earthquake], [Mage Armor], [Magic Picture], [Magic Rope], [Mass Levitation], [Measure Distance], [Meldat's Burning Rings], [Memo], [Merda's Push], [Mithril Wall], [Multiplied Stone Fists], [Myflta's Magical Sensor Net], [Net of Nired], [Ninvet's Continous Generator], [One Thousand Arrows of Fire], [Orange Light], [Paralysis], [Piercing Shatterbolt], [Pillar of Obsidian], [Rapid Teleport], [Ray of Dawn], [Recall Memory] / [Recall Memories], [Reduce Spell: (Spell)], [Remove Blindness], [Repair], [Reverse Gravity], [Rewind Memory], [Roving Silent Sickle], [See Invisibility], [Seeker Arrow], [Sense Emotions], [Silence], [Sixty Arrows of Fire], [Sleep], [Soften Earth], [Spear of Light Volley], [Spell: Homing], [Spray of Needles], [Speed], [Spell Alteration: Selective Targeting], [Stone Lance], [Stoneskin], [Summon Shadow Familiar], [Summon Skeletons], [Superior Deflection], [Thresk's Steel Warspears], [Thunderclap], [Tidal Wave], [Tier Ascendant: (Spell)], [Timekeeper], [Transmutation: Flat Mudscape], [Transmutation: Water to Acid], [Unlock], [Unlock Object], [Valeterisa's Imperfect Comet], [Valeterisa's Lightning Catchers: Storm of Analysis], [Waterproofing], [Waterwalking], [Whiteflame Jet], [Windshear Barrier of Air], [Windstorm of Karaz], [Windward Barrier: Self].
+
+## Possessions
+- Her robes: the highest grade of Artifact below Relic, embroidered with her name and title, but with no heating spell; spectacles, often pushed up on her head (9.14 VM; 9.15 VM; 9.38 TV Pt. 1).
+- A Kaalblade with a paralysis setting; a star-reckoned timepiece; enchanted chessboards made with Wistram's Ullsinoi faction (9.38 TV Pt. 2; 9.51 Z; 9.65).
+- Wealth from the Kaalblades; she spent some 20,000 gold on her failed teleport network of 5621-13 (9.38 TV Pt. 1, Pt. 2).
+- Four Mirrors of Similarity: Relic-class Artifacts that make a Doppelganger of whoever is reflected, with the same Skills, spells, strength and fighting style but none of their gear or potions (wiki).
+- Runemark Golems; Artifacts that summon [Furry Spiders], a Manticore, and a conjured insect swarm (wiki).
+- A reinforced door, broken (wiki).
+
+## 5621-7-1 to 5621-8-23
+- Wistram confirms her Archmage of Izril on 5621-7-27; knows over 300 spells (8.46 G; 8.60).
+- [Parallel Thoughts] in use: at the banquet of 7-4 one third of her mind talks while another works a riddle; she sends numbered mental queries to Mage's Guilds and Wistram and can stop hearing people at will; she uses memory-filing and split-mind spells and counts time a mage's greatest obstacle (8.04 T; 8.06 RT; 8.29; 8.46 G; Paradigm Shift Pt. 1).
+- Spells shown include [Bind Spell] holding a [Tier Ascendant: Localized Earthquake], an enhanced [Frozen Winds] and copied [Sixty Arrows of Fire]; she casts many at once in a layered voice. Her [Light Arrow] hits like a sledgehammer at over a mile, and Ryoka knows no other mage who casts the Tier 5 [Personal Levitation] (8.04 T; 8.29; 8.46 G; Interlude – Conversations; Interlude – Hectval Pt. 2; 8.72; 8.84).
+- Teleport network: Eldavin's coordinate circles of 7-13, about 200 miles alone and flawed by design; pylons every hundred miles from Wistram to Izril from 7-21, and rune sites south from Liscor from 8-15 (Paradigm Shift Pt. 1; 8.29; Interlude – Conversations).
+- A bag of holding full of books and food; Nailihuaile's repaired brass Shock Orb, taken from Montressa on 8-15 (8.29; Interlude – Conversations).

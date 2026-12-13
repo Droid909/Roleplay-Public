@@ -1,0 +1,10 @@
+# Robb's will
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, riverlands, riverrun, north, robb-stark, jon-snow, galbart-glover, maege-mormont, howland-reed, succession, kings-in-the-north
+one-line: With Bran and Rickon believed dead and Sansa a Lannister hostage, Robb Stark writes a will that legitimises Jon Snow as a Stark and names him heir to the North
+
+date: 302-12-14 (canon: ASOS Catelyn IV)   where: Riverrun   who: Robb Stark; witnessed by Catelyn Stark, Brynden Tully, Edmure Tully, Galbart Glover and Maege Mormont; carried by Maege Mormont and Galbart Glover; Howland Reed at Greywater Watch
+outcome: The will survives the Red Wedding in Galbart Glover's keeping at Greywater Watch. Read at Winterfell on 305-4-10, it makes Jon King in the North (see proclamation-of-the-king-in-the-north-305.md). Galbart gives it to Jon on 306-12-16, and Sansa burns it on 307-12-9, when Jon has left the North for the lands beyond the Wall.
+structure: At Riverrun in the last moon of 302 Robb believed Bran and Rickon dead at Theon's hands, knew Sansa was to be wed to a Lannister, and had married Jeyne Westerling, who was not with child. If he died, the North would pass to Sansa and her Lannister husband. Over Catelyn's objection he wrote a will that legitimised his half-brother Jon Snow as Jon Stark and named him heir to the North, and had his lords seal it as witnesses (canon: ASOS Catelyn IV).
+On 302-12-16 Maege Mormont and Galbart Glover rode from Riverrun with the sealed will and Robb's letters for Howland Reed, to find a way through the Neck past the ironborn at Moat Cailin and carry it north. They reached Greywater Watch on 303-1-2. Maege gave the will into Galbart's keeping there and rode back to Robb; she died at the Red Wedding on 303-3-20. Galbart stayed with Howland Reed, who read the will and kept the secret (canon: ASOS Catelyn IV).
+Galbart came out of the Neck with Reed's crannogmen and the will on 305-4-8; on 305-4-10 he read it before the lords in Winterfell's great hall, and the North proclaimed Jon its king.
+refs: canon: ASOS Catelyn IV

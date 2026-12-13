@@ -1,0 +1,8 @@
+# Linda-058 on Sephune III
+type: event | src: canon | last: s0000 | tags: linda-058, sephune-iii, promise-of-dawn, gabriela, oni, jul-mdama-covenant, 2553
+one-line: Sent alone to kill a rogue ONI scientist, Linda finds the lost AI holding all of human history and saves his followers from a Covenant attack
+
+date: 2553-8-30 to 2553-9-5; debrief and Gabriela to Earth 9-24 (canon: Halo: Lone Wolf 1–4)   where: Sephune III, a backwater held by Jul 'Mdama's Covenant: Chen's survivors' camp and the crash site of the frigate Promise of Dawn   who: Linda-058; the ONI AI Athos; Dr. Chen Bax; the colonists Shel Gomez and Hala; Covenant Sangheili, Kig-Yar, Yanme'e and Unggoy; the AI Gabriela; Spartans Hazel-A302 and Owen-B096 as her escort
+outcome: Chen dies in the frigate's self-destruct, the survivors are evacuated, and Gabriela is recovered and sent to teach on Earth.
+structure: Promise of Dawn went missing at the Fall of Reach. A year later a distress call from Chen comes out of Sephune III over Covenant transmitters, and every UNSC signal to the planet is blocked. Linda's orders are to kill Chen and bring out the crew. She shadows Shel and Hala into Chen's camp, which he holds like a cult and keeps on the planet. A Covenant attack forces her to show herself. Hala destroys the prowler, and Athos reveals ONI's real aim: Gabriela, the only AI with a complete record of human history. Chen leads Linda to the wreck, turns turrets on her and pulls Gabriela. Linda makes him tell his people where the real nav unit is, shoots him in the leg and leaves him to the blast.
+refs: Halo: Lone Wolf 1–4; Halopedia Linda-058

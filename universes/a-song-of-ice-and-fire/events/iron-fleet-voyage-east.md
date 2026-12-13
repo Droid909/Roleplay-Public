@@ -1,0 +1,14 @@
+# The Iron Fleet's voyage east
+type: event | src: canon | last: s0000 | tags: iron-fleet, ironborn, victarion, moqorro, dragonbinder, stepstones, isle-of-cedars, yaros, slavers-bay, voyage
+one-line: Victarion Greyjoy takes the Iron Fleet and the horn Dragonbinder from the Shield Islands to Slaver's Bay to fetch Daenerys for Euron, loses ships to storms, takes the red priest Moqorro, and waits off Yaros for the Volantenes, 304-9-20 to 305-1-14
+
+date: 304-9-20 to 305-1-14 (canon: AFFC The Reaver; ADWD The Iron Suitor; ADWD Victarion)   where: the Shield Islands; the Stepstones; the Isle of Cedars; the Valyrian coast; Yaros, in the straits at the mouth of Slaver's Bay   who: Victarion Greyjoy, Lord Captain of the Iron Fleet; Wulfe One-Ear, Longwater Pyke; Maester Kerwin; the red priest Moqorro; the dusky woman
+outcome: Fifty-odd ironborn ships reach the mouth of Slaver's Bay with the dragon horn and come up on Meereen by night for the Battle of Fire.
+structure:
+- **The errand, 304-9-13.** After the Shield Islands, Euron gave Victarion the Iron Fleet and the horn Dragonbinder and sent him east to bring Daenerys back as Euron's bride, while Euron stayed to war on the Reach. Victarion, his left hand festering from an arrow at the Mander's mouth, resolved to take the queen for himself (canon: AFFC The Reaver).
+- **Sailing, 304-9-20.** Ninety-nine ships left the Shields for the Stepstones, the horn and the dusky woman aboard the Iron Victory (canon: AFFC The Reaver).
+- **The Stepstones, 304-10-20.** Ninety-three ships ran the Stepstones; a storm scattered them, and Victarion named the Isle of Cedars as the gathering place (canon: ADWD The Iron Suitor).
+- **The Isle of Cedars, 304-11-4 to 304-11-20.** Victarion's hand had gone black. On 304-11-12 his men took a storm-wrecked Volantene cog; among the survivors was Moqorro, sent by Benerro to find the dragon queen. On 304-11-13 Moqorro cut the hand open and burned it clean, and Victarion took him as his priest. With fifty-four ships the fleet sailed east along the Valyrian coast, taking every ship it met and chaining their crews to the oars (canon: ADWD The Iron Suitor; ADWD Victarion).
+- **Yaros, 304-12-6 to 305-1-14.** Off Yaros a captured Ghiscari captain told Victarion the queen was gone and Meereen besieged; Victarion gave him to the Drowned God. The fleet lay in Yaros's lee to wait for the Volantene war fleet, which had sailed on 304-11-26, and Moqorro showed Victarion dragons and a sea battle in the flames (canon: ADWD Victarion). On the night of 305-1-14 it ran north up the bay under black sails (canon: TWOW Barristan I).
+aftermath: At dawn on 305-1-15 Victarion blew Dragonbinder at Meereen and burned from within; his captains yielded to Barristan the next day, and the remnant sails for Daenerys under Wulfe One-Ear (see battle-of-fire.md).
+refs: canon: AFFC The Reaver; ADWD The Iron Suitor; ADWD Victarion; TWOW Barristan I; —

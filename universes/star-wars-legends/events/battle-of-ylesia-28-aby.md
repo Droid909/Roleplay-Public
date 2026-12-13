@@ -1,0 +1,8 @@
+# Battle of Ylesia (28 ABY)
+type: event | src: canon | last: s0000 | tags: vong-war, ylesia, peace-brigade, kre-fey, twin-suns-squadron, thrackan-sal-solo, pwoe
+one-line: a New Republic strike from Kashyyyk breaks the Peace Brigade's capital and captures its president and the collaborating senators
+
+date: 28-4-5   where: Ylesia: orbit, the jungle air, Peace City and its bunker   who: Admiral Kre'fey and Ralroost; Jedi-led squadrons including Twin Suns (Jaina, Jag Fel, Lowbacca), Jacen, Kyp, Corran, Tahiri, Zekk, Saba and Tesar Sebatyne; New Republic ground troops; Thrackan Sal-Solo, Dagga Marl, Pwoe, Darjeelai Swan, the Peace Brigade; Maal Lah and Vong forces
+outcome: The Peace Brigade broken as a power; Sal-Solo, Pwoe and the senators captured without a death in the bunker; the Republic withdraws with light losses
+structure: Shimrra, tired of Brigade infighting, makes Sal-Solo its president and sends Maal Lah to watch it. Kyp proposes the strike at the fleet's Kashyyyk anchorage; the Solos argue for a ground assault to spare civilians from bombardment. Jedi squadrons fly in a Force-meld; Brigade resistance in orbit collapses; Twin Suns go into the atmosphere against two squadrons of coralskippers; Jacen's X-wing is hit by a grutchin. Troops land in speeders; Sal-Solo is caught watching from a distance; Jaina and Lowbacca break the bunker and take the senators; a blast beetle tears off one of Pwoe's tentacles. A Vong fleet arrives and both sides hold fire; warriors ambush the withdrawing troops; Jacen senses a second fleet coming; Kre'fey fires on its emergence point and jumps out (canon: Ylesia; Jedipedia Ylesia_(Roman)).
+refs: Ylesia (set between chapters 21 and 22 of Destiny's Way); timeline_vong-war_28-29.md

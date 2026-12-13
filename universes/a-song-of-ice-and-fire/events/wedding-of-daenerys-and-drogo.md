@@ -1,0 +1,12 @@
+# The wedding of Daenerys and Drogo
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, wedding, pentos, dothraki, daenerys, drogo, dragon-eggs
+one-line: Viserys sells his sister Daenerys to Khal Drogo for an army, and at the wedding on the plain below Pentos she is given three petrified dragon eggs
+
+date: 301-4-9 (AGOT Daenerys I–II)   where: the plain outside Pentos, below Illyrio's manse   who: Daenerys, Khal Drogo, Viserys, Magister Illyrio Mopatis, Ser Jorah Mormont; Qotho, Haggo, Cohollo and the khalasar; the handmaids Irri, Jhiqui and Doreah
+outcome: Daenerys is Drogo's khaleesi; Viserys believes he has bought the khal's forty thousand riders for his crown; Jorah is sworn to Viserys; the khalasar rides east from Pentos the next day (301-4-10) (AGOT Daenerys III).
+structure: Drogo's khalasar camped on the plain outside Pentos 301-3-29, and Illyrio's household heard its drums by night. Illyrio housed the exiled Targaryens and brokered the match. On 301-4-2 Viserys scalded his sister in her bath and talked of the house with the red door in Braavos and the crown she would win him (AGOT Daenerys I).
+On 301-4-3, at a feast in Illyrio's manse, Daenerys first met Drogo. Viserys promised her to him and boasted of the host he would lead west; the exile Ser Jorah Mormont offered Viserys his sword. Drogo left without a word, which Illyrio read as pleasure. Riding home, Viserys told her she would do whatever the khal wished or wake the dragon (AGOT Daenerys I).
+The wedding on 301-4-9 was a Dothraki one, held on open ground with the whole khalasar present: a day of horse meat, drink and dancing, with riders fighting over women and men dying in duels at the feast, as custom holds a wedding without deaths is a dull one. The gifts came in turn. Viserys gave her three handmaids, Irri, Jhiqui and Doreah. Jorah gave her books of the histories and songs of Westeros. Illyrio gave her three dragon eggs, turned to stone by the ages, from the Shadow Lands beyond Asshai. Drogo gave her a silver filly (AGOT Daenerys II).
+At nightfall Drogo rode her away from the feast to a stream under the stars. He undressed her slowly, and waited until she said yes (AGOT Daenerys II).
+The eggs travelled with her in a chest through the Dothraki sea, Vaes Dothrak and Lhazar, and hatched in Drogo's pyre (see drogos-death-and-the-dragons-birth.md).
+refs: AGOT Daenerys I, II, III

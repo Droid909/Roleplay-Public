@@ -1,0 +1,6 @@
+# Yavin 4 — people
+type: dossier | src: canon | last: s0000 | tags: yavin-4, roster
+one-line: canon people found on Yavin 4, by period
+
+- -5000-9 – -4400: Naga Sadow and his Massassi; -4400 Freedon Nadd (canon: Fall of the Sith Empire 5; Freedon Nadd). -3997-6 – -3996-11-25: Exar Kun; the Massassi priest Zythmnr; his disciple Crado; his possessed converts Zona Luka and Oss Wilum (canon: Dark Lords of the Sith 4–5; The Sith War 2). -3994-3-10, -3986-5-2: Ulic Qel-Droma alone (canon: Redemption 1).
+- -1-6-15: Sewell and Dodonna arming the base (canon: Empire 11). -1-12-1 to 0 ABY: Alliance High Command at Massassi Station under Jan Dodonna, moved from Dantooine; Hobbie Klivian, sick with a jungle infection, and Dr. Polikex, who finds the cure plant (0-3-5 – 0-3-28) (canon: Empire: Darklighter); Mon Mothma, Bail Organa on visits; General Carlist Rieekan rescued at the evacuation (canon: Jedipedia). 11 ABY first class: Tionne, Kam Solusar, Kirana Ti, Streen, Gantoris, Brakiss, Madurrin, Dorsk 81, Corran Horn (as Keiran Halcyon), Kyle Katarn briefly; then Kyp Durron, Cilghal, Dal Konur. Later: Mara Jade, Jaden Korr, Rosh Penin, Tenel Ka, Lowbacca, Zekk, Tahiri Veila, Raynar Thul, the Solo children (canon: Jedi_Praxeum).

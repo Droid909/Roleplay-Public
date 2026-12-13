@@ -1,0 +1,31 @@
+{
+  "name": "Innworld reckoning (Rhir's Zekol count)",
+  "months": [
+    {"name": "Caelhic", "days": 32},
+    {"name": "Vernhal", "days": 32},
+    {"name": "Ostrem", "days": 32},
+    {"name": "Rerrk", "days": 32},
+    {"name": "Haldis", "days": 32},
+    {"name": "Sunnet", "days": 32},
+    {"name": "Solla", "days": 32},
+    {"name": "Eviun", "days": 32},
+    {"name": "Norium", "days": 32},
+    {"name": "Corrent", "days": 32},
+    {"name": "Ashwane", "days": 32},
+    {"name": "Duskell", "days": 32},
+    {"name": "Liuwhe", "days": 32},
+    {"name": "Mouring", "days": 32},
+    {"name": "Elfebelfast", "days": 32},
+    {"name": "Thawmere", "days": 32}
+  ],
+  "seasons": [
+    {"name": "Spring", "months": [1, 2, 3, 4]},
+    {"name": "Summer", "months": [5, 6, 7, 8]},
+    {"name": "Autumn", "months": [9, 10, 11, 12]},
+    {"name": "Winter", "months": [13, 14, 15, 16]}
+  ],
+  "weekdays": ["Beithday", "Saelsmorn", "Liriean", "Nendas", "Tirenv", "Lundas", "Laudas", "Zenze"],
+  "times_of_day": ["dawn", "morning", "midday", "afternoon", "evening", "night"],
+  "format": "{weekday}, {day} {month}, {year} Zekol ({season})",
+  "epoch_note": "Year count is Rhir's Zekol reckoning (1 Zekol follows the end of the Creler Wars). Erin Solstice arrives in Innworld in autumn of 5620 Zekol (= Year 22 A.F., After Flos; A.F. = Zekol minus 5598). Sixteen months of 32 days (four eight-day weeks); every month begins on Beithday; the last three days of each week are the weekend. Winter Solstice = 32 Mouring. Canon names eight months (Solla 7, Eviun 8 and Norium 9 among them; Weris is Ailendamus' own month name, not this count's); Vernhal, Ostrem, Haldis, Sunnet, Corrent, Ashwane, Duskell and Thawmere were settled for this hub (2026-12-06)."
+}

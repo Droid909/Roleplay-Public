@@ -1,0 +1,153 @@
+# Timeline — Middle-earth: Third Age to 2509
+type: timeline | src: canon | last: s0000 | tags: third-age, gondor, arnor, angmar, kin-strife, stewards, durins-folk, shire
+
+Anchor: TA 1 follows Sauron's overthrow (SA 3441, `timeline_SA.md`); TA 3021 ends with the Ring-bearers' sailing and FoA 1 follows. This file runs to TA 2509; Rohan's founding is month by month in `timeline_TA_2509-2510.md`, TA 2510–3000 in `timeline_TA_2510-3000.md` (with The Hobbit day by day in `timeline_TA_2941-2942.md`), TA 3001–3021 in `timeline_TA_3001-3016.md` and the files it names, the Fourth Age in `timeline_FoA.md`. Months and days are Stewards' Reckoning (calendar.json). The Gladden Fields' day is Unfinished Tales' own, in Kings' Reckoning. `TY` = tolkiengateway Timeline/Third_Age (Appendix A and B compiled); other refs are tolkiengateway page names. Successions are listed for Gondor, Arnor and Arthedain, the Chieftains, the Stewards and Durin's folk; "where" for a succession is the realm. Event entries: `events/`.
+Format: `- Y-M-D | event | where | who | src`
+
+## The kingdoms founded (TA 1–1000)
+- 2-6-1 | Isildur plants a seedling of the White Tree in Minas Anor; Meneldil King of Gondor; Isildur prepares to go north | Minas Anor, Osgiliath | Isildur, Meneldil | TY
+- 2-12-5 | Isildur leaves Osgiliath for Imladris by the east road with two hundred men and his three elder sons | Osgiliath | Isildur, Elendur, Aratan, Ciryon, Ohtar | Disaster_of_the_Gladden_Fields (Yavannië 5)
+- 2-14-4 | Disaster of the Gladden Fields: Orcs ten to one fall on the column at dusk; Ciryon and Aratan slain; Isildur puts on the Ring and swims Anduin; it slips off and he is shot in the water; Elendur falls; three survive; Ohtar bears the shards of Narsil away; the Ring lies in the river | Gladden Fields | Isildur, Elendur, Aratan, Ciryon, Ohtar, Estelmo | Disaster_of_the_Gladden_Fields; events/gladden-fields.md
+- 3-9-1 | Ohtar brings the shards of Narsil to Imladris | Imladris | Ohtar, Elrond, Valandil | TY
+- 10-9-1 | Valandil King of Arnor at Annúminas | Arnor | Valandil | TY
+- 109-9-1 | Elrond weds Celebrían | Imladris | Elrond, Celebrían, Galadriel, Celeborn | TY
+- 130-9-1 | Elladan and Elrohir born | Imladris | Elrond, Celebrían | TY
+- 158-9-1 | Meneldil dies; Cemendur King of Gondor | Gondor | Cemendur | TY
+- 238-9-1 | Eärendil King of Gondor | Gondor | Eärendil | TY
+- 241-9-1 | Arwen Undómiel born | Imladris | Elrond, Celebrían, Arwen | TY
+- 249-9-1 | Valandil dies; Eldacar King of Arnor | Arnor | Eldacar | TY
+- 324-9-1 | Anardil King of Gondor | Gondor | Anardil | TY
+- 339-9-1 | Arantar King of Arnor | Arnor | Arantar | TY
+- 411-9-1 | Ostoher King of Gondor | Gondor | Ostoher | TY
+- 420-9-1 | Ostoher rebuilds Minas Anor | Minas Anor | Ostoher | TY
+- 435-9-1 | Tarcil King of Arnor | Arnor | Tarcil | TY
+- 490-9-1 | First Easterling invasion of Gondor | Gondor's east | Easterlings, Ostoher | TY
+- 492-9-1 | Tarostar King of Gondor | Gondor | Tarostar | TY
+- 500-9-1 | Tarostar defeats the Easterlings; takes the name Rómendacil I | Gondor's east | Rómendacil I | TY
+- 515-9-1 | Tarondor King of Arnor | Arnor | Tarondor | TY
+- 541-9-1 | Rómendacil I dies; Turambar King of Gondor | Gondor | Turambar | TY
+- 602-9-1 | Valandur King of Arnor | Arnor | Valandur | TY
+- 652-9-1 | Valandur dies; Elendur King of Arnor | Arnor | Elendur | TY
+- 667-9-1 | Atanatar I King of Gondor | Gondor | Atanatar I | TY
+- 748-9-1 | Siriondil King of Gondor | Gondor | Siriondil | TY
+- 777-9-1 | Eärendur King of Arnor, the last | Arnor | Eärendur | TY
+- 830-9-1 | Tarannon Falastur King of Gondor, first Ship-king; Gondor's power spreads along the coasts | Gondor | Tarannon Falastur | TY
+- 861-9-1 | Eärendur dies; Arnor divided among his sons into Arthedain, Cardolan and Rhudaur; Amlaith King of Arthedain at Fornost | Arnor | Amlaith | TY; events/division-of-arnor.md
+- 913-9-1 | Eärnil I King of Gondor | Gondor | Eärnil I | TY
+- 933-9-1 | Eärnil I takes Umbar | Umbar | Eärnil I | TY
+- 936-9-1 | Eärnil I drowned; Ciryandil King | Gondor | Ciryandil | TY
+- 946-9-1 | Beleg King of Arthedain | Arthedain | Beleg | TY
+- 1000-9-1 | The Istari come over the Sea; Círdan gives Narya to Gandalf at Mithlond | Mithlond | Gandalf, Saruman, Radagast, Círdan | TY; systems/rings-of-power.md
+- 1015-9-1 | Ciryandil dies; Ciryaher King, last of the Ship-kings | Gondor | Ciryaher | TY
+- 1029-9-1 | Mallor King of Arthedain | Arthedain | Mallor | TY
+
+## Gondor's height and the shadow's return (TA 1050–1640)
+- 1050-6-1 | Ciryaher conquers Harad, takes the name Hyarmendacil; Gondor at its height | Harad, Osgiliath | Hyarmendacil I | TY
+- 1050-9-1 | A shadow falls on Greenwood the Great; Men call it Mirkwood; Harfoots first recorded in Eriador | Greenwood, Eriador | Sauron (unknown), Harfoots | TY
+- 1100-9-1 | The Wise find an evil power in Dol Guldur and judge it a Nazgûl | Dol Guldur | Gandalf, Saruman, Elrond, Galadriel | TY
+- 1110-9-1 | Celepharn King of Arthedain | Arthedain | Celepharn | TY
+- 1149-9-1 | Atanatar II Alcarin King of Gondor | Gondor | Atanatar II | TY
+- 1150-9-1 | Fallohides cross into Eriador; Stoors come over the Redhorn Pass to the Angle and Dunland | Eriador | Fallohides, Stoors | TY
+- 1191-9-1 | Celebrindor King of Arthedain | Arthedain | Celebrindor | TY
+- 1226-9-1 | Narmacil I King of Gondor | Gondor | Narmacil I | TY
+- 1240-9-1 | Minalcar Regent of Gondor under Narmacil | Gondor | Minalcar | TY
+- 1248-9-1 | Minalcar crushes the Easterlings east of Rhovanion; takes the name Rómendacil; the Argonath begun | Rhovanion, Anduin | Rómendacil II, Northmen | TY
+- 1250-9-1 | Valacar sent to Vidugavia's court among the Northmen | Rhovanion | Valacar, Vidugavia | TY
+- 1255-9-1 | Vinitharya (Eldacar) born of Valacar and Vidumavi | Rhovanion | Eldacar | TY
+- 1272-9-1 | Malvegil King of Arthedain | Arthedain | Malvegil | TY
+- 1294-9-1 | Calmacil King of Gondor | Gondor | Calmacil | TY
+- 1300-9-1 | The Nazgûl reappear; the Witch-king founds Angmar at Carn Dûm; Orcs multiply in the Misty Mountains; Hobbits settle in Bree | Angmar, Misty Mountains, Bree | the Witch-king | TY; events/founding-of-angmar.md
+- 1304-9-1 | Rómendacil II King of Gondor | Gondor | Rómendacil II | TY
+- 1349-9-1 | Argeleb I King of Arthedain | Arthedain | Argeleb I | TY
+- 1356-9-1 | Argeleb I dies; Arveleg I King; some Stoors go back east to the Gladden | Weather Hills; Gladden Fields | Arveleg I, Stoors | TY
+- 1366-9-1 | Valacar King of Gondor | Gondor | Valacar | TY
+- 1409-9-1 | Angmar's great invasion: the Tower of Amon Sûl destroyed; Rhudaur occupied, Cardolan ravaged and its last prince slain; Arveleg I dies; Araphor King of Arthedain | Amon Sûl, Rhudaur, Cardolan | the Witch-king, Arveleg I, Araphor | TY; events/fall-of-amon-sul.md
+- 1432-9-1 | Eldacar King of Gondor; the Kin-strife begins | Gondor | Eldacar, Castamir | TY; events/kin-strife.md
+- 1437-9-1 | Eldacar deposed; Castamir the Usurper King; the palantír of Osgiliath lost in Anduin | Osgiliath | Castamir, Eldacar | TY
+- 1447-9-1 | Eldacar returns with Northmen and loyal Dúnedain; Battle of the Crossings of Erui, Castamir slain; Siege of Pelargir; the Kin-strife ends | Erui, Pelargir | Eldacar, Castamir | TY
+- 1448-9-1 | Castamir's sons sail from Pelargir and seize Umbar; the Corsairs begin | Umbar | Castamir's sons | TY
+- 1490-9-1 | Aldamir King of Gondor | Gondor | Aldamir | TY
+- 1540-9-1 | Aldamir dies; Vinyarion King | Gondor | Vinyarion | TY
+- 1551-9-1 | Vinyarion beats Harad; takes the name Hyarmendacil II | Harad | Hyarmendacil II | TY
+- 1589-9-1 | Argeleb II King of Arthedain | Arthedain | Argeleb II | TY
+- 1601-9-1 | The Shire founded by Hobbits out of Bree in Argeleb II's reign; Shire Reckoning begins (SR 1) | the Shire | Hobbits, Argeleb II | TY; events/founding-of-the-shire.md
+- 1621-9-1 | Minardil King of Gondor | Gondor | Minardil | TY
+- 1630-9-1 | Stoors out of Dunland settle in the Shire | the Shire | Stoors | TY
+- 1634-9-1 | Minardil dies; Telemnar King | Gondor | Telemnar | TY
+- 1635-9-1 | The Great Plague out of the East reaches Rhovanion | Rhovanion | Northmen | TY; events/great-plague.md
+- 1636-6-1 | Plague in Gondor: Telemnar and his children die; the White Tree dies; Osgiliath left in ruins; Tarondor King; Barrow-wights enter Tyrn Gorthad | Osgiliath, Minas Anor, Tyrn Gorthad | Telemnar, Tarondor | TY
+- 1637-9-1 | Plague in the Shire; heavy loss | the Shire | Hobbits | TY
+- 1640-9-1 | Tarondor moves the King's House to Minas Anor and plants a seedling of the Tree; the watch on Mordor's borders abandoned | Minas Anor | Tarondor | TY
+
+## Wainriders and the fall of the North (TA 1670–2050)
+- 1670-9-1 | Arvegil King of Arthedain | Arthedain | Arvegil | TY
+- 1743-9-1 | Arveleg II King of Arthedain | Arthedain | Arveleg II | TY
+- 1798-9-1 | Telumehtar King of Gondor | Gondor | Telumehtar | TY
+- 1810-9-1 | Telumehtar takes Umbar and the name Umbardacil | Umbar | Telumehtar Umbardacil | TY
+- 1813-9-1 | Araval King of Arthedain | Arthedain | Araval | TY
+- 1850-9-1 | Narmacil II King of Gondor | Gondor | Narmacil II | TY
+- 1851-9-1 | Angmar beaten for a time; the Easterlings (Wainriders) first strike Gondor | Arthedain; Rhovanion | Araval; Wainriders | TY
+- 1856-9-1 | Battle of the Plains: Narmacil II and Marhari slain; Gondor loses its lands east of Anduin; Calimehtar King; Marhwini leads Northmen north to the Vales of Anduin, the Éothéod to be | Rhovanion | Narmacil II, Marhari, Calimehtar, Marhwini | TY; events/battle-of-the-plains.md
+- 1891-9-1 | Araphant King of Arthedain | Arthedain | Araphant | TY
+- 1899-9-1 | The Easterlings defeated; peace on Gondor's eastern front | Gondor's east | Calimehtar | TY
+- 1900-9-1 | Calimehtar builds the White Tower in Minas Anor | Minas Anor | Calimehtar | TY
+- 1936-9-1 | Ondoher King of Gondor | Gondor | Ondoher | TY
+- 1938-9-1 | Vorondil the Hunter, Steward, makes the Horn of Araw; Aranarth born | Minas Anor; Fornost | Vorondil; Aranarth | TY
+- 1940-9-1 | Gondor and Arthedain take counsel against their common enemy; Arvedui weds Fíriel, Ondoher's daughter | Minas Anor, Fornost | Arvedui, Fíriel, Ondoher, Araphant | TY
+- 1944-6-15 | Wainriders out of Rhûn and Haradrim over the Poros strike together; Ondoher, Artamir and Faramir slain before the Morannon and the Northern Army routed; Eärnil beats the Haradrim in South Ithilien, turns north and destroys the Wainriders in their camp, driving them into the Dead Marshes (Battle of the Camp); Pelendur Steward in the interregnum; Arvedui's claim to the crown refused | Morannon, South Ithilien, North Ithilien | Ondoher, Artamir, Faramir, Eärnil, Pelendur, Arvedui | TY; Battle_of_the_Camp; events/battle-of-the-camp.md
+- 1945-9-1 | Eärnil II crowned King of Gondor | Minas Anor | Eärnil II, Pelendur | TY
+- 1964-9-1 | Arvedui King of Arthedain, the last | Arthedain | Arvedui | TY
+- 1973-9-1 | Arvedui's message to Eärnil: Angmar gathers for the last stroke; Eärnil sends his son Eärnur north with a fleet | Fornost, Pelargir | Arvedui, Eärnil II, Eärnur | TY
+- 1974-2-15 | Angmar takes Fornost; Arthedain destroyed; Arvedui flees to the Icebay of Forochel; the Dúnedain over the Lhûn into Lindon | Fornost, Forochel | the Witch-king, Arvedui, Aranarth | TY; Battle_of_Fornost; events/fall-of-arthedain.md
+- 1975-6-15 | Arvedui drowns in Forochel with two palantíri; Eärnur's host lands at Mithlond and, with Círdan's Elves and the Dúnedain, destroys Angmar's army on the plain between Nenuial and Fornost; Glorfindel out of Imladris; the Witch-king flees, Glorfindel's prophecy that no man will slay him; Angmar ended; Frumgar leads the Éothéod north | Forochel, Fornost, Carn Dûm | Arvedui, Eärnur, Círdan, Glorfindel, the Witch-king, Frumgar | TY; Battle_of_Fornost; events/battle-of-fornost.md
+- 1976-9-1 | Aranarth first Chieftain of the Dúnedain; the Rangers of the North begin | Eriador | Aranarth | TY
+- 1977-9-1 | Frumgar's Éothéod drive Angmar's remnant from the upper Vales of Anduin | Vales of Anduin | Frumgar | TY
+- 1979-9-1 | Bucca of the Marish first Thain of the Shire | the Shire | Bucca | TY
+- 1980-6-1 | The Nazgûl gather in Mordor; the Witch-king arrives | Mordor | the Nazgûl | TY
+- 1980-9-1 | The Dwarves wake Durin's Bane; Durin VI slain; Náin I King | Khazad-dûm | Durin VI, Náin I, the Balrog | TY; events/durins-bane.md
+- 1981-6-1 | Náin I slain; the Dwarves abandon Khazad-dûm, Moria hereafter | Khazad-dûm | Náin I, Thráin I | TY
+- 1981-9-1 | Amroth and Nimrodel lost; many Silvan Elves flee Lórien south; Galadriel and Celeborn return to Lothlórien | Lothlórien | Amroth, Nimrodel, Galadriel, Celeborn | TY
+- 1998-9-1 | Pelendur dies; the Stewardship made hereditary in his house | Minas Anor | Pelendur | TY
+- 1999-9-1 | Thráin I founds Erebor, the Kingdom under the Mountain; the Arkenstone found | Erebor | Thráin I | TY
+- 2000-9-1 | The Nazgûl come out of Mordor and besiege Minas Ithil | Minas Ithil | the Nazgûl | TY
+- 2002-9-1 | Minas Ithil falls, its palantír taken; it becomes Minas Morgul; Minas Anor renamed Minas Tirith | Minas Ithil, Minas Anor | the Nazgûl | TY; events/fall-of-minas-ithil.md
+- 2043-9-1 | Eärnur King of Gondor; the Witch-king challenges him to single combat | Minas Tirith, Minas Morgul | Eärnur, the Witch-king, Mardil | TY
+- 2050-9-1 | The challenge renewed; Eärnur rides to answer it and does not return; Mardil Voronwë first Ruling Steward; the line of Kings ends | Minas Morgul, Minas Tirith | Eärnur, the Witch-king, Mardil Voronwë | TY
+
+## The Stewards and the Watchful Peace (TA 2059–2509)
+- 2059-9-1 | Mardil adds two days to the year; the Stewards' Reckoning follows (universe_calendar.md) | Minas Tirith | Mardil | TY
+- 2060-9-1 | Dol Guldur's power grows; the Wise fear it is Sauron | Dol Guldur | the Wise | TY
+- 2063-9-1 | Sauron flees Dol Guldur; the Watchful Peace begins | Dol Guldur | Gandalf, Sauron | TY
+- 2080-9-1 | Eradan Steward | Gondor | Eradan | TY
+- 2106-9-1 | Arahael Chieftain | Eriador | Arahael | TY
+- 2116-9-1 | Herion Steward | Gondor | Herion | TY
+- 2148-9-1 | Belegorn Steward | Gondor | Belegorn | TY
+- 2177-9-1 | Aranuir Chieftain | Eriador | Aranuir | TY
+- 2190-9-1 | Thráin I dies; Thorin I King under the Mountain | Erebor | Thorin I | TY
+- 2204-9-1 | Húrin I Steward | Gondor | Húrin I | TY
+- 2210-9-1 | Thorin I leaves Erebor for the Grey Mountains | Ered Mithrin | Thorin I | TY
+- 2244-9-1 | Túrin I Steward | Gondor | Túrin I | TY
+- 2247-9-1 | Aravir Chieftain | Eriador | Aravir | TY
+- 2278-9-1 | Hador Steward | Gondor | Hador | TY
+- 2289-9-1 | Thorin I dies; Glóin King of Durin's folk | Ered Mithrin | Glóin | TY
+- 2319-9-1 | Aragorn I Chieftain | Eriador | Aragorn I | TY
+- 2327-9-1 | Aragorn I dies; Araglas Chieftain | Eriador | Araglas | TY
+- 2340-9-1 | Buckland settled; Brandy Hall begun | Buckland | the Brandybucks | TY
+- 2360-9-1 | Hador adds a day to the year to mend the millennial deficit | Minas Tirith | Hador | TY
+- 2385-9-1 | Glóin dies; Óin King of Durin's folk | Ered Mithrin | Óin | TY
+- 2395-9-1 | Barahir Steward | Gondor | Barahir | TY
+- 2412-9-1 | Dior Steward | Gondor | Dior | TY
+- 2430-9-1 | Sméagol born among the Stoors of the Gladden | Gladden Fields | Sméagol | TY
+- 2435-9-1 | Denethor I Steward | Gondor | Denethor I | TY
+- 2455-9-1 | Arahad I Chieftain | Eriador | Arahad I | TY
+- 2460-9-1 | Sauron returns to Dol Guldur with increased strength; the Watchful Peace ends | Dol Guldur | Sauron | TY
+- 2463-6-1 | The White Council formed | Imladris | Saruman, Gandalf, Galadriel, Elrond, Círdan | TY
+- 2463-9-1 | Déagol finds the One Ring in Anduin; Sméagol murders him for it | Gladden Fields | Déagol, Sméagol | TY; events/finding-of-the-ring.md
+- 2470-9-1 | Sméagol, driven out, hides under the Misty Mountains | Misty Mountains | Gollum | TY
+- 2475-9-1 | Boromir son of Denethor I defends Osgiliath | Osgiliath | Boromir (Steward's heir) | TY
+- 2477-9-1 | Boromir Steward | Gondor | Boromir | TY
+- 2480-9-1 | Orcs build secret holds in the Misty Mountains to bar Eriador; Sauron peoples Moria with his creatures | Misty Mountains, Moria | Sauron, Orcs | TY
+- 2489-9-1 | Cirion Steward | Gondor | Cirion | TY
+- 2501-9-1 | Léod killed taming the wild horse; Eorl, sixteen, masters Felaróf and leads the Éothéod | Vales of Anduin | Léod, Eorl, Felaróf | TY
+- 2509-9-1 | Celebrían wounded by a poisoned Orc-blade | Misty Mountains | Celebrían, Elladan, Elrohir | TY
+- 2509-12-1 | The Balchoth build boats and rafts in the eaves of Mirkwood on Anduin's east shore; Cirion resolves to send north to the Éothéod; continues month by month in `timeline_TA_2509-2510.md`, and TA 2510–3000 in `timeline_TA_2510-3000.md` | Brown Lands, Minas Tirith | Balchoth, Cirion | UT "Cirion and Eorl"

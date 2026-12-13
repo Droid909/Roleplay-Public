@@ -1,0 +1,10 @@
+# The death of Qhorin Halfhand
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, beyond-the-wall, frostfangs, skirling-pass, nights-watch, wildlings, qhorin-halfhand, jon-snow, rattleshirt, ygritte, orell
+one-line: Taken by the wildlings in the Frostfangs, Qhorin Halfhand forces Jon Snow to kill him so that the free folk will believe Jon has turned his cloak
+
+date: 302-9-27 (canon: ACOK Jon VIII)   where: the Frostfangs, below the Skirling Pass   who: Qhorin Halfhand of the Shadow Tower; Jon Snow and Ghost; Rattleshirt (the Lord of Bones) and his band, Ygritte among them; Orell the warg (killed 302-9-14)
+outcome: Qhorin dies by Jon's hand with Longclaw. The wildlings cut Jon free and take him to Mance Rayder by the Milkwater (302-10-1), where he joins the free folk as a turncloak, in truth a spy for the Watch (canon: ACOK Jon VIII; ASOS Jon I).
+structure: Qhorin came up to the Fist from the Shadow Tower on 302-5-10 with word that the free folk were gathering in the Frostfangs, and on 302-5-28 led a small party to kill the wildlings' watchers in the Skirling Pass: himself, Squire Dalbridge, Ebben, Stonesnake and Jon with Ghost (canon: ACOK Jon V, VI). Jon took the spearwife Ygritte captive and let her go. The wildlings hunted the party down; Dalbridge stayed to hold the pass, Ebben died, and Stonesnake was sent off on foot.
+On 302-9-14 Orell the warg's band trapped Qhorin and Jon on a mountain. Jon killed Orell, whose spirit fled into his eagle (canon: ACOK Jon VII). On 302-9-15 Rattleshirt's band took them. Qhorin told Jon quietly that he must do whatever they asked and join them, whatever it cost (canon: ACOK Jon VIII).
+On 302-9-27, before the Lord of Bones, Qhorin drew on Jon and taunted him as a craven and a turncloak until they fought; Ghost tore at the ranger's leg and Jon opened his throat with Longclaw, as Qhorin meant him to. The wildlings cut Jon free; Ygritte showed him Mance's host filling the valley of the Milkwater (canon: ACOK Jon VIII).
+refs: canon: ACOK Jon V, VI, VII, VIII; ASOS Jon I; GoT 2.08, 2.10

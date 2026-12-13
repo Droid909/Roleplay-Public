@@ -1,0 +1,71 @@
+# Timeline — Star Trek, January 2258 – December 2258 (Discovery season 2's end, and Pike's Enterprise after the Discovery)
+type: timeline | src: canon | last: s0000 | tags: star-trek, discovery, enterprise, 2258, 2259, section-31, control, xahea, edrin-ii, starbase-28, uss-cabot, pragine-63, klingon-empire, kaminar
+
+Anchor: see `timeline.md`. On 2 January 2258 the *Discovery* follows the Red Angel, Michael Burnham, 930 years into the future after the battle near Xahea; Starfleet records her destroyed and seals her name, Cornwell is dead, and Section 31 passes to Tyler. The *Enterprise*, repaired, resumes Pike's mission in May with Spock and Una aboard, and Pike carries the future he saw on Boreth into a long leave at year's end. Before: `timeline_dsc-s2_2257-2258_a.md`; after: `timeline_snw-s1_2259.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+## 2258
+- 2258-1-1 | The *Discovery*'s crew crosses to the *Enterprise*, where Cornwell hands Pike back his ship; the *Discovery* will not destroy itself, the sphere data guarding it; Burnham touches the crystal and sees a vision of the battle lost | USS Discovery; USS Enterprise | Pike, Saru, Cornwell, Una Chin-Riley, Burnham, Spock | canon: DSC 2.13
+- 2258-1-1 | A fifth signal at Xahea brings the *Discovery* there by spore jump; Queen Po charges the time crystal; the crew builds a new suit for Burnham and chooses to follow her into the future; Sarek and Amanda come to say goodbye; Tyler stays; Pike leaves Saru in command of the *Discovery* | Xahea | Burnham, Pike, Saru, Tilly, Po, Sarek, Amanda Grayson, Tyler | canon: DSC 2.13
+- 2258-1-1 | Stamets and Culber part as friends, Culber meaning to stay on the *Enterprise*; Tyler chooses to stay behind with Section 31; the crew records farewells to their families, Saru one to Siranna | USS Discovery | Stamets, Culber, Tyler, Burnham, Saru, Tilly | canon: DSC 2.13
+- 2258-1-2 | Battle near Xahea: the *Enterprise*, the *Discovery* and their shuttles against Control's fleet of drone ships; Po flies a stolen shuttle; L'Rell's cleave ship and Siranna's Ba'ul fighters join the fight | Xahea | Pike, Saru, Burnham, L'Rell, Siranna, Po | canon: DSC 2.14
+- 2258-1-2 | Po spots the drone ships' weak point from her shuttle; Leland boards the *Discovery*; a hull breach wounds Stamets, and Culber, back aboard, puts him in a coma and tells him he is home; Tilly restores the shields | Xahea; USS Discovery | Po, Stamets, Culber, Tilly, Saru | canon: DSC 2.14
+- 2258-1-2 | Burnham, in the Red Angel suit, leaps back through time to light the seven signals; Control boards the *Discovery* and Georgiou and Nhan trap it in the spore reactor cube, where it is destroyed; an unexploded torpedo in the *Enterprise*'s saucer kills Cornwell, who seals herself in with it | Xahea; USS Discovery; USS Enterprise | Burnham, Georgiou, Nhan, Leland, Cornwell, Pike | canon: DSC 2.14
+- 2258-1-2 | Burnham calls the *Discovery* to Terralysium 930 years ahead and lights a sixth signal for it to follow; Spock, his shuttle crippled, says goodbye to her as her brother | Xahea | Burnham, Spock, Saru | canon: DSC 2.14
+- 2258-1-2 | Spock is beamed back to the *Enterprise*; Burnham opens a wormhole and the *Discovery* follows her into the future; Starfleet sees only an explosion | Xahea | Burnham, Saru, Spock, Pike, Tyler, L'Rell | canon: DSC 2.14
+- 2258-1-4 | The *Enterprise*, her saucer breached and Cornwell dead, limps to Earth; Po returns to Xahea; Siranna's fighters go home to Kaminar | Xahea; Earth | Pike, Una Chin-Riley, Po, Siranna | —
+- 2258-1-10 | At Starfleet Headquarters Pike, Una, Spock and Tyler report the *Discovery* destroyed; Starfleet promises a reformed, open Section 31 under Tyler; on Spock's advice, everything about the *Discovery*, her crew and the spore drive is made secret, and anyone who speaks of it may be tried for treason | Starfleet Headquarters, San Francisco | Pike, Una Chin-Riley, Spock, Tyler | canon: DSC 2.14
+- 2258-1-17 | The *Enterprise* goes into spacedock for four months; Spock, alone with what he knows, grows into the space between Vulcan and human; Sarek and Amanda keep their silence under diplomatic immunity | Spacedock, Earth | Spock, Sarek, Amanda Grayson | canon: DSC 2.14
+- 2258-1-24 | Starfleet holds a memorial for Admiral Cornwell at its headquarters; the record says she died fighting Section 31's rogue ships | Starfleet Headquarters, San Francisco | Cornwell | —
+- 2258-1-31 | Starfleet counts its war losses and commissions new ships from the yards to fill the line; crews scattered by the war are reassigned | Earth | — | —
+- 2258-2-1 | Tyler begins to reform Section 31, purging what is left of Control's systems from its ships and headquarters | Section 31 Headquarters | Tyler | canon: DSC 2.14
+- 2258-2-8 | With the *Enterprise* in dock, her crew takes long leave on Earth; Una runs the repair schedule with Louvier | Spacedock, Earth | Una Chin-Riley, Louvier | —
+- 2258-2-15 | Pike, back in his own quarters on the docked *Enterprise*, keeps his vision of Boreth to himself | Spacedock, Earth | Pike | canon: DSC 2.14
+- 2258-2-22 | The Federation Council's security committee takes up Section 31's oversight after the rogue fleet; the admiralty answers for it behind closed doors | Paris, Earth | — | —
+- 2258-3-1 | L'Rell's chancellorship holds; the houses, beaten by her and shaken by Kol-Sha's fall, keep the peace on the border | Qo'noS | L'Rell | —
+- 2258-3-1 | Rukiya M'Benga, ten, is found to have mast cell cygnokemia and given twelve weeks; her father begins keeping her in the *Enterprise*'s sickbay transporter buffer, where she does not age or sicken, and blocks the buffer's upgrade in spacedock | Enterprise | Joseph M'Benga, Rukiya | canon: SNW 1.03, SNW 1.06
+- 2258-3-8 | The yards of Qo'noS lay down the first of L'Rell's new battle cruisers, the ship meant to bind the houses together | Qo'noS | L'Rell | —
+- 2258-3-15 | The Kelpiens of Kaminar, all past vahar'ai, work toward a balance with the Ba'ul under Siranna's lead; the two peoples draw into an alliance | Kaminar | Siranna | canon: DSC 2.14
+- 2258-3-22 | On Xahea Queen Po rules from her coronation; her dilithium incubator gives her world its first warp fuel | Xahea | Po | —
+- 2258-3-29 | Spock is formally cleared of the Starbase 5 killings, the footage shown to be Control's fake, and confirmed as the *Enterprise*'s science officer | Starfleet Headquarters, San Francisco | Spock | canon: DSC 2.10
+- 2258-4-1 | Louvier's crews rebuild the four decks of the *Enterprise*'s saucer torn open by the torpedo | Spacedock, Earth | Una Chin-Riley, Louvier | —
+- 2258-4-8 | Pike, Una and Spock fill the *Enterprise*'s vacant posts; Amin, Nicola and Mann stay on the bridge | Spacedock, Earth | Pike, Una Chin-Riley, Amin, Nicola, Mann | —
+- 2258-4-15 | Doctor M'Benga's daughter Rukiya is diagnosed with cygnokemia | — | M'Benga, Rukiya | canon: SNW 1.03
+- 2258-4-22 | Spock, clean-shaven again, spends his nights looking at the stars for his sister's signal | Earth | Spock | canon: DSC 2.14
+- 2258-4-29 | The *Enterprise*'s refit passes its trials in the Sol system | Sol system | Pike, Una Chin-Riley | —
+- 2258-5-6 | One hundred and twenty-four days after the battle Spock, clean-shaven and in uniform again, logs his faith that his sister made it; the *Enterprise* leaves spacedock, the seventh red signal shows in the Beta Quadrant, and Pike takes her to a newly found moon of Edrin II | Spacedock, Earth; Edrin II | Pike, Spock, Una Chin-Riley | canon: DSC 2.14
+- 2258-5-13 | The *Enterprise* reaches Edrin II and puts a survey team on its new moon | Edrin II | Spock, Una Chin-Riley | —
+- 2258-5-20 | The *Enterprise* surveys Edrin II's new moon and turns outward on her mission | Edrin II | Pike, Spock, Una Chin-Riley | —
+- 2258-5-27 | The *Enterprise* heads out toward the Beta Quadrant marker of the seventh signal, charting systems on the way | frontier | Pike, Spock | —
+- 2258-6-3 | L'Rell sends a Klingon delegation to the Federation to confirm the armistice lines; the border stays cold | Klingon border | L'Rell | —
+- 2258-6-10 | The *Enterprise* charts the frontier beyond the Beta Quadrant marker the last signal left; no Red Angel answers | frontier | Pike, Spock | —
+- 2258-6-17 | The *Enterprise* answers distress calls from frontier colonies and escorts supply runs between them | frontier | Pike, Una Chin-Riley | —
+- 2258-6-24 | Starfleet Academy graduates its first postwar class; cadets go out to the ships for their field terms | Starfleet Academy, San Francisco | — | —
+- 2258-7-1 | The *Enterprise* makes first contact with a warp-capable people on the frontier and leaves them a Federation envoy | frontier | Pike, Spock | —
+- 2258-7-8 | The *Enterprise* runs survey and first-contact duty on the frontier; Spock takes the science station back in full | frontier | Pike, Spock, Una Chin-Riley | —
+- 2258-7-15 | Orion raiders hit freighters on the Rigel lanes; Starfleet adds escorts | Rigel sector | — | —
+- 2258-7-22 | The Kelpiens and Ba'ul of Kaminar keep their new truce; Siranna speaks for the villages | Kaminar | Siranna | —
+- 2258-7-29 | Lucero, the *Enterprise*'s science officer, finishes her last survey aboard before her promotion | USS Enterprise | Lucero, Pike | —
+- 2258-8-5 | Lynne Lucero, the *Enterprise*'s young science officer, is promoted captain of the research ship *Cabot*, sent to Pragine 63 near Klingon space where the Calations are starving | USS Enterprise; Pragine 63 | Pike, Lucero | canon: ST 2.02
+- 2258-8-7 | Lucero bans Lieutenant Edward Larkin's plan to breed tribbles as meat; he complains about her to Starfleet behind her back, and she orders him transferred | USS Cabot | Lucero, Larkin | canon: ST 2.02
+- 2258-8-12 | Larkin, ordered off the *Cabot*, keeps up his tribble work in secret against Lucero's orders | USS Cabot | Larkin, Lucero | canon: ST 2.02
+- 2258-8-19 | Larkin's gene-altered tribbles, born pregnant with his own DNA, breach the lab and fill the *Cabot*; the crew abandons ship, Larkin is buried in tribbles, and the *Cabot* is lost; the tribbles reach Pragine 63 and Klingon space | USS Cabot; Pragine 63 | Lucero, Larkin | canon: ST 2.02
+- 2258-8-26 | The *Cabot*'s survivors are picked up and brought home to face an inquiry | Pragine 63 | Lucero | —
+- 2258-9-2 | At Starfleet Headquarters Admiral Quinn's board of inquiry asks Lucero how two weeks of command lost a ship, a crewman and a planet's ecology, and made an incident with the Klingons; she blames Larkin | Starfleet Headquarters, San Francisco | Lucero, Quinn | canon: ST 2.02
+- 2258-9-9 | The *Enterprise* takes on cadets from Starfleet Academy for field terms | USS Enterprise | Pike, Una Chin-Riley | —
+- 2258-9-16 | The Klingon Empire protests the tribbles loose in its space and orders them killed wherever found | Klingon border | L'Rell | —
+- 2258-9-23 | Una builds a staged emergency to test the command nerve of cadets bound for the *Enterprise* | USS Enterprise | Una Chin-Riley, Pike | —
+- 2258-9-30 | The *Enterprise* docks at Starbase 28 to pick up crew and cadets | Starbase 28 | Pike | —
+- 2258-10-7 | On Starbase 28 Pike and Una put Cadet Sidhu through a staged Tholian attack, with Pike playing a relieved, mutinous captain who begs her to free him; she holds to her orders, and Pike brings her aboard the *Enterprise* for the rest of her term | Starbase 28 | Pike, Una Chin-Riley, Sidhu, Spock | canon: ST 2.03
+- 2258-10-14 | Sidhu joins the *Enterprise*'s engineering staff for her term; her husband serves aboard the *Bouman* | USS Enterprise | Sidhu | canon: ST 2.03
+- 2258-10-21 | The Tholians stay behind their border; Starfleet keeps watch over the Berellium sector and the frontier colonies | Tholian border | — | —
+- 2258-10-28 | The *Enterprise* finishes her circuit of the frontier and sets course home | frontier | Pike, Spock | —
+- 2258-11-4 | Tyler reports Section 31's reform to Starfleet Command; the organisation answers now to the admiralty | Starfleet Headquarters, San Francisco | Tyler | —
+- 2258-11-11 | Tyler's reformed Section 31 hands its threat models to the admiralty's review | Section 31 Headquarters | Tyler | —
+- 2258-11-18 | The *Enterprise* comes home for an overhaul; Pike, haunted by the future he saw on Boreth, takes long leave at his cabin at Bear Creek, Montana | Earth; Bear Creek, Montana | Pike | canon: SNW 1.01
+- 2258-11-25 | Pike, alone in Montana, rides out each morning and does not call his crew | Bear Creek, Montana | Pike | —
+- 2258-12-2 | With the *Enterprise* in dock, Una goes out to the frontier on first-contact duty | frontier | Una Chin-Riley | —
+- 2258-12-9 | Starfleet surveys the frontier for new colony sites; settlers press outward past the old war zones | frontier | — | —
+- 2258-12-16 | Pike, at Bear Creek, watches old films, rides in the snow and stops answering his communicator; Captain Batel visits him | Bear Creek, Montana | Pike, Batel | —
+- 2258-12-23 | Fleet Admiral Robert April tries to reach Pike, who does not answer | Earth | April, Pike | —
+- 2258-12-30 | The *Enterprise*'s overhaul nears its end; Spock oversees the science refit | Spacedock, Earth | Spock | —

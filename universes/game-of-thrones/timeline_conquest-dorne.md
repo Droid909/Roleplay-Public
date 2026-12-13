@@ -1,0 +1,140 @@
+# Timeline — Game of Thrones: Dorne and the crowning (1 BC–1 AC)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, conquest, dorne, oldtown, aegon, kings-landing, timeline
+Anchor: see timeline.md (years AC, Y-M-D; -1-3-1 is Third Moon, day 1, 1 BC). Covers -1-1 to 1-12, week by week: Aegon's march through the Prince's Pass and the Dornish refusal, the realm settling under the new lords (Tully at Riverrun, Tyrell at Highgarden, Baratheon at Storm's End, Lannister kept at the Rock), the anointing in the Starry Sept on 1-1-1 that starts the count of years, the Aegonfort rebuilt and the Iron Throne forged, the Sistermen put down, the ironborn still at war among themselves, and the first royal progress. The year before (the landing, the five kings broken): timeline_conquest.md. Shared ground: systems/targaryen-age.md.
+Before: timeline_conquest.md (2 BC). After: timeline_dance.md (129-1 to 129-6); 2 to 128 are in timeline.md "Before the span".
+Sides: Aegon's crown (the three dragons, Orys, the river, storm and Reach lords raised by him) against Dorne (Meria Martell and her lords, who never take the field) and the ironborn claimants. Lines opening "State" give a region's condition at moons 1, 4, 7 and 10.
+Seasons: autumn from -2-9; a short mild winter -1-2 to -1-4; spring from -1-5-1; summer from 1-6-1.
+Travel used here: the Aegonfort to Storm's End 4 days by sea or an hour on a dragon; Storm's End to Nightsong at the Prince's Pass 20 days for a host; Highgarden to Nightsong 30 days for a host; the pass itself 6 days; the pass's foot to Sunspear 20 days for a host, a day on a dragon; the Aegonfort to Highgarden 18 days for a noble party, Highgarden to Oldtown 8; the Aegonfort to Harrenhal 8 days, Harrenhal to Riverrun 6, Riverrun to Casterly Rock 14 for a court on progress (legs: systems/travel_legs.md).
+Format: `- Y-M-D | event | where | who | src`
+
+## 1 BC: the Dornish refusal
+- -1-1-1 | State, the Crownlands: Aegon keeps his winter court at the Aegonfort with Visenya and Rhaenys; the village below has doubled with smiths, carpenters, whores and petitioners; Rosby, Stokeworth, Darklyn, Mooton and Massey are his; Lord Celtigar keeps the Blackwater toll | the Aegonfort | Aegon, Visenya, Rhaenys | F&B: Aegon's Conquest
+- -1-1-1 | State, the south: Orys Baratheon holds Storm's End with Argella; the stormlords have knelt to him, sullen. Harlan Tyrell holds Highgarden, and the old Reach houses (Hightower, Redwyne, Florent, Peake, Rowan) resent a steward raised over them. Dorne is silent: Meria Martell has not answered Aegon's ravens | Storm's End; Highgarden; Sunspear | Orys, Harlan Tyrell, Meria | F&B: Aegon's Conquest
+- -1-1-1 | State, the north and west: Torrhen Stark rules Winterfell as Warden of the North; Sharra Arryn holds the Eyrie for her son Ronnel, now a lord; Loren Lannister rules the Rock as Warden of the West; Edmyn Tully rules the Trident from Riverrun; Quenton Qoherys sits in burned Harrenhal. The ironborn fight over the Seastone Chair: Vickon Greyjoy on Pyke, Qhorin Volmark on Harlaw, the priest Lodos preaching on Old Wyk | the realm | Torrhen, Sharra, Loren, Edmyn Tully, Vickon Greyjoy | F&B: Aegon's Conquest
+- -1-1-6 | Loren Lannister comes to the Aegonfort with forty wagons of Lannister gold as his kingdom's first tribute; Aegon seats him at his right hand at the feast | the Aegonfort | Loren, Aegon | —
+- -1-1-12 | Lord Peake of Starpike and Lord Florent of Brightwater come before Aegon to protest Tyrell's elevation; Aegon hears them out and confirms Harlan; Peake leaves without taking leave | the Aegonfort | Aegon, Lord Peake, Lord Florent | —
+- -1-1-18 | Aegon's third raven to Sunspear demands that Meria come and bend the knee by spring; Aegon names the Prince's Pass as the road his host will take if she does not | the Aegonfort | Aegon, Meria | —
+- -1-1-24 | Aegon flies Balerion to Storm's End; Orys calls the stormlords' levies; Harlan Tyrell is bidden to bring the Reach host to Nightsong at the pass's mouth | Storm's End; Highgarden | Aegon, Orys, Harlan Tyrell | —
+- -1-1-28 | Harlan Tyrell marches from Highgarden with 9,000 Reach men; Lords Peake and Florent send half the knights they owe | Highgarden | Harlan Tyrell | —
+- -1-2-3 | Meria's answer comes to Storm's End by a Dornish rider instead of a raven: Dorne has no king, and its princess is too fat to travel | Storm's End | Meria, Aegon, Orys | —
+- -1-2-8 | Orys's stormlanders, 8,000 with Lords Errol, Caron, Swann and Dondarrion, march west along the marches with Aegon overhead | the Dornish Marches | Orys, Aegon | —
+- -1-2-14 | Meria's riders go to every Dornish lord: empty the castles, drive the herds into the mountains, burn what cannot be carried, never meet the dragon in the open | Sunspear; Dorne | Meria | F&B: Aegon's Conquest
+- -1-2-22 | Aegon reaches Nightsong; Lord Caron feasts him under the singing towers; scouts report Kingsgrave and Skyreach silent | Nightsong | Aegon, Lord Caron | —
+- -1-2-28 | The two hosts join below the pass, some 17,000 men; Rhaenys flies in on Meraxes; the mild winter turns to dry wind | Nightsong | Aegon, Rhaenys, Orys, Harlan Tyrell | —
+- -1-3-1 | Aegon leads the host up the Prince's Pass into Dorne | the Prince's Pass | Aegon, Orys, Harlan Tyrell | F&B: Aegon's Conquest
+- -1-3-5 | Kingsgrave of House Manwoody is found empty, the larders bare and the well choked with carcasses | Kingsgrave | Aegon | —
+- -1-3-9 | Skyreach of House Fowler at the pass's southern mouth stands open and empty; the host camps in its yards; that night arrows from the heights kill sentries | Skyreach | Aegon, Orys | —
+- -1-3-16 | The host comes down into the burned lowlands of the Red Dunes; fields smoke on every side, villages stand empty, wells are fouled | the Dornish west | Aegon, Harlan Tyrell | F&B: Aegon's Conquest
+- -1-3-22 | Dornish sand riders cut off a foraging company of two hundred Reachmen; the bodies are found with their throats slit and their boots gone | the Red Dunes | Harlan Tyrell | —
+- -1-3-29 | Flux in camp from bad water; Aegon flies Balerion over the deep sand and sees no host to burn, only empty country | the Red Dunes | Aegon | —
+- -1-4-1 | State, Dorne: Aegon's host holds a strip of burned country below the pass and nothing else; the Dornish lords and smallfolk are in the mountains and the deep desert; Meria waits at Sunspear | Dorne | Aegon, Meria | F&B: Aegon's Conquest
+- -1-4-1 | State, the Crownlands and the realm: Visenya holds the Aegonfort and the Blackwater toll in Aegon's absence; the river lords plant; the Iron Islands still at war; Torrhen sends his second son south to serve at Aegon's court | the Aegonfort; the realm | Visenya, Torrhen | —
+- -1-4-5 | The host reaches the Brimstone river and the empty castle of House Vaith; Aegon leaves two hundred men to hold it | the Brimstone | Aegon | —
+- -1-4-10 | Rhaenys flies Meraxes to Sunspear and finds the town and palace empty but for an old woman, fat and blind, on a seat: Princess Meria. Meria tells her Dorne has no king to yield and will not kneel; Rhaenys can burn it if she likes | Sunspear | Rhaenys, Meria | F&B: Aegon's Conquest
+- -1-4-12 | Rhaenys returns to the host and tells Aegon that Dorne will be won castle by castle or not at all | the Brimstone | Rhaenys, Aegon | —
+- -1-4-18 | Aegon flies over Planky Town at the Greenblood's mouth: the barge-town is unmoored and gone upriver, the docks empty | Planky Town | Aegon | —
+- -1-4-25 | War council at the Vaith castle: Orys would march on Sunspear and starve it; Harlan Tyrell says the Reach men will not last another moon on Dornish water; Aegon decides to wait for the Dornish to come out | the Brimstone | Aegon, Orys, Harlan Tyrell | —
+- -1-5-1 | The Citadel's white ravens fly: spring | Oldtown | — | —
+- -1-5-6 | A Dornish raid burns the host's grain wagons at night; Aegon looses Balerion on the hills at dawn and burns nothing but scrub | the Brimstone | Aegon | —
+- -1-5-14 | The Vaith garrison is found dead in its beds, poisoned in the water | the Brimstone | Aegon, Orys | —
+- -1-5-20 | Heat comes early; horses die of thirst; a thousand men are sick | the Red Dunes | Aegon, Harlan Tyrell | —
+- -1-5-27 | Aegon orders the host back to the pass; no garrison is left in Dorne | the Red Dunes | Aegon | F&B: Aegon's Conquest
+- -1-6-1 | The host climbs back into the Prince's Pass; the Dornish follow to the edge of their land and harass the rearguard | the Prince's Pass | Aegon, Orys | F&B: Aegon's Conquest
+- -1-6-7 | Rocks rolled from the heights kill forty in the rearguard below Skyreach; Orys holds the column together | the Prince's Pass | Orys | —
+- -1-6-12 | The host comes out at Nightsong and breaks up: Harlan Tyrell takes the Reach men home, Orys the stormlanders | Nightsong | Harlan Tyrell, Orys | —
+- -1-6-18 | Aegon flies back to the Aegonfort; Rhaenys to Dragonstone | the Aegonfort | Aegon, Rhaenys | —
+- -1-6-26 | Aegon sends a delegation of lords, maesters and septons to Sunspear under Lord Bar Emmon to treat with Meria | the Aegonfort | Aegon | F&B: Aegon's Conquest
+- -1-7-1 | State, the realm: peace under one king, uneasily; the Reach lords sour at Tyrell's rise and his losses in Dorne; Dorne unconquered and unhurt; the stormlands loyal to Orys; the ironborn at war | Westeros | Aegon, Harlan Tyrell | —
+- -1-7-1 | State, the North and the Vale: Torrhen holds the North quiet; Sharra keeps her court at the Eyrie and sends Ronnel's oath to the Aegonfort each moon | Winterfell; the Eyrie | Torrhen, Sharra | —
+- -1-7-6 | Visenya flies Vhagar to the Eyrie and spends a fortnight with Sharra; the lords of the Vale renew their oaths before her | the Eyrie | Visenya, Sharra, Ronnel | —
+- -1-7-12 | Rhaenys flies to Riverrun; Edmyn Tully feasts her and holds a tourney on the Red Fork | Riverrun | Rhaenys, Edmyn Tully | —
+- -1-7-22 | The delegation reaches Sunspear; Meria keeps it waiting nine days | Sunspear | Meria | —
+- -1-8-1 | Meria receives the delegation from her seat, hears them out and sends them home with no terms; Dorne will be friends with the king and nothing more | Sunspear | Meria | F&B: Aegon's Conquest
+- -1-8-9 | Qhorin Volmark's longships raid the Pyke shore; Vickon Greyjoy beats them off and hangs the captured from his walls | Pyke | Vickon Greyjoy, Qhorin Volmark | —
+- -1-8-16 | Aegon sails to Dragonstone and keeps the late summer there with Rhaenys | Dragonstone | Aegon, Rhaenys | —
+- -1-8-24 | The delegation returns to the Aegonfort empty-handed; Aegon sets Dorne aside for the time | the Aegonfort | Aegon | —
+- -1-9-4 | Lord Peake refuses Harlan Tyrell's summons to Highgarden; Harlan sends to Aegon, who writes Peake a letter in his own hand, and Peake comes | Starpike; Highgarden | Harlan Tyrell, Lord Peake | —
+- -1-9-12 | Aegon flies to Harrenhal: Quenton Qoherys rebuilds one tower of the five; Aegon names Harrenhal's lands to him whole | Harrenhal | Aegon, Quenton Qoherys | —
+- -1-9-20 | Harvest across the Reach and the Riverlands, a good one after the Field of Fire's waste | the Reach; the Riverlands | — | —
+- -1-9-27 | Lord Manfred Hightower's son rides to the Aegonfort with his father's renewed offer: Oldtown will open its gates when Aegon comes to be anointed | the Aegonfort | Aegon, Manfred Hightower | F&B: Aegon's Conquest
+- -1-10-1 | State, the realm: harvest in; the Aegonfort court plans the king's journey to Oldtown; Dorne trades openly with the Reach marches as if no host had come; the ironborn still at war | Westeros | Aegon | —
+- -1-10-1 | State, the Reach: Harlan Tyrell holds the great lords by marriage and gifts; Oldtown, untouched, waits for its king | Highgarden; Oldtown | Harlan Tyrell, Manfred Hightower | —
+- -1-10-8 | Aegon accepts: he will come to Oldtown by the Roseroad and be anointed at the New Year in the Starry Sept | the Aegonfort | Aegon | F&B: Aegon's Conquest
+- -1-10-18 | Visenya returns from the Vale; she orders the levies and stores for the king's journey | the Aegonfort | Visenya | —
+- -1-10-26 | Lords summoned to ride with the king: Orys, Edmyn Tully, Loren Lannister, the Crownlands lords | the realm | Aegon | —
+- -1-11-6 | Orys sails from Storm's End to the Aegonfort with two hundred knights | the Aegonfort | Orys | —
+- -1-11-12 | Loren Lannister arrives with a Lannister escort in crimson and gold | the Aegonfort | Loren | —
+- -1-11-20 | The court sets out on the Roseroad: Aegon, Visenya, Rhaenys, Orys and four thousand men; the dragons fly ahead each day and wait | the Roseroad | Aegon, Visenya, Rhaenys, Orys | —
+- -1-11-28 | Bitterbridge: Lord Caswell hosts the king; the smallfolk line the Mander to see the dragons | Bitterbridge | Aegon, Lord Caswell | —
+- -1-12-8 | The court reaches Highgarden; Harlan Tyrell receives it with every Reach lord who knelt; Peake and Florent come | Highgarden | Aegon, Harlan Tyrell | —
+- -1-12-14 | A tourney at Highgarden for the king; Rhaenys crowns a Rowan knight queen's champion | Highgarden | Aegon, Rhaenys, Harlan Tyrell | —
+- -1-12-21 | The court leaves Highgarden for Oldtown with the Reach lords in train | the Roseroad | Aegon, Harlan Tyrell | —
+- -1-12-29 | Aegon comes before Oldtown; Lord Manfred Hightower rides out through the gate and lays his sword and city at Aegon's feet, as the High Septon counselled him | Oldtown | Aegon, Manfred Hightower | F&B: Aegon's Conquest
+- -1-12-30 | Aegon enters Oldtown and lodges in the Hightower; the High Septon receives him in the Starry Sept | Oldtown | Aegon, the High Septon | F&B: Aegon's Conquest
+
+## 1 AC: the first year of the reign
+- 1-1-1 | Three days after he came to Oldtown, the High Septon anoints Aegon with the seven oils in the Starry Sept, sets the Valyrian steel crown on his head and proclaims him Aegon, First of His Name, King of the Andals, the Rhoynar and the First Men, Lord of the Seven Kingdoms; the years are counted from this day | Oldtown | Aegon, the High Septon, Visenya, Rhaenys, Manfred Hightower | F&B: Aegon's Conquest
+- 1-1-1 | State, the Crownlands and the court: the court in Oldtown with the king; Visenya's castellan holds the Aegonfort; the town at the Blackwater's mouth has some three thousand people | Oldtown; the Aegonfort | Aegon | —
+- 1-1-1 | State, the south: Dorne unconquered, Meria at Sunspear; Orys's lordship firm in the stormlands; the Reach under Harlan Tyrell, with Oldtown now sworn | Sunspear; Storm's End; Highgarden | Meria, Orys, Harlan Tyrell | —
+- 1-1-1 | State, the north and west: Torrhen at Winterfell; Sharra and Ronnel at the Eyrie; Loren with the court; Edmyn Tully with the court; the ironborn: Vickon on Pyke, Qhorin Volmark on Harlaw, Lodos gathering the faithful on Old Wyk | the realm | Torrhen, Sharra, Vickon Greyjoy, Qhorin Volmark, Lodos | —
+- 1-1-3 | Feast in the Hightower; Aegon gives the Starry Sept a gift of gold and swears to protect the Faith | Oldtown | Aegon, the High Septon, Manfred Hightower | —
+- 1-1-6 | Aegon visits the Citadel; the archmaesters show him the Great Library | Oldtown | Aegon | —
+- 1-1-10 | Aegon flies Balerion back to the Aegonfort; the court follows on the Roseroad under Orys | Oldtown | Aegon, Orys | —
+- 1-1-12 | Aegon at the Aegonfort; ravens go out to every lord: the king's peace is proclaimed, and the year counts from his anointing | the Aegonfort | Aegon | —
+- 1-1-24 | Lords summoned to a great court at the Aegonfort at the next moon | the Aegonfort | Aegon | —
+- 1-2-1 | Aegon names Orys Baratheon Hand of the King, the first | the Aegonfort | Orys, Aegon | F&B: Reign of the Dragon
+- 1-2-6 | The great court: Edmyn Tully, Harlan Tyrell, Loren Lannister and the crownland lords kneel before the anointed king; each kingdom keeps its own laws and customs under the king's peace | the Aegonfort | Aegon, Edmyn Tully, Harlan Tyrell, Loren | F&B: Reign of the Dragon
+- 1-2-12 | Aegon orders the first coin of the realm, gold dragons, silver stags and copper pennies, struck at the Aegonfort from the Lannister and Gardener hoards | the Aegonfort | Aegon | —
+- 1-2-18 | Visenya and Rhaenys set their courts: Visenya stays at the Aegonfort with the king; Rhaenys goes to Dragonstone with her singers | the Aegonfort; Dragonstone | Visenya, Rhaenys | F&B: Reign of the Dragon
+- 1-2-25 | Lords Torrhen Stark and Sharra Arryn send sworn letters and hostages' gifts; Torrhen's second son stays at court | the Aegonfort | Torrhen, Sharra | —
+- 1-3-4 | Aegon orders the swords of every lord who yielded or fell gathered to the Aegonfort | the Aegonfort | Aegon | F&B: Reign of the Dragon
+- 1-3-12 | The smiths begin: Balerion's fire softens the heaped swords, and fifty-nine days of hammering begin | the Aegonfort | Aegon | F&B: Reign of the Dragon
+- 1-3-19 | Ravens from Pyke: Vickon Greyjoy asks the king's aid against Qhorin Volmark; Aegon answers that the ironborn must hold till next year | the Aegonfort | Aegon, Vickon Greyjoy | —
+- 1-3-26 | Edmyn Tully goes home to Riverrun and sends his river barges to carry timber down the Blackwater for the king | Riverrun | Edmyn Tully | —
+- 1-3-30 | Rhaenys flies to King's Landing for the throne's forging and stays a fortnight | King's Landing | Rhaenys | —
+- 1-4-1 | The old fort is pulled down and a larger keep of timber and earth goes up on Aegon's High Hill; the town below spreads over all three hills and takes the name King's Landing | King's Landing | Aegon | F&B: Reign of the Dragon
+- 1-4-1 | State, the Crownlands: King's Landing a town of mud and timber, building everywhere; Orys rules day to day as Hand; the swords in the forge | King's Landing | Aegon, Orys | —
+- 1-4-1 | State, the south and the isles: Dorne trades and waits; the stormlands and the Reach at peace; the Three Sisters chafe at Vale tolls and Aegon's new coin; the ironborn war goes on | Dorne; the Three Sisters; the Iron Islands | Meria, Vickon Greyjoy | —
+- 1-4-9 | Harlan Tyrell weds his heir Theo, a boy, to a Florent daughter by betrothal to bind Brightwater | Highgarden | Harlan Tyrell, Theo Tyrell | —
+- 1-4-16 | Loren Lannister sends Aegon a Lannisport-built war galley as a gift | King's Landing | Loren | —
+- 1-4-24 | On Old Wyk, Lodos proclaims himself the son of the Drowned God; his faithful leave their boats and fields to camp at Nagga's Bones | Old Wyk | Lodos | —
+- 1-5-2 | Lord Sunderland of the Three Sisters refuses the king's coin and the Vale's tolls and declares the Sisters free | the Three Sisters | Lord Sunderland | F&B: Reign of the Dragon
+- 1-5-10 | The Iron Throne is finished: a seat of jagged blades taller than a man; Aegon sits it for the first time | King's Landing | Aegon | F&B: Reign of the Dragon
+- 1-5-17 | Aegon commands Visenya to bring the Sistermen to heel; she sends to White Harbor for ships and men | King's Landing | Aegon, Visenya | —
+- 1-5-24 | Ser Warrick Manderly sails from White Harbor with northmen and longships | White Harbor | Warrick Manderly | F&B: Reign of the Dragon
+- 1-5-30 | Warrick Manderly's ships gather off Gulltown with Vale men under Lord Grafton | Gulltown | Warrick Manderly | —
+- 1-6-1 | Summer is declared from Oldtown. Visenya on Vhagar and Ser Warrick Manderly's northmen fall on the Three Sisters | the Three Sisters | Visenya, Warrick Manderly | F&B: Reign of the Dragon
+- 1-6-6 | Sisterton's gates are burned; Lord Sunderland and the lords of Longsister and Littlesister are taken | the Three Sisters | Visenya, Warrick Manderly, Lord Sunderland | —
+- 1-6-12 | The Sisters' lords lose their heads on Sisterton's quay; their heirs swear to the Arryns and the king | the Three Sisters | Visenya | F&B: Reign of the Dragon
+- 1-6-20 | Visenya returns to King's Landing; Aegon knights Warrick Manderly's sons | King's Landing | Visenya, Aegon, Warrick Manderly | —
+- 1-6-27 | Rhaenys holds a midsummer festival on Dragonstone, with singers from across the realm | Dragonstone | Rhaenys | —
+- 1-7-1 | State, the realm: summer; peace kept in the king's name from the Wall to the Prince's Pass; Dorne apart; the ironborn at war: Qhorin Volmark holds Harlaw, Lodos has thousands of faithful on the Wyks, Vickon holds Pyke and Orkmont | Westeros | Aegon, Qhorin Volmark, Lodos, Vickon Greyjoy | —
+- 1-7-1 | State, King's Landing: the new keep's walls go up; the Iron Throne stands in a timber hall; a sept and a market by the river | King's Landing | Aegon, Orys | —
+- 1-7-8 | Torrhen Stark's son brings northern furs and the Night's Watch's plea for men; Aegon sends convicts north | King's Landing | Torrhen | —
+- 1-7-15 | Aegon hears petitions from the Iron Throne every seventh day; he cuts his hand on the blades | King's Landing | Aegon | —
+- 1-7-22 | Orys Baratheon returns to Storm's End: Argella is with child | Storm's End | Orys, Argella | —
+- 1-7-29 | Aegon names the royal progress for the autumn: the Riverlands and the West | King's Landing | Aegon | —
+- 1-8-6 | Qhorin Volmark burns three Pyke villages; Vickon's sons hold the castle | Pyke | Qhorin Volmark, Vickon Greyjoy | —
+- 1-8-14 | Aegon commands Lannisport's yards to build ships for a voyage to the Iron Islands in the spring | King's Landing | Aegon, Loren | —
+- 1-8-22 | Harvest begins across the realm; the first gold dragons are paid out at the markets | King's Landing | — | —
+- 1-8-30 | The progress gathers: knights, wagons, Visenya and four hundred retainers | King's Landing | Aegon, Visenya | —
+- 1-9-1 | The first royal progress sets out: the king's court rides up the Kingsroad with Balerion overhead, to be seen | King's Landing | Aegon, Visenya | F&B: Reign of the Dragon
+- 1-9-9 | Harrenhal: Quenton Qoherys hosts the court in the one rebuilt tower; the smallfolk come to see the king who burned Harren | Harrenhal | Aegon, Quenton Qoherys | —
+- 1-9-15 | Riverrun: Edmyn Tully holds a great feast; river lords kneel in the hall | Riverrun | Aegon, Edmyn Tully | —
+- 1-9-22 | Aegon hears judgments at Riverrun: two river lords' feud is settled in the king's name | Riverrun | Aegon, Edmyn Tully | —
+- 1-9-29 | The progress leaves Riverrun for the West | the Riverlands | Aegon | —
+- 1-10-1 | State, the realm: harvest in, good; the progress in the Westerlands; Dorne quiet; Lannisport's yards busy with ships for the isles | Westeros | Aegon, Loren | —
+- 1-10-1 | State, King's Landing and the south: Orys rules King's Landing as Hand while the king is away; the new keep roofed before the autumn rains; Argella near her time at Storm's End; Harlan Tyrell's harvest the best in years; Dornish traders in the Reach marches | King's Landing; Storm's End; Highgarden | Orys, Argella, Harlan Tyrell | —
+- 1-10-12 | Casterly Rock: Loren Lannister hosts the king; Aegon sees the Lannister gold vaults | Casterly Rock | Aegon, Loren | —
+- 1-10-19 | A tourney at Lannisport for the king's progress | Lannisport | Aegon, Loren | —
+- 1-10-26 | Aegon inspects the war fleet in Lannisport harbour | Lannisport | Aegon | —
+- 1-11-4 | The progress turns home by the Goldroad | the Westerlands | Aegon, Visenya | —
+- 1-11-12 | Through the westerlands' hills the king hears petitions at Deep Den and the Golden Tooth | the Westerlands | Aegon | —
+- 1-11-20 | The court comes back to King's Landing | King's Landing | Aegon, Visenya | —
+- 1-11-24 | Aegon sits the Iron Throne again and hears what the Hand has done in his absence | King's Landing | Aegon, Orys | —
+- 1-11-28 | Vickon Greyjoy's envoy reaches King's Landing: Lodos has thousands; Aegon promises to come in spring | King's Landing | Aegon, Vickon Greyjoy | —
+- 1-12-3 | Lannisport's first ships for the isles come round to the bay; the king names the voyage for the spring | King's Landing | Aegon, Loren | —
+- 1-12-10 | Aegon flies to Dragonstone to winter with Rhaenys; Orys holds King's Landing | Dragonstone | Aegon, Rhaenys, Orys | —
+- 1-12-18 | Winter feast on Dragonstone; Rhaenys's singers make the first songs of the Field of Fire and the anointing | Dragonstone | Rhaenys, Aegon | —
+- 1-12-25 | The Painted Table is set for the Iron Islands: the king plans his invasion | Dragonstone | Aegon | —
+- 1-12-31 | The first year of the reign ends; Aegon on Dragonstone, Visenya and Orys in King's Landing | Dragonstone; King's Landing | Aegon, Visenya, Orys | —

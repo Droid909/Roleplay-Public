@@ -1,0 +1,21 @@
+# Inventions and Earth Ideas
+type: dossier | src: canon | last: s0000 | tags: inventions, technology, earthers, food, games, trebuchet, smock-mill, liscor, celum, riverfarm, pallass
+one-line: what the world's craft can and cannot make, and how Earth dishes, games and machines spread from Earthers in 5620–5621 (Earthers: systems/peoples/earthers.md)
+
+## How it works
+- **The baseline**: blown-glass jars and windows, spectacles, books, steel and iron utensils, cheese graters, corkscrews, lye soap, powdered paint that mixes with water and dries fast, and magic; but some plain mechanisms are missing: coil springs do not exist (1.04, 1.10, 1.18, 5.36). Riverfarm in 5620 knew no toilet paper and used leaves in the outhouse, and not everyone used soap (3.00 E). Enchanted spectacles cost far more than plain ones (3.09). Labour and magic stand in for machines: water comes by the barrel, and flame mages melt snowed roads clear (4.14 L, 3.40).
+- **Native invention** goes on: in 5621 a [Craftswoman] of Pallass invented the smock mill, a wood-and-metal tower windmill, to crank siege weapons, and the city was trying to wind-power its lifts (5.01).
+- **Copying is fast**, with no copyright to stop it, so an Earth dish that sells is copied within days (2.07; systems/economy/trade.md). Erin Solstice's hamburgers, first cooked in the winter of 5620, sold so well that by spring 5621 burgers and a meatball version were sold at many Liscor taverns and stands (2.11, 2.13, 5.06 M).
+- **Earth food**: from Erin's inn and her time at the Frenzied Hare in Celum came hamburgers, gravy with steamed biscuits and mashed potatoes, crepes, popcorn (eaten with fish sauce by the Selphid Jelaqua and the Drowned Man Seborn), fish and chips, pizza, pigs in a blanket, unknown even to Magnolia Reinhart, and hot dogs (2.41, 2.47, 3.16, 3.25, 4.44 M, 5.46; systems/daily-life/food.md).
+- **Earth games**: Erin brought Go to Liscor in the winter of 5620; through Olesm's chess newsletter and Niers Astoragon it swept Baleros by spring 5621 (systems/daily-life/games.md).
+- **War machines**: Laken Godart's Riverfarm built trebuchets in 5621, throwing a twenty-pound stone two hundred feet, then granite four to five hundred, and drew offers of thousands of gold apiece from northern nobles; northern Izril had no [Engineers] of its own (5.09 E, 5.21 E, 5.52; systems/war/siege-warfare.md).
+- **Earth music**: pop, rock and rap, never heard before in this world, drew a crowd in Liscor's streets (2.17).
+- **Earth devices**: Earthers' phones still play music and work in this world, kept alive by [Repair]; Wistram's mages and Aaron Vanwell linked them into one chat (2.17; systems/magic/scrying-and-broadcasts.md).
+- **Classes**: new crafts become levelling paths; a [Tactician] judged Go worth playing because it might make him level (3.39).
+- **5621**: Pallass makes cheap glass spyglasses, scout-scopes, cheaper than magical eyeglasses but easily scratched (7.01, 7.06). Telim reinvented the Speak-Quill, a dictation quill, at Wistram (7.29 B). Grimalkin of Pallass built barbells, benches, dumbbells and racks, needing no maintenance; weight training and gyms were unknown before, and he taught the idea of the core (Interlude – Lifting Ants). Kevin and Pelt made a friction-spun hand-copter toy, and Pelt and Hedault a steel skateboard enchanted to a third of its weight with [Grease] on the wheels (7.48 K, 7.38). Erin introduced poker, birthday cake and ice cream; a [Confectioner] class appeared (7.17 S, 7.24, Solstice Pt. 1). Hotdogs are not invented; sausages rule (7.56).
+- **Earth's tech against magic, 5621**: a weak enchantment shatters a hardlight blade, while such technology beats mundane steel (8.03).
+
+- **Late 5621**: Erin's baking soda reached Reizmelt (9.54 C); Fissival's Scholarium files patents, so a charm sold there can be claimed by whoever registers it (9.14 VM). The world has no printing press, and magic quills copy books slowly (Interlude – Adventurers (Pt. 3)). Christmas, Erin's holiday, spread worldwide after her broadcast of 5621-12 (9.31; systems/daily-life/festivals-and-holidays.md).
+
+## How it appears
+- New things show in people's faces: the first bite of a burger, a crowd round a Go board, a [Lady] fanning herself as a stone flies five hundred feet. Nobody in the world calls it "technology".

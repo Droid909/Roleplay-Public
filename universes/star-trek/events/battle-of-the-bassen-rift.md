@@ -1,0 +1,8 @@
+# Battle of the Bassen Rift
+type: event | src: canon | last: s0000 | tags: romulan, reman, enterprise-e, scimitar, shinzon, data
+one-line: Shinzon's Scimitar ambushes the Enterprise-E in the Bassen Rift; Donatra's warbirds join Picard; Shinzon and Data die and the Scimitar is destroyed
+
+date: 2379-11-7 (canon: film: Nemesis)   where: Bassen Rift, near the Romulan border   who: Picard, Riker, Data, Troi, Worf, La Forge, Crusher; Shinzon, the Viceroy; Commander Donatra
+outcome: The *Scimitar* is destroyed with Shinzon and Data; the thalaron weapon never fires; the *Enterprise-E* is crippled, part of her bridge and forward saucer lost, Lieutenant Branson killed; Romulan commanders open the way to talks with the Federation.
+structure: The *Enterprise-E*, running for Starfleet ships in Sector 1045 forty minutes beyond the rift, cannot call for help inside it. The cloaked *Scimitar* knocks out her warp drive and rakes her with fire through its cloak. Picard refuses to surrender himself. Donatra's *Valdore* and a second warbird decloak and side with Picard; the *Scimitar* destroys one and disables the *Valdore*. Troi enters the Viceroy's mind and guides Worf's quantum torpedoes onto the cloaked ship; Riker leads a boarding party and kills the Viceroy. A torpedo breaches the *Enterprise*'s bridge. Out of torpedoes and phasers, Picard rams the *Scimitar*; Shinzon backs away, tearing both ships, and arms the thalaron weapon to kill the crew, then strike Earth. Picard crosses alone by site-to-site transport, fights Shinzon on his bridge and kills him; Data leaps across, beams Picard home with the single-person transporter and fires into the generator, destroying the *Scimitar* and himself. Donatra sends medical help.
+refs: film: Nemesis

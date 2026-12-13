@@ -1,0 +1,10 @@
+# The fall of Yunkai
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, siege, yunkai, slavers-bay, second-sons, daario, daenerys, unsullied, slaves
+one-line: Daenerys besieges Yunkai, wins the Second Sons when Daario Naharis kills his captains, takes the city through its back gate, and the freed slaves hail her Mhysa
+
+date: 300-1-12 to 300-2-4 (canon: GoT 3.07–3.10)   where: Yunkai, the Yellow City on Slaver's Bay, and the plain before its walls   who: Daenerys, Jorah Mormont, Barristan Selmy, Grey Worm and the Unsullied, Missandei; Daario Naharis; Mero and Prendahl na Ghezn of the Second Sons; Razdal mo Eraz and the Wise Masters
+outcome: Yunkai yields 300-2-3; the Wise Masters keep their pyramids but give up their slaves; the Second Sons serve Daenerys with Daario as their captain; on 300-2-4 the freed slaves pour out and lift her on their hands, calling her mother. She marches on Meereen (see fall-of-meereen.md) (canon: GoT 3.09, 3.10).
+structure: After Astapor (299-11-25) Daenerys led the Unsullied north-east and camped before Yunkai's yellow walls on 300-1-12, sending terms: free your slaves or go the way of Astapor. Jorah warned that the city did not bring her nearer Westeros (canon: GoT 3.07).
+On 300-1-15 Razdal mo Eraz came in a litter and offered gold and ships to leave; she demanded every slave freed and he threatened her with Yunkai's friends. The city had hired the Second Sons, two thousand armoured horse. On 300-1-29 Daenerys met their captains and gave them two days and a cask of wine to change sides. Mero had a slave girl deal three coins and the Braavosi coin fell to Daario, who was to kill her; instead on 300-1-31 he came into her bath with Mero's and Prendahl's heads and swore his sword to her (canon: GoT 3.08).
+On 300-2-2 Daario laid out a way in by a lightly held back gate. That night he, Jorah and Grey Worm went through with a small band disguised as sellswords and fought the slave soldiers in the streets until the gates were opened (canon: GoT 3.09).
+refs: canon: GoT 3.07, 3.08, 3.09, 3.10

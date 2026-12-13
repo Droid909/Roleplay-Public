@@ -1,0 +1,72 @@
+# Index — people, 11-4d to aks-moe
+type: index | src: canon | last: s0000 | tags: star-wars-legends, people
+<!-- one line per entry: file | aliases | one-line summary | tags | last:sNNNN -->
+11-4d.md | FourDee | Plagueis's four-armed medical droid and lab aide | droid, medical-droid, plagueis, aborah, sojourn | last:s0000
+12-4c-41.md | Wuntoo Forcee Forwun, Wuntoo, Forwun | Cloud City traffic droid who led Olag Greck's droid revolt and later hunted down EV-9D9 in Jabba's palace | droid, traffic-control, cloud-city, droid-revolt, decimator, vactooine, tatooine, jabbas-palace, rebellion-era | last:s0000
+3dvo.md |  | Prepredenko's journalist droid whose broadcast turned Jazbina against Vader | droid, journalist droid, jazbina, rebellion-era | last:s0000
+4-lom.md | 4-LOM | liner protocol droid turned master thief and bounty hunter; Zuckuss's partner | droid, bounty-hunter, thief, bounty-hunters-guild, dark-times | last:s0000
+4-lom/0-3_4-14.md | 4-LOM 0-3-29 to 4-14-3 | Zuckuss's partner, Vader's hireling, brief Alliance agent, hunter again | 4-lom, zuckuss, mist-hunter, tatooine, bounty-hunters, rebel-alliance, galactic-civil-war, period | last:s0000
+4b-x.md | Forbee-X | Rebel science research droid who teaches by solving crises | droid, science droid, rebel alliance, rebellion-era | last:s0000
+8t88.md | Eight-tee-eighty-eight | headless-turned-spy-headed accountant droid and information broker who sold Kyle Katarn out to Jerec and was destroyed by Gorc and Pic 5 ABY | droid, information-broker, nar-shaddaa, sulon | last:s0000
+9-a9.md | Nynie | Plourr Ilo's childhood nanny droid, Nynie, still serving the Eiattu royal palace | eiattu, droid, nanny-droid, rebellion-era | last:s0000
+9t-lom.md | LOM droid | LOM-series protocol droid of the Rodian Falloon, carrying a century of Black Sun ledgers off Sriluur when the Vong land, 26 ABY | droid, protocol-droid, lom-series, black-sun, sriluur, meirm-city, vong-war, new-jedi-order | last:s0000
+a-3do.md | A-3DO, ThreeDee | the Sunrider family's protocol and ship droid | old-republic, droid, sunrider | last:s0000
+a-den.md | N-12, A'den, Null-12 | Null ARC who trained Gaftikar's rebels | null-arc, clone, skirata-clan, gaftikar | last:s0000
+a-nang.md | A'nang, Kwa holocron | Kwa holocron gatekeeper under Kaleth | kwa, holocron, tython, kaleth, dawn-of-the-jedi | last:s0000
+a-oic.md | Doc | Doc, the unique medical droid of Massad Thrumble, kidnapped to Murninkam and freed by Guri in 4 ABY | droid, medical-droid, hurds-moon, rebellion-era | last:s0000
+a-yark.md | A'Yark, K'Yark, Plug-eye | one-eyed Tusken clan leader of the Jundland, Sharad Hett's sister-in-law | tusken-raiders, tatooine, the-pillars | last:s0000
+aaren-larker.md | Aaren Larker | Prime Minister of Samaria, licensed Astri's sabotage, killed on Vader's order | samaria, sath, prime-minister | last:s0000
+aarrba.md | Aarrba, Aarrba the Hutt | soft-hearted Hutt of a Cinnagar repair dock who gives the orphaned Daragons their ship and dies defying the Sith, 5000 BBY | hutt, koros-major, cinnagar, mechanic, repair-dock, 5000-bby | last:s0000
+aayla-secura.md | Aaylas'ecura | Rutian Twi'lek Jedi Master, General of the 327th Star Corps with Commander Bly; shot by her own men… | ryloth, felucia, jedi-order, 327th | last:s0000
+aayla-secura/-22-5_-19-5.md | Aayla Secura | Secura's war from Corellia and the Wheel to her death on Felucia, dated | ryloth, felucia, saleucami, jedi-order, 327th, clone-wars, period | last:s0000
+abal-karda.md | Abal Karda | Imperial colonel of the Lightning Battalion who exterminated the Icarii, stole their queen's living head and died running from Boba Fett in 3 BBY | empire, imperial-army, vestar, icarii, deserter, dark-times | last:s0000
+aban.md | Captain Aban | captain of the Bellicose at Taanab, 9 ABY | imperial-navy, bellicose, taanab, captain | last:s0000
+abbela-oldsong.md |  | Leia's capable human aide at Gateway on Duro, killed by the Vong when the planet falls, 26 ABY | human, gateway, duro, selcore, refugees, aide, vong-war, new-jedi-order | last:s0000
+abel-bogen.md |  | New Republic senator for Ralltiir, sitting on the Senate's security council, 25 ABY | senator, ralltiir, new-republic, senate, security-council, coruscant, vong-war, new-jedi-order | last:s0000
+abeloth.md | Abeloth | the Bringer of Chaos, an ancient mortal raised to Mother among the Ones, imprisoned and maddened in the Maw; free from 43 ABY, she drives young Jedi mad, rules the Lost Tribe and nearly takes Coruscant, until 44 ABY | maw, kesh, pydyr, coruscant, the-ones, dark-side, lost-tribe-of-the-sith, fate-of-the-jedi | last:s0000
+able-1707.md | Able, CT-1707, BL-1707, Able one seven oh seven | Clone Wars clone trooper marooned for two decades on a jungle world, who joined Alliance Intelligence after meeting Luke Skywalker | lubang-minor, kalist-vi, clone-trooper, alliance-intelligence, rebellion-era | last:s0000
+abron-mar.md | Mar | Takara's lieutenant who leads Mara Jade a chase through Katraasii spaceport into a trap, 10 ABY | pirates, katraasii, mysteries-of-the-sith, new-republic-era | last:s0000
+acaadi.md | Acaadi | Zabrak Sith agent behind the fall of Iridonia, 3959 | old-republic, kotor, jedi-civil-war, iridonia, sith, dark-jedi, zabrak, revanchist | last:s0000
+ace-azzameen.md | Ace | Youngest Azzameen, family freighter pilot turned top Alliance starfighter pilot, aboard the Falcon at Endor | twin-suns-transport, azzameen, alliance, pilot, liberty, endor, rebellion-era | last:s0000
+ackdool.md |  | Mon Calamari commander of the cruiser Mediator, posted between Osarian and Rhommamool as the war opens, 25 ABY | mon-calamari, new-republic-navy, mediator, osarian, rhommamool, commander, vong-war, new-jedi-order | last:s0000
+ackli.md |  | Drunk Mon Calamari who guides pearl hunters to the krayt dragons | mon-calamari, tatooine, mos-taike, rebellion-era | last:s0000
+ackmena.md |  | Bartender of the Mos Eisley cantina | tatooine, mos-eisley, cantina, bartender, rebellion-era | last:s0000
+adalric-cessius-brandl.md | Brandl | old Jedi survivor of the Purge, hardened into a killer, who hired Thaddeus Ross to take him to Trulalis and died there in 5 BBY | jedi, purge, najiba, trulalis, dark-times | last:s0000
+adan-dooku.md | Adan Dooku | Count of Serenno after the Clone Wars, raised in exile on Alderaan, assassinated there by Jahan Cross in 3 BBY | serenno, house-dooku, alderaan, nobility, empire, dark-times | last:s0000
+adar-prefect.md | Prefect Adar | Imperial Prefect whose charges against a hunter turn into trial by combat | imperial-prefect, galactic-empire, denevar, rebellion-era | last:s0000
+adarakh.md |  | Noghri bodyguard of Leia, killed by Viqi Shesh at the Eastport docks during the fall of Coruscant, 27 ABY | noghri, bodyguard, honoghr, solo-family, coruscant, eastport, vong-war, new-jedi-order | last:s0000
+adari-vaal.md | Adari Vaal, Daughter of the Skyborn | Keshiri geologist who brings the Sith to her people and later leads the Keshiri resistance, 5000–4975 BBY | keshiri, kesh, tahv, geologist, uvak-rider, keshiri-resistance, 5000-bby | last:s0000
+addath-gadan.md |  | Human senator of Vannix and appeasement candidate, driven out of the regency race by a hidden recording, 27 ABY | human, senator, vannix, appeaser, politics, vong-war, new-jedi-order | last:s0000
+adela-tyche.md | Adela Tyché, Tyche | Borvo the Hutt's polyglot pilot and bodyguard, who flew with the resistance and fled with her master, 32 BBY | pilot, bodyguard, translator, borvo, naboo | last:s0000
+adi-gallia.md | Adi Gallia | Tholothian Jedi Master and Councillor, Valorum's trusted Jedi in 32 BBY, general and starfighter commander in the Clone Wars; killed by Savage Opress, 20 BBY | jedi-order, high-council, tholothian, coruscant, 91st-mobile-reconnaissance-corps, clone-wars | last:s0000
+adi-gallia/-44-9_-32-11.md | Adi Gallia — 44 BBY to 32 BBY | Gallia's Council years before the Clone Wars: Belasco, the Yinchorri, Valorum, Esseles and the Bartokk, Naboo, Malastare | jedi-order, high-council, tholothian, coruscant, esseles, rhinnal, malastare, 44-32-bby | last:s0000
+admiral-tower.md | Admiral Tower | Imperial admiral over Gamandar who drowned Iskalon's Pavillion and was executed by Vader | Gamandar, Iskalon, Empire, admiral, rebellion-era | last:s0000
+adrianna-nyras.md | Adrianna Nyras, Admiral Nyras | Admiral of the Sith fleet over Ruusan who broke the blockade on Bane's order, 1001 BBY | brotherhood-of-darkness, admiral, ruusan, sith-fleet | last:s0000
+aeona-cantor.md | Aeona | red-haired raider who came to Mindor with her crew to free her lover Nick Rostu from Shadowspawn, stole the Falcon, and fought beside Luke 5 ABY | mindor, pirates, new-republic-era | last:s0000
+aeron-azzameen.md |  | Only Azzameen daughter, careful pilot and family spy, partner of the Alliance pilot Olin Garn | twin-suns-transport, azzameen, slicer, pilot, rebellion-era | last:s0000
+ag-37.md | AG | kindly century-old IG-series assassin droid and freighter captain bound by a promise to Han Solo | droid, assassin-droid, freighter, solo-family, legacy | last:s0000
+agapos-ix.md | Agapos the Ninth | Sunesi Priest-Prince of Monor II, critic of Imperial cirrifog mining, rescued from his death mark by a faked kill | sunesi, monor-ii, priest-prince, force-sensitive, rebellion-era | last:s0000
+agen-kolar.md | Agen Kolar | blunt Zabrak swordmaster and Council Master, killed first in Palpatine's office, 19 BBY | jedi-order, high-council, zabrak, general, iridonia | last:s0000
+agluk.md |  | maimed Dulok who fled the Imperial work gangs and led the young Ewoks into the Griagh's caves | endor, dulok, rebellion-era | last:s0000
+ahlan-matale.md | Ahlan Matale, Ahlan | Dantooine planter in the Sandral–Matale feud, 3956 | old-republic, kotor, jedi-civil-war, dantooine, farmer, feud | last:s0000
+ahnah-rawk.md | Ahnah Rawk | Droo's Kiffar daughter and Cade's adoptive cousin, a Kiffu Guardian in training who tries to arrest Cade in a Kiffex bar | kiffar, kiffu-guardians, kiffex, iego, skywalker-family, legacy | last:s0000
+ahri-raas.md | Ahri, Raas | Keshiri Sith Tyro of the Lost Tribe, Vestara's rival for Tikk and later friend, killed by Ben at Sinkhole Station, 43 ABY | kesh, keshiri, lost-tribe-of-the-sith, sith, maw | last:s0000
+ahsi-yim.md |  | Yuuzhan Vong shaper adept under Nen Yim, executed on Shimrra's order after her master vanishes, 28 ABY | yuuzhan-vong, shaper, heretic, yuuzhan-tar, quorealist, shapers-damutek, vong-war, new-jedi-order | last:s0000
+ahsoka-tano.md | Snips, Little Soka | Togruta Padawan to Anakin Skywalker 22–20 BBY, "Snips"; framed, acquitted, leaves the Order; takes Mandalore from Maul and survives Order 66 with Rex, 19 BBY | shili, coruscant, jedi-temple, 501st, 332nd, mandalore, jedi-order, clone-wars | last:s0000
+ahsoka-tano/-22-7_-20-11.md | Ahsoka Padawan years | Ahsoka's war as Skywalker's Padawan, dated mission by mission, Christophsis to leaving the Order | ahsoka-tano, 501st, jedi-order, clone-wars, period | last:s0000
+aia.md | Aia | Young pickpocket of Bogg 4 who ran a counterfeit-credit job with Boba Fett in 22 BBY and robbed him after | pickpocket, bogden, bogg-4, street | last:s0000
+aidan-bok.md |  | Jedi Knight who guarded the Jedi library on Nespis VIII and whose spirit guided Tash Arranda | jedi, nespis-viii, ghost, galaxy-of-fear, rebellion-era | last:s0000
+aidel-saxan.md | Aidel Saxan, Prime Minister Saxan | first Five Worlds Prime Minister of Corellia (34 ABY), moderate beside Thrackan; killed by Lumiya at Toryaz Station, 40 ABY | corellia, five-worlds, prime-minister, second-galactic-civil-war | last:s0000
+ailyn-vel.md | Ailyn Vel | half-Kiffar bounty hunter, Boba Fett's estranged daughter and Mirta Gev's mother, who takes Thrackan's contract on the Solos and dies under Jacen's Force interrogation, 40 ABY | kiffar, mandalorian, bounty-hunter, coruscant, jabi-town, galactic-alliance-guard, second-galactic-civil-war | last:s0000
+ainlee-teem.md | Ainlee Teem | Gran Senator for Malastare, nominated for Chancellor in 32 BBY and sunk by talk of corruption | malastare, gran, galactic-senate, coruscant, senator, gran-protectorate | last:s0000
+airen-cracken.md | General Cracken | Contruum mechanic turned saboteur, the Alliance's Chief of Intelligence, whose fixers and smugglers ran the Rebellion's shadow supply line | contruum, selvaris, rebel-alliance, intelligence, new-republic, galactic-civil-war, vong-war, new-jedi-order | last:s0000
+airen-cracken/history.md | Airen Cracken — history | Cracken's life dated, from Contruum's repair shop to the Yuuzhan Vong war | contruum, rebel-alliance, intelligence, new-republic, galactic-civil-war, history | last:s0000
+ait-convarion.md |  | Imperial captain of the Victory II Star Destroyer Corruptor, which razed Halanit for Isard; killed in the Alderaan Graveyard ambush (7 ABY) | imperial-navy, corruptor, isard, bacta-war, halanit | last:s0000
+ajai-fel.md |  | Todr Fel's wife, who will not betray Syal Antilles when Imperial Intelligence takes her son, 4 ABY | corellia, fel-family, new-republic, rebellion-era | last:s0000
+ajunta-pall.md | Ajunta Pall | First Dark Lord of the Sith; his ghost redeemed by Revan 3956 | old-republic, kotor, jedi-civil-war, korriban, sith, dark-jedi, ghost, hundred-year-darkness | last:s0000
+ajuur.md | Ajuur, Ajuur the Hutt | Hutt bookie who runs the Taris dueling ring, 3956 | old-republic, kotor, jedi-civil-war, taris, upper-city-cantina, hutt, exchange, dueling-ring | last:s0000
+akaavi-spar.md | Akaavi Spar, Firehand | Last of Clan Spar, a Mandalorian hunter called Firehand, who turns on the Empire on Balmorra in 3642 BBY and joins the Voidhound | old-republic, tor, mandalorian, zabrak, clan-spar, balmorra | last:s0000
+akanah.md | Akanah Norand Goss Pell | Fallanassi adept of the White Current who draws Luke on a search for her scattered order, and for his mother, during the Black Fleet Crisis | fallanassi, white-current, lucazec, jtptan, black-fleet-crisis, new-republic-era | last:s0000
+akeeli-somerce.md |  | Assistant to Prex Chils Meplin, sent to silence Fiolla and Naven Crel at Abo Dreth | corporate-sector, assassin, prex-aide, abo-dreth, rebellion-era | last:s0000
+aken.md |  | Ferroan pilot on Zonama Sekot who ferries the Solos down to the living world, 29 ABY | ferroan, zonama-sekot, pilot, vong-war, new-jedi-order | last:s0000
+aks-moe.md | Aks Moe | Gran Senator for Malastare who backed the Red Iaro terrorists for profit, 32 BBY | gran, malastare, galactic-senate, senator, red-iaro | last:s0000

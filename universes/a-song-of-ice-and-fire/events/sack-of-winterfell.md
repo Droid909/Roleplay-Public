@@ -1,0 +1,10 @@
+# The sack of Winterfell
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, north, winterfell, bolton, ironborn, ramsay-snow, theon-greyjoy, rodrik-cassel, war-of-the-five-kings
+one-line: The Dreadfort's men come to Winterfell as allies of the besiegers, kill Ser Rodrik and the northern levies at parley, then take Theon, slaughter the household and burn the castle
+
+date: 302-10-4 to 302-10-5 (canon: ACOK Theon VI)   where: Winterfell and the field before its gates   who: Ramsay Snow (as "Reek" until the sack) and some six hundred Dreadfort men; Theon Greyjoy and his ironborn; Ser Rodrik Cassel, Leobald Tallhart, Cley Cerwyn and two thousand northern levies; Maester Luwin and the household
+outcome: Rodrik, Leobald Tallhart and Cley Cerwyn die; the levies are cut to pieces; the ironborn are killed; Winterfell is burned and its women carried off. Theon is taken to the Dreadfort and broken into Reek. Bran and Rickon, hidden in the crypts, are believed dead (see parting-at-winterfell.md) (canon: ACOK Theon VI, Bran VII).
+structure: Theon held Winterfell from 302-6-1 (see theons-taking-of-winterfell.md). He had freed the prisoner called Reek, in truth Ramsay Snow, and sent him out to bring help from the Dreadfort. Ser Rodrik gathered Cerwyn, Tallhart and the hill levies at Castle Cerwyn and marched on Winterfell on 302-9-15, about two thousand men, and besieged it from 302-9-18. Inside, the ironborn ate their horses (canon: ACOK Theon VI).
+On 302-10-4 Ramsay came with some six hundred Dreadfort men as if to join Rodrik. When Rodrik rode out to parley with them they fell on his host, killed him, Leobald Tallhart and Cley Cerwyn, and broke the levies. Theon opened the gates to his rescuers. Ramsay rode in under his own name, had the ironborn and the household killed, Black Lorren among them, took Theon, and fired the castle (canon: ACOK Theon VI).
+Winterfell burned through the night and the next day. On 302-10-5 Ramsay's men drove the cattle and the women east, with Theon chained among them (canon: ACOK Bran VII). Luwin was left dying in the godswood.
+refs: canon: ACOK Theon V, VI; ACOK Bran VII; GoT 2.10

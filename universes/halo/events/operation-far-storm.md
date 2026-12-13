@@ -1,0 +1,8 @@
+# Operation FAR STORM
+type: event | src: canon | last: s0000 | tags: installation-00, halo-array, tragic-solitude, swords-of-sanghelios, oni, hunters-in-the-dark, 2555
+one-line: A joint human–Sangheili team crosses the Voi portal to the Ark and stops the Halo Array's countdown
+
+date: 2555-3-17 to 2555-3-20 (canon: Halo: Hunters in the Dark)   where: the Voi portal; Installation 00, its frozen wilds, High Charity's ruins and the Citadel   who: Captain Annabelle Richards; Spartan-IVs Frank Kodiak and Elias Holt; Dr. Luther Mann, Henry Lamb (dies), Olympia Vale; ten Marines; N'tho 'Sraom, Usze 'Taham, Kola 'Baoth, Zon 'Vadum; the Huragok Drifts Randomly; 000 Tragic Solitude (destroyed); Bobby Kodiak (dies)
+outcome: Firing sequence shut down; Tragic Solitude destroyed; Ark left to ONI research teams; Richards given the Medal of Honor; the first real joint operation of humans and the Swords.
+structure: On 3-8 Mann finds the countdown on Installation 07. The UNSC asks Thel 'Vadam for help; Mayhem brings Drifts to Voi to open the portal. A Retriever comes through on 3-16. On 3-17 N'tho takes Mayhem through without ONI's leave; Retrievers shoot it down. Beasts the monitor controls kill three Marines; Vale is lured away. The party splits (Usze, Holt, Lamb hunt Vale past High Charity and fight armigers), rejoins at the Citadel, and Mann ends the sequence. Lamb dies; Drifts takes the Foundry. Solitude sends his Retrievers at Earth and sets Bobby Kodiak on Vale; the Spartans shoot his data stores, he recalls the Retrievers, and Bobby kills him. UNSC Witness brings everyone home.
+refs: Halo: Hunters in the Dark; Halopedia Operation:_FAR_STORM

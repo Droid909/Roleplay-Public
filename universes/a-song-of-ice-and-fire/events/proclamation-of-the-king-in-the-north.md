@@ -1,0 +1,10 @@
+# The proclamation of the King in the North (301)
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, riverrun, king-in-the-north, robb-stark, greatjon-umber, north, riverlands
+one-line: At Riverrun, after word of Ned's death, the northern and river lords proclaim Robb Stark King in the North
+
+date: 301-12-3 (AGOT Catelyn XI)   where: the great hall of Riverrun   who: Robb Stark, the Greatjon Umber, Lord Rickard Karstark, Theon Greyjoy, Catelyn Stark, Edmure Tully, Lord Jonos Bracken, Lord Tytos Blackwood, Lord Jason Mallister and the northern and river lords
+outcome: Robb is King in the North and of the Trident, the fourth crowned claimant of the war; the river lords swear fealty to him in Riverrun's hall on 301-12-6 and he names Edmure to hold the Riverlands; the North stands apart from the Iron Throne until the Red Wedding.
+structure: Ned was beheaded at the Great Sept on 301-11-28; the word reached Riverrun on 301-11-30, three days after Robb's host entered the castle with Jaime as its prisoner. Catelyn walked out past the lords and grieved alone in the godswood (AGOT Catelyn XI).
+On 301-12-3 the lords sat in council. Some called for Renly, the elder lords for Stannis as Robert's lawful heir, since Joffrey was known for no true son of Robert's. Robb would not choose. The Greatjon stood and said the North had knelt to the dragons, the dragons were gone, and he would kneel to no southron king. He drew his sword and named Robb King in the North, as the Starks had been before the Conquest. Rickard Karstark knelt; the river lords, Bracken, Blackwood and Mallister among them, cried him king of the Trident too; Theon swore his sword. The hall rang with the cry, and it spread through the camps (AGOT Catelyn XI).
+On 301-12-6 the river lords swore fealty in form. Robb's council weighed peace terms, a march west and envoys to Renly and to Pyke (301-12-22), and on 302-1-10 he sent Cleos Frey to King's Landing with his terms (ACOK Catelyn I).
+refs: AGOT Catelyn XI; ACOK Catelyn I

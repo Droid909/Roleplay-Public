@@ -1,0 +1,9 @@
+# Cersei's walk of atonement
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, kings-landing, faith-militant, high-sparrow, cersei, septa-unella, gregor-clegane, qyburn, shame
+one-line: Cersei confesses to adultery with Lancel and walks shorn and naked from the Great Sept to the Red Keep through the jeering city
+
+date: 301-10-11 to 301-10-12 (canon: GoT 5.10)   where: the Great Sept of Baelor; the streets down Visenya's Hill and up Aegon's High Hill to the Red Keep   who: Cersei Lannister; the High Sparrow, Septa Unella and the septas, the Faith Militant; the people of King's Landing; Kevan Lannister, Pycelle, Qyburn and Gregor Clegane at the gate
+outcome: Cersei returns to the Red Keep, still to be tried after Margaery; Qyburn gives her a new Kingsguard, Gregor Clegane raised dead in golden armour and sworn to silence; Tommen comes to her (301-10-14); she plans the Sept's destruction (see destruction-of-the-great-sept.md) (canon: GoT 5.10, 6.01).
+structure: Cersei had been held in a cell since 301-5-28 (see arrest-of-cersei-lannister.md), starved and struck by Septa Unella. On 301-10-11 she confessed to the High Sparrow that she had lain with Lancel, and denied the incest with Jaime and Robert's murder. The Sparrow granted she could go to her son but would still face trial for the rest, after an atonement (canon: GoT 5.10).
+On 301-10-12 septas cut her hair to the scalp, stripped and washed her, and set her on the Sept steps before the crowd. The High Sparrow named her sins, and she walked naked down to the Red Keep behind Unella, who rang a bell and chanted shame. The crowd threw filth, food and insults and exposed themselves to her; her feet bled on the stones. At the gate Kevan, Pycelle and Qyburn met her, and the giant in gold armour lifted her and carried her inside (canon: GoT 5.10).
+refs: canon: GoT 5.10, 6.01

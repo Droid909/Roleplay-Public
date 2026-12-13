@@ -1,0 +1,27 @@
+# Fall of the Gathering Citadel — the assault
+type: dossier | src: canon | last: s0000 | tags: baleros, gathering citadel, selphids, minds, minacien wall, geneva scala, okasha, idis, calectus, niers astoragon, forgotten wing, theilo, rustängmarder, eirnos, fraerlings, blighted kingdom, arrows of razzimir, beth, battle
+one-line: 5621-9-22 to 9-25: Niers' preparations, the ultimatum, the Minds' merging and madness, Geneva's copies, the storming, the bombardment and the escapes
+
+## Preparations (9-22 to 9-23)
+- Niers leaves Foliana, wounded, behind with a Tallguard body double at the front, telling her to melt the region if he does not return. At the Fraerling settlement of Itelloi he takes eighteen Tallguard sets of Selrite gear against mind control and the only three Tallfolk-sized Selrite amulets, for his [Commander], a [Mage] and a [Rogue]. Ground command goes to Death-Commander Theilo of the Rustängmarder; the force is Centaurs, Dullahans and Naga, with the rest of the army on carpets a mile up. The journey takes two days even with Fraerling birds (9.23).
+- Inside, Geneva wakes lucid after days of obedience; the Second Mind has lain unmoving for three days (9.23).
+
+## The ultimatum (9-23 night)
+- The army arrives over the valley: [Mages] high up under breathing spells, Fraerlings riding bats, mixed squads of mage, trap-expert, fighters and archers. [Detect Life] finds six super-clusters. Retreat is set at sixty percent losses or if Niers falls; the fallback is to fly in and kill every Mind. Niers gives thirty minutes (9.23).
+- The Second Mind tells Geneva to run to the Titan. Idis starts shouting to the other Minds and the Second Mind kills her; Geneva lets Okasha into her body. The Second Mind goes to the other five and pleads with them to turn back; Dictum forces all six to merge into one, and the Second Mind is torn apart (9.23).
+- Selphid-Geneva, a copy of her memories in a galas-muscled Human body with the class [Telepath Healer], stops Okasha with [Thought Blank], drags Geneva to the basement, stabs Okasha and opens Geneva's wrist and leg (9.23).
+- At the gate a Selphid envoy offers to present Geneva. Niers demands a full inspection and threatens to bring Drath and the Blighted Kingdom; the defenders cast wards against his bolt elements. Theilo detects no honour. Niers shoots the envoy's kneecap and orders the assault (9.23).
+
+## The storming
+- Theilo's [Order in the Ranks] and [Fight or Die] hold his soldiers against mind control; sonic projectiles and sleeping gas break the six killzone gates. Eirnos' helmet was a fake: Niers let the Minds read false plans through her and the Fraerlings while the [Rogue] and Tallguard infiltrated. The Draugr Guard charges (9.23).
+- The Second Mind had fasted three days and eaten the A'ctelios Salash flesh; the merger spreads its hunger, and the Combined Mind's Selphids begin eating each other. About a hundred split away as Redemption and lift the citadel out of the earth with telekinesis. The [Guardians] collapse dead; mad Selphid masses devour soldiers. Theilo saves Calectus with a sonic bolt, then shoots him dead (9.23).
+- In the basement lie brain-dead bodies on drips, organs in preserving runes, and a vat growing Geneva's arm. Geneva stops her bleeding with [Hemostatic Pause]; a dozen copies of her in Lizardfolk, Beastkin, Drake, Human, Dullahan, Gnoll and other bodies wake with her memories and mostly take her side; Okasha strikes Selphid-Geneva from inside. A Dullahan copy cuts Geneva's tendons and breaks her bones but is stopped from killing her. The copies scatter upward. Strike Groups 2 and 4 each report finding "the [Doctor]" (9.23).
+- Niers orders fire and lightning on the mad mass and spares sane Selphids (9.23).
+
+## The bombardment (9-24 before dawn)
+- The Combined Mind speaks a prophecy of a waking sleeper that will devour Baleros, Izril, Terandria and at last god. Redemption broadcasts to the Minds, Drath's Emperor, the King of Rhir, Khelt and Wistram that the Minacien Wall is breached; the Blighted King, Drath, Maelstrom's Howling, Iron Vanguard, Khelt and Samal answer at once (9.23).
+- The Blighted Kingdom's Arrows of Razzimir fall, turning things to ash, stone and pyrite. Niers fights under [No Magic, No Luck, No Skills, Only Strategy]; a Tier 7 [Superior Counter Fire] scroll and Eirnos' [Zone of Slow Time] buy time. Against a forming fragment of the Combined Mind, Niers fires a bolt from his Named Adventurer armoury with [Raise the Banner] and [Mark Target], and Eirnos' gemstone eye turns the arrows onto it. The bombardment pauses ten minutes, resumes once his forces are out, and melts the valley into a deep crater; the six Minds die (9.23).
+- Outside, Niers asks for other survivors. Geneva answers "It's just me" and asks him not to kill the Selphid inside her. He apologises for being late; she laughs until she weeps, and her class changes (9.23).
+
+## The copy who escaped
+- Under the bombardment one Selphid-Geneva copy outruns the others, is shot at by a Lizardfolk sentry, runs about three hours and collapses in a forest. On 9-25 she sleeps through the day, wakes with [Healer] and [Selphid Telekinetic], sits up after three hours and thirty-eight minutes of relearning the body, and hides on seeing the original Geneva alive among Forgotten Wing. That night she reaches [Healer] Level 5 with [Perfect Recall (Medicine)]. She later takes the name Beth (9.40 GG).

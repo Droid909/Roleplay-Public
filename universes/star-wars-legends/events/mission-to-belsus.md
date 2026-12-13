@@ -1,0 +1,8 @@
+# Mission to Belsus
+type: event | src: canon | last: s0000 | tags: clone-wars, belsus, gentes, banvhar-station, grievous, flynn-kybo, padawans, anoat, ugnaughts
+one-line: the Padawan Flynn Kybo defies the Council to hunt Grievous; Grievous massacres Gentes's Ugnaughts and keeps captured younglings, and Kybo's band and the Banvhar miners storm his droid works on the moon Belsus
+
+date: -20-5-10 to -20-5-20 (canon: General Grievous 1-4)   where: Vandos; Bryndar; Gentes in the Anoat system; Banvhar Station; the droid works on the moon Belsus   who: Flynn Kybo (dies), Master B'dard Tone (dies), Padawan Codi Ty, the miner Stellskard, Rini, CB-3D; Grievous, Vulpus; captive Padawans Allara and Banz; Dooku; T'chooka D'oon (dies), Yoda, Z'meer Bothu
+outcome: Kybo and Tone killed; the captive younglings escape; Grievous survives
+structure: At Vandos (-20-5-10) Grievous kills Kybo's master T'chooka D'oon while the Jedi bring out Ambassador Quiyyen; the Council refuses Kybo's plan to hunt the general. He deserts an Alderaan convoy in a stolen fighter (-20-5-11) and joins the scarred, grief-driven Master B'dard Tone and his Padawan Codi Ty on Bryndar; Grievous meanwhile takes a Mon Calamari transport carrying Jedi younglings. Grievous seizes Gentes (-20-5-13), enslaves its Ugnaughts and blasts an assembly hall full of them to break the captive Padawans; Dooku lets him keep the children. Stellskard brings the Jedi to the Banvhar Station miners (-20-5-16), who crack Grievous's channel and send probes to Belsus. The miners and the Jedi storm the Belsus droid works (-20-5-20): Grievous kills Tone and Kybo, and Allara and the other captives escape in the fighting.
+refs: General Grievous (comic) 1-4

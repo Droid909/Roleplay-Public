@@ -1,0 +1,9 @@
+# The burning of the Khalar Vezhven
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, vaes-dothrak, dothraki, dosh-khaleen, daenerys, khal-moro, fire
+one-line: Brought before the gathered khals in Vaes Dothrak to be judged, Daenerys burns the Temple of the Dosh Khaleen with every khal inside and walks out unburned; the Dothraki kneel
+
+date: 302-2-12 (canon: GoT 6.04)   where: the Temple of the Dosh Khaleen, Vaes Dothrak   who: Daenerys; Khal Moro and the khals of the Khalar Vezhven; the high priestess of the Dosh Khaleen, the widow Ornela; Jorah Mormont, Daario Naharis
+outcome: The khals die; the Dothraki of Vaes Dothrak, a hundred thousand riders, kneel to her and ride out behind her for Meereen on 302-3-1 (canon: GoT 6.04, 6.05).
+structure: Daenerys had been carried off by Drogon after Daznak's Pit (see daznaks-pit.md) and taken on the grass by Khal Moro's khalasar. On 302-1-6 Moro brought her into Vaes Dothrak, where the Dosh Khaleen stripped her and dressed her as a widow: she had not come to them when Drogo died, and the khals gathering for the Khalar Vezhven would decide her fate. Jorah and Daario followed, killed two of Moro's bloodriders who saw through them (302-2-10), and on 302-2-11 planned her rescue; she told them she had her own plan (canon: GoT 6.03, 6.04).
+On 302-2-12 she stood before the khals in the temple, a wooden hall of braziers. She told them none of them was fit to lead the Dothraki and that she would. Moro laughed and promised her to be raped by every khal and bloodrider there. She tipped the braziers into the straw and hangings; Daario had barred the doors from outside, and the temple burned with the khals in it. When the walls fell she walked out naked through the flames, unburned, and the Dothraki gathered outside knelt (canon: GoT 6.04).
+refs: canon: GoT 6.03, 6.04, 6.05

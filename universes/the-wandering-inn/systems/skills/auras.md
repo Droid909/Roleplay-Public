@@ -1,0 +1,14 @@
+# Auras
+type: dossier | src: canon | last: s0000 | tags: auras, skills, presence, royalty, nobles, knights, charm, anti-magic
+one-line: what an aura is, how it is trained, pressed, resisted and blocked, its stages from presence to a zone where magic fails, and the aura Skills seen (how Skills work: systems/skills/how-skills-work.md)
+
+## How it works
+- Everyone has an aura. Skills let leaders, nobles and some mages press with it; one aura can cancel another, the prepared can resist, and experts make theirs visible or turn it into a shield (5.29). [Immortal Moment] let Erin Solstice resist a commanding aura (2.38). Auras are the physical sign of a magical field (6.67). Aura Skills can heat a weapon, set armour ablaze or make it shine (Interlude – Talia).
+- An aura has potency, control and manifestation; auras mix, one can win, rank matters, and overuse brings collapse, as Lyonette du Marquin's did (7.23 LM). [Ladies] and [Knights] train theirs, monarchs need not; the Flowers of Izril have the most developed, and the Order of Seasons learned theirs from [Ladies]. Within twenty levels an aura can be resisted by awareness, and breaking etiquette with an attack escapes a [Lady]'s influence (7.30).
+- An untrained aura expresses its holder's class and personality, and others can block it; the masks of the Court of Masks blank the wearer's (8.41). A royal aura counters great magic and Skills (8.29), and a [King]'s harms Djinni (8.26 FK). Anyone can learn to resist [Charm] auras, and a Skill's pull on the emotions weakens each time it is used on the same person (8.08 J).
+- **Stages**: manifestation, a presence that steadies and resists [Terror]; materialisation, blades of flame or wind, shields, heat or cold; and, rarely, a final stage, a zone where even magic fails (8.68). High-class auras manifest as shadow bolts or a slowing weight (8.52 MN).
+- **Aura Skills**: [Aura of the Hearth] gives reassurance, morale and nostalgia, a limited cornucopia and extreme defence in homes and shelters; it once kept a King of Avel of equal level out of a mother's home, as Goldtongue's *Disgraces of the Crown* tells, and at its highest it raises structures. [Aura of the Brave], well known among [Heroes] and [Barbarians], inspires, manifests weapons and fills a battlefield; consolidated and upgraded it has made whole zones of anti-magic. Rabbiteater holds both from 5621-8 (8.68).
+- **Late 5621**: an aura-decoy projecting an animal's feel fools animals; Izril's [Ladies] are the masters of aura, while in Terandria mostly monarchs and [Knights] practise it; three auras focused together can heat the air until it explodes (9.43 L). Through merged [Innkeeper] auras, [Immortal Moment] showed people as their young selves (9.21).
+
+## How it appears
+- A pressing aura is felt before it is seen: air gone heavy, a room that wants to kneel. Materialised, it takes the shape of its holder's nature, a shield of light, a heat off the armour.

@@ -1,0 +1,22 @@
+# Circle of Thorns — history
+type: dossier | src: canon | last: s0000 | tags: izril, north, nobility, secret-society, reinhart, regis, history
+one-line: the Circle of Thorns from its founding by Regis Reinhart to the eve of 5620-11
+
+- Founding, millennia before 5620 — in the age of the Five Families' conquest of northern Izril, Regis Reinhart founds the Circle to channel the north's nobility into something useful and to curb the Families before their power becomes absolute; he binds it with a blood ritual spanning half the continent, fed by the blood members shed on joining and rising and by every noble's death; Merlilon, his associate, is the first to undergo it (wiki)
+- Over its millennia — many iterations, strong in some ages and nearly useless in others; sometimes it fights the Families, sometimes backs them, sometimes plays favourites in their quarrels (wiki)
+- Distant past — Khelt invades Izril and is humbled by the Circle (wiki)
+- About 2,000 years before 5620 — the Circle helps throw back the Great Companies of Baleros, then six, when they invade Izril; Belavierr the [Stitch Witch] is then in its upper ranks, and two thousand years later reckons most of that Circle's members long dead (wiki; 7.58)
+- Long past — it opposes Suvelta Reinhart, a levelled Vampire who has ruled Izril and drunk her enemies' blood for over three centuries and means to rule forever. It fights her from the shadows, curtails her power at the cost of going into hiding, and to send a message tortures her sixteen days and nights until she dies screaming in the sunlight. Few know even after her death that she was a Vampire; the continent cheers, and her end is the end of the Vampires (wiki; 7.18 M; 7.24). Later Reinharts fight it and lose (7.24).
+- In crises as great as the Sacrifice of Roses, the Circle is unveiled to give the nobles power (wiki)
+- Encounters with Belavierr — three, in two of which it killed more than its enemies, Witches among them; in one 34-year war, the north attacked from north and south, it killed 312 [Witches] (wiki)
+- Until a few hundred years before 5620 — public, a symbol of opposition and even a political party; its struggle with the Reinharts drives it into secrecy (wiki; 7.24)
+- Three generations before Magnolia — her great-grandmother spends her whole life putting the Circle down and calls it a nightmare in her diary (2.41, 2.48)
+- In the witches' memory the Circle has risen against them three times, twice with witches killed; once in a war between north and south Izril that lasted 34 years and killed 3,312 witches (6.40 E).
+- Two generations before Magnolia — the Circle slays members of the Five Families (4.26 M; 6.40 E); it returns against Magnolia's grandmother in a war of destruction and curses her; Regis's memory lends her aid; she destroys the Circle, but its curse haunts her to her deathbed (4.26 M; 7.54; Interlude – Paradigm Shift (Pt. 1); wiki)
+- After her — it gathers again. Regis, who first gathered it and paid for its deepest stronghold before he died, does not join every iteration; a vault below the stronghold, hidden even from other generations of the Circle, holds a basin fed by the blood every member's thorn-mark sheds, so that each member serves the Circle in death or failure as in success (Interlude – Paradigm Shift (Pt. 1))
+- To 5615-9-28 — a small, select club of squabbling nobles who dine well and complain about the Five Families and other nobles; so Ieka Imarris knows it a decade before 5621, and an invitation still means such a dinner in 5615 (wiki; 7.24)
+- From 5615-9-28 — a new leader reorganises it into a secret war cabal with an agenda: keep the war with the Drakes going at any cost, kill Magnolia, support Tyrion Veltras's cause though he takes no part (wiki)
+- Before 5620-11 — it plants agents in Magnolia's household: the Great Mage Nemor keeps her mansion's wards and Golems for years; her spies and Golems are suborned (3.13, 3.14)
+
+## Standing on the eve of 5620-11
+Its ranks run from those newly joined up through the Thorns of Contempt to the agents of the Petals of Death and the Petals themselves, entered by loyalty and commitment rather than power; members speak through the Thorn of Speaking, a glass rose fed with their blood (7.24). A secret cabal with seven Petals of Death at its head and a quarter of the north's nobility attending its sessions at one time or another; its target is Magnolia, who does not yet know it has risen again; the north's Assassins' Guild is still in Reinhart hands (2.48, 3.14; wiki).

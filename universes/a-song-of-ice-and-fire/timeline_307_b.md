@@ -1,0 +1,179 @@
+# Timeline — 307 AC: The Great Council (Fifth to Eighth Moon)
+type: timeline | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, timeline, ac, north, the-wall, beyond-the-wall, riverlands, westerlands, crownlands, stormlands, reach, vale, iron-islands, dorne, essos
+
+Anchor: see timeline.md (years AC, Y-M-D). The Others are gone and Daenerys is dead; Winterfell's survivors burn the dead and eat White Harbor's grain, and Tyrion, Hand of the dead queen, holds King's Landing with no ruler to serve. This part covers the breaking up of the hosts, the lords' voyage south, the Great Council in the Dragonpit, Jon's refusal, Bran's election and his crowning on 307-8-29 (GoT 8.06).
+Before: timeline_307.md
+After: timeline_307_c.md
+Format: `- Y-M-D | event | where | who | src`
+
+## Fifth Moon 307
+- 307-5-1 | State, the North: Winterfell stands with its walls broken on the north and east, Wintertown burned, the crypts' upper level fallen in; the castles north of the Last River empty of the living; the dead of the Long Night lie in drifts across the North and are burned where men can reach them; the sun rises every morning, low and red; Winterfell lives on its last vault and the hunt until White Harbor's sledges come; the free folk talk of going home beyond the Wall | the North | Sansa, Jon, Tormund | —
+- 307-5-1 | State, the Wall and beyond: the Wall broken at the Nightfort and cracked for leagues on either side; Castle Black empty; the haunted forest silent, its dead lying where they fell when the Night King died | the Wall | — | —
+- 307-5-1 | State, the Vale: the Eyrie shut by snow; Lord Robert Arryn at the Gates of the Moon with Ser Nestor Royce and Lady Anya Waynwood; Bronze Yohn dead in the Long Night; his heir Lord Andar Royce brings the Vale's knights down the White Knife road for White Harbor and the sea | the Vale | Robert Arryn, Nestor Royce, Anya Waynwood, Andar Royce | —
+- 307-5-1 | State, the Riverlands: Riverrun held by Ser Brynden Tully for Edmure's young son; the Twins held by Lady Roslin and the Frey widows; the riverlords' levies at Winterfell; the villages of the Kingsroad stripped by four years of armies | the Riverlands | Brynden Tully, Roslin Frey | —
+- 307-5-1 | State, the Iron Islands: Asha Greyjoy holds Pyke with Rodrik Harlaw beside her; Euron's widows and the captains who lived through the Blackwater keep Old Wyk, home and sullen | the Iron Islands | Asha Greyjoy, Rodrik Harlaw | —
+- 307-5-1 | State, the Westerlands: Ser Daven Lannister holds Casterly Rock for Tyrion, the last son of Lord Tywin; the mines give little; Lannisport's young men dead in four wars | the Westerlands | Daven Lannister | —
+- 307-5-1 | State, the Reach: Lord Willas Tyrell rules from Highgarden; the Reach's granaries fed the North all winter by the Mander and the sea; Oldtown rebuilds its harbour after Euron's siege | the Reach | Willas Tyrell, Baelor Hightower | —
+- 307-5-1 | State, the Stormlands: Storm's End held for the crown by a royal castellan since the Wendwater; no Baratheon left to claim it; the marcher lords keep to their own walls | the Stormlands | — | —
+- 307-5-1 | State, the Crownlands: King's Landing a quarter burned and the Red Keep's western half fallen; Tyrion, Hand of the dead queen, holds the city with Ser Barristan as castellan and Bronn's gold cloaks on the gates, and waits on the North's answer; Archmaester Marwyn keeps the Red Keep's sick; bread comes by barge from the Mander and is never enough | the Crownlands | Tyrion, Barristan Selmy, Bronn, Marwyn | —
+- 307-5-1 | State, Dorne: Princess Arianne rules from Sunspear; Dorne sent food and ships north but no host; the Sand Snakes keep the marches | Dorne | Arianne Martell | —
+- 307-5-1 | State, the Free Cities: Braavos and the Iron Bank wait on news of the North; Volantis rebuilds the fleet it lost to the queen | the Free Cities | Tycho Nestoris | —
+- 307-5-1 | State, Slaver's Bay and the east: Meereen kept by its council of freedmen in the queen's name; Daario Naharis still in his cell under the Great Pyramid; the Dothraki sea empty of the khalasars that crossed west | Slaver's Bay | Daario | —
+- 307-5-1 | Jon sits by the heart tree with Longclaw across his knees; the blade is dark again, and it will not burn | the godswood, Winterfell | Jon, Ghost | —
+- 307-5-2 | Sansa has Theon's ashes gathered from his pyre ground into an iron box, to go to his sister Asha and the sea | Winterfell | Sansa | —
+- 307-5-3 | Jon and Sansa answer Tyrion's summons with the northern lords' consent: the North will come south to the council of the realm in the Eighth Moon | Winterfell | Jon, Sansa | —
+- 307-5-3 | Missandei keeps Daenerys's crown and her silver horse's bridle; the Unsullied stand watch in the empty hall where her pavilion stood | Winterfell | Missandei, Grey Worm | —
+- 307-5-4 | Sam and Winterfell's maester begin the roll of the Long Night's dead by name, house by house, from the lords' and captains' counts | Winterfell | Samwell | —
+- 307-5-4 | Alysane Mormont gathers Lyanna's bones from her pyre in a bearskin for the road west to Bear Island | Winterfell | Alysane Mormont | —
+- 307-5-7 | Sansa counts the granaries with Winterfell's steward: with the hosts still in the camps, the castle's stores last a moon | Winterfell | Sansa | —
+- 307-5-8 | Sansa, Jon and the lords agree the hosts must go: the Dothraki and the Unsullied will march for White Harbor and go south by sea, the northmen to their holdfasts with seed corn, the river lords by the Kingsroad | Winterfell | Sansa, Jon, Grey Worm | —
+- 307-5-9 | Wylis Manderly, come up with the grain sledges, tells the council that the queen's fleet still rides in White Harbor, the Volantene ships and the Iron Fleet's ships beside the Manderly galleys | Winterfell | Wylis Manderly | —
+- 307-5-10 | With the North's answer in hand, Tyrion's ravens go out from King's Landing to every great house and to the Citadel, naming the day: a Great Council of the realm shall sit in the Dragonpit in the Eighth Moon to choose a king or queen | King's Landing | Tyrion | —
+- 307-5-10 | The Dothraki ride out first for White Harbor, eating their own spare horses on the road | the White Knife road | — | —
+- 307-5-11 | Arya walks the wolfswood alone and comes back after two days with a deer on her shoulders and nothing to say | the wolfswood | Arya | —
+- 307-5-12 | The Unsullied march for White Harbor in close order, Grey Worm at their head; Missandei rides in a wagon with the queen's things | Winterfell | Grey Worm, Missandei | —
+- 307-5-14 | At Ironrath Ser Duncan Tuttle's ashes are laid in the Forresters' ground beneath the dead heart tree, the first Tuttle laid among them; Rodrik stands over them with Elaena, Mira, Talia, Ryon and Beskha | Ironrath | Rodrik Forrester, Elaena Glenmore, Mira Forrester, Talia Forrester, Ryon Forrester, Beskha | —
+- 307-5-15 | Meera and Howland Reed take leave of Bran and go south for Greywater Watch through the snow; Meera tells Bran she will not see him again in the flesh | Winterfell | Meera Reed, Howland Reed, Bran | —
+- 307-5-15 | The raven of the council reaches Pyke; Asha says she will speak for the isles herself, and leaves Rodrik Harlaw to keep Pyke | Pyke | Asha Greyjoy, Rodrik Harlaw | —
+- 307-5-16 | Tormund leads the Free Folk north for the Gift with Ghost loping beside his sledges; Jon gives them the castle's spare axes and all the dried fish Winterfell can spare | Winterfell | Tormund, Ghost, Jon | —
+- 307-5-17 | Willas Tyrell has the summons at Highgarden and sends his brother Garlan to ready the Reach's party | Highgarden | Willas Tyrell, Garlan Tyrell | —
+- 307-5-20 | The river lords start home by the Kingsroad under Lord Jonos Bracken and Lord Tytos Blackwood, choosing the long road over the sea | Winterfell | Jonos Bracken, Tytos Blackwood | —
+- 307-5-20 | Elaena rides from Ironrath to Rillwater Crossing to show her father his grandson and comes back with Glenmore grain; the Glenmores stay the Forresters' sworn friends | the wolfswood | Elaena Glenmore, Lord Glenmore, Gregor Forrester the younger | —
+- 307-5-21 | The summons reaches Sunspear; Princess Arianne says the realm is owed a council and Dorne will be at it | Sunspear | Arianne Martell | —
+- 307-5-22 | Sam sits with Bran and writes down what Bran saw of the Long Night's first coming, the oldest things first | Winterfell | Samwell, Bran | —
+- 307-5-23 | A Braavosi trader at Pentos sees a black dragon cross the coast eastward, very high, with something held close in its claws | Pentos | Drogon | —
+- 307-5-24 | Alysane Mormont rides for the west coast with Lyanna's bones and forty Bear Island fighters | the wolfswood | Alysane Mormont | —
+- 307-5-26 | Jon and Sansa sit in Winterfell's broken hall with the northern lords who remain: Jon tells them he will go south to the council and come back to them; the lords call him king still | Winterfell | Jon, Sansa, Robett Glover | —
+- 307-5-27 | Tyrion writes to the Iron Bank at Braavos for terms, with the Golden Company's pay owed and the treasury bare | King's Landing | Tyrion | —
+- 307-5-28 | Bran tells Sansa that Talia Forrester, at Ironrath, has begun to dream true; she will find her way to the North Grove's trees | Winterfell | Bran, Sansa | —
+- 307-5-30 | The last brothers of the Night's Watch at Winterfell ask Jon what they are now; he tells them to ask the next king | Winterfell | Jon | —
+- 307-5-31 | Gilly walks Winterfell's walls with little Sam; snow is still falling but the days are longer than the nights | Winterfell | Gilly | —
+
+## Sixth Moon 307
+- 307-6-1 | State, the North: the hosts gone or going from Winterfell; the northmen home to burned holdfasts with seed corn and no spring to plant it in; wolves and crows on the Kingsroad; White Harbor the North's one full larder | the North | Sansa, Wyman Manderly | —
+- 307-6-1 | State, the Wall and beyond: the Free Folk moving north through the Gift toward the ruin of Castle Black; nothing alive or dead stirs beyond the broken Wall | the Wall | Tormund, Ghost | —
+- 307-6-1 | State, the Vale: Andar Royce's knights near the end of the White Knife road; the Gates of the Moon short of grain since the Vale's own went north | the Vale | Robert Arryn, Anya Waynwood | —
+- 307-6-1 | State, the Riverlands: the Blackfish gathers the riverlords' castellans at Riverrun; outlaws on the high road and the Kingsroad | the Riverlands | Brynden Tully | —
+- 307-6-1 | State, the Iron Islands: Asha readies her longships for the council; the longships of Old Wyk kept home by the spring storms that are no spring | the Iron Islands | Asha Greyjoy, Rodrik Harlaw | —
+- 307-6-1 | State, the Westerlands: Daven Lannister sends the Rock's last silver east by the Goldroad to feed the city in Tyrion's name | the Westerlands | Daven Lannister | —
+- 307-6-1 | State, the Reach: Highgarden sends grain down the Mander to the capital and up the coast to White Harbor; the Reach lords grumble that they have fed the realm for two winters for no thanks | the Reach | Willas Tyrell | —
+- 307-6-1 | State, the Stormlands: quiet; the stormlords hear the queen is dead and wonder who will hold Storm's End | the Stormlands | — | —
+- 307-6-1 | State, the Crownlands: the capital clearing its streets; the Golden Company expected by sea from White Harbor and unpaid; the gold cloaks short of men | the Crownlands | Bronn | —
+- 307-6-1 | State, Dorne: Arianne readies galleys for the council; Dorne untouched by the Long Night and its granaries full | Dorne | Arianne Martell | —
+- 307-6-1 | State, the Free Cities: Pentos braces for the Dothraki coming home by sea; Braavos counts the Seven Kingdoms' debts | the Free Cities | — | —
+- 307-6-1 | State, Slaver's Bay and the east: Meereen's council quarrels; the Second Sons who stayed behind hold the walls | Slaver's Bay | — | —
+- 307-6-2 | The Vale knights sail from White Harbor for Gulltown in Manderly galleys | White Harbor | Andar Royce | —
+- 307-6-2 | Bran, Sansa, Jon, Arya, Brienne, Podrick, Sam, Gilly and the boy, Davos and Gendry leave Winterfell for White Harbor with a northern escort, Bran in a covered sledge; Winterfell is left to its steward and a Manderly garrison | Winterfell | Bran, Sansa, Jon, Arya, Brienne, Podrick, Samwell, Gilly, Davos, Gendry | —
+- 307-6-5 | Asha sails from Pyke for King's Landing round Dorne with her longships | Pyke | Asha Greyjoy | —
+- 307-6-6 | At Ironrath the North Grove's people who fled south in the Long Night are camped in the yard; Mira feeds them from the Morgryn coin | Ironrath | Mira Forrester, Talia Forrester | —
+- 307-6-8 | The Dothraki reach White Harbor and camp outside the walls; Lord Wyman feeds them salt cod and keeps them out of the town | White Harbor | Wyman Manderly | —
+- 307-6-10 | Andar Royce's knights land at Gulltown; he rides for the Gates of the Moon to fetch Lord Robert to the council | Gulltown | Andar Royce | —
+- 307-6-10 | The lords' party camps at the ruined inn at the White Knife's ford; Jon and Davos talk through the night of Daenerys and of Stannis | the White Knife | Jon, Davos | —
+- 307-6-12 | The Golden Company's survivors come into King's Landing by sea from White Harbor; Tyrion quarters them on Visenya's Hill and cannot pay them | King's Landing | Tyrion | —
+- 307-6-12 | The first Volantene ships sail from White Harbor with the Dothraki for Pentos | White Harbor | — | —
+- 307-6-12 | Alysane Mormont sails for Bear Island from the Stony Shore with Lyanna's body | the Stony Shore | Alysane Mormont | —
+- 307-6-13 | The Unsullied reach White Harbor and camp in the New Castle's outer yard | White Harbor | Grey Worm, Missandei | —
+- 307-6-14 | Lord Brynden Tully, the Blackfish, rides from Riverrun for King's Landing to speak for the Riverlands, leaving the boy Hoster with Lady Roslin at the Twins | Riverrun | Brynden Tully, Roslin Frey | —
+- 307-6-18 | Jon's party is stopped two days by a blizzard on the White Knife; Bran tells Sansa it is the last of the great snows | the White Knife | Jon, Sansa, Bran | —
+- 307-6-20 | The Golden Company's captains go to Tyrion for their pay; he gives them the queen's last chest of gold from the Red Keep's treasury and his word the rest will come | King's Landing | Tyrion | —
+- 307-6-22 | Robert Arryn and Lord Andar Royce set out from the Gates of the Moon for Gulltown to take ship south; Harrold Hardyng rides with them | the Vale | Robert Arryn, Andar Royce, Harrold Hardyng | —
+- 307-6-24 | The Dothraki land at Pentos in their first ships; the magisters close the gates and sell them horses at ruinous prices | Pentos | — | —
+- 307-6-26 | The lords' party reaches White Harbor; Lord Wyman feasts them in the Merman's Court on cod, lamprey pie and the last of his Arbor wine | White Harbor | Wyman Manderly, Jon, Sansa, Bran | —
+- 307-6-28 | Ser Davos chooses ships from the queen's fleet for the voyage south: the Volantene war galleys for the lords, the Iron Fleet's ships under Wulfe One-Ear for the queen's ironborn and Theon's ashes | White Harbor | Davos, Wulfe One-Ear | —
+- 307-6-29 | Ryon Forrester rides the bounds of Ironrath's forest with Beskha and finds Highpoint's woodsmen keeping their oaths | the wolfswood | Ryon Forrester, Beskha | —
+- 307-6-30 | The Unsullied and Missandei sail south a day ahead of the lords' fleet in the queen's great cogs | White Harbor | Grey Worm, Missandei | —
+
+## Seventh Moon 307
+- 307-7-1 | State, the North: White Harbor feeds the North from its own cellars and the Reach's ships; the lords home in their holdfasts count the empty halls | the North | Wyman Manderly | —
+- 307-7-1 | State, the Wall and beyond: the Free Folk reach the ruin of Castle Black and winter in its stone towers and in Mole's Town's cellars; Tormund sends hunters through the breach and they come back with elk | the Wall | Tormund, Ghost | —
+- 307-7-1 | State, the Vale: Lord Robert on the sea road south; Lady Waynwood keeps the Gates of the Moon | the Vale | Anya Waynwood | —
+- 307-7-1 | State, the Riverlands: the river lords' column on the causeway and the Kingsroad, eating the inns bare; Lady Roslin keeps the Twins and the crossing | the Riverlands | Roslin Frey | —
+- 307-7-1 | State, the Iron Islands: Asha at sea round Dorne; Rodrik Harlaw keeps Pyke and holds the captains in check with her name | the Iron Islands | Rodrik Harlaw | —
+- 307-7-1 | State, the Westerlands: Daven Lannister rides east for the council to sit behind Tyrion | the Westerlands | Daven Lannister | —
+- 307-7-1 | State, the Reach: Willas Tyrell's party on the Roseroad, the lord in a litter and Garlan riding beside; Lord Baelor Hightower sails from Oldtown for the council | the Reach | Willas Tyrell, Garlan Tyrell | —
+- 307-7-1 | State, the Stormlands: Lord Eldon Estermont gathers the stormlords at Greenstone to send a voice to the council | the Stormlands | Eldon Estermont | —
+- 307-7-1 | State, the Crownlands: the capital readies for the lords: the Dragonpit's rubble cleared from the floor, tents and braziers set in its open bowl | the Crownlands | Bronn | —
+- 307-7-1 | State, Dorne: Arianne's galleys at sea for the Blackwater, Prince Trystane and Ser Daemon Sand beside her | Dorne | Arianne Martell, Trystane Martell, Daemon Sand | —
+- 307-7-1 | State, the Free Cities: the Dothraki ride east out of Pentos's country, buying their way past the magisters' lands | the Free Cities | — | —
+- 307-7-1 | State, Slaver's Bay and the east: a Volantene ship brings Meereen word that the queen died fighting the dark at the end of the world; the freedmen go into mourning in the streets | Meereen | — | —
+- 307-7-1 | The lords' fleet sails from White Harbor for King's Landing: Bran, Sansa, Jon, Arya, Brienne, Podrick, Sam, Gilly and the boy in the queen's galley, Davos commanding; Wulfe One-Ear and the queen's ironborn follow in the Iron Fleet's ships; Gendry sails with Davos | White Harbor | Bran, Sansa, Jon, Arya, Brienne, Podrick, Samwell, Gilly, Davos, Gendry, Wulfe One-Ear | —
+- 307-7-2 | The river lords' column reaches Moat Cailin and finds the causeway half under water; the crannogmen guide them through in small bands | Moat Cailin | Jonos Bracken, Tytos Blackwood | —
+- 307-7-3 | Rodrik Forrester sits in Ironrath's hall with Elaena beside him and hears the household's oaths again after the Long Night; Mira keeps the books, Ryon stands behind his chair as squire, and Malcolm Branfield is named castellan | Ironrath | Rodrik Forrester, Elaena Glenmore, Mira Forrester, Ryon Forrester, Beskha, Malcolm Branfield | —
+- 307-7-4 | A grey sea and sleet off the Fingers; Bran sleeps through most of the voyage, his eyes white | the Narrow Sea | Bran, Sansa | —
+- 307-7-6 | Arya and Gendry stand the night watch together on the galley's deck; he asks what she will do after; she says she does not know yet, which is the first time he has heard her say it | the Narrow Sea | Arya, Gendry | —
+- 307-7-8 | Sansa asks Jon at the rail whether he will take the crown; Jon says he will tell the council himself what he is and what he will not be | the Narrow Sea | Sansa, Jon | —
+- 307-7-10 | The Blackfish reaches King's Landing by the Kingsroad and lodges at the Tully house on Aegon's Hill | King's Landing | Brynden Tully | —
+- 307-7-10 | Gwyn Whitehill rides home to Highpoint from Ironrath and renews her oath to Rodrik at her own gate before Highpoint's people | Highpoint | Gwyn Whitehill, Rodrik Forrester | —
+- 307-7-12 | The fleet comes up the Blackwater Rush to the burned city; the River Gate stands, Flea Bottom is a field of black timbers and the Dragonpit's dome is gone; Tyrion meets them at the docks with Ser Barristan, Bronn and the gold cloaks | King's Landing | Bran, Sansa, Jon, Arya, Tyrion, Barristan Selmy, Davos, Bronn | —
+- 307-7-12 | The court lodges in the Tower of the Hand and the Small Council's halls, the Red Keep's standing half, with Maegor's Holdfast a heap of stone; the throne room is roofless and its west wall down, the Iron Throne still standing under the rubble | the Red Keep | Tyrion, Bran, Sansa | —
+- 307-7-13 | Tyrion walks Jon and Sansa through the burned streets from the Street of Steel to the Dragonpit and back; Jon stops a long time where the Street of Sisters ends in ash | King's Landing | Tyrion, Jon, Sansa | —
+- 307-7-14 | Archmaester Marwyn, who kept the Red Keep's sick through the Long Night, comes to Sam with a list of names he has carried from Oldtown in his head for thirty years | the Red Keep | Marwyn, Samwell | —
+- 307-7-15 | Brienne goes down into the fallen cellars under the Red Keep with Podrick and finds where Jaime died; his body lies where the diggers reached it under the fallen Maegor's Holdfast, waiting to go home to the Rock | the Red Keep | Brienne, Podrick | —
+- 307-7-16 | Asha's longships come round from the Gullet and anchor in the bay beside Wulfe One-Ear's Iron Fleet ships; the gold cloaks will not let her men past the Mud Gate armed | Blackwater Bay | Asha Greyjoy, Wulfe One-Ear | —
+- 307-7-17 | Sansa gives Asha Theon's ashes in their iron box; Asha gives them to the sea from her longship in Blackwater Bay, the Drowned God's words spoken over him | Blackwater Bay | Asha Greyjoy, Sansa | —
+- 307-7-17 | The Unsullied camp on the Hill of Rhaenys round the Dragonpit; Grey Worm sets the watch on the council ground | King's Landing | Grey Worm, Missandei | —
+- 307-7-18 | Tyrion meets the Golden Company's captains: the crown owes them a year's pay and has no gold; he promises it from the Rock and the Iron Bank, and the captains agree to wait until the council ends | King's Landing | Tyrion | —
+- 307-7-19 | Willas Tyrell's party reaches King's Landing by the Roseroad with three hundred Reach knights and forty wagons of grain, the first gift of the council | King's Landing | Willas Tyrell, Garlan Tyrell | —
+- 307-7-20 | Sam, Marwyn and Bran sit together in the maesters' tower; Bran tells them where in the Citadel's locked vaults the grey sheep keep their book | the Red Keep | Samwell, Marwyn, Bran | —
+- 307-7-21 | Daven Lannister reaches the city by the Goldroad with two hundred Westermen and a wagon of Casterly Rock silver | King's Landing | Daven Lannister | —
+- 307-7-22 | Arianne Martell's galleys come up the bay; she lands with Trystane, Ser Daemon Sand and Obara and Tyene Sand, and lodges in the Dornish manse | King's Landing | Arianne Martell, Trystane Martell, Daemon Sand, Obara Sand, Tyene Sand | —
+- 307-7-23 | Arianne calls on Tyrion in the Tower of the Hand; she says Dorne will not kneel to the next king for nothing | the Tower of the Hand | Arianne Martell, Tyrion | —
+- 307-7-24 | Robert Arryn and Lord Andar Royce land from Gulltown, Robert pale and seasick, Harrold Hardyng at his side | King's Landing | Robert Arryn, Andar Royce, Harrold Hardyng | —
+- 307-7-25 | Lord Baelor Hightower lands from Oldtown with Archmaester Ebrose for the Citadel | King's Landing | Baelor Hightower, Ebrose | —
+- 307-7-26 | The stormlords arrive under Lord Estermont: Penrose, Swann, Selmy, Caron, Dondarrion's castellan; they ask who holds Storm's End and are told no one yet | King's Landing | Eldon Estermont | —
+- 307-7-27 | Sansa meets the northern lords who came south with them and those already in the city; they speak of the North's freedom and she promises nothing | King's Landing | Sansa, Galbart Glover | —
+- 307-7-28 | The High Septon, chosen by the Most Devout in Oldtown after the Sept's fall, reaches the city and lodges in a sept on Aegon's Hill, the Great Sept being a crater | King's Landing | — | —
+- 307-7-29 | Bronn's gold cloaks hang three looters from the Mud Gate before the lords' eyes; the city is quiet for the council | King's Landing | Bronn | —
+- 307-7-30 | Tyrion and Davos set the order of the council: each great house one voice, the lesser lords behind them, the Citadel and the Faith to witness | the Tower of the Hand | Tyrion, Davos | —
+- 307-7-31 | Jon goes to the Dragonpit alone at night and stands in its ash bowl looking at the sky | the Dragonpit | Jon | —
+
+## Eighth Moon 307
+- 307-8-1 | State, the North: the northern lords at home or in the south; White Harbor's ships fishing again; the Neck's causeway passable | the North | Wyman Manderly | —
+- 307-8-1 | State, the Wall and beyond: the Free Folk hunting through the breach as far as the Haunted Forest's edge; Castle Black's towers roofed with hides | the Wall | Tormund, Ghost | —
+- 307-8-1 | State, the Vale: Lady Waynwood holds the Vale for Robert; the high road snowbound | the Vale | Anya Waynwood | —
+- 307-8-1 | State, the Riverlands: the river lords on the Kingsroad south of the Neck, eating the inns bare; the Twins' tolls feed the riverlands' granaries | the Riverlands | Roslin Frey, Jonos Bracken | —
+- 307-8-1 | State, the Iron Islands: the captains wait; Asha's longships and the Iron Fleet's remnant in Blackwater Bay | the Iron Islands | Rodrik Harlaw, Asha Greyjoy | —
+- 307-8-1 | State, the Westerlands: Casterly Rock kept by its steward while Ser Daven is in the capital | the Westerlands | — | —
+- 307-8-1 | State, the Reach: the Mander's barges run grain to the capital under Garlan's riders | the Reach | Garlan Tyrell | —
+- 307-8-1 | State, the Stormlands: the castellan of Storm's End waits on the council for a lord | the Stormlands | — | —
+- 307-8-1 | State, the Crownlands: every great house of the realm in one burned city; the Unsullied, the Golden Company and the gold cloaks keep the peace between their men | the Crownlands | Bronn, Grey Worm | —
+- 307-8-1 | State, Dorne: Sunspear kept by Areo Hotah and the princess's council | Dorne | Areo Hotah | —
+- 307-8-1 | State, the Free Cities: the Iron Bank sends Tycho Nestoris west again to learn who the realm's debtor will be | the Free Cities | Tycho Nestoris | —
+- 307-8-1 | State, Slaver's Bay and the east: the Dothraki who came home ride for Vaes Dothrak with the queen's death | the Dothraki sea | — | —
+- 307-8-3 | The Great Council opens in the Dragonpit's roofless bowl under a grey sky, braziers burning between the benches; Tyrion, as the dead queen's Hand, opens it and asks the lords to choose who will rule them | the Dragonpit | Tyrion, Jon, Sansa, Bran, Arya, Brynden Tully, Robert Arryn, Andar Royce, Willas Tyrell, Arianne Martell, Asha Greyjoy, Daven Lannister, Eldon Estermont, Baelor Hightower, Ebrose, Davos, Grey Worm, Missandei | GoT 8.06
+- 307-8-3 | Jon rises before any name is given: he tells the lords he is Aegon Targaryen, the trueborn son of Rhaegar and Lyanna; Sam lays High Septon Maynard's diary before the Citadel's archmaester and Lord Howland Reed's sworn letter beside it; then Jon tells them he will not take the Iron Throne, and that he lays down the crown the North gave him | the Dragonpit | Jon, Samwell, Ebrose, Sansa | —
+- 307-8-3 | The Dragonpit is in uproar until dusk; the northern lords shout that they will have no other king than Jon, and Jon tells them to sit down | the Dragonpit | Jon, Galbart Glover | —
+- 307-8-4 | Ebrose and the Citadel's men read Maynard's diary and declare the annulment and the marriage true; Jon repeats his refusal before them all and kneels to no one | the Dragonpit | Ebrose, Jon | —
+- 307-8-5 | Arianne speaks for House Martell's claim through Princess Daenerys who married Prince Maron in 187, the last Targaryen blood south of the Wall; the Reach lords and the stormlords will not have a Dornish queen | the Dragonpit | Arianne Martell, Willas Tyrell, Eldon Estermont | —
+- 307-8-6 | Bran tells the council Gendry is King Robert's son by a tavern girl of Flea Bottom; the stormlords look at the smith and some cry his name; Gendry stands and says he makes swords, he does not rule men | the Dragonpit | Bran, Gendry, Eldon Estermont | —
+- 307-8-7 | Asha speaks: if the lords cannot agree on a king, let each kingdom go its own way; the Iron Islands will choose their own by kingsmoot. Sansa says the North will go its own way too if a southron king is set over it | the Dragonpit | Asha Greyjoy, Sansa | —
+- 307-8-8 | Robert Arryn's lords put forward Harrold Hardyng's name through his Arryn blood; Andar Royce will not support it and the Vale divides | the Dragonpit | Harrold Hardyng, Andar Royce, Robert Arryn | —
+- 307-8-9 | The council does not sit; Tyrion goes from house to house by night: the Tyrells, the Martells, the Tullys, Asha's ships | King's Landing | Tyrion | —
+- 307-8-10 | Willas Tyrell tells the council the Reach has fed the realm through the winter and will go on feeding it only under a king who does not burn it; the lords hear the threat in it | the Dragonpit | Willas Tyrell | —
+- 307-8-11 | Missandei speaks for the dead queen: Daenerys wanted to break the wheel; she asks the lords whether they have come only to spin it again | the Dragonpit | Missandei | —
+- 307-8-12 | Tyrion stands and names Bran Stark: the boy who was pushed from a tower and went beyond the Wall and came back the keeper of the realm's memory, who remembers every king and every war and wants nothing; a king who will father no sons, so that after him the lords will choose again | the Dragonpit | Tyrion, Bran | GoT 8.06
+- 307-8-12 | Bran is asked whether he would rule; he says he will, if they ask it, and that he did not come so far to refuse | the Dragonpit | Bran | GoT 8.06
+- 307-8-13 | The lords question Bran for a day: Arianne on Dorne's rights, Willas on the Reach's grain, the Blackfish on the Freys, Asha on her islands; he answers each with what was done in the same matter three hundred years before and what came of it | the Dragonpit | Bran, Arianne Martell, Willas Tyrell, Brynden Tully, Asha Greyjoy | —
+- 307-8-14 | Sansa goes to Bran alone in the Tower of the Hand and asks whether a Stark on the Iron Throne will keep the North; he tells her the North will be hers to keep | the Tower of the Hand | Sansa, Bran | —
+- 307-8-15 | The voices are given one by one in the Dragonpit: the Tullys, the Arryns, the Tyrells, the Lannisters, the stormlords, the Hightowers say aye; Arianne says aye for Dorne at the price of Dorne's ancient rights and a seat on the king's council; Asha says aye at the price of the Iron Islands choosing their own queen under the king; Sansa says aye last, for the North, and kneels to her brother | the Dragonpit | Brynden Tully, Robert Arryn, Willas Tyrell, Daven Lannister, Eldon Estermont, Baelor Hightower, Arianne Martell, Asha Greyjoy, Sansa, Bran | GoT 8.06
+- 307-8-15 | Tyrion hails Brandon of House Stark, first of his name, King of the Andals and the Rhoynar and the First Men, Lord of the Seven Kingdoms and Protector of the Realm; the lords give him the name Bran the Broken; the council agrees that on his death a Great Council shall choose again | the Dragonpit | Tyrion, Bran | GoT 8.06
+- 307-8-15 | Bran names Tyrion his Hand; Tyrion tells him he has made every mistake a Hand can make, and Bran tells him that is why | the Dragonpit | Bran, Tyrion | GoT 8.06
+- 307-8-16 | Jon kneels to Bran in the Tower of the Hand and asks leave to go north with the Free Folk beyond the Wall when the winter allows; Bran gives it, and tells him he is where he needs to be | the Tower of the Hand | Jon, Bran | —
+- 307-8-17 | Tyrion has the Iron Throne dug out of the throne room's rubble; it is whole, its blades blackened; Bran says he will not climb it and holds court beneath it in his wheeled chair | the Red Keep | Tyrion, Bran | —
+- 307-8-18 | Ser Daven takes Jaime's body home to Casterly Rock by the Goldroad, with Tyrion's letter naming Daven castellan of the Rock | King's Landing | Daven Lannister | —
+- 307-8-20 | Asha and Tyrion settle her terms in writing: the Iron Islands send no reavers to any shore of the realm, and their queen swears to the king | the Tower of the Hand | Asha Greyjoy, Tyrion | —
+- 307-8-21 | Arianne and Tyrion settle hers: Dorne's laws and titles as they were under the union of 187, and Ser Daemon Sand named master of laws | the Tower of the Hand | Arianne Martell, Daemon Sand, Tyrion | —
+- 307-8-22 | Tyrion asks Willas for the Reach's grain at a fixed price for the winter; Willas asks for his brother Garlan on the council as master of coin, and gets it | the Tower of the Hand | Tyrion, Willas Tyrell, Garlan Tyrell | —
+- 307-8-23 | Bran asks Sam to be his Grand Maester; Sam says he has no chain; Marwyn tells him he will have one, and the Citadel will learn to like it | the Tower of the Hand | Bran, Samwell, Marwyn | —
+- 307-8-24 | Arya tells Sansa she will not go north: she will go west, past where the maps stop, as soon as there is a ship and a season to sail in | the Red Keep | Arya, Sansa | —
+- 307-8-25 | The Golden Company's captains are told they will be paid from the Iron Bank's loan when Tycho Nestoris comes; they agree to garrison the city until then | King's Landing | Tyrion | —
+- 307-8-26 | Lord Rodrik Forrester's letter, written by Mira, reaches Sansa asking the crown to confirm Gwyn Whitehill in Highpoint as Ironrath's bannerman and Rodrik's son Gregor as his heir; she takes it to Bran | the Red Keep | Sansa, Bran, Rodrik Forrester, Mira Forrester | —
+- 307-8-27 | Gendry tells Arya the king means to make him a lord, and asks her to come to Storm's End with him; she kisses him and says no | the Red Keep | Gendry, Arya | —
+- 307-8-28 | The lords rehearse the crowning; the High Septon refuses to anoint a king of the old gods until Tyrion reminds him who rebuilds his Great Sept | the Dragonpit | Tyrion | —
+- 307-8-29 | Bran is crowned in the Dragonpit before the lords of the seven kingdoms, the High Septon anointing him, a plain circlet of bronze and iron on his head, his chair set on the place where the Targaryens' dragons were chained | the Dragonpit | Bran, Tyrion, Sansa, Jon, Arya, Brienne, Podrick, Samwell, Davos, Gendry, Asha Greyjoy, Arianne Martell, Willas Tyrell, Brynden Tully, Robert Arryn | —
+- 307-8-29 | Before the king names his council, Ser Barristan Selmy knights Brienne of Tarth where she kneels among the Dragonpit's broken stones, with Bran's leave; she rises Ser Brienne | the Dragonpit | Barristan Selmy, Brienne, Bran | —
+- 307-8-29 | The same day King Bran names his council and his lords: Tyrion Hand; Ser Brienne of Tarth Lord Commander of the Kingsguard; Samwell Tarly Grand Maester; Ser Davos Seaworth master of ships; Lord Garlan Tyrell master of coin; Ser Daemon Sand master of laws; no master of whisperers; Sansa Stark Lady of Winterfell and Wardeness of the North; Gendry Baratheon, legitimised, Lord of Storm's End and Lord Paramount of the Stormlands | the Dragonpit | Bran, Tyrion, Brienne, Samwell, Davos, Garlan Tyrell, Daemon Sand, Sansa, Gendry | GoT 8.06
+- 307-8-29 | Ser Barristan Selmy, castellan of the Red Keep through the Long Night and last Lord Commander of the Queensguard, lays down the white cloak before the king, gives Ser Brienne the White Book, and retires to a room in the White Sword Tower to write its unfinished pages | the Dragonpit | Barristan Selmy, Brienne, Bran | —
+- 307-8-29 | Bran confirms Gwyn Whitehill as Lady of Highpoint sworn to Ironrath and Gregor Forrester as Rodrik's heir, and Lord Brynden Tully as regent of Riverrun for the boy Hoster | the Dragonpit | Bran, Sansa, Brynden Tully | —
+- 307-8-30 | Brienne knights Podrick Payne in the outer ward of the Red Keep and swears him and Ser Balon Swann as the first brothers of the new Kingsguard | the Red Keep | Brienne, Podrick, Balon Swann | —
+- 307-8-31 | The small council sits for the first time in the Tower of the Hand: Garlan reports the treasury empty and the Iron Bank's debts at six million dragons; Davos asks for timber for a fleet; Tyrion asks for the city's drains; Bran asks for no one to be hanged without his word | the Tower of the Hand | Bran, Tyrion, Garlan Tyrell, Davos, Samwell, Brienne, Daemon Sand | GoT 8.06

@@ -1,0 +1,133 @@
+# Timeline — Star Trek, January 2265 – June 2266 (The Original Series season 1: Kirk's first year to the Romulan incursion)
+type: timeline | src: canon | last: s0000 | tags: star-trek, tos, 2265, 2266, enterprise, kirk, galactic-barrier, delta-vega, rigel-xii, first-federation, m-113, romulan-neutral-zone, klingon-border, starbase-11
+
+Anchor: see `timeline.md`. The *Enterprise* (NCC-1701), out of her refit under Captain Kirk, begins a five-year mission of survey and frontier patrol; the Klingon cold war presses on the border colonies, the Romulans have been unseen for a century behind the Neutral Zone, and the Tholians keep their space closed. Before: `timeline_snw-s4_2262-2264_b.md`; after: `timeline_tos-s1_2265-2267_b.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+## 2265
+- 2265-1-1 | Kirk takes the *Enterprise* out of the Sol system on her five-year mission | Earth | Kirk, Spock, Mitchell | canon: TOS
+- 2265-1-8 | Kirk's first officers settle in: Spock, lieutenant commander and science officer; Mitchell, lieutenant commander, at the helm; Kelso at navigation; Alden at communications; Scott chief engineer; Sulu heading the astrosciences lab; Piper ship's surgeon | Enterprise | Kirk, Spock, Mitchell, Kelso, Scott, Sulu, Piper | canon: TOS 1.03
+- 2265-1-12 | Shakedown drills on the run to the frontier: phaser crews, damage control, landing parties; Kirk works the crew hard and Mitchell needles him for it | Enterprise | Kirk, Mitchell | —
+- 2265-1-15 | Federation–Klingon relations harden: Klingon D7s shadow survey ships along the border, and the Empire sends envoys to unclaimed worlds | Klingon border | — | —
+- 2265-1-20 | On M-113 the last of the planet's salt-hungry shapeshifters kills Nancy Crater; her husband Robert keeps it alive in her shape and tells no one | M-113 | Robert Crater, Nancy Crater | canon: TOS 1.01
+- 2265-1-25 | The Romulans stay silent behind the Neutral Zone, unseen by any living human; the asteroid outposts listen | Romulan Neutral Zone | — | —
+- 2265-2-1 | Spock and Kirk begin their long series of three-dimensional chess games in the briefing room; Spock wins most and calls the captain's play illogical | Enterprise | Kirk, Spock | —
+- 2265-2-5 | The *Enterprise* calls at Starbase 11 under Commodore Mendez for stores and orders before heading for the frontier | Starbase 11 | Kirk, Mendez | —
+- 2265-2-10 | Survey of the first frontier systems beyond Starbase 11; Sulu's lab catalogues stellar data for the charts | frontier | Sulu, Spock | —
+- 2265-2-14 | The Tholian Assembly turns back a Starfleet survey ship with a terse claim to its space; Starfleet charts the line and keeps clear | Tholian border | — | —
+- 2265-2-19 | Kelso and Mitchell run a betting pool on the next planetfall; Kirk pretends not to know | Enterprise | Mitchell, Kelso | —
+- 2265-2-24 | Harry Mudd, his master's licence revoked, runs cargo and cons between the frontier mining worlds | frontier | Harry Mudd | —
+- 2265-3-3 | Escort run: the *Enterprise* sees a colony convoy past the Klingon border to the Aldebaran region | Klingon border | Kirk | —
+- 2265-3-10 | Dr Elizabeth Dehner, psychiatrist, joins the ship at the Aldebaran colony to study crew reactions in long emergencies | Aldebaran colony | Dehner, Kirk | canon: TOS 1.03
+- 2265-3-14 | Dehner begins her crew interviews; Kirk sits for his with ill grace | Enterprise | Dehner, Kirk | —
+- 2265-3-18 | The Federation Council takes up the question of Coridan, a dilithium-rich world wanted by many | Earth | — | —
+- 2265-3-23 | Mitchell's flirting with Dehner fails; he calls her a walking freezer, and the wardroom repeats it | Enterprise | Mitchell, Dehner | —
+- 2265-3-28 | The *Enterprise* surveys the frontier stars beyond Aldebaran; Kirk and Mitchell take shore leave at a frontier colony | frontier | Kirk, Mitchell | —
+- 2265-4-2 | On Ingraham B the last of the planet's civilization collapses in mass insanity; flying parasites brought from Levinius V hold its survivors, and no outside world understands why the transmissions stopped | Ingraham B | — | canon: TOS 1.29
+- 2265-4-7 | Klingon envoys court Capella IV's warrior clans for mining rights; a Starfleet team does the same | Capella IV | — | —
+- 2265-4-12 | Routine survey loop through uncharted systems; Spock logs three new class M worlds | frontier | Spock | —
+- 2265-4-16 | Orion pirates hit ore freighters near Rigel; Starfleet adds escorts | Rigel sector | — | —
+- 2265-4-21 | A survey team charts a frozen world's moons; Sulu's lab files the data for the frontier charts | frontier | Sulu | —
+- 2265-4-25 | Kirk, Spock and Mitchell at chess and poker; Spock and Kirk find each other's measure | Enterprise | Kirk, Spock, Mitchell | —
+- 2265-4-30 | Starfleet orders the *Enterprise* to the galaxy's edge to probe beyond it, a survey no ship has made in two centuries | Enterprise | Kirk | —
+- 2265-5-6 | Deep Station K-7 sees its first Klingon traders; a quarrel at the bar ends in a station brawl | Deep Station K-7 | — | —
+- 2265-5-12 | The *Enterprise* takes on stores at the last outpost before the rim; long-range runs begin | frontier | Kirk, Scott | —
+- 2265-5-18 | The Federation Council funds Memory Alpha, a planetoid library of every member world's knowledge, left without defences by design | Memory Alpha | — | —
+- 2265-5-23 | Kelso and Scott tune the engines for the long run; Mitchell and Kirk talk over their Academy years | Enterprise | Kelso, Scott, Mitchell, Kirk | —
+- 2265-5-28 | The *Enterprise* heads out across the thinning stars toward the galactic rim | galactic rim | Kirk | —
+- 2265-6-4 | Sensors read the rim's edge: a faint barrier of force that deflectors feel and instruments cannot see | galactic rim | Spock | —
+- 2265-6-10 | At the galaxy's edge the ship tractors aboard the battered disaster recorder of the *SS Valiant*, lost two centuries before; its broken tapes tell of a magnetic storm that threw her out of the galaxy, a frantic search of her records for extrasensory perception, crew deaths, and a captain who ordered his own ship destroyed | galactic rim | Kirk, Spock, Kelso, Scott | canon: TOS 1.03
+- 2265-6-14 | Kirk takes the ship into the galactic barrier at warp one; its energy burns out the warp engines and kills nine crew; Mitchell and Dehner, the two highest ESP ratings aboard, are struck down and Mitchell rises with silver eyes; Spock flies the ship clear | galactic barrier | Kirk, Spock, Mitchell, Dehner | canon: TOS 1.03
+- 2265-6-15 | Limping on impulse, Kirk finds Mitchell reading the ship's library at a blur, working sickbay panels with his mind and foreseeing a burned-out impulse pack; Spock calculates he will be beyond control within a month and urges Kirk to strand him on Delta Vega or kill him | Enterprise | Kirk, Spock, Mitchell, Dehner, Kelso, Sulu | canon: TOS 1.03
+- 2265-6-16 | In orbit of Delta Vega Mitchell fights his transfer and is sedated; he is locked in the automated lithium-cracking station's force-field cell while Kelso's party strips its power packs to regenerate the engines; Kirk has Kelso wire the station to blow the valley | Delta Vega | Kirk, Spock, Mitchell, Kelso, Piper | canon: TOS 1.03
+- 2265-6-17 | Mitchell strangles Kelso with a cable, stuns Kirk and Spock and walks out with Dehner, now changing too; in the valley he makes an oasis and a grave for Kirk; Dehner turns her power on him, Kirk fights him and brings a rockslide down on him with a phaser rifle; Dehner dies of her wounds, and Kirk logs both as lost in the line of duty | Delta Vega | Kirk, Spock, Mitchell, Dehner, Kelso, Piper | canon: TOS 1.03
+- 2265-6-18 | The *Enterprise* leaves Delta Vega on her regenerated warp engines; Kirk asks that Mitchell's record end with honour | Delta Vega | Kirk, Spock | canon: TOS 1.03
+- 2265-6-24 | Memorial for the barrier's dead and for Kelso, Mitchell and Dehner on the hangar deck; Kirk writes the letters home himself | Enterprise | Kirk, Spock, Scott | —
+- 2265-7-1 | The patched warp engines run hot; Scott holds the ship to warp four on the long way back from the rim | Enterprise | Scott | —
+- 2265-7-8 | The *Enterprise* reaches Starbase 11 for a full rebuild of her burned-out warp engines | Starbase 11 | Kirk, Scott | —
+- 2265-7-14 | Starbase 11's yards strip the warp nacelles; the crew takes leave in rotation on the base | Starbase 11 | Kirk, Scott | —
+- 2265-7-20 | A Starfleet inquiry into the barrier crossing and Mitchell's death clears Kirk | Starbase 11 | Kirk, Mendez | —
+- 2265-7-24 | Kirk spends his leave at Starbase 11 writing to the families of the barrier's dead | Starbase 11 | Kirk | —
+- 2265-7-29 | The Klingons press the Federation over survey rights on worlds near the Organia sector; diplomats talk past each other | Klingon border | — | —
+- 2265-8-3 | Piper retires from shipboard service; Starfleet names Leonard McCoy, a surgeon with a frontier record, to relieve him in September | Starbase 11 | Piper, McCoy | —
+- 2265-8-8 | Repairs end; Sulu moves from the physics lab to the helm; Lieutenant Kevin Riley, a Tarsus IV survivor, takes the navigation station; Lieutenant Kyle at the transporters | Enterprise | Sulu, Riley, Kyle | —
+- 2265-8-14 | The *Enterprise* returns to frontier patrol out of Starbase 11 with new hands aboard | frontier | Kirk | —
+- 2265-8-19 | Janice Rand takes up her post as Kirk's yeoman | Enterprise | Rand, Kirk | —
+- 2265-8-23 | Rand learns the captain's habits: coffee on the bridge, salad he does not want | Enterprise | Rand, Kirk | —
+- 2265-8-27 | A new Klingon frontier base rises across the border from Sherman's Planet | Klingon border | — | —
+- 2265-9-1 | McCoy replaces Piper as chief medical officer; Uhura takes the communications station; the new ship's complement settles in | Enterprise | McCoy, Uhura, Sulu, Scott | canon: TOS
+- 2265-9-8 | McCoy's first physicals; Kirk dodges his own, and McCoy starts keeping a list | Enterprise | McCoy, Kirk | —
+- 2265-9-15 | The Karidian Players, Anton Karidian's travelling company, tour the frontier colonies with Shakespeare | frontier | Karidian, Lenore Karidian | —
+- 2265-9-20 | Starfleet posts Lieutenant Commander Ben Finney, an old instructor of Kirk's, as the ship's records officer | Enterprise | Finney, Kirk | —
+- 2265-9-24 | Neutral Zone outposts log faint subspace traffic they cannot read; Starfleet orders vigilance | Romulan Neutral Zone | — | —
+- 2265-9-30 | Survey of a gas giant's moons; Sulu, now on the helm, tends his botany lab on his off-shifts | frontier | Sulu | —
+- 2265-10-6 | The *Enterprise* runs a survey loop through the outer colonies, mail and medicine aboard; McCoy's first months in sickbay | frontier | Kirk, McCoy | —
+- 2265-10-12 | Chapel, a nurse aboard since her search for Korby began, keeps the hope that a starship will find him | Enterprise | Chapel | —
+- 2265-10-18 | Uhura promoted lieutenant; her bridge station a fixture of the ship | Enterprise | Uhura | —
+- 2265-10-24 | Spock's Vulcan lyre and Uhura's songs become the recreation room's evening entertainment | Enterprise | Uhura, Spock | —
+- 2265-10-29 | The Tholians and Starfleet trade notes over a drifting survey buoy; no shots | Tholian border | — | —
+- 2265-11-2 | Survey of a dead system; Spock maps the remnants of a nova | frontier | Spock | —
+- 2265-11-7 | Mudd, sailing without a valid master's licence, takes on three women, made lovely by the illegal Venus drug, to sell as wives on the lonely mining worlds | frontier | Harry Mudd, Eve McHuron | —
+- 2265-11-14 | Starfleet adds a run to the colony survey: rendezvous with the survey ship *Antares* to take on a passenger for Colony Alpha V | Enterprise | Kirk | —
+- 2265-11-18 | Federation colonies multiply along the Klingon border; the Empire calls them provocations | Klingon border | — | —
+- 2265-11-22 | The *Enterprise* meets the *Antares* and takes aboard Charles Evans, seventeen, sole survivor of a crash on Thasus fourteen years before, raised alone; Captain Ramart and his first officer Nellis are oddly eager to leave; Charlie fixes on Rand | Enterprise | Kirk, Rand, Charlie Evans, Ramart | canon: TOS 1.02
+- 2265-11-23 | Thanksgiving aboard: the galley's meatloaf turns into real turkeys; the *Antares* is destroyed at extreme range mid-warning; Charlie melts chess pieces, makes a crewman vanish in the gym and the ship's phasers disappear | Enterprise | Kirk, Spock, McCoy, Rand, Charlie Evans | canon: TOS 1.02
+- 2265-11-24 | Charlie admits destroying the *Antares*, burns Uhura's console, breaks Spock's legs, turns Yeoman Lawton into an iguana and makes Rand vanish; Kirk overloads him by switching on every system; a Thasian ship appears, restores ship and crew and takes Charlie back, pleading | Enterprise | Kirk, Spock, McCoy, Rand, Uhura, Charlie Evans | canon: TOS 1.02
+- 2265-11-28 | The *Enterprise* drops supplies to the Tantalus V penal colony on her rounds, by transporter, without meeting its director | Tantalus V | Kirk | —
+- 2265-12-1 | Galaxy state: Klingons push at Federation colonies; Neutral Zone outposts listen | Romulan Neutral Zone | — | —
+- 2265-12-8 | Kirk's first year logged; Starfleet extends the ship's survey into the Rigel and Antares sectors | Enterprise | Kirk | —
+- 2265-12-14 | Exercises with border patrol ships off the Klingon frontier; Kirk drills the bridge crew on red-alert reaction times | Klingon border | Kirk, Sulu | —
+- 2265-12-20 | The crew keeps the first holidays of the mission at warp; Riley sings in the recreation room | Enterprise | Riley, Uhura | —
+- 2265-12-24 | At the ship's science-lab Christmas party Kirk meets Helen Noel, a psychiatrist on McCoy's staff; they talk shop and part at the door | Enterprise | Kirk, Helen Noel | canon: TOS 1.09
+- 2265-12-30 | The *Enterprise* sets course for the Rigel sector; Mudd's unregistered freighter is on the same lanes | Rigel sector | Kirk | —
+- 2266-1-1 | The Gatherers break away from Acamarian society and take to the stars as raiding clans | Acamar III | — | canon: TNG 3.09
+## 2266
+- 2266-1-2 | Galaxy state: Federation–Klingon talks stall over the border worlds; Romulans silent; the Tholians closed; the Federation pushes colonies outward | Federation space | — | —
+- 2266-1-9 | Rigel sector patrol: the *Enterprise* logs freighter traffic and checks ships' masters' licences on the mining lanes | Rigel sector | Kirk, Spock | —
+- 2266-1-13 | An unregistered freighter is reported running without lights on the Rigel lanes; Kirk is ordered to stop it | Rigel sector | Kirk | —
+- 2266-1-17 | The *Enterprise* chases an unregistered Class J cargo ship into an asteroid belt; to cover it with her shields she burns out all but one lithium crystal circuit; Scott beams off its master and three women before an asteroid destroys it | Rigel sector | Kirk, Scott, Harry Mudd, Eve McHuron | canon: TOS 1.06
+- 2266-1-17 | At the ship's hearing the master, calling himself Leo Walsh, is Harcourt Fenton Mudd, convicted of smuggling and of buying a ship with counterfeit money, his licence revoked; the women, Eve McHuron, Magda Kovacs and Ruth Bonaventure, were bound as wives for settlers on Ophiucus III; the last crystal fails and Kirk makes for Rigel XII | Enterprise | Kirk, Spock, Harry Mudd, Eve McHuron | canon: TOS 1.06
+- 2266-1-18 | With a communicator Magda lifts, Mudd deals with Rigel XII's three lithium miners before Kirk can: crystals for the women and for Mudd's charges dropped; the women begin to age until Mudd doses them with Venus pills; the ship starts to sink toward the planet | Enterprise | Kirk, Harry Mudd, Eve McHuron, Ben Childress | canon: TOS 1.06
+- 2266-1-19 | On storm-scoured Rigel XII Eve runs into the storm and Childress finds her; Kirk gives her a gelatin pill in place of the drug and she stays lovely on her own confidence; Childress yields the crystals, two miners are already married to Magda and Ruth by subspace, and Mudd goes aboard for trial | Rigel XII | Kirk, Spock, Harry Mudd, Eve McHuron, Ben Childress | canon: TOS 1.06
+- 2266-1-25 | Mudd handed over to the authorities at the next starbase; Kirk files his character reference | starbase | Kirk, Harry Mudd | —
+- 2266-2-1 | Galaxy state: Klingon D7s shadow Starfleet surveys along the border; the Federation Council debates frontier defence | Federation space | — | —
+- 2266-2-8 | Third day of star-mapping an uncharted region: a spinning cube 107 metres on a side blocks the ship's path and holds her motionless for eighteen hours while Kirk sits out his quarterly physical | uncharted space | Kirk, Spock, Sulu, Bailey, McCoy | canon: TOS 1.10
+- 2266-2-9 | The cube follows every turn and begins to radiate as it closes; Kirk destroys it with the main phasers and drills the crew; the *Fesarius*, a sphere a mile across, takes the ship in tow and its commander, Balok of the First Federation, gives the crew ten minutes to make their peace; Bailey cracks on the bridge; Kirk bluffs that a substance called corbomite will destroy any attacker, and the deadline passes | First Federation space | Kirk, Spock, McCoy, Bailey, Balok | canon: TOS 1.10
+- 2266-2-10 | A small pilot vessel tows the *Enterprise*; Kirk strains free and cripples it, then answers its weak distress call; aboard he finds the fearsome Balok a puppet and the real Balok a childlike being who serves tranya, controls the *Fesarius* alone and wanted only to test them; Bailey stays aboard as envoy | First Federation space | Kirk, McCoy, Bailey, Balok | canon: TOS 1.10
+- 2266-2-14 | The Federation records a new power, Balok's First Federation, and sends no warships after it | Federation space | — | —
+- 2266-2-16 | Dr Simon Van Gelder takes up his post on Tantalus V as associate director under Dr Tristan Adams | Tantalus V | Van Gelder, Adams | canon: TOS 1.09
+- 2266-2-18 | Course for M-113: the yearly medical and supply call on the archaeologists Robert and Nancy Crater, five years alone among its ruins | Enterprise | Kirk, McCoy | —
+- 2266-2-23 | On M-113 McCoy, Kirk and Darnell each see a different Nancy Crater; Darnell is found dead with ring marks on his face and not a grain of salt in his body; Crater wants only salt tablets and to be left alone | M-113 | Kirk, McCoy, Robert Crater | canon: TOS 1.01
+- 2266-2-24 | Sturgeon and Green die below; the creature beams up wearing Green's face, nearly takes Uhura, and kills Barnhart aboard; Kirk and Spock stun Crater, who tells them Nancy has been dead a year and he has kept the last of its race alive | M-113; Enterprise | Kirk, Spock, McCoy, Sulu, Uhura, Rand, Robert Crater | canon: TOS 1.01
+- 2266-2-25 | Wearing McCoy's face, the creature kills Crater and hurts Spock; in McCoy's quarters it takes Nancy's shape and begs the doctor's protection; it seizes Kirk and McCoy kills it with his phaser; Kirk thinks of the buffalo | Enterprise | Kirk, Spock, McCoy, Robert Crater | canon: TOS 1.01
+- 2266-3-1 | Galaxy state: Klingon traders court the Capellans; Starfleet frets over the Coridan question; the Romulans still unheard | Federation space | — | —
+- 2266-3-6 | The *Enterprise* reports M-113's last native dead and the planet empty; Starfleet closes the Crater dig | Enterprise | Kirk | —
+- 2266-3-12 | Colony relief run along the frontier; McCoy holds clinics on three settlements | frontier | McCoy, Chapel | —
+- 2266-3-16 | Sulu returns to his botany lab; his plants and a few pets come aboard at the next colony | Enterprise | Sulu | —
+- 2266-3-20 | Klingon envoys arrive at Capella IV with gifts of weapons; the Capellan clans take the gifts and promise nothing | Capella IV | — | —
+- 2266-3-27 | Survey orders for the Alfa 177 system: geology and fauna of a cold, iron-rich world | Enterprise | Kirk, Sulu | —
+- 2266-4-1 | Galaxy state: the Federation Council debates Coridan's admission; Klingon patrols probe Archanis; the Tholians quiet | Federation space | — | —
+- 2266-4-7 | Survey of Alfa 177: geological technician Fisher cuts himself and smears his uniform with a magnetic yellow ore; the ore fouls the transporter and Kirk beams up split in two, one half gentle and unsure, the other a savage who drinks Saurian brandy and attacks Rand in her quarters | Alfa 177; Enterprise | Kirk, Rand, McCoy, Scott, Fisher | canon: TOS 1.05
+- 2266-4-8 | The savage Kirk hides in engineering and is nerve-pinched by Spock; his stray shot damages the transporter, stranding Sulu's party on the planet as night falls far below freezing; a split dog dies on reintegration; at last Spock sends both Kirks through and one whole captain steps off; Sulu's party beamed up frostbitten | Alfa 177; Enterprise | Kirk, Spock, McCoy, Scott, Sulu, Rand | canon: TOS 1.05
+- 2266-4-14 | Rand, shaken by the attack, keeps to her duties; Kirk and she leave it unspoken | Enterprise | Rand, Kirk | —
+- 2266-4-20 | Orders to Psi 2000, a frozen world on the point of breaking up: take off the science station and record the breakup from orbit | Enterprise | Kirk, Spock | —
+- 2266-4-24 | Rand keeps her distance on the bridge; McCoy watches the captain sleep badly | Enterprise | Rand, McCoy, Kirk | —
+- 2266-4-28 | Spock and Tormolen beam down in environment suits to the Psi 2000 station and find its scientists and engineer dead at their posts, frozen where they fell; Tormolen takes off a glove and a red fluid touches his hand | Psi 2000 | Spock, Tormolen | canon: TOS 1.04
+- 2266-4-29 | The contagion, spread by sweat, strips the crew of restraint: Tormolen kills himself, Sulu fences the corridors bare-chested, Riley seizes engineering and sings to the ship, Chapel tells Spock she loves him and Spock breaks down; the ship falls toward the planet; McCoy finds a cure, and Scott and Spock make an untried cold restart of the engines that saves her and hurls her three days back in time | Psi 2000; Enterprise | Kirk, Spock, McCoy, Scott, Sulu, Riley, Chapel, Rand, Uhura, Tormolen | canon: TOS 1.04
+- 2266-4-30 | Kirk logs the time warp's three lost days as relived elsewhere and sets course ahead; Riley's insubordination put down to the contagion | Enterprise | Kirk, Riley | canon: TOS 1.04
+- 2266-5-1 | Galaxy state: Neutral Zone outposts report all quiet; Starfleet stretches its patrols thin along the line | Romulan Neutral Zone | — | —
+- 2266-5-6 | The *Enterprise* takes up patrol along the Romulan Neutral Zone, a line of asteroid outposts | Romulan Neutral Zone | Kirk | —
+- 2266-5-12 | Galaxy state: Neutral Zone outposts 2, 3 and 8 fall silent one by one | Romulan Neutral Zone | — | —
+- 2266-5-19 | In the ship's chapel Kirk marries Angela Martine and Robert Tomlinson; a red alert breaks off the vows: Outpost 4 is under attack; Outposts 2 and 3 are found destroyed and Commander Hansen of Outpost 4 dies on screen as an unseen ship fires | Romulan Neutral Zone | Kirk, Spock, Angela Martine, Tomlinson, Hansen | canon: TOS 1.14
+- 2266-5-20 | The *Enterprise* shadows the cloaked raider as its echo; Uhura's tap gives the first look at a Romulan ever seen, a commander who looks Vulcan; Stiles turns on Spock; Kirk attacks in a comet's tail and follows the ship into the Neutral Zone; both ships drift powered down for hours | Romulan Neutral Zone | Kirk, Spock, McCoy, Stiles, Romulan Commander | canon: TOS 1.14
+- 2266-5-21 | A bumped console gives the *Enterprise* away; she survives a nuclear mine in the debris; playing dead, she lures the Romulan back; Spock fires the phasers when coolant fumes fell Stiles and Tomlinson, and saves Stiles; the Romulan commander refuses rescue and destroys his ship; Tomlinson is dead; Starfleet approves Kirk's crossing | Romulan Neutral Zone | Kirk, Spock, McCoy, Stiles, Tomlinson, Angela Martine, Romulan Commander | canon: TOS 1.14
+- 2266-5-24 | Tomlinson's funeral; Angela Martine returns to duty | Enterprise | Angela Martine, Kirk | —
+- 2266-5-28 | Starfleet orders Neutral Zone outposts rebuilt with heavier shields against the Romulan plasma weapon | Romulan Neutral Zone | — | —
+- 2266-6-1 | Galaxy state: after the Romulan incursion Starfleet rebuilds Outpost 4 and puts ships on Neutral Zone watch; Romulans withdraw | Romulan Neutral Zone | — | —
+- 2266-6-6 | Starfleet Command debriefs Kirk on the Romulans' looks and their cloak; the Federation Council keeps the news quiet | Starbase | Kirk, Spock | —
+- 2266-6-9 | Riley moves from the navigation station to an engineering watch to broaden his record | Enterprise | Riley | —
+- 2266-6-12 | The *Enterprise* takes colonists' supplies for Beta VI and crosses a star desert nine hundred light-years from Earth | star desert | Kirk | —
+- 2266-6-16 | In the star desert a rogue iron-silica planet appears; Sulu and then Kirk vanish from the bridge; the landing party finds them frozen as waxworks in a manor of trophies on Gothos, the toy of Trelane, a foppish self-styled retired general; he snatches the bridge crew down to dinner, where the fire gives no heat and the food tastes of nothing | Gothos | Kirk, Spock, McCoy, Sulu, Uhura, DeSalle, Ross, Trelane | canon: TOS 1.17
+- 2266-6-17 | Kirk shoots the mirror that hides Trelane's machine and escapes; Gothos blocks the ship at every turn; Trelane tries Kirk at a mock court and hunts him; Kirk breaks his sword; Trelane's parents, beings of light, call the boy home and apologize; the *Enterprise* goes on to Beta VI | Gothos | Kirk, Spock, Trelane | canon: TOS 1.17
+- 2266-6-22 | The supplies landed on Beta VI; the colonists hear of a planet that moved | Beta VI | Kirk | —
+- 2266-6-27 | Survey patrol toward the Klingon border; Spock files his report on Trelane as an unclassifiable child | frontier | Spock | —

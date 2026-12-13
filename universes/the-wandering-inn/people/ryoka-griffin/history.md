@@ -1,0 +1,21 @@
+# Ryoka Griffin — history
+type: dossier | src: canon | last: s0000 | tags: izril, runner, city runner, earther, human, history, earth, california
+one-line: Ryoka Griffin's life on Earth before she appeared in Izril on 5620-11-7: family, schooling, fighting, running and trouble
+
+## Birth and family
+Ryoka Dawning Griffin was born in Oakland, California, in 1995 (1.43 R, 2.35). She is half Japanese: her father is a white American, her mother Japanese, and she has Japanese grandparents; her given name is Japanese, written 涼香, and she speaks only a little of the language (1.27 R, 1.43 R, 2.06, wiki).
+
+Her family is rich. Her father is a powerful figure in politics and business, a state senator, and a practised debater; her mother holds an important job (1.55 R, 2.12, 3.13, 4.12). He hosted wealthy friends at home, made her attend formal events, gave her a generous allowance, taught her to speak with confidence and to lie when she needed to, and after mass shootings in the news sent her to safety seminars that taught her to zig-zag under fire (1.26 R, 1.27 R, 2.02, 2.12, 4.11). She dislikes him intensely, and her dislike of older men comes from him (1.35 R, wiki). As a child she made smoke bombs until the police caught her, and she once threw dog dirt at his politician friends (2.29).
+
+## School and trouble
+She went through many schools, boarding schools among them, and was expelled from two high schools, once for telling a principal what she thought of him; fights followed her through all of them (1.35 R, 1.39 R, 1.48 R, wiki). She was arrested twice; her father's connections once got her out of a police raid (2.34, 4.24). She saw a string of therapists and was prescribed pills she refused to take and slipped into her father's wine instead (1.55 R, 4.24). She struggles with depression and a sense of her own worthlessness (2.28). She has never smoked or taken hard drugs (2.40). She was banned from a church once (wiki). An atheist, she read the whole Bible under duress (2.06, 4.14 L).
+
+She is very clever and remembers almost everything she reads, especially odd details (1.40 R, 2.07). She kept a 3.89 GPA, scored several 5s on AP exams, aced chemistry (and once blew up a chemistry classroom), knows how to make gunpowder, and turned down Mensa (1.33 R, 1.35 R, 2.04, 2.07). She was briefly in a middle-school cryptology club (2.45).
+
+## Fighting and running
+She began martial arts at eight, holds a 4th Dan in Muay Thai, and also trained in karate and in Tricking. She trained for MMA at a contact gym where her instructor said she could turn professional, but her parents refused (1.35 R, 1.40 R, 2.03, 4.17). She prefers parkour to all of them (1.35 R). She is a marathon runner with climbing and rescue training and knows first aid (2.15, 2.35). Columbia University accepted her on a track and field scholarship in the 400 metres; she took gap years and would have been a college freshman when she vanished (1.20 R, 1.35 R, 2.03).
+
+Other things she did: hunting and sports shooting, reading, YouTube and video games, a spell of addiction to Diablo III, Pokemon on a Gameboy at ten (2.41, 1.35 R, 3.40). She had singing lessons and dislikes singing; she can cook; she broke her left arm in a motorcycle crash; dogs bit her twice and she hates loose dogs; she has guided blind people before (1.35 R, 2.17, 3.03, 3.37). The lower part of her left earlobe is gone, torn long ago (wiki). Her music runs to rock (Meatloaf, Imagine Dragons, Fun, Lady Gaga, Five for Fighting); her favourite film is The Dark Knight; she likes coffee over tea, mint chocolate chip ice cream, jumbo hamburgers with extra pickles and Reese's Pieces (1.27 R, 1.35 R, Interlude – The Call, wiki). She voted for Gary Johnson by mail in 2016 (2.06).
+
+## Leaving Earth
+She switched off her iPhone's GPS the day she got it, a black 32 GB iPhone 4 stripped to over ten thousand songs (2.15, 2.17). Days before she vanished she downloaded Pokemon Go, and the summer before she saw the Hobbit film (2.45, 3.40). Her last memory of Earth is news of a Trump rally and then going out to run. In October 2016 she was taken mid-lap, barefoot, with her phone, earbuds, wallet and watch, and appeared in Izril on 5620-11-7 (1.20 R, 2.01, 2.06, Interlude – The Great Ritual). Unlike most Earthers, she keeps her memories of home and family (wiki).

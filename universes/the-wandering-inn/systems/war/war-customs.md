@@ -1,0 +1,27 @@
+# Customs of War
+type: dossier | src: canon | last: s0000 | tags: war, customs, neutrality, baleros, mercenaries, suppression-companies, war-vendors, ransom, izril, drakes, humans, goblins
+one-line: the rules armies keep or break: Balerosian neutral zones, suppression companies and war vendors, ransom, truce places, and the standing Human–Drake accords
+
+## How it works
+- **Baleros**: company battlefields have neutral zones where war vendors and suppression companies work. Every company must fly its banner, which names it and gives nominal protection. Attacking a neutral party, a suppression company, a merchant or a doctor, breaks the terms all companies share and marks the offender for good, so no one will hire it again (1.02 D, 1.06 D).
+- **Suppression companies** each specialise in one kind of clean-up, Goblins, monsters or battlefield undead, and are paid by the corpse disposed of; regular soldiers resent them (1.02 D).
+- **War vendors** are [Merchants] with large escorts and many bags of holding, selling potions, arms, artifacts and news at steep prices on the field (1.05 D).
+- Balerosian company life is cheap: of ten raw recruits who join a regular company, six die in the first year, by one veteran's count (1.02 D). Companies execute deserters caught on the field and pay blood price for wrongful killing (1.04 D).
+- Species temper: Dullahans in war seek victory at any cost, suicide attacks, traps, killing prisoners; Centaurs keep to honour, and count ambush fair, only while they believe the enemy does the same (1.05 D).
+- **Ransom**: captured Drake nobles and officers expect to be ransomed to their cities (2.34); in Chandrar prisoners are ransomed, and those no one ransoms become slaves (6.12 K); Goblins get no quarter, and Drakes treat their captives worse than Goblins do (4.46). Terandrian treaty practice lets a city pay an artifact's owner not to sell it to a rival (5.18 S).
+- **Places of peace** (5.50 G): Gnoll tribes meet under ceremony to declare peace with gifts or war by parting for a day; Centaurs keep weaponless gathering places; Dullahans hold steam baths inviolate; [Ladies] have their tea parties; Drakes generally do not fight under a white flag; Dragons avoid battle when a hoard is at stake. Goblins hold the sit-about: the two tribes sit facing across one fire, Chieftains five feet apart, and share one meal; violence there is so taboo the tribes would turn on the one who broke it; it is the last try for peace and usually ends in battle the next day.
+- **Goblin ways**: after battle Goblins burn the dead against undeath and celebrate a victory in silence (5.20 G); they do not weep, holding tears a waste of water (5.23 G); no one wins a cheering contest against them (4.48).
+- **Human–Drake accords**: Humans and Drakes have been technically at war for centuries. An accord forbids unprovoked attacks on Drake sovereignty, and each year the two fight a prearranged battle at the Bloodfields (5.52). No Drake [General] has gone north of Liscor since the last Antinium War, and no Drake army can cross north of it without starting a war; a Human [Lord] passing south of the Bloodfields could mean the same (4.38 B, 4.44 M, 4.47). There had been no full-scale Human–Drake war for at least half a century by 5621, and the Antinium make the Drakes fear a war on two fronts (5.61).
+- **Drake wars**: Drake cities fight frequent small "argument" wars over insults; lesser cities are stormed and sieges last months, but no Walled City has ever been conquered (5.01). A Human invasion obliges every Drake city to aid the rest at once (4.26 M).
+- **Gnollkind** declares war as one species, ended only by every tribe's consent (4.36 O).
+- **Surrender in Drake wars**: soldiers in a Drake city-war surrender and are ransomed for a few gold each; in 5621 Hectval used mass surrenders to slow Liscor's army, and its army was ransomed with a chest of holding full of gold (7.62).
+- **Terandrian ransom**: knights captured in war are ransomed by [Message], payment guaranteed through the Merchant's Guild; their artifacts are ransomed separately, at 200 gold apiece in one quote, and 100 gold would pay a tent of soldiers for a year (Interlude – The Innkeeper's [Knight]).
+- **Parley**: a white flag of parley is a binding oath (7.08 K).
+- **Ransom and knights, 5621**: Terandria's knightly war runs on duels, yielding, ransom and prisoner trains, and none of those rules protect common [Soldiers] (8.46 G). In the war between Liscor and Hectval a ransom of one silver and nine copper per soldier was proposed (8.52 MN).
+- **Service and flags**: Pallass grants citizenship after thirteen years of army service and has laws against disgracing its flags (Interlude – Hectval Pt. 2). Liscor's army runs a leave lottery, rotating soldiers home through the magic door (Interlude – Hectval Pt. 3).
+- **Gas in war**: the Dawn Concordat objects to [Poison Cloud] in war; Ailendamus cast it on Kaliv regardless in 5621-7 (8.06 RT).
+- **Surrender in Baleros**: a company that surrenders is held under the statutes of war, then ransomed or released unharmed (9.40 GG).
+- **Winter and the sea, 5621**: by the accords of war, winter halts most fighting in Terandria, though some wars test it; Wellfar's ships ransomed whole Ailendamus crews for ruinous sums of gold (Interlude – The Spitoon).
+
+## How it appears
+- Customs show as small acts: a banner raised first in camp, a vendor's wagon untouched between armies, a Chieftain eating with the enemy.

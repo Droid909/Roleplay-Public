@@ -1,0 +1,8 @@
+# Aschen contact
+type: event | src: canon | last: s0000 | tags: aschen, volians, kinsey, faxon, 2001
+one-line: Earth's first talks with the Aschen on Volia end when Carter and Faxon prove the Aschen sterilise their allies; the Aschen try to send a bioweapon through the gate
+
+date: 2001-8-29 to 2001-9-4   where: Volia (P3A-194): an Aschen harvester, Keel's field over a buried 1910s-level city, the horizontal gate; SGC; Washington   who: SG-1; Ambassador Joseph Faxon; the Aschen Mollem and Borren; the Volian farmer Keel; Hammond, Harriman; Senator Kinsey; the President
+outcome: Earth breaks off contact; Faxon dies holding Borren back; the bioweapon stopped by the iris; the addresses given to the Aschen lead to a black hole first and worse after; the 2010 future of the warning note averted
+structure: 8-29 Faxon meets the Aschen aboard a harvester: medicine, technology and confederation for gate addresses → 8-31 the President endorses talks; the Aschen want a treaty with all Earth's nations and say its growth cannot go on; Jackson and Teal'c, helping Keel, dig up a buried city → 9-1 Hammond ties the Aschen homeworld to P4C-970, the address the note warned of; a presidential order stops teams checking → 9-3 O'Neill flies to warn the President; Kinsey intercepts him and sends him home → 9-4 Jackson reads in the Volian papers that an Aschen vaccine sterilised the Volians; Carter tricks Borren into saying it; Mollem locks Carter and Faxon in and dials Earth to send a bioweapon; Carter drops through the horizontal gate and has the iris shut as it strikes
+refs: S5E10; S4E16; timeline_2001_sg1a.md

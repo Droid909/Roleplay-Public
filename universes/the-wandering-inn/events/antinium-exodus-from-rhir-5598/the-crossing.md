@@ -1,0 +1,11 @@
+# Antinium exodus from Rhir — the crossing
+type: dossier | src: canon | last: s0000 | tags: antinium, rhir, sea, pirates, kraken, wistram, centenium, bessachidia, galuc, xrn, wrymvr, klbkch, exodus
+one-line: the voyage from Rhir toward Terandria in 5598, from the stasis holds to the Kraken and the four ships that reached Izril
+
+- The fleet: about 200 warships bound for Terandria, judged the weakest continent. To spare the voyage from the Antinium feeding on their own, the bulk of the army lay sealed in stasis below decks, in vessels no sorcery or ordinary steel could break; the mightiest Queens and the Centenium stood guard (Pt. 1; 6.29).
+- Pursuit: Rhir's warships followed and sank ships with fire and magic, for the Antinium had never learned the water and could not swim; the Antinium destroyed them (6.29).
+- Pirates, "people of the waters", came at the fleet and were boarded, overrun and slaughtered. Sea monsters struck, and Soldiers leapt from the rails to die killing them (6.29).
+- Storms and calms followed; Xrn holds that Wistram's mages raised the storms, and broke waves with her own magic (Pt. 1; 6.29).
+- The Kraken: a devourer of fleets miles long came with the storm and brought the ocean's horrors with it. The Queens dove from the rails to fight it and Xrn called down lightning. Galuc the Builder, the giant whose form every Antinium now copies, tore at a tentacle gripping a ship until it withdrew, turning the sea purple, and never came back (6.29).
+- The losses: sixteen Centenium died, every Centenium master of unarmed combat among them; Klbkchhezeim lost his true form; the Grand Queen's ship went down; the Shaper Queen Bessachidia, second only to the First Queen at weaving Antinium forms, died before the eyes of her pupil, the Junior Queen who is now the Free Queen. The sealed True Antinium drowned asleep, before they could fight; it was their worst defeat since the First Queen fell (6.29, 6.62 L).
+- The survivors: Xrn's magic held four battered, sinking ships together while Wrymvr flew ahead, cutting a bloody path toward the shore. Only children were left: junior Queens, the oldest an apprentice, who had meant to return to Rhir within a decade (6.29).

@@ -1,0 +1,8 @@
+# Mission to the frozen moon
+type: event | src: canon | last: s0000 | tags: unknown-regions, ur-2212-gr, harbinger, clones, community, one-sith, jaden-korr, 41-aby
+one-line: Jaden Korr, led by a vision, finds Thrawn's Jedi-Sith clone laboratory as a Sith dreadnaught from 5000 BBY arrives overhead; the dreadnaught is destroyed and the clones escape
+
+date: 41-9-9 to 41-9-10 (canon: Crosscurrent)   where: UR-2212-GR system, Unknown Regions   who: Jaden Korr, Khedryn Faal, Marr Idi-Shael, Relin Druur, Saes Rrogon, Kell Douro, Alpha, the Community
+outcome: the Harbinger destroyed with Saes Rrogon and Relin Druur; Alpha and Kell Douro killed; the surviving clones flee in Douro's Predator; Jaden loses three fingers and takes Marr as apprentice
+structure: 41-9-9: the Junker arrives on the beacon; the Harbinger drops out of hyperspace beside it; Relin's pod docks with the Junker; Blades pursue the freighter through the gas giant's rings, Relin's tractor beam swinging boulders into them; a cargo dump fakes the Junker's death and it hides among asteroids. 41-9-10: Marr flies Relin to the Harbinger's bay; Relin cuts through the Massassi crew and sends Marr back. Khedryn lands Jaden on the moon in the Flotsam; holo-logs reveal the clones' madness; Khedryn turns back; Jaden kills Alpha at the Spaarti altar, losing three fingers and briefly calling dark lightning. Kell Douro attacks the spent Jedi and Khedryn shoots him. The clones take the Predator and spare Jaden. Relin kills Saes with Saes's own blade and turns the Lignan's power into a blast that destroys the ship and himself; the clones fly through its burning ore. Marr returns wounded with Relin's last words.
+refs: canon: Crosscurrent

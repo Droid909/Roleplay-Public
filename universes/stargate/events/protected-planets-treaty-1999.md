@@ -1,0 +1,8 @@
+# Earth joins the Protected Planets Treaty
+type: event | src: canon | last: s0000 | tags: asgard, system-lords, treaty, sgc, nirrti, cronus, 1999
+one-line: Thor brokers Earth's entry into the Asgard treaty at a summit of three System Lords held in the SGC; Nirrti's cloaked treachery nearly breaks it
+
+date: 1999-7-9 to 1999-7-11   where: SGC (weapons stripped out under Asgard rules; the briefing room as summit hall; the gate room); the Beliskner   who: Thor; Cronus, Yu, Nirrti; O'Neill (Earth's speaker), Jackson, Carter (promoted major that day), Teal'c; Hammond; Secretary of Defense Arthur Simms; Fraiser
+outcome: treaty signed by Cronus and Yu with Earth keeping its gate; Nirrti exposed and taken away as Cronus's prisoner; Cronus warns there will be no mercy for captured Tau'ri; Earth learns the Asgard bluff their strength, held back by a worse enemy at home
+structure: 7-9 Simms promotes Carter in the gate room; Thor beams O'Neill to the Beliskner: the System Lords mean to attack over Hathor's death, and the Asgard offer the treaty; envoys will come through the SGC gate; Jackson briefs; Teal'c tells him Cronus killed his father Ronac → 7-10 the three arrive; O'Neill speaks out of turn and the talks stop; Thor confides the bluff; an apology restarts them; the System Lords demand both of Earth's gates and Washington agrees; Cronus and Teal'c are found struck down, and Teal'c is suspected; Thor is called away → 7-11 Teal'c wakes and names an unseen attacker; Carter heals Cronus with the healing device and the shimmer of a cloaked figure shows Nirrti; Yu turns on her; she runs for the gate and Carter's Reetou rod stops her; Cronus and Yu sign
+refs: S3E03; timeline_1999_sg1a.md

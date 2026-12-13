@@ -1,0 +1,10 @@
+# The poisoning attempt at Vaes Dothrak
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, essos, vaes-dothrak, dothraki, poison, daenerys-targaryen, drogo, jorah-mormont, robert-baratheon
+one-line: A wineseller in Vaes Dothrak's western market tries to poison Daenerys at Robert's bidding; Jorah catches him, and Khal Drogo swears to take the Seven Kingdoms
+
+date: 301-8-27 (canon: AGOT Daenerys VI)   where: the western market, Vaes Dothrak   who: Daenerys, Ser Jorah Mormont, Rakharo and her khas; a Westerosi-bought wineseller; Khal Drogo and his khalasar
+outcome: The wineseller is taken and stripped and made to run behind Drogo's horses to the sea. Drogo vows before his khalasar to cross the poison water and give the iron chair to his son, and the khalasar rides out the next day to raid for slaves to sell for ships (canon: AGOT Daenerys VI).
+structure: On 301-7-22 Robert, hearing from Varys's letters that Daenerys was with child, ordered her and the child killed and offered a lordship to the man who did it; Ned resigned over it (canon: AGOT Eddard VIII). Jorah, still reporting to Varys, had sent the news west himself (301-6-6). In Vaes Dothrak he had just received a letter from Illyrio telling of the king's offer.
+On 301-8-27, in the western market, a wineseller pressed a cask of the best Arbor gold on Daenerys. Jorah, the letter fresh in his mind, told the man to taste it first. He refused, tried to run, and was taken by her riders; the wine was poisoned (canon: AGOT Daenerys VI).
+Drogo had cared nothing for the Seven Kingdoms until then. That night, enraged that a man would send poison against his wife and unborn son, he swore before his bloodriders and the khalasar that he would cross the sea in wooden horses, kill the men in iron suits, tear down their stone houses and bring his son the iron chair (canon: AGOT Daenerys VI). On 301-8-28 the khalasar left the sacred city to raid for slaves to sell for ships, a road that led to Lhazar and to Drogo's death (see drogos-death-and-the-dragons-birth.md).
+refs: canon: AGOT Eddard VIII; AGOT Daenerys VI; GoT 1.07

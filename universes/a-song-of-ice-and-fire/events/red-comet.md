@@ -1,0 +1,10 @@
+# The red comet
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, omen, comet, magic, dragons, prophecy, sky
+one-line: A red comet first shows in the sky the night Daenerys's dragons hatch, seen from Lhazar to the Wall; every faction reads it as its own sign
+
+date: 301-12-1 (canon: ACOK Prologue)   where: the night sky over the whole known world: Lhazar, the Wall, King's Landing, Dragonstone, Winterfell   who: everyone; Daenerys, Cressen, Melisandre, Osha, Bran among those who read it
+outcome: The comet burns by day and night through the winter of 301–302, and in the first moon of 302 the Citadel's Conclave declares the long summer over (302-1-3). It marks the return of magic to the world: the hatching of the dragons, and the waking of the Others, are the same tide (canon: ACOK Prologue).
+structure: At dawn on 301-12-1 Daenerys sat unburnt in the ashes of Drogo's pyre with three hatchlings on her, and that night the comet first showed, a long red tail across the sky (see drogos-death-and-the-dragons-birth.md) (canon: AGOT Daenerys X; ACOK Prologue). It was seen alike from Lhazar, the Wall and King's Landing, and men argued over it at once.
+Each read it his own way. Daenerys's Dothraki called it the bleeding star, and she led her remnant into the Red Waste after it (301-12-20) (canon: ACOK Daenerys I). On Dragonstone Maester Cressen feared it, and Melisandre told Stannis it was the herald of his coming as Azor Ahai (canon: ACOK Prologue). At Winterfell Osha told Bran it meant dragons (302-1-10) (canon: ACOK Bran I). On the roads of the Riverlands men called it a sign for Joffrey, or for Robb, or the blood of the slain (canon: ACOK Arya I), and Theon, sailing home to Pyke, took it for his own (canon: ACOK Theon I).
+Glass candles began to burn again at the Citadel, Melisandre's powers grew stronger, and wargs dreamed truer. The more dragons, the colder the winter.
+refs: canon: AGOT Daenerys X; ACOK Prologue; ACOK Daenerys I; ACOK Bran I; ACOK Arya I; ACOK Theon I

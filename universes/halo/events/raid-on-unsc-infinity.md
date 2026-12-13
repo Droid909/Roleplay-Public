@@ -1,0 +1,8 @@
+# Raid on UNSC Infinity
+type: event | src: canon | last: s0000 | tags: infinity, spartan-iv, new-colonial-alliance, ilsa-zane, sarah-palmer, 2553
+one-line: New Colonial Alliance insurgents seize the unfinished Infinity's bridge; five rookie Spartan-IVs take it back
+
+date: 2553-1-22 (canon: Halo: Initiation 2–3)   where: UNSC Infinity under construction in the Oort cloud, Sol system   who: Sarah Palmer, Edward Davis and three other first-class Spartan-IVs (Joel Thomas, Vladimir Scruggs, Yeong-hao Holst); Jun-A266; Commander Thomas Lasky; Captain Andrew Del Rio; the temporary AI Aine; Ilsa Zane and her NCA team
+outcome: The bridge is retaken and Zane is blown into space, then recovered unconscious by an ONI prowler. The investigation exposes Admiral Mattius Drake as head of the New Colonial Alliance (1-24). Musa-096 uses the result before the admirals (1-29) to secure the Spartan-IV program and the Spartan Operations branch.
+structure: The NCA has stolen Infinity's plans. Zane is the only survivor of a secret Section Three prototype Spartan-IV phase, stronger than the new Spartans and unstable. While Lasky shows the Spartans round the ship, her team comes aboard as a construction crew, takes Del Rio hostage, seizes the bridge and shuts Aine down. Palmer takes a GEN2 Scout suit from a half-stocked armoury. Zane decompresses S-deck and several Spartans go out into space; Palmer and Davis catch Lasky and Jun. Lasky seals a blast door against Zane's gunmen while Palmer and Davis cross the outer hull to the bridge. Palmer fights Zane hand to hand; Del Rio's crew restores Aine, who opens the airlock, and Zane goes out.
+refs: Halo: Initiation 1–3; Halopedia Raid_on_UNSC_Infinity, Ilsa_Zane

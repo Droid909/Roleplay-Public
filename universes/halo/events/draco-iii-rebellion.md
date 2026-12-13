@@ -1,0 +1,8 @@
+# Draco III rebellion
+type: event | src: canon | last: s0000 | tags: draco-iii, new-albany, urf, alpha-nine, spartan-iv, insurrection, 2554
+one-line: The URF seizes resettled Draco III's capitol; Alpha-Nine's assault ends with the Rookie executed and Spartan-IVs clearing the city
+
+date: 2554-1-3 (canon: Halo: New Blood ch. 4, 11)   where: New Albany, Draco III, its capitol building and legislative hall   who: ODST squad Alpha-Nine (Edward Buck, Kojo "Romeo" Agu, Michael "Mickey" Crespo, Taylor "Dutch" Miles, the Rookie); ONI Captain Veronica Dare; Spartan Sarah Palmer and her Spartan-IVs; URF Captain Ingridson and her rebels
+outcome: All the insurgents killed or captured; the Rookie executed by Ingridson; Dutch retires after the funeral; Jun-A266 recruits Buck, Romeo and Mickey into the second Spartan-IV class; Mickey's guilt starts him toward the URF.
+structure: Draco III, emptied by the Covenant in 2545, is being resettled and New Albany rebuilt when the URF takes the capitol for its headquarters. Dare sends Buck, one of the few Draconians left, to kill Ingridson while Palmer's Spartan-IVs sweep the city. Alpha-Nine storms the capitol and is ambushed; Ingridson holds the Rookie at gunpoint on an upper floor. Buck and Romeo keep her talking and refuse Palmer's help, fearing Spartans would get the Rookie killed, while Mickey and Dutch climb into position. When Mickey, reluctant to kill humans, orders the rebels to stand down, Ingridson shoots the Rookie; Dutch kills her with his shotgun and one rebel surrenders. Palmer's Spartans meet Alpha-Nine in the main hall. On 1-5 the Rookie is buried at sea in the Gold Sea.
+refs: Halo: New Blood; Halopedia Draco_III_rebellion, 2554

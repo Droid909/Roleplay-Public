@@ -1,0 +1,10 @@
+# The freeing of Jaime Lannister
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, riverlands, riverrun, catelyn-stark, jaime-lannister, brienne-of-tarth, cleos-frey, edmure-tully, war-of-the-five-kings
+one-line: Grieving the sons she believes dead, Catelyn Stark frees Jaime Lannister from Riverrun's dungeon by night and sends him with Brienne of Tarth to trade for her daughters
+
+date: 302-7-31 to 302-8-1 (canon: ACOK Catelyn VII)   where: the dungeons and water gate of Riverrun   who: Catelyn Stark; Jaime Lannister; Brienne of Tarth; Ser Cleos Frey; Ser Edmure Tully (feasting his victory)
+outcome: Jaime goes down the Red Fork in a skiff with Brienne and Cleos. Edmure confines Catelyn to her father's rooms (302-8-2); Rickard Karstark, whose sons Jaime killed, calls it treason and murders two Lannister prisoners in revenge (302-11-30) (see execution-of-rickard-karstark.md). Robb's lords never trust Catelyn's judgment again (canon: ACOK Catelyn VII; ASOS Catelyn II).
+structure: On 302-7-21 word reached Riverrun that Theon had killed Bran and Rickon and set their heads over Winterfell's gate. Catelyn tore her face and kept to her room; Tyrion's offer stood, Sansa and Arya for Jaime (canon: ACOK Catelyn VII). On 302-7-28 Edmure held the fords of the Red Fork against Tywin (see battle-of-the-fords.md), and on 302-7-31 he feasted his victory.
+That midnight Catelyn sent wine down to Jaime's cell and went to him. He owned that he had thrown Bran from the tower, and swore he had sent no assassin after him. In the night she freed him and gave him to Brienne, to take to King's Landing with Cleos Frey and trade for her daughters, with her oath that the Lannisters would keep faith (canon: ACOK Catelyn VII). Brienne took him down the Red Fork in a skiff, Jaime in chains.
+Edmure found Jaime gone on 302-8-2 and sent riders and boats after him; on 302-8-4 Brienne dropped a boulder from a cliff onto Ser Robin Ryger's pursuing galley and they got away (canon: ASOS Jaime I). Robb heard at the Crag on 302-8-8 (canon: ASOS Catelyn II).
+refs: canon: ACOK Catelyn VII; ASOS Jaime I; ASOS Catelyn II; GoT 2.08

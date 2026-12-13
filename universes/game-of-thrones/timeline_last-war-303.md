@@ -1,0 +1,182 @@
+# Timeline — Game of Thrones: Season 7, Dragonstone, Highgarden and the Loot Train (303 AC, First to Sixth Moon)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, white-walkers, daenerys, season-7, dragonstone, highgarden, casterly-rock, eastwatch, timeline
+Anchor: see timeline.md (years AC, Y-M-D). Winter has held since the Conclave declared it (302-1-22); Daenerys lands on Dragonstone (303-1-12) while Cersei holds the Iron Throne and Jon rules the North from Winterfell. This file covers 303-1 to 303-6 week by week: GoT 7.01 (303-1-6 to 1-18), 7.02 (1-20 to 2-12), 7.03 (2-4 to 4-3), 7.04 (2-23 to 5-6) and the first half of 7.05 (5-1 to 6-24), from the Frey feast and the landing to the Loot Train, the Tarlys burned and Bran's sight of the dead marching on Eastwatch. Travel used (systems/travel_legs.md): King's Landing–Dragonstone 1 day by sea; White Harbor–Dragonstone 10 to 12 days by sea; Winterfell–White Harbor 12 days for a party, 5 for a hard rider; Dragonstone or King's Landing–Eastwatch 15 days by sea; Dragonstone round Dorne to Lannisport 30 days; King's Landing–Highgarden 18 days for a party, 38 for the host; King's Landing–Winterfell 25 days for a hard rider, longer in the northern snow; ravens 250 miles a day; a dragon Dragonstone to Eastwatch in a day and a half. Sides: Daenerys at Dragonstone (Tyrion, Varys, Missandei, Grey Worm, Jorah; Unsullied and Dothraki; allies Yara, Ellaria, Olenna until they fall); Cersei at King's Landing (Jaime, Qyburn, the Mountain, Euron and the Iron Fleet, the Tarlys, the Iron Bank's gold); Jon, King in the North, at Winterfell (Sansa, Davos, Brienne, the Vale under Littlefinger and Royce); the Night King's dead beyond the Wall.
+Before: timeline_last-war-302_b.md (302-7 to 302-12). After: timeline_last-war-303_b.md (303-7 to 303-12).
+Format: `- Y-M-D | event | where | who | src`. Lines opening "State, <region>:" give a region's condition.
+
+## 303 AC, First Moon
+- 303-1-1 | State, the North: Jon rules from Winterfell as King in the North; the Boltons, Umbers and Karstarks who fought for Ramsay are broken; snow on the Wolfswood and the White Knife; the castles count their grain | the North | Jon, Sansa, Davos, Brienne | —
+- 303-1-1 | State, the Wall: Dolorous Edd is Lord Commander at Castle Black with a few hundred black brothers; the free folk Jon let through live in the Gift; beyond, the dead gather from Hardhome westward | the Wall | Edd | —
+- 303-1-1 | State, the Riverlands: Walder Frey is dead but his face still sits at the Twins' high table; Frey and Lannister garrisons hold Riverrun and the fords; villages burned bare, outlaws and the Brotherhood in the hills | the Riverlands | Arya, Beric, Thoros, the Hound | —
+- 303-1-1 | State, the Vale: Robin Arryn sits the Eyrie; the Knights of the Vale winter at Winterfell under Yohn Royce and Littlefinger | the Vale; Winterfell | Robin Arryn, Yohn Royce, Littlefinger | —
+- 303-1-1 | State, the Westerlands: Casterly Rock is held by a thin garrison; the Lannister host stands at King's Landing; the mines are spent | the Westerlands | — | —
+- 303-1-1 | State, the Reach: Olenna, sailing with Daenerys's fleet, leaves a leaderless Highgarden to its castellans after the Great Sept; Randyll Tarly and the lesser lords watch which way the wind blows; the granaries hold the last autumn harvest | the Reach | Olenna, Randyll Tarly | —
+- 303-1-1 | State, the Crownlands: Cersei sits the Iron Throne with Qyburn as Hand and the Mountain at her side; Jaime, back from the Twins, will not speak to her; the city mourns the Sept and fears the queen; Dragonstone stands empty | King's Landing; Dragonstone | Cersei, Jaime, Qyburn | —
+- 303-1-1 | State, the Stormlands: no Baratheon left; Storm's End held by a castellan for the crown; the marcher lords sit on their walls | the Stormlands | — | —
+- 303-1-1 | State, Dorne: Ellaria, sailing with Daenerys, leaves Sunspear to the Dornish lords; the Sand Snakes are with her | Dorne | Ellaria, Obara, Nymeria, Tyene | —
+- 303-1-1 | State, the Iron Islands: Euron's new fleet is at sea, bound round Dorne for King's Landing; his captains keep Pyke | the Iron Islands | Euron | —
+- 303-1-1 | State, Essos: Daario holds Meereen, renamed the Bay of Dragons, with the Second Sons; Daenerys's fleet, with Yara's ships, the Tyrell and Dornish galleys and the Dothraki horse transports, is at sea west of the Stepstones | Meereen; the Summer Sea | Daario, Daenerys | —
+- 303-1-3 | Daenerys's fleet clears the Stepstones and turns north into the Narrow Sea under winter skies | the Stepstones | Daenerys, Tyrion, Varys, Yara, Theon, Olenna, Ellaria | —
+- 303-1-4 | Wearing Walder Frey's face, Arya sends riders to every Frey holdfast summoning the men of the house who rode to the Red Wedding to a second feast at the Twins | the Twins | Arya | —
+- 303-1-6 | At the Twins' high table "Walder Frey" toasts the Red Wedding, refuses his young wife Kitty a cup, and watches every Frey man who drank the Arbor wine choke and die; Arya peels off the face, spares Kitty and the servants, and bids her tell the realm that winter came for House Frey | the Twins | Arya, Kitty Frey, the Frey men (die) | GoT 7.01
+- 303-1-7 | Arya rides out of the Twins on a Frey horse, south down the Kingsroad for King's Landing and Cersei | the Twins | Arya | GoT 7.01
+- 303-1-8 | Daenerys's fleet passes Storm's End and Shipbreaker Bay; the Stormlands' watchers send ravens to the capital | Shipbreaker Bay | Daenerys | —
+- 303-1-9 | Sam empties chamber pots, ladles the archmaesters' soup and shelves the Citadel's books, staring through the locked grate of the restricted section | Oldtown | Sam, Gilly | GoT 7.01
+- 303-1-9 | Mira Forrester sails from King's Landing for White Harbor on one of Morgryn's ships with his ledgers and his strongbox | King's Landing | Mira Forrester | —
+- 303-1-10 | Sam helps Archmaester Ebrose open a corpse and asks to read the restricted books; Ebrose believes him on the dead but trusts the Wall and sends him back to his chores | Oldtown | Sam, Ebrose | GoT 7.01
+- 303-1-11 | Beyond the Wall a column of White Walkers on dead horses leads the dead south through a snowstorm, three dead giants among them | beyond the Wall | the White Walkers, the dead | GoT 7.01
+- 303-1-12 | Jon holds council in Winterfell's great hall: maesters to search for dragonglass; Tormund's free folk to man Eastwatch; every northerner from ten to sixty, girls and women too, to train with arms, Lyanna Mormont shaming Robett Glover; Sansa urges him to give Last Hearth and Karhold to loyal houses and he refuses before the lords; Ned Umber and Alys Karstark kneel and keep their castles | Winterfell | Jon, Sansa, Lyanna Mormont, Robett Glover, Yohn Royce, Alys Karstark, Ned Umber, Tormund, Littlefinger | GoT 7.01
+- 303-1-12 | Jon rebukes Sansa in private for questioning him before the lords; she tells him to be cleverer than their father and Robb; Wolkan brings Cersei's letter demanding the North bend the knee, and Sansa warns Jon not to underrate her | Winterfell | Jon, Sansa, Wolkan | GoT 7.01
+- 303-1-12 | Brienne knocks Podrick round the yard while Tormund watches her; Littlefinger needles Sansa on the walkway and slips away when Brienne comes up | Winterfell | Brienne, Podrick, Tormund, Sansa, Littlefinger | GoT 7.01
+- 303-1-12 | Daenerys lands on Dragonstone with her host, kneels to touch the sand, climbs to the empty castle, tears down Stannis's banner, passes the stone throne and stands at the Painted Table | Dragonstone | Daenerys, Tyrion, Varys, Missandei, Grey Worm, Drogon, Rhaegal, Viserion | GoT 7.01
+- 303-1-13 | Tormund rides east from Winterfell with his free folk to hold Eastwatch-by-the-Sea | Winterfell | Tormund | GoT 7.01
+- 303-1-13 | The Dothraki bring their horses ashore on Dragonstone's beaches; the Unsullied pitch camp on the strand; Olenna, Ellaria, Yara and Theon take rooms in the castle | Dragonstone | Daenerys, Grey Worm, Olenna, Ellaria, Yara, Theon | —
+- 303-1-14 | Cersei walks Jaime over the great map she is having painted on a floor of the Red Keep, names her enemies on every side, and dismisses his warning that they have no heirs and are losing; he tells her the Frey men are all dead | King's Landing | Cersei, Jaime | GoT 7.01
+- 303-1-14 | Euron sails his new fleet into Blackwater Bay, offers Cersei his ships and his hand in the throne room and needles Jaime; she refuses him; he promises to come back with a gift | King's Landing | Euron, Cersei, Jaime | GoT 7.01
+- 303-1-15 | Sam lifts a key from a sleeping archmaester, reads in the restricted section that Dragonstone sits on a mountain of dragonglass, and begins a letter to Jon while Gilly minds Little Sam | Oldtown | Sam, Gilly | GoT 7.01
+- 303-1-15 | Euron's fleet puts out of Blackwater Bay and hides among the islands of the Narrow Sea | Blackwater Bay | Euron | —
+- 303-1-16 | Collecting bowls in the Citadel's sick cells, Sam is asked by a man grey with stone to the elbow whether the dragon queen has come | Oldtown | Sam, Jorah | GoT 7.01
+- 303-1-16 | Arya shares rabbit and blackberry wine with a band of young Lannister soldiers sent north to the Twins; she hears the Sept is gone, tells them she goes to kill the queen, and they laugh with her | the Riverlands | Arya | GoT 7.01
+- 303-1-16 | The Hound, riding north in snow with Beric and Thoros, shelters in the farmhouse he robbed in 300 and finds the farmer and his daughter Sally dead by their own hand; Thoros makes him look into the fire, where he sees the Wall, a castle where it meets the sea, an arrowhead mountain and the dead marching past | the Riverlands | the Hound, Beric, Thoros | GoT 7.01
+- 303-1-17 | The Hound and Thoros bury the farmer and his daughter in the frozen ground; the Hound cannot remember the words and tells the dead they deserved better | the Riverlands | the Hound, Thoros | GoT 7.01
+- 303-1-18 | Bran, on Meera's sledge, reaches the gate of Castle Black and names Edd's battles at the Fist and Hardhome; Edd lets them in | Castle Black | Bran, Meera, Edd | GoT 7.01
+- 303-1-18 | Sam's letter to Jon goes north with a Citadel raven | Oldtown | Sam | —
+- 303-1-18 | The Brotherhood turns north up the Kingsroad toward the Wall, following the vision | the Riverlands | Beric, Thoros, the Hound | —
+- 303-1-20 | Edd sends Bran and Meera south from Castle Black with an escort of black brothers and a cart | Castle Black | Bran, Meera, Edd | —
+- 303-1-20 | In a storm Daenerys questions Varys on serving her father, Robert and her assassins; he answers that he serves the people; she takes him on condition he tells her when she fails them, and promises to burn him if he betrays her | Dragonstone | Daenerys, Varys, Tyrion | GoT 7.02
+- 303-1-20 | With the Frey men dead, Roslin and the Frey widows open the cells at the Twins; Edmure Tully walks free with his infant son and rides for Seagard, the Mallisters and Blackwoods rising to him | the Twins; Seagard | Edmure, Roslin Frey, Jason Mallister, Tytos Blackwood | —
+- 303-1-21 | Melisandre comes to Dragonstone from the North and tells Daenerys that the prophecy of the prince that was promised gives a part to her and a part to Jon Snow; Missandei notes the Valyrian word is neither man nor woman; Daenerys bids Tyrion summon Jon to kneel | Dragonstone | Melisandre, Daenerys, Missandei, Varys, Tyrion | GoT 7.02
+- 303-1-21 | War council at the Painted Table: Yara and Ellaria want King's Landing stormed; Tyrion and Ellaria trade blows over Myrcella; Daenerys will not be queen of ashes; Yara's ships to carry Ellaria home and bring the Dornish host to besiege the capital with the Tyrells, the Unsullied to take Casterly Rock | Dragonstone | Daenerys, Tyrion, Varys, Olenna, Ellaria, Yara, Theon, Missandei | GoT 7.02
+- 303-1-21 | Alone with Daenerys, Olenna tells her she has outlived clever men by ignoring them and that she must be a dragon | Dragonstone | Olenna, Daenerys | GoT 7.02
+- 303-1-22 | Tyrion's raven leaves for Winterfell inviting Jon to Dragonstone, signed with words only he and Jon know | Dragonstone | Tyrion | GoT 7.02
+- 303-1-23 | Olenna sails for home with the Tyrell galleys, south round Dorne for Oldtown | Dragonstone | Olenna | —
+- 303-1-24 | Arya rides past the burned holdfasts of the Trident toward the Crossroads | the Riverlands | Arya | —
+- 303-1-25 | Cersei gathers the Reach lords in the throne room and paints Daenerys's savages at their gates; Qyburn promises an answer to the dragons; Jaime offers Randyll Tarly the Wardenship of the South to turn on Olenna, and he takes it | King's Landing | Cersei, Jaime, Randyll Tarly, Qyburn | GoT 7.02
+- 303-1-26 | Beneath the Red Keep Qyburn shows Cersei a great scorpion; its bolt goes clean through Balerion's skull | King's Landing | Cersei, Qyburn | GoT 7.02
+- 303-1-26 | Ebrose finds Jorah's greyscale spread to his chest, gives him a day before he must go to the Stone Men; that night Sam, against the archmaester's ban, gives Jorah rum and a leather strap and cuts the stone away layer by layer with a knife and salve | Oldtown | Ebrose, Sam, Jorah | GoT 7.02
+- 303-1-26 | Tyrion's raven reaches Winterfell; Jon, Sansa and Davos weigh it, Jon knows the hand by its closing line, and Sansa talks him out of going | Winterfell | Jon, Sansa, Davos | GoT 7.02
+- 303-1-28 | Sam's letter reaches Winterfell: dragonglass beneath Dragonstone | Winterfell | Jon, Wolkan | GoT 7.02
+- 303-1-29 | Jon tells the lords in the great hall he will sail from White Harbor to Dragonstone; Royce, Glover and Lyanna Mormont object; he names Sansa to rule in his absence; in the crypt Littlefinger speaks of loving Sansa and Jon chokes him against the wall; Jon rides south with Davos and a few men as Sansa watches from the battlements | Winterfell | Jon, Sansa, Davos, Yohn Royce, Robett Glover, Lyanna Mormont, Littlefinger | GoT 7.02
+- 303-1-29 | Winter gales shut Dragonstone's harbour; Yara's ships and the Unsullied transports wait at anchor | Dragonstone | Yara, Grey Worm | —
+- 303-1-31 | Lyanna Mormont rides home to Bear Island to arm her people and cut timber for the Watch | Winterfell | Lyanna Mormont | —
+- 303-1-31 | On the eve of his sailing Grey Worm tells Missandei she is the only thing he fears, and they lie together | Dragonstone | Grey Worm, Missandei | GoT 7.02
+
+## 303 AC, Second Moon
+- 303-2-1 | The gales drop; Grey Worm's Unsullied sail south from Dragonstone on the transports, round Dorne for Casterly Rock | Dragonstone | Grey Worm, the Unsullied | GoT 7.02
+- 303-2-2 | Arya stops at the inn at the Crossroads, where Hot Pie feeds her his pie and tells her Jon has beaten the Boltons and holds Winterfell as king; she turns north | the Crossroads inn | Arya, Hot Pie | GoT 7.02
+- 303-2-3 | Jon and Davos ride into White Harbor; Lord Manderly gives them a ship and crew | White Harbor | Jon, Davos, Wyman Manderly | GoT 7.02
+- 303-2-4 | Jon and Davos sail from White Harbor for Dragonstone with a handful of northmen | White Harbor | Jon, Davos | GoT 7.03
+- 303-2-4 | Camped in a frozen wood, Arya is ringed by a wolf pack led by Nymeria; she asks the wolf to come home with her and Nymeria turns away with her pack | the Riverlands | Arya, Nymeria | GoT 7.02
+- 303-2-5 | Arya rides north up the Kingsroad for Winterfell | the Riverlands | Arya | —
+- 303-2-6 | Bran's cart and its escort cross the Gift southward in snow | the Gift | Bran, Meera | —
+- 303-2-7 | Randyll Tarly's levies and the Lannister foot muster on the plain outside the Lion Gate | King's Landing | Jaime, Randyll Tarly, Dickon Tarly | —
+- 303-2-9 | Euron's fleet lies hidden among the islands at the mouth of Blackwater Bay, watching Dragonstone | Blackwater Bay | Euron | —
+- 303-2-11 | Mira comes home to Ironrath, the first time in six years | Ironrath | Mira Forrester, Asher Forrester, Gwyn Whitehill, Talia Forrester, Ryon Forrester | —
+- 303-2-12 | Yara's fleet sails from Dragonstone carrying Ellaria and the Sand Snakes to Sunspear; Ellaria and Yara drink and flirt in Yara's cabin with Theon by | Dragonstone; Blackwater Bay | Yara, Theon, Ellaria, Obara, Nymeria, Tyene | GoT 7.02
+- 303-2-12 | That night Euron's fleet falls on Yara's in Blackwater Bay: the Silence rams her ship; Euron kills Obara with her own spear and strangles Nymeria with her whip; Yara, Ellaria and Tyene are taken; Theon breaks and goes over the side as the fleet burns | Blackwater Bay | Euron, Yara, Theon, Ellaria, Tyene, Obara (dies), Nymeria (dies) | GoT 7.02
+- 303-2-13 | Theon, clinging to wreckage, is hauled aboard one of the few ironborn ships that escaped; he lies to its captain Harrag that he tried to save Yara, and Harrag does not believe him | the Narrow Sea off Dragonstone | Theon, Harrag | GoT 7.03
+- 303-2-13 | Euron parades Yara, Ellaria and Tyene through the streets to the Red Keep under rotten fruit; Cersei calls him a true friend, makes him master of her fleet and Jaime master of her armies, and promises him her hand when the war is won; Euron asks Jaime what she likes in bed | King's Landing | Euron, Cersei, Jaime, Yara, Ellaria, Tyene, the Mountain | GoT 7.03
+- 303-2-13 | In the black cells Cersei recalls Oberyn's death to Ellaria, kisses Tyene with the poison that killed Myrcella, and leaves Ellaria chained across the cell to watch her daughter die, torches to be kept burning | King's Landing | Cersei, Ellaria, Tyene, Qyburn, the Mountain | GoT 7.03
+- 303-2-13 | That night Cersei goes to Jaime's rooms and he takes her to bed | King's Landing | Cersei, Jaime | GoT 7.03
+- 303-2-14 | In the morning a servant brings word of a visitor from Braavos; Cersei, in her own bed with Jaime, asks for fresh sheets, then wins Tycho Nestoris to her side, promising the crown's debt paid within a fortnight | King's Landing | Cersei, Tycho Nestoris | GoT 7.03
+- 303-2-14 | Jon and Davos land on Dragonstone; Tyrion and Missandei meet them and the Dothraki take their weapons; dragons sweep low over the causeway; in the throne room Jon will not kneel, Daenerys calls him a rebel, Davos nearly tells of his death; Varys brings word of Yara's fleet and Daenerys keeps Jon, not yet a prisoner | Dragonstone | Jon, Davos, Daenerys, Tyrion, Missandei, Varys, Qhono | GoT 7.03
+- 303-2-14 | On the cliffs Melisandre tells Varys she has brought ice and fire together, will go to Volantis rather than face Jon, and will come back once to die in Westeros, as he will; she sails that day | Dragonstone | Melisandre, Varys | GoT 7.03
+- 303-2-15 | On the cliffs Jon tells Tyrion he was a fool to come; Tyrion asks what he can do and carries the dragonglass to Daenerys, who is grieving her lost allies | Dragonstone | Jon, Tyrion, Daenerys | GoT 7.03
+- 303-2-15 | At the Painted Table Daenerys would fly her dragons against Euron; Tyrion and Missandei talk her down, and Tyrion lays out how the Unsullied will enter Casterly Rock by the sewer he built for smuggling in whores | Dragonstone | Daenerys, Tyrion, Varys, Missandei | GoT 7.03
+- 303-2-16 | Watching her dragons, Daenerys tells Jon how they were named for her brothers, grants him the dragonglass with men and tools, and tells him to get to work | Dragonstone | Daenerys, Jon | GoT 7.03
+- 303-2-16 | Euron's fleet sails south out of Blackwater Bay to round Dorne for the western sea | Blackwater Bay | Euron | —
+- 303-2-17 | The northmen and Daenerys's labourers start cutting into the dragonglass under the Stone Drum | Dragonstone | Jon, Davos | GoT 7.03
+- 303-2-18 | Harrag's ship and two others put into a cove of Massey's Hook to mend; the crew mutter against Theon and will not take a coward before the dragon queen | Massey's Hook | Theon, Harrag | —
+- 303-2-20 | Sansa counts four thousand bushels with Wolkan and Littlefinger and orders granaries built and leather lining for the armour; a guard brings her to the gate, where Bran has come home with Meera | Winterfell | Sansa, Wolkan, Littlefinger, Yohn Royce, Bran, Meera | GoT 7.03
+- 303-2-20 | In the godswood Bran tells Sansa he cannot be Lord of Winterfell because he is the Three-Eyed Raven, and shows it by speaking of her wedding night; she leaves him in tears | Winterfell | Bran, Sansa | GoT 7.03
+- 303-2-21 | Olenna lands at Oldtown and takes the road up the Mander to Highgarden | Oldtown | Olenna | —
+- 303-2-22 | The poison takes Tyene in the black cells, chained where Ellaria can see her | King's Landing | Tyene (dies), Ellaria | —
+- 303-2-23 | Maester Wolkan builds Bran a wheeled chair | Winterfell | Wolkan, Bran | GoT 7.04
+- 303-2-25 | Jaime marches west from King's Landing with the Lannister host and the Tarlys for Highgarden, leaving Casterly Rock to fend for itself | King's Landing | Jaime, Randyll Tarly, Dickon Tarly, Bronn | GoT 7.03
+- 303-2-26 | Littlefinger gives Bran the Valyrian steel dagger meant for his throat in 298; Bran answers him with the words he once spoke to Varys of chaos, and Littlefinger leaves shaken | Winterfell | Littlefinger, Bran | GoT 7.04
+- 303-2-27 | Olenna reaches Highgarden and calls the Tyrell levies to its walls | Highgarden | Olenna | —
+- 303-2-28 | Meera leaves Winterfell for Greywater Watch; Bran thanks her flatly and she says he died in the cave | Winterfell | Meera, Bran | GoT 7.04
+
+## 303 AC, Third Moon
+- 303-3-3 | The diggers break into the old caves under the Stone Drum, worked by the First Men before Valyria, and find the walls marked with the children's spirals | Dragonstone | Jon, Davos | GoT 7.04
+- 303-3-5 | Euron's fleet passes the Arbor, sailing north up the western coast | the Arbor | Euron | —
+- 303-3-6 | Deeper in, Jon finds paintings of the First Men and the children fighting side by side, and the White Walkers, among them the Night King | Dragonstone | Jon | GoT 7.04
+- 303-3-8 | The Lannister host crosses the Mander at Bitterbridge; the Reach lords who will not kneel shut their gates | the Reach | Jaime, Randyll Tarly | —
+- 303-3-10 | The Unsullied transports round the Arbor and turn north up the coast of the Reach | the Sunset Sea | Grey Worm | —
+- 303-3-12 | Arya, riding hard up the Kingsroad, passes Moat Cailin and the drowned Neck | Moat Cailin | Arya | —
+- 303-3-14 | Ebrose finds Jorah's greyscale gone and lets him go; Jorah thanks Sam and shakes his hand; that evening Ebrose scolds Sam for the forbidden cure, praises the work, and sets him to copying rotting scrolls as his reward for not being sent away | Oldtown | Ebrose, Sam, Jorah | GoT 7.03
+- 303-3-14 | At White Harbor Mira contracts Ironrath's half of the ironwood to the Braavosi shipwrights through the Iron Bank's factor, cut through the winter by Forrester foresters; the advance pays the Manderly ships and the Winterfell smiths for Jon's dragonglass | White Harbor | Mira Forrester, Wyman Manderly | —
+- 303-3-16 | Jorah takes passage from Oldtown on a merchant galley bound east, to rejoin Daenerys | Oldtown | Jorah | GoT 7.03
+- 303-3-17 | Euron's fleet anchors in a hidden roadstead off the Westerlands coast and waits | the Westerlands | Euron | —
+- 303-3-20 | Tarly's outriders burn the fields of the Tyrell vassals who will not kneel; Olenna's levies fall back on Highgarden | the Reach | Randyll Tarly, Dickon Tarly, Olenna | —
+- 303-3-22 | Arya rides into Winterfell; the gate guards doubt her and she slips them; Sansa finds her in the crypt at their father's statue; in the godswood Bran says he saw her at the Crossroads, names Cersei on her list, and gives her Littlefinger's dagger; Brienne and Podrick watch Catelyn's three children cross the yard | Winterfell | Arya, Sansa, Bran, Brienne, Podrick | GoT 7.04
+- 303-3-24 | Arya asks Brienne to spar and holds her even, switching from Needle to the Valyrian dagger, until each has a blade at the other's throat; Sansa and Littlefinger watch from above | Winterfell | Arya, Brienne, Sansa, Podrick, Littlefinger | GoT 7.04
+- 303-3-25 | Its Frey and Lannister garrison called south to the queen's host, Riverrun opens its gates to Edmure and the river lords | Riverrun | Edmure, Tytos Blackwood, Jason Mallister | —
+- 303-3-26 | Jaime's host comes in sight of Highgarden; Olenna watches it from her balcony | the Reach | Jaime, Olenna | GoT 7.03
+- 303-3-28 | The Unsullied land on the strand below Casterly Rock and invest it | Casterly Rock | Grey Worm | GoT 7.03
+- 303-3-30 | The Unsullied storm the gates and walls of Casterly Rock and the garrison throws them back | Casterly Rock | Grey Worm | GoT 7.03
+
+## 303 AC, Fourth Moon
+- 303-4-1 | State, the North: Sansa rules for Jon, rationing grain and ordering leather and armour; Arya and Bran are home; Littlefinger whispers | Winterfell | Sansa, Arya, Bran, Littlefinger | —
+- 303-4-1 | State, the Wall: Tormund's free folk hold Eastwatch beside the brothers; Edd holds Castle Black | the Wall | Tormund, Edd | —
+- 303-4-1 | State, the Riverlands: with the Frey men dead, the Mallisters and Blackwoods take back their castles; Edmure holds Riverrun again since 303-3-25; the Lannister men keep Harrenhal and the Kingsroad | the Riverlands | Edmure, Jason Mallister | —
+- 303-4-1 | State, the Vale: quiet; its knights still at Winterfell | the Vale | Robin Arryn, Yohn Royce | —
+- 303-4-1 | State, the Westerlands: the Unsullied besiege Casterly Rock; its token garrison holds the gates; the Rock's stores are already carted away | Casterly Rock | Grey Worm | —
+- 303-4-1 | State, the Reach: Jaime's host is before Highgarden; the Tyrell levies are scattered | the Reach | Jaime, Olenna | —
+- 303-4-1 | State, the Crownlands: Daenerys at Dragonstone, her allies falling; Jon mines dragonglass; Cersei waits on the Reach's gold | Dragonstone; King's Landing | Daenerys, Jon, Cersei | —
+- 303-4-1 | State, the Stormlands: the marcher lords send riders to Jaime and to no one else | the Stormlands | — | —
+- 303-4-1 | State, Dorne: Ellaria taken, the Dornish lords gather at Sunspear and keep their spears home | Dorne | — | —
+- 303-4-1 | State, the Iron Islands: Euron's fleet is master of the seas; Pyke kept by his captains | the Iron Islands | Euron | —
+- 303-4-1 | State, Essos: Meereen holds under Daario; the Iron Bank weighs Cersei's debt | Meereen; Braavos | Daario, Tycho Nestoris | —
+- 303-4-1 | State, the Forrester lands: Mira keeps Ironrath's money; Asher sends ironwood shafts to Winterfell for dragonglass spears | the wolfswood | Mira Forrester, Asher Forrester | —
+- 303-4-2 | Highgarden falls to Jaime in a day; he finds Olenna alone and learns she knew the Casterly Rock plan; he pours her poison into wine, she drinks it, and tells him she killed Joffrey and wants Cersei to know | Highgarden | Jaime, Olenna (dies), Randyll Tarly, Bronn | GoT 7.03
+- 303-4-2 | That night the Unsullied go into Casterly Rock through the sewer cove Tyrion built, take the castle hand to hand, and find a skeleton garrison; a dying Lannister soldier tells Grey Worm the host is elsewhere | Casterly Rock | Grey Worm, the Unsullied | GoT 7.03
+- 303-4-3 | At dawn Euron's fleet falls on the empty Unsullied transports below the Rock and burns them | Casterly Rock | Euron, Grey Worm | GoT 7.03
+- 303-4-4 | Highgarden's gold goes ahead at speed for King's Landing under guard; Jaime pays Bronn a sack of it, puts off his promised castle, and sends him with the Tarlys to strip the northern Reach of grain | Highgarden | Jaime, Bronn, Randyll Tarly, Dickon Tarly | GoT 7.04
+- 303-4-5 | Grey Worm's raven leaves the Rock for Dragonstone | Casterly Rock | Grey Worm | —
+- 303-4-6 | Euron's fleet turns south from the Westerlands coast for home waters | the Sunset Sea | Euron | —
+- 303-4-8 | Jon shows Daenerys the cave paintings: the First Men and the children joined against the dead; she will fight for him when he kneels; outside, Tyrion and Varys bring word that the Rock is taken and empty, the fleet burned, and Highgarden fallen; she rages at Tyrion's careful war, would burn the Red Keep, and Jon tells her that melting cities would make her no different | Dragonstone | Jon, Daenerys, Tyrion, Varys, Missandei | GoT 7.04
+- 303-4-10 | Daenerys's raven orders Grey Worm to leave the Rock and march east to join her | Dragonstone | Daenerys | —
+- 303-4-12 | Cersei hears of Highgarden's gold on the road and meets Tycho Nestoris over her painted floor; she asks for new loans and tells him Qyburn is in talks with the Golden Company | King's Landing | Cersei, Tycho Nestoris, Qyburn | GoT 7.04
+- 303-4-14 | The Dothraki are ferried across to the mainland and make camp in the Crownlands | the Crownlands | Daenerys, Qhono, the Dothraki | GoT 7.04
+- 303-4-16 | The Unsullied march out of Casterly Rock east for the Crownlands, leaving the castle empty | Casterly Rock | Grey Worm | —
+- 303-4-18 | Lannister foragers under Bronn and Dickon Tarly empty the barns of the northern Reach into a mile of wagons | the Reach | Bronn, Dickon Tarly, Randyll Tarly | GoT 7.04
+- 303-4-20 | Lord Addam Marbrand's men ride into the empty Casterly Rock | Casterly Rock | Addam Marbrand | —
+- 303-4-22 | Dothraki scouts watch the Roseroad from the hills | the Crownlands | Qhono | —
+- 303-4-25 | The Unsullied cross the Westerlands toward the Goldroad, foraging as they go | the Westerlands | Grey Worm | —
+- 303-4-28 | The grain train crosses Bitterbridge eastward, Jaime's host round it | the Reach | Jaime, Randyll Tarly, Dickon Tarly, Bronn | —
+
+## 303 AC, Fifth Moon
+- 303-5-1 | Highgarden's gold reaches the Red Keep; Cersei pays the Iron Bank in full and Tycho opens her a new line of credit | King's Landing | Cersei, Tycho Nestoris | GoT 7.05
+- 303-5-2 | Dothraki outriders find the grain train on the Roseroad, a few days short of the Blackwater | the Crownlands | Qhono | —
+- 303-5-4 | Euron's fleet rounds the Arbor homeward for Blackwater Bay | the Arbor | Euron | —
+- 303-5-5 | The train reaches the Blackwater Rush; Randyll Tarly wants the wagons over the river fast and the stragglers flogged, and Jaime bids him warn them first; Dickon owns that the killing at Highgarden sickened him | the Blackwater Rush | Jaime, Randyll Tarly, Dickon Tarly, Bronn | GoT 7.04
+- 303-5-5 | On the strand below the castle Missandei tells Davos of Naath and why she serves by choice; Jon explains his bastard's name; Theon rows ashore from Harrag's ship, asks after Sansa, and Jon seizes him and lets him live only for what he did for her; Theon begs help for Yara and Jon tells him the queen has gone | Dragonstone | Jon, Davos, Missandei, Theon, Harrag | GoT 7.04
+- 303-5-5 | Daenerys flies Drogon from Dragonstone to the Dothraki camp in the Crownlands | Dragonstone; the Crownlands | Daenerys, Drogon | GoT 7.04
+- 303-5-6 | The Loot Train attack: the Dothraki charge the train as Jaime's men form a spear wall; Drogon burns lines and wagons; Bronn reaches Qyburn's scorpion and puts a bolt into Drogon's shoulder; Drogon burns the scorpion; Dickon saves Jaime from a Dothraki; Jaime charges the grounded Daenerys with a lance and Bronn knocks him into the river as Drogon breathes; Tyrion watches from a hill with Qhono | the Blackwater Rush near the Roseroad | Daenerys, Drogon, Qhono, Tyrion, Jaime, Bronn, Randyll Tarly, Dickon Tarly | GoT 7.04; events/loot-train-attack.md
+- 303-5-6 | Downstream Bronn drags Jaime out of the river; Jaime knows they cannot fight three dragons | the Blackwater Rush | Jaime, Bronn | GoT 7.05
+- 303-5-7 | On the scorched field Daenerys offers the survivors the knee or death; Drogon roars and most kneel; Randyll Tarly refuses, Dickon will not leave him, Tyrion pleads for the Wall or the cells, and Drogon burns them both | the Blackwater Rush near the Roseroad | Daenerys, Tyrion, Randyll Tarly (dies), Dickon Tarly (dies) | GoT 7.05
+- 303-5-8 | Daenerys flies back to Dragonstone; Drogon lets Jon stroke his snout; she asks of the knife in his heart and he says Davos exaggerates | Dragonstone | Daenerys, Jon, Drogon | GoT 7.05
+- 303-5-9 | Jorah lands on Dragonstone cured; Daenerys hugs him and takes him back; he tells Jon he served under Jeor | Dragonstone | Jorah, Daenerys, Jon | GoT 7.05
+- 303-5-9 | Jaime reaches the Red Keep and tells Cersei the war is lost to the dragon and the Dothraki and that Olenna killed Joffrey; Cersei will fight to the last | King's Landing | Jaime, Cersei, Qyburn | GoT 7.05
+- 303-5-11 | Word of the burned Tarlys reaches Oldtown; the archmaesters hold it from Sam | Oldtown | Ebrose | GoT 7.05
+- 303-5-12 | Tyrion and his men see the surviving Lannister soldiers marched to the Dothraki camp as Daenerys's prisoners | the Crownlands | Tyrion, Qhono | —
+- 303-5-14 | Word of Randyll's and Dickon's deaths reaches Horn Hill; Melessa and Talla Tarly go into mourning | Horn Hill | Melessa Tarly, Talla Tarly | —
+- 303-5-18 | The Dothraki hold the Roseroad and the Blackwater crossings; King's Landing's food comes now only by sea | the Crownlands | the Dothraki | —
+- 303-5-20 | Euron's fleet anchors in Blackwater Bay again | Blackwater Bay | Euron | —
+- 303-5-24 | The Unsullied reach the Crownlands and camp beside the Dothraki | the Crownlands | Grey Worm, Qhono | —
+- 303-5-25 | Tyrion talks Daenerys out of flying against the Red Keep while the city's people stand beneath it | Dragonstone | Tyrion, Daenerys, Varys | —
+- 303-5-28 | The first loads of dragonglass go north from Dragonstone in a Manderly ship | Dragonstone | Jon, Davos | —
+
+## 303 AC, Sixth Moon
+- 303-6-2 | Cersei takes the lords of the Crownlands and Stormlands into her pay with Iron Bank gold | King's Landing | Cersei, Qyburn | —
+- 303-6-5 | Sansa's granaries rise in the winter town; Arya trains in the yard at dawn | Winterfell | Sansa, Arya | —
+- 303-6-8 | Qyburn's envoys sail for Volantis to treat with the Golden Company | King's Landing | Qyburn | —
+- 303-6-10 | Littlefinger begins to watch Arya, who watches him back | Winterfell | Littlefinger, Arya | GoT 7.05
+- 303-6-12 | The free folk at Eastwatch take the Hound, Beric and Thoros as they come over the hills toward the Wall and lock them in the ice cells | Eastwatch-by-the-Sea | Tormund, the Hound, Beric, Thoros | GoT 7.05
+- 303-6-15 | Yara lies chained aboard the Silence in Blackwater Bay; Ellaria, starving, watches Tyene's body in the black cells | King's Landing | Yara, Ellaria | —
+- 303-6-18 | In the council chamber Glover and Royce say a king belongs in the North and hint that Sansa should rule; she answers that Jon is king and she his regent; afterward Arya tells her she should have cut them off, and that she wants the North for herself | Winterfell | Sansa, Arya, Robett Glover, Yohn Royce | GoT 7.05
+- 303-6-18 | The dead come against the North Grove in their thousands; Elsera's bound warriors and Josera's bear hold the palisade until it burns; Gared Tuttle dies holding the Grove's gate, with Elsera, Josera and Sylvi; the Grove falls | the North Grove | Gared Tuttle (dies), Elsera Snow (dies), Josera Snow (dies), Sylvi (dies) | —
+- 303-6-19 | At Ironrath's heart tree Talia sees the Grove burn and Gared fall in its gate, and tells Asher he is dead | Ironrath | Talia Forrester, Asher Forrester | —
+- 303-6-24 | In the godswood Bran rides a flock of ravens over the Wall and sees the dead marching on Eastwatch until the Night King looks up at him; Wolkan sends warnings to the Citadel and to Dragonstone | Winterfell | Bran, Wolkan, the Night King | GoT 7.05
+- 303-6-28 | Bread in King's Landing doubles in price with the Roseroad shut | King's Landing | — | —

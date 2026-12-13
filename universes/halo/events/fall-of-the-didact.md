@@ -1,0 +1,8 @@
+# The Next 72 Hours: the Didact's end
+type: event | src: canon | last: s0000 | tags: installation-03, composers-forge, didact, blue-team, black-team, static-carillon, escalation, 2557
+one-line: The Didact survives New Phoenix, kills Black Team, and is composed at the Composer's Forge by John-117, Blue Team and a monitor
+
+date: 2557-7-25 to 2557-7-28 (canon: Halo: Escalation 8–10)   where: Installation 03's desert and control room; the Composer's Abyss; the Composer's Forge, a Forerunner city world reached by portal; HIGHCOM, Earth   who: John-117; Blue Team (Fred-104, Kelly-087, Linda-058); Black Team (Margaret-053, Roma-143, Otto-031, Victor-101, all die); the Ur-Didact; 859 Static Carillon; Fleet Admiral Hood; the UNSC Security Council
+outcome: The Didact is composed when the ring's control-room plate is dropped on the Forge; his essence wakes in the Domain (Halo: Epitaph). Static Carillon takes Installation 03 away for repair. John calls the Didact "contained" and leads Blue Team back to work without leave.
+structure: 7-25 the Didact lands on Gamma Halo with Mantle's Approach's debris and kills Black Team and the science camp; Static Carillon, searching for the ring's silent monitor, agrees to take him to the Forge. Hood sends John to advise Blue Team. 7-26 the Spartans find the dead, kill Knights, descend the Composer's Abyss and pass the portal; the Didact springs new Knights among six Composers. Angered by the broken bargain, the monitor helps the Spartans back; the Didact beats them, John stabs his eye, the monitor teleports him to the control room. John follows, disables the safeties, and the plate falls onto the Forge. 7-28 Hood's debrief.
+refs: Halo: Escalation 8, 9, 10; Halo: Epitaph; Halopedia New_Phoenix_Incident

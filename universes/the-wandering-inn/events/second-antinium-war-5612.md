@@ -1,0 +1,15 @@
+# Second Antinium War
+type: event | src: canon | last: s0000 | tags: izril, antinium, goblin-king, az-kerash, drakes, humans, five-families, war
+one-line: a Drake strike on a Hive, the Goblin King's landing and the Necromancer's siege of Liscor in one summer and autumn
+
+date: 5612-5-6 to 5612-11-15 (Antinium Wars Pt. 3–5)   where: southern Izril and the Hivelands; Cape Heathshell and First Landing; the High Passes; Liscor; the Plains of Saltes; the Bloodfields   who: Antinium: Grand Queen, Klbkch, Xrn, Wrymvr; Drakes: Zel Shivertail, High Command; Goblins: Velan the Kind, Tallis, Greydath, Murmar; Az'kerash; Humans: Magnolia, Tyrion, the Five Families; Niers Astoragon; Terandria, Baleros, Rhir, Chandrar, Wistram; Elia Arcsinger
+outcome: Velan and every Lord but Greydath dead; Az'kerash torn in half, secretly alive; a Drake–Antinium peace and the Free Hive in Liscor; the north's landed class gutted; the southern Assassin's Guild broken.
+structure: Background: Velan crowned in Baleros (velan-becomes-goblin-king-5612.md); Az'kerash's Desonis raid (az-kerash-in-desonis-5611.md). South: 5-6 Jessal Highlands opens the Drake war (battle-of-jessal-highlands-5612.md); the War of Sighs (war-of-sighs-5612.md); 7-10 Liscor besieged (necromancers-siege-of-liscor-5612.md, liscor-relief-and-the-three-generals-5612.md); Tallis in the south (tallis-against-the-antinium-5612.md); Velan kills a Queen (velan-kills-an-antinium-queen-5612.md); 10-10 the Antinium relieve Liscor (fall-of-the-necromancer-at-liscor-5612.md); the Peace at Liscor (peace-at-liscor-5612.md). North: the crossing (goblin-kings-crossing-5612.md); 5-20 the landing and the rout of El and Terland (landing-at-cape-heathshell-5612.md, northern-izril-spring-5612.md); Az'kerash marches south (az-kerash-lands-in-izril-5612.md); 6-5 First Landing (siege-of-first-landing-5612.md, sacrifice-of-roses-5612.md, crown-of-flowers-5612.md); 7-12 Velan's eight days (velans-eight-days-in-the-high-passes-5612.md); Niers at Saltes (plains-of-saltes-5612.md); summer's end, the foreign landings (terandrian-landing-5612.md). End: the hunt for the Lords; Tallis falls (fall-of-tallis-the-stormbreaker-5612.md); 11-12 to 11-15 the last battle (battle-of-the-blood-fields-5612.md). After: the surviving nobles rise high in level and land; fleeing Goblins hunted everywhere; Krsysl begins his biased history six months on.
+refs: Interlude – The Antinium Wars Pt. 3–5; Interlude – Niers; ch. 2.41, 3.26 G, 4.16, 5.09 E, 5.50 G, 5.51 G, 8.06 RT; wiki Second_Antinium_War
+
+Dossier:
+- second-antinium-war-5612/forces.md — every side, its kinds of soldier, strength and leaders
+- second-antinium-war-5612/southern-front.md — the Drake–Antinium war, 5-6 to 10-15, with Tallis and the Necromancer
+- second-antinium-war-5612/northern-front.md — Velan's war on the Human north to the autumn stalemate
+- second-antinium-war-5612/hunt-for-the-lords.md — the hunt for the Goblin Lords, 10-15 to 11-15
+- second-antinium-war-5612/aftermath.md — the dead, the peace, the hunted Goblins, the gutted north, the books

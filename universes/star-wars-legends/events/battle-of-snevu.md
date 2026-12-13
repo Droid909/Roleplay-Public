@@ -1,0 +1,8 @@
+# Battle of Snevu
+type: event | src: canon | last: s0000 | tags: swarm-war, snevu, iesei, killiks, chiss, jaina-solo, jagged-fel, admiral-ackbar
+one-line: The Chiss strike the Iesei nest on a desert world; UnuThul arrives in the captured Ackbar and the Chiss parasite bomb is blown up unproven
+
+date: 36-7-14   where: Snevu, a desert world of the Iesei nest in the Unknown Regions, grid H-7   who: the Iesei; the Joiner Jedi called the Protectors (Jacen, Jaina, Zekk, Tesar, Tahiri, Lowbacca); a Chiss strike force with an assault cruiser; Jagged Fel flying the dropship; UnuThul in the Admiral Ackbar
+outcome: Chiss beaten off; the Iesei nest nearly destroyed; the parasite bomb vaped, leaving its threat a bluff no one could test; the Jedi split 36-7-15, Jaina and Zekk to Tenupe with UnuThul, the rest to Ossus
+structure: The Jedi came to the Iesei on Snevu 36-6-18, after Thrago (36-6-15), and fought for the Killiks about a month. The Chiss came out of hyperspace and bombarded; the StealthXs emptied the nest's arsenal, killing several capital ships. Luke's call to Ossus reached the Jedi mid-fight; Jacen wanted to leave. Just after, a hastily built parasite bomb fell and failed to go off, and the Chiss sent a dropship with vape charges to destroy it before the Killiks could study it. UnuThul arrived with the Ackbar, drove off the cruiser and asked them to learn the bomb's truth. The Chiss team would not surrender; Jaina took the arm of the man with the trigger; Jacen lifted the crashed dropship, found Jag, and pretended to help him while making sure the charges blew (canon: The Swarm War).
+refs: The Swarm War; fandom Battle_of_Snevu, Iesei

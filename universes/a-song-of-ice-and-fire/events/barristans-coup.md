@@ -1,0 +1,12 @@
+# Barristan's coup
+type: event | src: canon | last: s0000 | tags: event, meereen, great-pyramid, barristan-selmy, hizdahr-zo-loraq, skahaz-mo-kandaq, brazen-beasts, khrazz, kingbreaker, queen's-hand
+one-line: With the queen gone on Drogon, Barristan Selmy arrests King Hizdahr in his bedchamber, kills the pit fighter Khrazz, and rules Meereen as Daenerys's Hand
+
+date: 304-9-16 to 304-10-19   where: the Great Pyramid of Meereen   who: Barristan Selmy; Skahaz mo Kandaq (the Shavepate) and the Brazen Beasts; Hizdahr zo Loraq; Khrazz; Reznak mo Reznak; Grey Worm; Galazza Galare; Marselen and Symon Stripeback
+outcome: Hizdahr is held in the pyramid and Reznak with him; Khrazz is dead; Barristan sits a council in the queen's name; the Yunkai demand their king and are refused (ADWD The Kingbreaker; ADWD The Queen's Hand).
+structure: Drogon carried Daenerys away from Daznak's Pit on 304-9-12, and Hizdahr, who had pressed the poisoned locusts on her, ruled alone. On 304-9-16 the Yunkish lords demanded that he kill the queen's dragons, as Drogon had killed Meereenese, and he agreed in council to have the two chained dragons killed (ADWD The Discarded Knight).
+On 304-9-23 Skahaz came to Barristan masked and swore that Hizdahr was the Harpy. Barristan would not murder a king, but agreed they would take him before he killed the dragons (ADWD The Discarded Knight).
+On the night of 304-10-14 Barristan went to Hizdahr's bedchamber and arrested him. The pit fighter Khrazz fought for the king, and Barristan killed him. The Brazen Beasts and the freedmen took the Great Pyramid, and Reznak was held (ADWD The Kingbreaker). The same night Quentyn Martell went down into the dragon pit and loosed Rhaegal and Viserion on the city (see Quentyn's dragon).
+On 304-10-15 Barristan took up rule in the queen's name as her Hand, with a council of Skahaz, Grey Worm, the Green Grace and the freedmen captains Marselen and Symon Stripeback (ADWD The Queen's Hand). On 304-10-19 the Yunkish lords demanded King Hizdahr's release; Barristan refused and asked for the queen's hostages back.
+aftermath: Barristan held Meereen through the plague and the winter siege, won the Second Sons back through Tyrion, and broke the siege at the Battle of Fire (305-1-15). Daenerys came back with the khalasars in 305-4 and had the marriage set aside.
+refs: ADWD The Discarded Knight; ADWD The Kingbreaker; ADWD The Queen's Hand

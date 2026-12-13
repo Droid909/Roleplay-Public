@@ -1,0 +1,8 @@
+# Timeline — Star Wars Legends: the Clone Wars (22–19 BBY)
+type: timeline | src: canon | last: s0000 | tags: star-wars-legends, clone-wars, timeline
+
+Anchor: see timeline.md (years from the Battle of Yavin, 0-3-29; GrS stamps converted by the rule in calendar.json). Covers 22 BBY Month 2 day 27 (-22-3-27) to 19 BBY Month 4 day 30 (-19-5-30): the Separatist Crisis vote, the First Battle of Geonosis (-22-5-28), the three years of war in The Clone Wars order (src `TCW s.ee`), and the week of Order 66 (-19-5-29 to -19-5-30). The lines are split by year:
+- timeline_clone-wars_22.md — 22 BBY (year hub; parts _22_3-6, _22_7-10, _22_11-14): Military Creation Act, Geonosis -22-5-28, Muunilinst, Hypori, Praesitlyn, Christophsis and Teth (the film), Malevolence, Qiilura (Hard Contact), Ryloth -22-11-12, Shatterpoint, Ord Cestus, JanFathal; TCW 1.01–2.04, 2.15–2.19
+- timeline_clone-wars_21.md — 21 BBY: Second Geonosis -21-2-8, Saleucami, the Mandalore plot, Boba Fett's revenge, Lanteeb, Triple Zero, Second Kamino -21-6-29, Jabiim -21-7-1 to -21-8-4, Rattatak and Aargonar, True Colors, Null, Zaadja; TCW 2.05–2.14, 2.20–3.07
+- timeline_clone-wars_20.md — 20 BBY (year hub; parts _20_1-4, _20_5-8, _20_9-14): Senate hostage crisis, Nightsisters and Savage Opress, Mortis, the Citadel, Durge's Lance, Mon Cala, Umbara -20-5-35, Zygerria, Maul's return, Onderon, Sundari falls -20-10-27, Temple bombing, Fives, Vjun; TCW 1.22, 3.08–6.13
+- timeline_clone-wars_19.md — 19 BBY Months 1–4: Outer Rim Sieges, Anaxes, Tano in Level 1313, Cato Neimoidia, Siege of Mandalore, Battle of Coruscant -19-5-27, Order 66 -19-5-29, the Empire -19-5-30; TCW 7.01–7.12

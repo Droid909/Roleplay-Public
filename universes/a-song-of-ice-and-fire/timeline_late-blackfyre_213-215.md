@@ -1,0 +1,166 @@
+# Timeline — Game of Thrones: Bloodraven's rule, Dunk and Egg in the North and on the road (213–215 AC)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, blackfyre, bloodraven, aerys-i, maekar, dunk-and-egg, golden-company, timeline
+Anchor: see timeline.md (years AC, Y-M-D). Covers 213-1 to 215-12: King Aerys I among his books while Lord Brynden Rivers, Bloodraven, rules as Hand; the Whitewalls reckoning; Dunk and Egg with Lord Beron Stark against the ironmen and back south on the hedge roads; Dagon Greyjoy's raids; Aemon's chain; Rhaegel's death (215). 213 is week by week. Every moon has at least two dated events besides the State lines, most weeks one; State lines at moons 1, 4, 7 and 10. The era opens in timeline_blackfyre.md (196); shared ground in systems/targaryen-age.md.
+Before: timeline_dunk-and-egg_211-212.md (211 to 212). After: timeline_late-blackfyre_216-219.md (216 to 219).
+Sides: the crown (Aerys I, Bloodraven, Maekar and his sons, the Raven's Teeth) against the Blackfyre exiles (Bittersteel, Haegon and Daemon III, the Golden Company in Essos) and their friends in the Reach and the Riverlands.
+Seasons: summer to 214-6; autumn 214-7 onward.
+Travel used: King's Landing to Winterfell 6 weeks a-horse; King's Landing to Whitewalls 8 days; King's Landing to Summerhall 12 days; King's Landing to Eastwatch 15 days by sea; Tyrosh to the stormland coast 12 days by sail; a host makes 15 miles a day.
+Format: `- Y-M-D | event | where | who | src`
+
+## 213 AC: the reckoning after Whitewalls
+- 213-1-1 | State, King's Landing: King Aerys I, 41, lives in his books and his maps of the stars; Queen Aelinor Penrose, childless; Lord Brynden Rivers, Bloodraven, 38, Hand, rules in his name; the pretender taken at Whitewalls lies in a Red Keep tower | the Red Keep | Aerys I, Aelinor Penrose, Bloodraven | TWOIAF
+- 213-1-1 | State, the Reach and the Marches: Prince Maekar, 38, sulks at Summerhall and hates Bloodraven's power; Aerion Brightflame still in Lys; Gareth Peake's head gone at Whitewalls, his son Lord Gareth Peake holds Starpike with its lands shorn | Summerhall; Starpike | Maekar, Aerion, Gareth Peake | —
+- 213-1-1 | State, the Riverlands: Whitewalls pulled down and salted; House Butterwell landless, House Frey fined; Raven's Teeth posted at the fords | the Riverlands | Ambrose Butterwell | —
+- 213-1-1 | State, the West and the North: Dagon Greyjoy, Lord Reaper of Pyke, reaves the western coast each season; Lord Beron Stark gathers swords to drive the ironmen from the Stony Shore; Dunk and Egg winter at Winterfell in his service | Pyke; Winterfell | Dagon Greyjoy, Beron Stark, Dunk, Egg | TWOIAF
+- 213-1-1 | State, the exiles: Bittersteel's new Golden Company, some five hundred knights and their men, winters in Tyrosh and sells its swords in the Disputed Lands | Tyrosh | Bittersteel | TWOIAF
+- 213-1-8 | Bloodraven's court sits in the Red Keep on the last Whitewalls plotters; three knights lose their lands, two go to the Wall | King's Landing | Bloodraven | —
+- 213-1-15 | Lord Gareth Peake, Gormon's son, buys Starpike's pardon with gold and sends his son to court as hostage; Bloodraven lets the house live and watches it | King's Landing | Gareth Peake, Bloodraven | —
+- 213-1-22 | Ser Maynard Plumm, the stooped hedge knight of Whitewalls, is seen on the Kingsroad riding south with a moonstone brooch at his throat; he goes where Bloodraven's eyes are needed | the Kingsroad | Maynard Plumm | —
+- 213-1-29 | At Winterfell Dunk spars daily with Lord Beron's sons in the snowy yard; Egg reads the old library's histories of the Kings of Winter | Winterfell | Dunk, Egg, Beron Stark | —
+- 213-2-5 | King Aerys sends to Oldtown for books on the stars of the far east and does not attend his own council; Bloodraven sits in the Hand's chair alone | King's Landing | Aerys I, Bloodraven | —
+- 213-2-12 | Dunk and Egg ride with Stark men to hunt a wildling band come over the Wall into the Gift | the Gift | Dunk, Egg | —
+- 213-2-19 | Lady Shiera Seastar, Bloodraven's half-sister and lover, gives a feast in her chambers in the Red Keep; courtiers whisper of sorcery in her mirrors | King's Landing | Shiera Seastar, Bloodraven | —
+- 213-2-26 | Ironborn longships burn fishing villages on Bear Island's coast; Beron Stark calls his bannermen to White Harbor | the Stony Shore | Dagon Greyjoy, Beron Stark | TWOIAF
+- 213-3-5 | Lord Beron musters at Winterfell for a spring campaign against the ironmen; Dunk is given a Stark warhorse | Winterfell | Beron Stark, Dunk, Egg | —
+- 213-3-12 | Bloodraven's whisperers bring word of Golden Company agents buying horses in Pentos; he doubles the watch on Blackwater Bay | King's Landing | Bloodraven | —
+- 213-3-19 | Beron's host marches west from Winterfell for the Stony Shore with Dunk and Egg in its van | the Wolfswood | Beron Stark, Dunk, Egg | —
+- 213-3-26 | Prince Maekar refuses a summons to court and holds a tourney at Summerhall instead; his eldest, Daeron the Drunken, falls from his horse before the first tilt | Summerhall | Maekar, Daeron the Drunken | —
+- 213-4-1 | State, King's Landing: spring planting in the Crownlands under a hot summer sun; Bloodraven's spies sit in every brothel and cookshop; the smallfolk say the Hand has a thousand eyes and one | King's Landing | Bloodraven | TWOIAF
+- 213-4-1 | State, the Reach and the Marches: Maekar's tourney season; Lord Gareth Peake quiet at Starpike; the Fossoways and the Osgreys feud in the Reach in small ways | the Reach | Maekar, Gareth Peake | —
+- 213-4-1 | State, the North: Beron Stark on the Stony Shore with some 4,000 men; Dunk and Egg with him | the Stony Shore | Beron Stark, Dunk, Egg | —
+- 213-4-1 | State, the exiles: Bittersteel's company fights for Myr against Tyrosh in the Disputed Lands; Daemon I's sons Haegon and Aenys ride with it | the Disputed Lands | Bittersteel, Haegon Blackfyre, Aenys Blackfyre | TWOIAF
+- 213-4-9 | Dunk holds a ford on the Stony Shore against an ironborn landing party; Egg carries his spare lances | the Stony Shore | Dunk, Egg | —
+- 213-4-16 | Beron Stark's host and ironborn raiders meet on the Stony Shore; the ironmen are driven to their ships, but Lord Beron takes a spear in the side | the Stony Shore | Beron Stark, Dagon Greyjoy, Dunk | TWOIAF
+- 213-4-23 | Dunk and Egg ride beside Lord Beron's litter on the long road back east | the Wolfswood | Dunk, Egg, Beron Stark | —
+- 213-4-30 | Aerion Brightflame writes from Lys asking leave to return; Maekar refuses | Summerhall | Aerion, Maekar | —
+- 213-5-7 | Lord Beron is carried home to Winterfell on a litter, his wound gone bad | Winterfell | Beron Stark | TWOIAF
+- 213-5-14 | Bloodraven sends three royal galleys to guard the Sunset Sea coast against Dagon's raids; Lannisport complains they come too late | the West | Bloodraven | —
+- 213-5-21 | Lady Lorra Royce, Beron's wife, asks Dunk to stay as a sworn sword through the summer; Dunk agrees | Winterfell | Dunk, Egg, Lorra Royce | —
+- 213-5-28 | Aemon, 15, Maekar's third son, forges his iron and silver links at the Citadel | Oldtown | Aemon | —
+- 213-6-4 | A Tyroshi galley taken off Tarth carries letters in a Blackfyre cipher; Bloodraven reads them in the dark of his chambers and says nothing to the king | King's Landing | Bloodraven | —
+- 213-6-11 | Midsummer feast at Winterfell; Beron's sons Donnor and Willam and his daughters crowd the hall; Lord Beron cannot rise from his bed | Winterfell | Donnor Stark, Lorra Royce, Dunk, Egg | —
+- 213-6-18 | Tourney at Maidenpool; Ser Lyonel Baratheon, the Laughing Storm, wins the lists | Maidenpool | Lyonel Baratheon | —
+- 213-6-25 | The Hand's men take a Peake household knight at Bitterbridge buying swords; he hangs | Bitterbridge | Bloodraven, Gareth Peake | —
+- 213-7-1 | State, King's Landing: high summer heat; the court thin, the king in his library; Bloodraven holds the realm with spies, gold and the Raven's Teeth | King's Landing | Aerys I, Bloodraven | —
+- 213-7-1 | State, the North: Lord Beron dying; Winterfell's widows and daughters circle the heir Donnor; ironmen gone from the coast for the season | Winterfell | Beron Stark, Donnor Stark | —
+- 213-7-1 | State, the Riverlands and the Reach: a good harvest coming after the drought years; Butterwell's old lands go to Freys and Bloodraven's friends | the Riverlands | — | —
+- 213-7-1 | State, the exiles: the Golden Company wins a skirmish for Myr and Bittersteel's name grows across the Free Cities | the Disputed Lands | Bittersteel | —
+- 213-7-9 | Lord Beron Stark dies of his wound in the great hall at Winterfell; his eldest son Donnor is Lord of Winterfell | Winterfell | Beron Stark, Donnor Stark | TWOIAF
+- 213-7-16 | Beron's widow and his kinswomen quarrel over Winterfell's stewardship and the younger sons' portions; Dunk keeps the peace in the hall with his size and Egg reads them the old laws | Winterfell | Lorra Royce, Dunk, Egg | —
+- 213-7-23 | Bloodraven sends a raven north with condolences and a warning that the crown watches the North's quarrels | Winterfell | Bloodraven, Donnor Stark | —
+- 213-7-30 | Shiera Seastar quarrels with Bloodraven before the whole court and sails for Driftmark; she is back within the moon | King's Landing | Shiera Seastar, Bloodraven | —
+- 213-8-6 | Donnor Stark settles his brothers' portions and the widows' dowers at a sitting of his bannermen; the quarrel ends | Winterfell | Donnor Stark | —
+- 213-8-13 | Dunk and Egg leave Winterfell south with a gift of northern horses and furs | Winterfell | Dunk, Egg | —
+- 213-8-20 | Aerys I opens the Red Keep library to Citadel scholars and spends the moon arguing prophecies of dragons with them | King's Landing | Aerys I | —
+- 213-8-27 | Lord Gareth Peake's younger brother goes to Tyrosh to trade; Bloodraven marks it | Starpike | Gareth Peake | —
+- 213-9-3 | Harvest across the Reach; grain flows to Oldtown and King's Landing; bread is cheap for the first time in three years | the Reach | — | —
+- 213-9-10 | Dunk and Egg come down through the Neck as the first autumn storms hit the Bite | the Neck | Dunk, Egg | —
+- 213-9-17 | Daeron the Drunken is sent to King's Landing by his father to learn the council; he spends his nights in the Street of Silk | King's Landing | Daeron the Drunken | —
+- 213-9-24 | Bloodraven's Raven's Teeth hunt down a band of Whitewalls knights turned outlaw in the Kingswood | the Kingswood | Bloodraven | —
+- 213-10-1 | State, King's Landing: harvest in; the court gossips of Daeron's drinking and the king's dreams; Bloodraven's rule unbroken | King's Landing | Bloodraven, Daeron the Drunken | —
+- 213-10-1 | State, the North: Lord Donnor Stark holds Winterfell; his mother rules the household; the ironmen gone for the winter seas | Winterfell | Donnor Stark | —
+- 213-10-1 | State, the Riverlands: Dunk and Egg ride the river roads doing hedge work; the Blackwoods and Brackens fight over a mill | the Riverlands | Dunk, Egg | —
+- 213-10-1 | State, the exiles: the Golden Company winters in Tyrosh; Haegon Blackfyre, a grown man, sits at Bittersteel's right hand | Tyrosh | Bittersteel, Haegon Blackfyre | TWOIAF
+- 213-10-8 | Dunk and Egg take service a moon with Lord Blackwood of Raventree Hall against Bracken raiders; Egg meets Lord Blackwood's daughter Betha, a girl of twelve | Raventree Hall | Dunk, Egg, Betha Blackwood | —
+- 213-10-15 | The Blackwood–Bracken mill fight ends in a truce sworn before Lord Tully's knights | the Riverlands | — | —
+- 213-10-22 | Aerion Brightflame's allowance from Summerhall is cut; Lysene creditors chase him across the island | Lys | Aerion | —
+- 213-10-29 | Bloodraven names new Raven's Teeth captains and sends archers to Starfall, Bitterbridge and Stoney Sept | King's Landing | Bloodraven | —
+- 213-11-5 | Dunk and Egg ride south for Summerhall at Maekar's summons for the year's end | the Riverlands | Dunk, Egg | —
+- 213-11-12 | Ironborn longships take a Lannisport merchant cog off the Crakehall coast | the West | Dagon Greyjoy | —
+- 213-11-19 | Queen Aelinor makes a pilgrimage to the Great Sept of Baelor and prays for a child | King's Landing | Aelinor Penrose | —
+- 213-11-26 | Maekar receives Dunk and Egg at Summerhall; Egg tells of the Wall; his father lets him go on another year | Summerhall | Maekar, Dunk, Egg | —
+- 213-12-3 | Bloodraven's council lowers the tax on Oldtown wine; the Hightowers send thanks | King's Landing | Bloodraven | —
+- 213-12-10 | Winter feast at Summerhall; Daeron comes home drunk; Maekar strikes him before the hall | Summerhall | Maekar, Daeron the Drunken | —
+- 213-12-17 | The Golden Company signs a Tyroshi contract for the coming year | Tyrosh | Bittersteel | —
+- 213-12-24 | Dunk and Egg ride from Summerhall for the Reach with the new year | Summerhall | Dunk, Egg | —
+
+## 214 AC
+- 214-1-1 | State, King's Landing: Aerys I among his scrolls; Bloodraven, Hand; Shiera Seastar beside him at feasts; Daeron the Drunken sits the council in name and sleeps in the Street of Silk | King's Landing | Aerys I, Bloodraven, Shiera Seastar, Daeron the Drunken | —
+- 214-1-1 | State, the Reach and the Marches: Dunk and Egg ride hedge circuits on the Mander; Gareth Peake's son a hostage at court; Highgarden plans a spring tourney | the Reach | Dunk, Egg, Gareth Peake | —
+- 214-1-1 | State, the West: Dagon Greyjoy's longships wintering on Pyke, refitting for spring; Lannisport fishermen keep to harbour | Pyke | Dagon Greyjoy | —
+- 214-1-1 | State, the exiles: the Golden Company fights for Tyrosh in the Disputed Lands; Bittersteel drills Daemon I's surviving sons and grandsons in the company's camps | the Disputed Lands | Bittersteel, Haegon Blackfyre | TWOIAF
+- 214-1-9 | Dunk and Egg ride the Mander's hedge circuits in winter rain; Egg sells the ram they win to pay a farrier | the Reach | Dunk, Egg | —
+- 214-1-23 | Bloodraven's council lowers the salt tax on the Westerlands coast to steady lords burned by the ironmen | the Red Keep | Bloodraven | —
+- 214-1-30 | Shiera Seastar's Lysene glassblowers make her a mirror the height of a man; the servants will not dust it | the Red Keep | Shiera Seastar | —
+- 214-2-6 | Aemon, sixteen, forges his last links at the Citadel; the archmaesters say he could be Grand Maester at forty | Oldtown | Aemon | —
+- 214-2-15 | Dunk wins a ram and a purse of stags at a hedge tourney at Bitterbridge; Egg haggles the ram for a new saddle | Bitterbridge | Dunk, Egg | —
+- 214-2-22 | Dagon Greyjoy's longships put out from Pyke early, ahead of the spring | Pyke | Dagon Greyjoy | —
+- 214-3-3 | Dunk and Egg ride from Bitterbridge to Cider Hall; Raymun Fossoway, a knight now, feasts them and gives Dunk back his old horse Sweetfoot's foal | Cider Hall | Dunk, Egg, Raymun Fossoway | —
+- 214-3-10 | Ironborn reavers burn Faircastle's harbour on Fair Isle; Lord Farman begs Lannisport for ships | Fair Isle | Dagon Greyjoy | —
+- 214-3-24 | Lord Farman of Fair Isle sails to Lannisport to beg Lord Lannister's ships; he is fed and refused | Lannisport | — | —
+- 214-4-1 | State, King's Landing: Bloodraven buys Myrish galleys for the royal fleet; the court mutters that the Hand spends gold on spies and ships while the king spends it on books | King's Landing | Bloodraven | —
+- 214-4-1 | State, the Reach: last summer planting, the fields green to the Mander; knights gather for Highgarden's lists | the Reach | — | —
+- 214-4-1 | State, the West: ironmen strike the Westerlands coast from Kayce to the Crakehall shore | the West | Dagon Greyjoy | —
+- 214-4-1 | State, the exiles: Bittersteel courts Lysene bankers for ships and is put off | Lys | Bittersteel | —
+- 214-4-14 | Prince Rhaegel keeps his twins' fifteenth name day in the Red Keep; Aelor and Aelora dance only with each other | the Red Keep | Rhaegel, Aelor, Aelora | —
+- 214-4-28 | Haegon Blackfyre, twenty, leads the Golden Company's horse for the first time and wins a field in the Disputed Lands | the Disputed Lands | Haegon Blackfyre, Bittersteel | —
+- 214-5-6 | Dunk and Egg ride the Roseroad to Highgarden for the lists | the Roseroad | Dunk, Egg | —
+- 214-5-20 | Tourney at Highgarden; Dunk unhorses two Tyrell knights and loses to a Hightower in the third tilt | Highgarden | Dunk, Egg | —
+- 214-5-27 | After Highgarden Egg tells Dunk the name of every knight in the lists and the deeds of their grandfathers; Dunk sleeps through half of it | Highgarden | Dunk, Egg | —
+- 214-6-6 | Bloodraven's spies say Dagon Greyjoy's sons sail with him; the court laughs that the Hand's thousand eyes cannot see the sea | the Red Keep | Bloodraven, Dagon Greyjoy | —
+- 214-6-14 | Bloodraven sends a royal fleet under Lord Velaryon round Dorne to the Sunset Sea against Dagon | the West | Bloodraven | —
+- 214-6-28 | Daeron the Drunken's wife Kiera miscarries in the Red Keep; Daeron is in the Street of Silk that night | the Red Keep | Daeron the Drunken | —
+- 214-7-1 | State, the realm: the Citadel's white ravens declare autumn; lords count granaries | the realm | — | —
+- 214-7-1 | State, the West: the Velaryon fleet hunts ironborn off the Westerlands and finds only burnt villages | the West | — | —
+- 214-7-1 | State, the Reach: Dunk and Egg serve Lord Rowan at Goldengrove through the harvest | Goldengrove | Dunk, Egg | —
+- 214-7-1 | State, the exiles: the Golden Company wins a contract against Myr and winters rich | the Disputed Lands | Bittersteel | —
+- 214-7-12 | Dunk and Egg come to Goldengrove; Lord Rowan sets them to guard his harvest from Marcher bandits | Goldengrove | Dunk, Egg | —
+- 214-7-26 | Ironborn burn the fishing town of Kayce's outer harbour | Kayce | Dagon Greyjoy | —
+- 214-8-9 | Aemon, 16, takes his maester's vows at the Citadel and puts aside any claim to the throne; he is sent to serve at Dragonstone | Oldtown | Aemon | —
+- 214-8-23 | Aemon leaves Oldtown for Dragonstone by sea; Egg rides to the docks to see him off and they talk till the tide | Oldtown | Aemon, Egg | —
+- 214-8-30 | Dunk and Egg go back to Goldengrove's harvest; Egg reads Lord Rowan's library at night | Goldengrove | Dunk, Egg | —
+- 214-9-6 | Maekar writes to Bloodraven demanding Aerion's recall from Lys; Bloodraven answers that the king decides | Summerhall | Maekar, Bloodraven, Aerion | —
+- 214-9-22 | Dunk and Egg cross the Prince's Pass into Dorne and serve a moon at Wyl's foothills against outlaws | Dorne | Dunk, Egg | —
+- 214-9-29 | Bittersteel signs a Myrish contract; Haegon weds no one, to his mother's grief | Myr | Bittersteel, Haegon Blackfyre | —
+- 214-10-1 | State, King's Landing: autumn harvest in; the Velaryon fleet comes home empty-handed and the court says the Hand cannot stop the ironmen | King's Landing | Bloodraven | —
+- 214-10-1 | State, the Marches: Dunk and Egg ride north out of Dorne through the Boneway | the Marches | Dunk, Egg | —
+- 214-10-1 | State, the exiles: Golden Company in winter quarters at Tyrosh | Tyrosh | Bittersteel | —
+- 214-10-12 | Dunk and Egg ride north out of the Prince's Pass with a Dornish spear-maker's caravan | the Prince's Pass | Dunk, Egg | —
+- 214-10-26 | Lord Velaryon's fleet comes home from the Sunset Sea with one longship taken; the crew are hanged at Duskendale | Duskendale | — | —
+- 214-11-5 | Lord Gareth Peake's hostage son slips out of the Red Keep; he is caught on the Roseroad and brought back in chains | King's Landing | Gareth Peake, Bloodraven | —
+- 214-11-19 | Bloodraven sends ravens to the Westerlands lords: ships, not complaints | the Red Keep | Bloodraven | —
+- 214-11-26 | Dunk and Egg ride to Summerhall through autumn rain | the Marches | Dunk, Egg | —
+- 214-12-4 | Shiera Seastar gives a feast of masks; a lord's son is found stabbed in the godswood after it, and no one knows why | the Red Keep | Shiera Seastar | —
+- 214-12-18 | Dunk and Egg winter at Summerhall; Maekar watches Egg in the yard and says nothing kind and nothing cruel | Summerhall | Dunk, Egg, Maekar | —
+- 214-12-29 | Aerion writes from Lys that he is a dragon among sheep; Maekar burns the letter | Summerhall | Aerion, Maekar | —
+
+## 215 AC
+- 215-1-1 | State, King's Landing: Prince Rhaegel, Aerys's simple, gentle brother, is heir; his twins Aelor and Aelora at court; Bloodraven rules | King's Landing | Rhaegel, Aelor, Aelora, Bloodraven | TWOIAF
+- 215-1-1 | State, the Reach and the Marches: wet autumn; Maekar at Summerhall; Dunk and Egg there | Summerhall | Maekar, Dunk, Egg | —
+- 215-1-1 | State, the exiles: Bittersteel's company hires to Tyrosh against Myr | the Disputed Lands | Bittersteel | —
+- 215-1-8 | Dunk and Egg winter at Summerhall; Egg fights the master-at-arms with blunted steel and loses every bout | Summerhall | Dunk, Egg | —
+- 215-1-22 | Prince Rhaegel's household asks the king for a dowry for Aelora; Aerys signs without reading | the Red Keep | Rhaegel, Aerys I | —
+- 215-1-29 | The Golden Company takes Tyroshi coin against Myr; Bittersteel calls it the last contract before home | Tyrosh | Bittersteel | —
+- 215-2-14 | Prince Rhaegel chokes to death on a lamprey pie at a feast in the Red Keep; his son Aelor is the king's heir | King's Landing | Rhaegel, Aelor | TWOIAF
+- 215-2-21 | The court in black for Rhaegel; Aelor and Aelora sit together through the rites without a word | the Red Keep | Aelor, Aelora | —
+- 215-2-28 | Bloodraven names Aelor heir in the king's name and puts Raven's Teeth at his door | the Red Keep | Bloodraven, Aelor | —
+- 215-3-4 | Rhaegel's funeral; Maekar comes to court and quarrels with Bloodraven before the council over the Hand's hold on a boy heir | King's Landing | Maekar, Bloodraven, Aelor | —
+- 215-3-18 | Dunk and Egg ride from Summerhall to the Marches; Maekar gives Egg a new sword | the Marches | Dunk, Egg, Maekar | —
+- 215-3-29 | Dagon Greyjoy's sons raid the Arbor's outer isles | the Arbor | Dagon Greyjoy | —
+- 215-4-1 | State, King's Landing: Aelor heir; Bloodraven keeps the boy close | King's Landing | Aelor, Bloodraven | —
+- 215-4-1 | State, the Marches: autumn rains; Dunk and Egg on the Marcher roads | the Marches | Dunk, Egg | —
+- 215-4-1 | State, the West: ironmen raiding again; Lannisport builds its own ships | the West | Dagon Greyjoy | —
+- 215-4-12 | Dunk and Egg serve Lord Dondarrion at Blackhaven; Lady Dondarrion feeds Dunk twice his weight | Blackhaven | Dunk, Egg | —
+- 215-4-26 | Maekar's daughter Daella, sixteen, is betrothed to a Marcher lord's son | Summerhall | Daella, Maekar | —
+- 215-5-12 | Egg, 15, unhorses a Marcher knight in a melee at Blackhaven; Dunk writes to Maekar that the boy is ready to be trained to the lance | Blackhaven | Egg, Dunk | —
+- 215-5-26 | Lord Dondarrion knights two of his squires for the Blackhaven mêlée; Egg asks why not him and is told he is fifteen | Blackhaven | Egg | —
+- 215-6-6 | Dunk and Egg ride the Marches from Blackhaven to Harvest Hall; Lord Selmy hears them out over his ale | Harvest Hall | Dunk, Egg | —
+- 215-6-20 | Lord Lannister launches a fleet of his own from Lannisport and complains of the crown's neglect | Lannisport | — | —
+- 215-6-27 | Shiera Seastar is ill a moon; Bloodraven sits with her and lets the council wait | the Red Keep | Shiera Seastar, Bloodraven | —
+- 215-7-1 | State, the realm: autumn harvest thinner; bread up a third; the Golden Company quiet | the realm | — | —
+- 215-7-1 | State, the West: Lannister ships at sea hunting longships | the West | — | —
+- 215-7-10 | Dunk and Egg ride with Selmy knights against a Dornish raid in the Boneway | the Boneway | Dunk, Egg | —
+- 215-7-24 | The court hears that the ironmen have gone home from Kayce beaten; Aerys asks where Kayce is | the Red Keep | Aerys I | —
+- 215-8-15 | Lannister ships beat an ironborn squadron off Kayce; Dagon falls back to Pyke | Kayce | Dagon Greyjoy | —
+- 215-8-29 | Bloodraven sends a Raven's Teeth captain to Lannisport with a thousand dragons for its shipwrights | Lannisport | Bloodraven | —
+- 215-9-9 | Aelora asks the king to let her squire for Aelor; Aerys laughs, the only time the court hears him laugh that year | the Red Keep | Aelora, Aerys I | —
+- 215-9-16 | Dunk and Egg ride to Nightsong in the rain | the Marches | Dunk, Egg | —
+- 215-9-30 | Dunk and Egg serve Lord Caron of Nightsong against Dornish raiders in the Prince's Pass | Nightsong | Dunk, Egg | —
+- 215-10-1 | State, King's Landing: harvest in; the court whispers of Blackfyre letters | King's Landing | Bloodraven | —
+- 215-10-1 | State, the exiles: Haegon Blackfyre weds a Tyroshi archon's daughter; Bittersteel keeps the company in Tyrosh | Tyrosh | Haegon Blackfyre, Bittersteel | —
+- 215-10-14 | Bittersteel brings Haegon's bride to his tent; she is fourteen, and he gives her a Valyrian dagger | Tyrosh | Bittersteel, Haegon Blackfyre | —
+- 215-10-28 | Dunk and Egg leave Nightsong; Lord Caron gives Egg a Marcher harp, which he cannot play | Nightsong | Dunk, Egg | —
+- 215-11-11 | Bloodraven intercepts letters from Tyrosh to Starpike; he copies them, sends them on, and waits | King's Landing | Bloodraven, Gareth Peake | —
+- 215-11-25 | Donnor Stark sends the Night's Watch two hundred sheep and fifty men; the Watch asks for more men | Winterfell | Donnor Stark | —
+- 215-12-6 | Aemon writes to Egg from Dragonstone of the old dragon bones in its vaults | Dragonstone | Aemon, Egg | —
+- 215-12-21 | Year's end at Summerhall; Dunk and Egg winter there | Summerhall | Dunk, Egg | —

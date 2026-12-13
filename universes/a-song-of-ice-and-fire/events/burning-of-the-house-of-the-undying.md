@@ -1,0 +1,10 @@
+# The burning of the House of the Undying
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, essos, qarth, warlocks, prophecy, shade-of-evening, daenerys-targaryen, drogon, pyat-pree
+one-line: Daenerys walks the House of the Undying and sees visions of past and future; when the warlocks try to keep her, Drogon burns them and their palace
+
+date: 302-9-10 (canon: ACOK Daenerys IV)   where: the House of the Undying, a windowless palace of grey stone in Qarth   who: Daenerys Targaryen, Drogon; the warlock Pyat Pree; the Undying Ones; Jorah Mormont, waiting outside
+outcome: The Undying and their palace burn; the warlocks' power in Qarth is broken and Pyat Pree is her enemy. Daenerys leaves with the prophecies she will spend her life reading: three fires, three mounts, three treasons. Two days later she meets Arstan Whitebeard and Strong Belwas at the docks and sails for Pentos (canon: ACOK Daenerys IV, V).
+structure: Pyat Pree had invited Daenerys to the House of the Undying at Xaro's feast (302-5-20); Jorah and Quaithe both warned her against it. On 302-9-10 she drank the shade of evening, the warlocks' blue wine, and went in alone, with Drogon on her shoulder. Pyat led her through a maze of doors, telling her to go always to the right and up, and to take only the door on her right.
+Behind the doors she saw visions: a dead man at a feast table with a wolf's head; a blue flower in a chink of ice; Rhaegar with his wife and newborn son, saying the son was the prince that was promised and that the dragon has three heads; a burning city; the Iron Throne in a ruined hall under snow. The Undying, withered and blue-lipped, named her daughter of three and told her she would light three fires, ride three mounts and know three treasons, for blood, for gold and for love. They gathered to feed on her; she told Drogon to burn them, and he did. The House burned around them, and she came out of it with Pyat Pree screaming (canon: ACOK Daenerys IV).
+The treasons proved to be Mirri Maz Duur's for blood, Jorah's for gold, and Daario Naharis's for love (305-6).
+refs: canon: ACOK Daenerys III, IV, V; GoT 2.10

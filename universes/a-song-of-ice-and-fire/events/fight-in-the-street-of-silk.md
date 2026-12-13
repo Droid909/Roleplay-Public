@@ -1,0 +1,10 @@
+# The fight in the Street of Silk
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, kings-landing, street-of-silk, lannister, stark, jaime, ned
+one-line: Jaime Lannister and twenty guards stop Eddard Stark in the rain outside Chataya's brothel over Tyrion's arrest; Ned's men are killed and his leg is broken under his horse
+
+date: 301-7-22 (AGOT Eddard IX)   where: the street below Chataya's brothel in King's Landing, in rain   who: Eddard Stark, Jory Cassel, Heward, Wyl, Tregar; Jaime Lannister and about twenty Lannister guardsmen; Littlefinger, who slipped away
+outcome: Jory, Heward and Wyl are dead; Ned's leg is shattered; Jaime rides out of the city that night for Casterly Rock. On 301-7-25 Cersei demands Ned's punishment, Robert strikes her, gives Ned back the Hand's badge with orders to keep the peace between Stark and Lannister, and leaves to hunt (AGOT Eddard X).
+structure: That morning Robert had read at council of Daenerys's pregnancy and ordered her and her unborn child killed; the council agreed and offered a lordship to the man who did it, and Ned resigned the Handship. The night before, Yoren had brought word that Catelyn held Tyrion (AGOT Eddard VIII; Arya III).
+In the afternoon rain Littlefinger took Ned to Chataya's brothel to see Robert's newborn bastard Barra and her fifteen-year-old mother Mhaegen, another of the black-haired children. Riding back, Ned found the street blocked by Jaime and twenty Lannister guards, demanding his brother. Ned said the arrest was by his order. Jaime had Ned's men killed, saying he would not shame his house by killing the Hand himself, and rode off. Jory, Heward and Wyl died in the mud; Ned's horse fell on him and shattered his leg. Jaime left the city for Casterly Rock (AGOT Eddard IX).
+Ned lay in the poppy's sleep and dreamed of the tower of joy (301-7-24). The killing of the Hand's household and the arrest of Tyrion together brought Tywin's host into the Riverlands (AGOT Eddard X).
+refs: AGOT Eddard VIII, IX, X; AGOT Arya III

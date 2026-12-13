@@ -1,0 +1,8 @@
+# The flying car and the Whomping Willow
+type: event | src: canon | last: s0000 | tags: year-two, ford-anglia, whomping-willow, dobby, ron, harry
+one-line: shut out of Platform Nine and Three-Quarters, Harry and Ron fly Arthur's enchanted car to Hogwarts and crash it into the Whomping Willow
+
+date: 1992-9-1 (canon: CoS 5)   where: King's Cross; the skies over England following the Express; the Whomping Willow, Hogwarts grounds   who: Harry Potter, Ron Weasley, Dobby (unseen), Severus Snape, Minerva McGonagall, Albus Dumbledore; Muggles who see the car
+outcome: Ron's wand snapped; the car goes wild in the Forbidden Forest; both boys get a detention and Arthur faces an inquiry at work; Ginny's Sorting is missed.
+structure: The Weasleys run late; the barrier to the platform, sealed by Dobby, turns solid as Harry and Ron push their trolleys at it, and the train leaves without them. Ron takes his father's Ford Anglia, enchanted to fly and with an Invisibility Booster, and they follow the Express north by the line. The Booster fails and Muggles see them; hours later, low over the lake, the engine dies and they come down into the Whomping Willow, which beats the car and snaps Ron's wand. The car throws them and their trunks out and drives off into the Forest. Snape catches them looking in at the Sorting feast, the Evening Prophet already reporting a flying Ford Anglia, and hopes for their expulsion; McGonagall and Dumbledore spare them, and McGonagall sets each a detention. Gryffindor cheer them anyway. Molly sends Ron a Howler next morning (canon: CoS 5-6).
+refs: CoS 5-6, 15; places kings-cross, hogwarts-grounds; timeline_1992-93

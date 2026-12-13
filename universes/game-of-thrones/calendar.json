@@ -1,0 +1,65 @@
+{
+  "name": "Years After Conquest (AC), counted in moons",
+  "months": [
+    {
+      "name": "First Moon",
+      "days": 31
+    },
+    {
+      "name": "Second Moon",
+      "days": 28
+    },
+    {
+      "name": "Third Moon",
+      "days": 31
+    },
+    {
+      "name": "Fourth Moon",
+      "days": 30
+    },
+    {
+      "name": "Fifth Moon",
+      "days": 31
+    },
+    {
+      "name": "Sixth Moon",
+      "days": 30
+    },
+    {
+      "name": "Seventh Moon",
+      "days": 31
+    },
+    {
+      "name": "Eighth Moon",
+      "days": 31
+    },
+    {
+      "name": "Ninth Moon",
+      "days": 30
+    },
+    {
+      "name": "Tenth Moon",
+      "days": 31
+    },
+    {
+      "name": "Eleventh Moon",
+      "days": 30
+    },
+    {
+      "name": "Twelfth Moon",
+      "days": 31
+    }
+  ],
+  "weekdays": [],
+  "times_of_day": [
+    "dawn",
+    "morning",
+    "midday",
+    "afternoon",
+    "evening",
+    "night",
+    "the hour of the wolf"
+  ],
+  "format": "{month}, day {day}, {year} AC",
+  "epoch_note": "Year 1 AC is the year of Aegon the Conqueror's coronation in Oldtown; years before the Landing are BC. A year is 365 days in twelve moons, numbered First to Twelfth, with no leap day. Westerosi seasons last years and do not follow the moons, so the calendar carries no seasons; universe.md names the season of each year. Date form in scene headers: Fourth Moon, day 14, 298 AC (written 298-4-14)."
+}

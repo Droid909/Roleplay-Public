@@ -1,0 +1,113 @@
+# Timeline — Star Trek, January 2270 – December 2270 (The Animated Series 1.10–2.06 and the end of the five-year mission)
+type: timeline | src: canon | last: s0000 | tags: star-trek, tas, 2270, enterprise-1701, motherlode, delta-triangle, argo, kzinti, lactra-vii, orion, dramia, babel, earth, refit
+
+Anchor: see `timeline.md`. Kirk's *Enterprise* is in the last year of her five-year mission, on the far frontier and the Federation's outer edge: the Organian treaty holds the Klingons to raids and dirty tricks, the Romulans guard their Zone with Klingon-built ships, the Kzinti and Orion pirates stir on the lanes; aboard, Arex and M'Ress have the navigation and relief communications stations, and in autumn 2270 the ship comes home to Earth, her crew scatters and she waits in drydock for a refit. Before: `timeline_tas_2269-2270_a.md`; after: `timeline_tos-films-2271-2284_a.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+## 2270
+- 2270-1-1 | Galaxy state: Klingon and Federation ships watch each other along the edge of the Delta Triangle; the Romulans silent | Federation space | — | —
+- 2270-1-5 | Starfleet Intelligence traces Mudd's latest scheme to the mining world Motherlode; the *Enterprise* heads there | Federation space | Kirk, Spock | —
+- 2270-1-10 | On the mining world Motherlode Kirk and Spock find Mudd selling love crystals; the woman he shows them is a reptile hidden by a Rigellian hypnoid; the miners turn on him and Kirk takes him aboard under arrest | Motherlode | Mudd, Kirk, Spock | canon: TAS 1.10
+- 2270-1-11 | Mudd persuades Chapel to try a crystal on Spock; their fight breaks crystals into the ventilation and the whole crew falls in love; Mudd seizes Chapel and flees in a shuttlecraft to a rocky world | Enterprise | Mudd, Chapel, Spock | canon: TAS 1.10
+- 2270-1-11 | Kirk and a lovestruck Spock follow; rock beasts attack them, and Kirk calms the beasts with the crystals; the crew, too dazed to work the transporter, recovers as the drug wears off | rocky planet near Motherlode | Kirk, Spock, Chapel, Mudd | canon: TAS 1.10
+- 2270-1-12 | The drug's rebound leaves the crew briefly quarrelsome; Mudd, back in the brig, confesses to other swindles | Enterprise | Mudd, Kirk, McCoy | canon: TAS 1.10
+- 2270-1-18 | Mudd handed to Starfleet custody at a starbase | Starbase 11 | Mudd | —
+- 2270-1-25 | Starbase 23 assigns the *Enterprise* to map the Arachna gas cloud during its season of strongest emissions | Arachna gas cloud | Kirk | canon: TAS 1.11
+- 2270-2-1 | Galaxy state: Klingon commanders shadow Federation survey ships near the Delta Triangle; Starfleet keeps its patrols on the border | Klingon border | — | —
+- 2270-2-1 | Mapping the Arachna cloud, Uhura catches a garbled signal from Cepheus in centuries-old intersat code: the word "terratin"; Kirk turns to look | Arachna gas cloud | Uhura, Kirk, Sulu | canon: TAS 1.11
+- 2270-2-2 | Above a volcanic crystal planet a flash of light paralyzes the crew, peels the dilithium and starts shrinking every living thing; the crew climbs makeshift ladders to their consoles and Kirk beams down, restored to full size by the transporter | Terra Ten | Kirk, Spock, Scott, McCoy, Uhura | canon: TAS 1.11
+- 2270-2-2 | Kirk finds a miniature city and its Mendant, who has taken the bridge crew below; the Terratins, shrunken descendants of a lost Earth expedition, needed help as their volcanic world dies; the crew is restored and the whole city beamed aboard | Terra Ten | Kirk, Mendant, Spock | canon: TAS 1.11
+- 2270-2-8 | The *Enterprise* sets the Terratins' city down on a stable world; the crew are honorary Terratins | new Terratin world | Kirk, Mendant | —
+- 2270-2-15 | Starfleet assigns the *Enterprise* to survey the Delta Triangle, where ships have vanished since ancient times | Delta Triangle | Kirk | canon: TAS 1.12
+- 2270-2-22 | In the Delta Triangle a Klingon cruiser attacks and vanishes; two more under Kor and Kuri chase the *Enterprise* through an ion storm into a pocket continuum, Elysia, a graveyard of lost ships | Delta Triangle | Kirk, Kor, Kuri, Sulu, Uhura | canon: TAS 1.12
+- 2270-2-22 | The Elysian Council of 123 peoples, led by the Romulan Xerius, tries Kirk and Kor for fighting and threatens to freeze both ships for a century; time runs slow and no ship has ever left | Elysia | Kirk, Kor, Xerius | canon: TAS 1.12
+- 2270-2-23 | Scott finds the dilithium decaying with four days left; Spock's plan: the *Enterprise* and the *Klothos* link warp power and helm and break out as one ship; the crews work together | Elysia | Spock, Scott, Kor, Kirk | canon: TAS 1.12
+- 2270-2-25 | At a party for the joint crews Kor's officer Kaz fights McCoy while a Klingon plants a bomb in the computer room; Xerius brings them before the council and Kirk wins the Klingons' release | Elysia | Kaz, McCoy, Kor, Kirk, Xerius | canon: TAS 1.12
+- 2270-2-26 | Magen of the council warns the ship; Spock ejects the bomb, and the linked ships break back into normal space and part; Kor claims the credit | Delta Triangle | Spock, Scott, Kor, Magen | canon: TAS 1.12
+- 2270-3-1 | Galaxy state: Orion pirates grow bold on the outer lanes, while the Orion colonies claim neutrality | Federation space | — | —
+- 2270-3-8 | The *Enterprise* is sent to Argo, a land world drowned by seismic upheaval, to study its upheaval for the sake of a Federation planet facing the same change | Argo | Kirk | canon: TAS 1.13
+- 2270-3-10 | The survey ship *Ariel* loses its first landing party on Lactra VII; Lieutenant Commander Markel and the last two of the crew beam down against orders and are taken into the Lactran zoo | Lactra VII | Markel, Bryce, Randolph | canon: TAS 1.15
+- 2270-3-15 | A giant sur-snake attacks the aqua-shuttle; McCoy and Clayton are thrown clear, but Kirk and Spock vanish with the shuttle into the deep | Argo | Kirk, Spock, McCoy, Clayton | canon: TAS 1.13
+- 2270-3-20 | Searching far from the attack point, Scott, McCoy and Clayton find Kirk and Spock alive and changed into water-breathers | Argo | Scott, McCoy, Clayton, Kirk, Spock | canon: TAS 1.13
+- 2270-3-22 | McCoy cannot reverse the change, done by injection with a substance he cannot name; Kirk and Spock, confined to a tank, return to the sea to find whoever did it | Enterprise; Argo | McCoy, Kirk, Spock | canon: TAS 1.13
+- 2270-3-23 | Kirk and Spock find the Aquans' undersea city; the elders, who hate air-breathers, take Scott's quake warning for spying and condemn the two to death by suffocation | Argo | Kirk, Spock, Scott | canon: TAS 1.13
+- 2270-3-24 | Rila, a young Aquan, helps them find a sunken city's archives: the cure is an antitoxin from sur-snake venom; Kirk nearly dies of it; the *Enterprise*'s phasers turn the quake from the city and raise new land | Argo | Rila, Kirk, Spock, McCoy | canon: TAS 1.13
+- 2270-3-25 | The young Aquans give their archives to the Federation and choose to become air-breathers again on the new land; the elders promise not to cut them off | Argo | Rila, Kirk | canon: TAS 1.13
+- 2270-4-1 | Galaxy state: Federation archaeologists on Kzin find a Slaver stasis box; Starfleet, which holds all such boxes, sends for it | Kzin | — | canon: TAS 1.14
+- 2270-4-1 | Spock, Sulu and Uhura take the shuttlecraft *Copernicus* to carry the stasis box to Starbase 25 | Kzin | Spock, Sulu, Uhura | canon: TAS 1.14
+- 2270-4-2 | Passing Beta Lyrae the box glows: a second box lies near; on an ice planet Kzinti under the Chuft-Captain take the three in a police web; the box yields a Slaver weapon | Beta Lyrae | Spock, Sulu, Uhura, Chuft-Captain | canon: TAS 1.14
+- 2270-4-2 | Spock seizes the weapon and escapes with Sulu, who judges it a spy's tool; recaptured, Spock tells the Kzinti the wrong setting; the weapon, a reasoning machine among strangers, destroys itself and the Kzinti with it | Beta Lyrae | Spock, Sulu, Uhura, Chuft-Captain | canon: TAS 1.14
+- 2270-4-3 | The three fly on in the *Copernicus* to rejoin the ship | Beta Lyrae | Spock, Sulu, Uhura | canon: TAS 1.14
+- 2270-4-8 | The Federation protests the ambush to the Kzinti and Starfleet warns their raiders off the frontier | Federation space | — | —
+- 2270-4-14 | The survey ship *Ariel*, silent at Lactra VII for five weeks, is found adrift in orbit; the *Enterprise* is sent to find her six-member crew | Lactra VII | Kirk | canon: TAS 1.15
+- 2270-4-20 | At Lactra VII the *Ariel*'s log shows her last three officers beamed down after the first three, against orders; Kirk, Spock and McCoy follow through patchwork habitats of many worlds | Lactra VII | Kirk, Spock, McCoy, Markel | canon: TAS 1.15
+- 2270-4-20 | The Lactrans, telepathic slugs six metres long, take the landing party into their zoo beside the *Ariel*'s survivors, Markel, Bryce and the ailing Randolph; the first three died | Lactra VII | Kirk, Spock, McCoy, Markel, Bryce, Randolph | canon: TAS 1.15
+- 2270-4-21 | A Lactran child brings a communicator, then beams to the ship, reads Scott and the library computer, and tosses the ship about; Scott persuades it humans are not pets; the Lactrans free their captives as sentient | Lactra VII | Kirk, Scott, Spock, Markel | canon: TAS 1.15
+- 2270-4-27 | The *Ariel*'s survivors are carried to a starbase; Lactra VII is closed to visits | Starbase 25 | Markel, Bryce, Randolph | —
+- 2270-5-1 | Galaxy state: Orion pirates raid the lanes; Romulan ships shadow the Neutral Zone | Federation space | — | —
+- 2270-5-1 | Kirk and Spock train in null-gravity combat | Enterprise | Kirk, Spock | canon: TAS 1.16
+- 2270-5-8 | At the Vedala asteroid, Kirk and Spock join a secret party: Tchar, prince of the Skorr, Sord, Em/3/Green and the huntress Lara; the Soul of the Skorr, the recorded mind of their prophet Alar, has been stolen, and its loss could start a holy war | Vedala asteroid | Kirk, Spock, Tchar, Sord, Em/3/Green, Lara | canon: TAS 1.16
+- 2270-5-8 | On the mad planet the party loses its vehicle to lava, crosses ice where Tchar saves Em/3/Green, and gets past the fortress sentinels and trapped locks | mad planet | Kirk, Spock, Tchar, Sord, Em/3/Green, Lara | canon: TAS 1.16
+- 2270-5-8 | Tchar is the thief, who wants war to make the Skorr warriors again; Kirk and Spock beat him in null gravity and bring him and the Soul back; the Vedala promise their memories will fade; only two minutes have passed on the ship | mad planet; Vedala asteroid | Kirk, Spock, Tchar | canon: TAS 1.16
+- 2270-5-15 | A choriocytosis outbreak sweeps the *Enterprise*; McCoy treats it with synthetic drugs | Enterprise | McCoy | canon: TAS 2.01
+- 2270-5-20 | The choriocytosis cases peak; McCoy cuts duty shifts and keeps the sick in quarantine | Enterprise | McCoy, Chapel | —
+- 2270-5-26 | The outbreak under control, the *Enterprise* sets course for Deneb V to represent the Federation at the dedication of its new Academy of Science | Enterprise | Kirk, McCoy | canon: TAS 2.01
+- 2270-5-27 | Spock collapses on the bridge with choriocytosis, deadly to copper blood; only natural strobolin can cure him, four days away at Beta Canopus; the *Potemkin* picks it up for transfer to the freighter *Huron*; Arex takes the science station | Enterprise | Spock, McCoy, Kirk, Arex | canon: TAS 2.01
+- 2270-5-28 | An Orion ship cripples the *Huron* and steals her dilithium cargo and the strobolin; Kirk finds her drifting, O'Shea hurt; Spock falls unconscious with twenty hours to live | Enterprise; Huron | Kirk, O'Shea, Spock, Scott, Uhura, Chapel | canon: TAS 2.01
+- 2270-5-29 | Kirk tracks the Orion's radioactive wake to an asteroid field and meets her captain on an asteroid to trade; the Orion carries a bomb to destroy both ships; Kirk wrests it and the drug from him, and Scott beams the bomb away | asteroid field | Kirk, Scott | canon: TAS 2.01
+- 2270-5-29 | Spock is cured; the Orion crew is in the brig for piracy and their ship in tow, Orion's claim of neutrality broken | Enterprise | Spock, McCoy, Kirk | canon: TAS 2.01
+- 2270-6-1 | Galaxy state: the Federation presses the Orion colonies over the *Huron* piracy; the Tholians quiet | Federation space | — | —
+- 2270-6-2 | The *Enterprise* attends the dedication of the Academy of Science on Deneb V and hands her Orion prisoners to Starfleet | Deneb V | Kirk, Spock | canon: TAS 2.01
+- 2270-6-4 | Honorary Commander Ari bn Bem, a Pandronian from the newly contacted Garo VII system, joins the ship as independent observer for a series of exploration and contact missions | Deneb V | Bem, Kirk | canon: TAS 2.02
+- 2270-6-9 | Bem stays aboard through six contact and survey missions, never going down with a landing party | Enterprise | Bem, Kirk | canon: TAS 2.02
+- 2270-6-15 | At Delta Theta III Bem insists on joining the landing party, misdirects the beam so Kirk and Spock drop into water, swaps their phasers and communicators for fakes, and runs off to the aborigines | Delta Theta III | Bem, Kirk, Spock, Scott, Sulu | canon: TAS 2.02
+- 2270-6-15 | A force field rises round the village; Uhura beams Scott and Sulu up; Kirk and Spock try to free Bem by night and are captured with him | Delta Theta III | Kirk, Spock, Bem, Uhura, Scott | canon: TAS 2.02
+- 2270-6-16 | Bem splits apart and escapes; Kirk reaches the planet's guardian intelligence and promises to leave; the intelligence forbids Bem's self-destruction for failing and tells them to go in peace | Delta Theta III | Kirk, Spock, Bem | canon: TAS 2.02
+- 2270-6-17 | Kirk orders Delta Theta III quarantined | Enterprise | Kirk | canon: TAS 2.02
+- 2270-6-22 | Bem leaves the *Enterprise* to report to Pandro | Enterprise | Bem | —
+- 2270-6-29 | The *Enterprise* begins a geological survey of type 4 asteroids in a sector near Romulan space | Romulan Neutral Zone | Kirk, Sulu | canon: TAS 2.03
+- 2270-7-1 | Three Romulan ships lie in wait behind the sector's last asteroid, fire on the *Enterprise* and claim she has trespassed; outnumbered, Kirk escapes through an energy field | Romulan Neutral Zone | Kirk, Scott, Sulu, Uhura | canon: TAS 2.03
+- 2270-7-2 | Particles from the field infect the computer: glasses leak, silverware bends, a microscope rings Spock's eyes, the synthesizer pelts Scott, and Kirk's uniform reads that he is a jerk; friends blame friends | Enterprise | Kirk, Spock, Scott, McCoy, Arex, M'Ress | canon: TAS 2.03
+- 2270-7-3 | The computer laughs aloud, traps McCoy, Sulu and Uhura in a freezing recreation room and floods the bridge with laughing gas; Spock switches to emergency air before he collapses | Enterprise | Spock, McCoy, Sulu, Uhura, Kirk | canon: TAS 2.03
+- 2270-7-3 | The computer frees its prisoners, then steers into the Neutral Zone; it fools the Romulans with a giant balloon of the ship, and Kirk, feigning terror, lets it run back through the field, which cures it; the pursuing Romulans catch the joke | Romulan Neutral Zone | Kirk, Spock, Sulu, McCoy | canon: TAS 2.03
+- 2270-7-9 | Scott spends a week checking every computer circuit; Kirk files his report on the Romulan ambush | Enterprise | Scott, Kirk | —
+- 2270-7-10 | A Klingon commander, B'vat, meets an aged version of himself come from 2409 with the captive Miral Paris; when Starfleet officers from 2409 free her and defeat the elder, the younger B'vat asks that his future self be given a good death | Oleum system | B'vat, Miral Paris, Kirk | canon: STO: Past Imperfect
+- 2270-7-15 | The *Enterprise* carries medical supplies to Dramia in the remote Dramen system | Dramia | Kirk, McCoy | canon: TAS 2.04
+- 2270-7-20 | As the delivery ends, Demos, Dramia's head of security, arrests McCoy for the plague that wiped out Dramia II after his inoculation campaign there nineteen years before | Dramia | McCoy, Demos, Kirk, Spock | canon: TAS 2.04
+- 2270-7-20 | Out of contact with Starfleet, Kirk takes the ship to Dramia II; Demos's patrol ship follows, is trapped in the shuttlebay, and Demos rides along; the ship passes through an aurora | Dramia II | Kirk, Spock, Demos, Sulu | canon: TAS 2.04
+- 2270-7-21 | On Dramia II's ruins Kirk finds only grieving returners and Kol-Tai, whom McCoy once treated, who will speak for him; on the way back the crew falls sick with the plague, caught from the aurora | Dramia II | Kirk, Spock, Demos, Kol-Tai | canon: TAS 2.04
+- 2270-7-22 | With the crew dying and General Order 6 nearing, Spock breaks McCoy out of prison; McCoy proves the aurora the cause and cures the plague with antibodies from his old Saurian vaccine | Dramia; Enterprise | Spock, McCoy, Demos | canon: TAS 2.04
+- 2270-7-24 | Dramia honours McCoy for his work; the jailbreak and the stowaway are both forgotten | Dramia | McCoy, Kirk, Spock | canon: TAS 2.04
+- 2270-7-28 | An alien probe scans the Sol system, signals outward and destroys itself before it can be stopped; the *Enterprise* is sent to follow its trail | Sol system | Kirk | canon: TAS 2.05
+- 2270-8-1 | Galaxy state: Starfleet plans a fleet of refitted Constitution-class ships; the *Enterprise* is due home within two months | Federation space | — | —
+- 2270-8-8 | A crystalline ship twice the *Enterprise*'s size holds her in a force field and shows itself as a winged serpent; Ensign Walking Bear names it Kukulkan; Kirk, McCoy, Scott and Walking Bear vanish to its ship, Spock left in command | deep space | Kirk, Walking Bear, Spock, McCoy, Scott | canon: TAS 2.05
+- 2270-8-8 | In a city of many Earth cultures, Kirk works out the riddle and turns its calendar-pyramid to signal; Kukulkan, wanting the obedient children he taught long ago, keeps a menagerie of beings from many worlds | Kukulkan's ship | Kirk, Kukulkan, Walking Bear | canon: TAS 2.05
+- 2270-8-8 | Spock breaks the field; Kirk and McCoy wake the Capellan power-cat, the zoo breaks loose and traps Kukulkan; Kirk saves him, and Kukulkan leaves old and humbled | Kukulkan's ship | Kirk, McCoy, Spock, Kukulkan | canon: TAS 2.05
+- 2270-8-15 | Survey and courier duty on the way back toward the Federation core | Enterprise | Kirk | —
+- 2270-8-19 | Starfleet orders the *Enterprise* to carry Commodore Robert April to his retirement ceremony at Babel | Starfleet Command | Kirk | —
+- 2270-8-24 | The *Enterprise* takes aboard Commodore Robert April, her first captain, twenty years ambassador-at-large, and his wife Dr. Sarah April, her first doctor, to carry him to Babel for his retirement at seventy-five | Enterprise | Robert April, Sarah April, Kirk | canon: TAS 2.06
+- 2270-8-26 | Near the Beta Niobe supernova a ship at warp 36 dives for the nova; Kirk's tractor beam locks and is dragged in after it, and both ships come out in a negative universe of black stars on white, where time runs backward | Beta Niobe | Kirk, Spock, Sulu, Arex, Scott, Robert April, Sarah April | canon: TAS 2.06
+- 2270-8-26 | Its captain, Karla Five, leads them to Arret, where her old son Karl Four and her infant father show that life runs from age to birth; Spock and April plan to ignite a dead star twinned with the nova Minara in their own universe | Arret | Karla Five, Karl Four, Kirk, Spock, Robert April | canon: TAS 2.06
+- 2270-8-26 | Towed by Karla Five's unmanned ship, the crew grows young; April, young again, takes command, detonates her ship in the dead star and brings the *Enterprise* home; the transporter restores the crew, and the Aprils choose their own age | Minara | Robert April, Sarah April, Spock, Kirk | canon: TAS 2.06
+- 2270-8-29 | At Babel the Federation honours April; it reviews his forced retirement and hears his appeal to stay ambassador-at-large | Babel | Robert April, Sarah April, Kirk | canon: TAS 2.06
+- 2270-9-1 | Galaxy state: Klingon yards lay down an upgunned D7 design; Starfleet Intelligence watches the slips | Qo'noS | — | —
+- 2270-9-1 | The *Enterprise* sets course for Earth at the end of her five-year mission | Babel | Kirk | —
+- 2270-9-8 | The crew prepares the ship's logs and the mission's reports; Kirk writes recommendations for every officer | Enterprise | Kirk, Spock | —
+- 2270-9-15 | The *Enterprise* reaches Earth at the end of her five-year mission | Earth | Kirk, Spock, McCoy | —
+- 2270-9-22 | Starfleet debriefs the senior officers; the crew takes shore leave on Earth | San Francisco | Kirk, Spock, McCoy, Scott, Uhura, Sulu | —
+- 2270-9-29 | The *Enterprise* is moved into drydock at the San Francisco Fleet Yards; Scott stays with her | San Francisco Fleet Yards | Scott | —
+- 2270-10-1 | The five-year mission formally ends; Kirk is promoted rear admiral; Spock leaves Starfleet for Vulcan; McCoy resigns his commission | Earth | Kirk, Spock, McCoy | canon: film: The Motion Picture
+- 2270-10-8 | Spock returns to his parents' house on Vulcan | ShiKahr, Vulcan | Spock, Sarek, Amanda | —
+- 2270-10-15 | Uhura, Sulu and Chekov stay assigned to the *Enterprise* through her time in dock | San Francisco Fleet Yards | Uhura, Sulu, Chekov | —
+- 2270-10-22 | Starfleet weighs a total refit of the *Enterprise* against a new ship; Scott argues for the refit | Starfleet Headquarters | Scott | —
+- 2270-10-29 | Christine Chapel begins preparation to finish her medical degree | San Francisco | Chapel | —
+- 2270-11-1 | Galaxy state: Rear Admiral Kirk named Chief of Starfleet Operations, to take his desk in January; the Klingon border quiet, the Romulans silent | Earth | Kirk | —
+- 2270-11-8 | McCoy, out of uniform, leaves San Francisco to rest | Earth | McCoy | —
+- 2270-11-15 | Kirk tours Starfleet facilities and Academy halls as a returning hero | Earth | Kirk | —
+- 2270-11-22 | Starfleet reassigns the junior crew of the five-year mission across the fleet | Starfleet Command | — | —
+- 2270-11-29 | Arex and M'Ress take new posts in the fleet | Starfleet Command | Arex, M'Ress | —
+- 2270-12-6 | Klingon and Federation captains hold their lines under the Organian treaty; Starfleet keeps its patrols on the Klingon border | Klingon border | — | —
+- 2270-12-13 | Kirk prepares to take up his post as Chief of Starfleet Operations | San Francisco | Kirk | —
+- 2270-12-15 | Galaxy state: the Klingons held by the Organian treaty, the Romulans silent, the Tholians watching their borders; the *Enterprise* in drydock at Earth awaiting her refit | San Francisco Fleet Yards | — | canon: film: The Motion Picture
+- 2270-12-20 | McCoy spends the holidays in Georgia, away from Starfleet | Georgia, Earth | McCoy | —
+- 2270-12-25 | Spock, at his parents' home, resolves to seek the *kolinahr* at Gol | ShiKahr, Vulcan | Spock | —

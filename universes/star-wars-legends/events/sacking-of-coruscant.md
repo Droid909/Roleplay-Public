@@ -1,0 +1,8 @@
+# Sacking of Coruscant
+type: event | src: canon | last: s0000 | tags: old-republic, tor, coruscant, sith-empire, malgus, angral, treaty-of-coruscant, 3653-bby
+one-line: while the Republic talks peace on Alderaan, the Sith take Coruscant, burn the Jedi Temple and kill the Chancellor, and force the Treaty of Coruscant
+
+date: -3653-5-10   where: Coruscant (the Jedi Temple, the Senate, the Chancellor's office); Alderaan   who: Darth Malgus, Darth Angral, Eleena Daru, Imperial troops; Master Ven Zallow (dies), Supreme Chancellor Berooken (dies), Shae Vizla; Satele Shan, Dar'Nala, Zym and Aryn Leneer at the Alderaan talks
+outcome: the Temple ruined; the Chancellor beheaded; Eleena dead by Malgus's hand (-3653-5-19); the Republic signs the Treaty of Coruscant (-3653-6-1, events/treaty-of-coruscant.md), ceding the worlds the Empire holds; the Jedi move to Tython (-3653-13-1)
+structure: The Emperor offers peace (3654); the Republic's leaders go to Alderaan. Shae Vizla blinds the security network and the fleet takes orbit on codes Imperial Intelligence stole; Malgus and Eleena land at the Jedi Temple. Ven Zallow's Jedi fight in the halls; Malgus kills Zallow and has the Temple set ablaze. Angral's troops seize the Senate; Angral kills three Jedi Masters and beheads Berooken in his office. Senator Janarus organises relief. Angral withdraws the surface troops and holds the city hostage; Malgus, given the blockade, duels Aryn Leneer at the ruins and at Liston Spaceport, spares her, and kills Eleena. On Alderaan Zym counsels restraint and the envoys sign.
+refs: Great Galactic War; Berooken; Deceived; timeline_the-old-republic_3653.md

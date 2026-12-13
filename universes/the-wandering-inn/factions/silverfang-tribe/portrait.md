@@ -1,0 +1,13 @@
+# Silverfang Tribe — portrait
+type: dossier | src: canon | last: s0000 | tags: gnolls, tribe, liscor, silver, merchants, great-plains, krshia, portrait
+one-line: what the Silverfangs are like, on the plains and in their Liscor quarter
+
+The Silverfangs are traders before they are anything else. On the Great Plains far south of Liscor they work old silver mines and sell what they dig; in Liscor their people keep stalls and shops along Market Street and the Gnoll streets. Their crest is a crescent silver fang, and silver runs through their traditional jewellery and weapons (1.11, 1.18, 1.55 R, 5.26 L; wiki).
+
+Krshia Silverfang, who leads the Liscor branch, sets the tone: a big Gnoll over six feet tall with russet fur and black spots, loud and brisk, with calculating eyes, who haggles everything, sells potions on credit, and keeps the young in line by twisting their ears. Around her the city's Silverfangs are a clan: her nephew Tkrn on the Watch gate, her nephew Brunkr a warrior, Dreshhi a [Butcher], a cousin with a bow shop. News moves among them fast; Gnolls listen at the windows and on the roofs when Krshia holds a meeting (1.18, 2.02, 2.41, 5.34; Interlude – Krshia).
+
+They are slow to anger and very hard to stop once angry. When their warriors were found beheaded on the south road, Gnoll howling rang through Liscor. When a thief's fireball destroyed the twenty-three spellbooks they had gathered for years, the Gnolls wanted her dead and the Watch exiled her to head off a riot; Krshia forbade her nephew to kill her, but Brunkr later led twenty of them against Erin's inn. Under Gnoll custom only blood clears a thief's debt; in the end it was cleared by a Dragon's spellbook (2.02, 2.23, 2.25, 2.41, 4.09).
+
+They fight as archers. In every attack on Liscor in 5620–21, Skinner's undead, the Face-Eater Moths, the Raskghar, Silverfang bows were on the rooftops, with Krshia among them. Their warriors and [Shamans] wear streaks of silver-dust dye in their fur to ward off ghosts and worse (1.62, 5.08, 5.34; 8.02; wiki).
+
+Beneath the trade they are ambitious. For a decade the Liscor branch, sent ostensibly to trade, quietly gathered spellbooks, so that the tribe could bring the Meeting of the Tribes the means to train Gnoll [Mages], Gnolls having had only [Shamans]; losing those books was a disaster, and the Dragon's tome that replaced them changed the clan's standing. Mourning is gentle: they feed the herd animals, tell stories of the dead, and on the final day light a candle inscribed in silver paint; when it has burned down, mourning ends and work resumes (2.23, 2.41, 4.09, 9.01; wiki).

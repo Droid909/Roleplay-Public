@@ -1,0 +1,18 @@
+# Smithing and Mining
+type: dossier | src: canon | last: s0000 | tags: smithing, magical-flames, tailors, blacksmiths, steel, forging, quenching, dwarven-steel, mining, miners, prospecting, gemstones, quartz, magicore, salazsar, pallass, chandrar, goblins
+one-line: how steel is made and worked, where the great smiths are and how they are honoured, and how ore, gems and magic stones are found and mined (enchanted metals and Naq-Alrama steel: systems/magic/artifacts.md; caves: systems/monsters/the-deep-below.md)
+
+## How it works
+- **Making steel**: crucible steel comes out of the furnace in pucks. Hot metal scales where the air touches it. Folding the metal purifies it but wastes it. A sword is quenched in oil, since water makes it too brittle, then tempered; a file run over the edge tests its hardness; a coat of clay gives a differential quench, hard at the edge and softer at the spine (6.13 K).
+- **Steel and magic**: an enchantment takes most easily on newly made, pure metal, and an impure combination steel will not hold one (6.13 K; systems/magic/enchanting.md).
+- **Smiths of the world**: a Level 40 [Blacksmith] is rare. Chandrar and Terandria have more great smiths than Baleros or Izril; Chandrar's desert tribes make masterpieces in small numbers; Dwarven steel holds much of Pallass's market (6.11). Dullahans honour an esteemed smith with their bow, the head lifted from the shoulders, and Pallass's Dullahan master smiths came from Baleros (6.31; systems/peoples/dullahans.md). A Dwarven city expels a smith who shames its forge master, as it did Pelt (6.13 K; systems/peoples/giants-dwarves-and-vanished-peoples.md).
+- **What blades cost**: a kitchen knife costs under 10 gold, and 100 gold for a knife is counted absurd even from a master (6.13 K; systems/economy/prices-of-gear-and-magic.md).
+- **Prospecting**: monsters dig toward mana, so caves they have made hold magic gemstones. Goblins prospect without digging: in darkness they follow the glow of a mana stone to the vein (6.09).
+- **Stones of value**: pure quartz holds magic and is prized by [Mages], though it takes only a weak enchantment; the smoky quartz common in the Floodplains and High Passes is worth little (6.38). Magicore, molten elemental stone, is valuable; fire-elemental magicore powers fire traps (6.48 T). Mana stones: systems/magic/mana.md.
+- **Miners**: in Salazsar, the Walled City of gems, every worker owes allegiance to one Wall Lord's house, and independent miners are rare though they exist (6.32). Metalbite Slimes breed in iron mines and corrode miners' armour and tools (6.60; systems/monsters/slimes-and-sewers.md).
+
+- **Magical flames**: a smith's magical flame imbues the metal it works, and wielding one asks the smith to know themselves; Everfrozen Ice ground and mixed with Sparkdust makes a cold flame, and there are spark-flames and Everburning Flames. Pallass's foundries are built for mass steel, not magical metals, though the city has many [Alchemists] (9.44 P).
+- **Working relic materials**: the Adamantium hammer problem is that a material too hard for any tool needs a tool of its own kind; so it is with relic-grade monster hide, which needs a specialist class and equipment. In 5621-9 the Guild of Tailors judged the Stalker's hide, purified by the Haven, relic-grade or top-tier artifact, but Invrisil's best [Tailor] would not touch it, and First Landing had only one high-level [Tailor] (9.25). Demas Metal and Dwarves coming north were expected to bring building costs down (Interlude – Mundanity and Memorials).
+
+## How it appears
+- A forge is heard down the street, hammer then hiss; a good smith reads steel by its colour in the coals and by the bite of a file, and a miner reads stone by what glows in the dark.

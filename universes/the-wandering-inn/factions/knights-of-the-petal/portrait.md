@@ -1,0 +1,13 @@
+# Knights of the Petal — portrait
+type: dossier | src: canon | last: s0000 | tags: izril, north, walchais, bethal, knights, rose-knights, portrait
+one-line: what the Rose Knights are like to face on a battlefield and to meet in a camp
+
+They look like a jest until they move: a line of knights in rose-pink and red plate on a hilltop, a lady in riding clothes on a stallion before them, smiling down at a Goblin army of six to eight thousand. Then they charge into twenty-foot pikes, the massed crossbows loose until the air is thick with breaking bolts, and when it clears they are still standing, unhurt, their pink-and-red plate smeared with Goblin blood. Their weapons are enchanted: a sword-thrust trails freezing cold, a battleaxe head burns, another blade leaves a trail of light that slices anything it meets. Pyrite, facing them, thought it was not fair (4.39 G).
+
+They fight like veterans, not like duellists. One knight hammers his shield to pull every arrow onto himself; another seems for a moment to swell into a monster so every bow turns to him; six stand fast around their lady while the rest carve forward. When an old Goblin with a greatsword holds six to eight of them off at once, they do not panic; when trees come down on them, ten together brace and catch one meant for Bethal. The next morning they come back to a fort built overnight and a mage among them blows a hole in its wall (4.39 G).
+
+Off the field they are proud, touchy and close. An officer who laughs at the pink armour will be beaten for it, and anyone who insults Lady Bethal will have bones broken. Levy officers are warned about them before they arrive. The order belongs to Bethal and to no one else, and when Rags wanted to offer the Humans peace, she sent her captive Sir Kerrig to carry it (4.47, 5.31 G).
+
+The knights themselves differ. Sir Kerrig is a big grizzled man in his forties with mustaches and an unkempt beard, who has fought Drakes, Goblins and monsters for thirty years, boxes Hobs barehanded, and as a captive eating fish with Goblins begins to wonder whether he has been blind all his life. Lady Welca is young, pale, black-haired, in love with her lady, hostile to her captors, ready to throw away a gift sapphire rather than owe a Goblin anything. Dame Truvia slips her enchanted dagger to Kerrig out of the Goblins' sight; Sir Nil takes an accidental crossbow bolt on his shield before it reaches Bethal (5.19 G, 5.20 G, 5.23 G).
+
+Their lady sets the tone: sweet until angry, cheerful at the start of a slaughter, then, after seeing a Goblin child crying among the dead, finished with hunting Goblins for now (4.38 B, 4.39 G, 5.23 G).

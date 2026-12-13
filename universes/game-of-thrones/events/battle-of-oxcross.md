@@ -1,0 +1,8 @@
+# The Battle of Oxcross
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, battle, westerlands, war-of-the-five-kings, robb-stark, lannister
+one-line: Robb Stark's night attack destroys Ser Stafford Lannister's new western host in its camp at Oxcross
+
+date: 299-3-20 (GoT 2.04)   where: Oxcross, a village on the Oxcross river in the Westerlands hills, some days' march north-east of Casterly Rock   who: Robb, Greatjon Umber, Rickard Karstark, the Blackfish; Stafford Lannister; Talisa (after)
+outcome: The Lannister levies are slaughtered or scattered and Stafford is killed; no Lannister host stands in the west; Robb's men take horses, arms and the camp's stores. On the field next morning Robb meets the healer Talisa, which begins the match that costs him the Freys.
+structure: Stafford, Tywin's cousin and good-brother, raised green levies from the mines and farms of the west at Casterly Rock and camped them at Oxcross to train before joining Tywin. Robb, campaigning in the hills, came on them by forced marches through goat-tracks the Westerlands lords did not guard, his wolf Grey Wind running ahead. He struck after midnight from two sides: the horse through the horse lines, cutting the tethers so the stampede broke the camp; the foot behind with fire. The Lannister men woke without leaders; Stafford died in the mud chasing his horse, cut down by Rickard Karstark's men. Dawn showed thousands of dead and the camp ash. Robb's losses were light; his wounded were tended by camp followers and by Talisa, who was there treating any man she found.
+refs: canon: GoT 2.04

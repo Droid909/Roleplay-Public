@@ -1,0 +1,204 @@
+# Timeline — Game of Thrones: Dunk and Egg, the Sworn Sword and the Mystery Knight (211–212 AC)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, dunk-and-egg, standfast, coldmoat, whitewalls, blackfyre, golden-company, timeline
+Anchor: see timeline.md (years AC, Y-M-D). Covers 211-1 to 212-12: the drought of 211 and the quarrel over the Chequy Water between Standfast and Coldmoat, Dunk's trial with Ser Lucas Inchfield and Ser Eustace Osgrey's marriage to the Red Widow; Dunk and Egg's year in Lord Rowan's service and their ride north through the riverlands; the wedding tourney at Whitewalls in 212, where Daemon II Blackfyre's rising (the Second Blackfyre Rebellion) is broken by Bloodraven before it starts; Bittersteel's founding of the Golden Company; Dunk and Egg in the North fighting the ironmen for Lord Beron Stark. The novellas day by day; every week of both years has at least one line. Sides: the crown (Aerys I, Bloodraven, Maekar) against the Blackfyre exiles and the lords who knelt in 196 (Peake, Butterwell, Frey, Heddle, Cockshaw).
+Before: timeline_dunk-and-egg_b.md (210). After: timeline_late-blackfyre_213-215.md, timeline_late-blackfyre_216-219.md, timeline_late-blackfyre_220-225.md (213 to 221).
+Travel used here: a hedge knight and squire 20–25 miles a day; Standfast to Coldmoat half a day's ride (some six hours); Standfast to Goldengrove 4 days; Goldengrove to Stoney Sept 13 days; Stoney Sept to the lakeshore below Whitewalls 7 days and a ferry; King's Landing to Whitewalls 8 days for a host; Whitewalls to the Twins 10 days, the Twins to Moat Cailin 14, Moat Cailin to Winterfell 20.
+Seasons: summer; the drought of 211 breaks in rain on 211-5-14; a cooler, wet 212.
+Format: `- Y-M-D | event | where | who | src`
+
+## 211 AC: the drought and the Chequy Water
+- 211-1-1 | State, the realm: Aerys I among his books, Bloodraven governs as Hand; no rain since autumn; the court rations wine | King's Landing | Aerys I, Bloodraven | D&E: The Sworn Sword
+- 211-1-1 | State, the Reach: the drought; streams dry, wells low, wheat stunted; smallfolk on the roads looking for work and water | the Reach | — | D&E: The Sworn Sword
+- 211-1-1 | State, Standfast and Coldmoat: Ser Eustace Osgrey with two sworn swords, Bennis and Dunk, Egg squiring and the old servant Sam Stoops, and three villages; Lady Rohanne Webber, the Red Widow, at Coldmoat with Ser Lucas Inchfield as castellan, Septon Sefton and Maester Cerrick, and under five moons left to wed | Standfast; Coldmoat | Eustace Osgrey, Bennis, Dunk, Egg, Sam Stoops, Rohanne Webber, Lucas Inchfield, Sefton, Cerrick | D&E: The Sworn Sword
+- 211-1-1 | State, the riverlands and the exiles: the Blackwoods and Brackens feud again over a mill and a stream; Bittersteel in Tyrosh, Daemon II Blackfyre (18) grown restless | Raventree Hall; Stone Hedge; Tyrosh | Bittersteel, Daemon II Blackfyre | D&E: The Sworn Sword
+- 211-1-5 | Dunk splits wood in Standfast's yard while Egg reads to Ser Eustace; the hens lay little in the cold | Standfast | Dunk, Egg, Eustace Osgrey | —
+- 211-1-9 | Dunk and Bennis ride the Osgrey bounds; the Chequy Water still runs, thin and brown | Standfast | Dunk, Bennis | —
+- 211-1-13 | Egg climbs Standfast's tower roof at night to look for falling stars; Dunk drags him down | Standfast | Dunk, Egg | —
+- 211-1-17 | Ser Wendell Webber visits Coldmoat to look at the castle he expects to inherit | Coldmoat | Wendell Webber, Rohanne Webber | —
+- 211-1-21 | Dunk trades Thunder's labour at a Dosk farmer's plough for a sack of barley | Dosk | Dunk | —
+- 211-1-25 | Egg reads Ser Eustace's old charters aloud to him in the tower solar | Standfast | Egg, Eustace Osgrey | —
+- 211-1-29 | A dust wind blows across the Osgrey fields for three days | Standfast | — | —
+- 211-2-2 | A Blackwood–Bracken skirmish over a dammed stream kills men on both sides; Bloodraven, a Blackwood on his mother's side, sends a royal writ against both | the riverlands | Bloodraven | D&E: The Sworn Sword
+- 211-2-6 | Ser Eustace walks among the blackberries where his sons lie buried, Dunk at a distance | Standfast | Eustace Osgrey, Dunk | D&E: The Sworn Sword
+- 211-2-10 | No rain; Coldmoat's moat stinks at the waterline | Coldmoat | Rohanne Webber | —
+- 211-2-12 | Egg turns eleven; Ser Eustace gives him a cup of his last good wine | Standfast | Egg, Eustace Osgrey | —
+- 211-2-18 | Bennis cheats an Osgrey village of a pig and is cursed for it | Standfast | Bennis | —
+- 211-2-22 | Rohanne shoots at the butts in Coldmoat's yard every morning, her red braid over her shoulder | Coldmoat | Rohanne Webber | D&E: The Sworn Sword
+- 211-2-26 | Rohanne turns away a suitor from House Caswell; Septon Sefton tells her she is running out of moons | Coldmoat | Rohanne Webber, Sefton | —
+- 211-3-2 | Dunk and Egg take Ser Eustace's hens to market at Dosk and come back with salt | Dosk | Dunk, Egg | —
+- 211-3-6 | King Aerys and his Hand proclaim that smallfolk leaving their lords' lands for the towns must go home | King's Landing | Aerys I, Bloodraven | D&E: The Sworn Sword
+- 211-3-10 | Bennis tells Dunk the Red Widow drowned a man called Dake in a sack | Standfast | Bennis, Dunk | D&E: The Sworn Sword
+- 211-3-14 | Two men are caged at a crossroads near Standfast for stealing and left to die | the Reach | — | D&E: The Sworn Sword
+- 211-3-18 | The Osgrey villagers dig their wells deeper; Dunk works beside them | Standfast | Dunk | —
+- 211-3-22 | Lord Rowan at Goldengrove orders his bannermen to share their water; nobody does | Goldengrove | Lord Rowan | —
+- 211-3-26 | Ser Lucas Inchfield, Coldmoat's castellan and Rohanne's would-be husband, swears no man will have her who has not beaten him | Coldmoat | Lucas Inchfield, Rohanne Webber | D&E: The Sworn Sword
+- 211-3-30 | Maester Cerrick finds the royal grant of the Chequy Water and Wat's Wood to Rohanne's father among Coldmoat's papers | Coldmoat | Cerrick, Rohanne Webber | D&E: The Sworn Sword
+- 211-4-1 | State, the realm: Bloodraven's informers report Blackfyre talk at hedge tourneys; Maekar at Summerhall, Aerion in Lys | King's Landing | Bloodraven, Maekar, Aerion | —
+- 211-4-1 | State, the Reach: the drought worst in living memory; grain at three times its price; the Chequy Water the only running water between Standfast and Coldmoat | the Reach | — | D&E: The Sworn Sword
+- 211-4-1 | State, the west: raiders burn the village of Little Dosk | Little Dosk | — | D&E: The Sworn Sword
+- 211-4-1 | State, the exiles: Lord Peake sends a man to Tyrosh to talk of a rising when the king is weakest | Tyrosh | Gormon Peake, Bittersteel | —
+- 211-4-5 | Coldmoat's moat falls to a green scum; Rohanne swears she will not let it run dry | Coldmoat | Rohanne Webber | D&E: The Sworn Sword
+- 211-4-9 | Rohanne twice sends word to Standfast that Bennis is stealing her sheep, and gets no answer | Coldmoat; Standfast | Rohanne Webber, Bennis | D&E: The Sworn Sword
+- 211-4-12 | Rohanne orders a dam built across the Chequy Water to turn the whole stream into Coldmoat's ditches | the Chequy Water | Rohanne Webber, Lucas Inchfield | D&E: The Sworn Sword
+- 211-4-16 | Coldmoat's ditch-diggers cut a new channel toward the stream under Inchfield's men | the Chequy Water | Lucas Inchfield | —
+- 211-4-20 | Coldmoat's diggers start the dam, out of sight of Standfast's fields | the Chequy Water | — | D&E: The Sworn Sword
+- 211-4-24 | Ser Eustace frets over his empty cellar and the wine for his table | Standfast | Eustace Osgrey | —
+- 211-4-28 | Ser Eustace sends Dunk and Egg to Dosk for wine | Dosk | Dunk, Egg | D&E: The Sworn Sword
+- 211-5-1 | Finding Little Dosk burned, Dunk and Egg ride on to a farther town for the wine | the Reach | Dunk, Egg | D&E: The Sworn Sword
+- 211-5-4 | With the wine casks on the mule, they start back for Standfast | the Reach | Dunk, Egg | —
+- 211-5-7 | Coming home past the crossroads cage with its two dead men, Dunk and Egg meet Bennis; the stream is dry; upstream they find Coldmoat's dam; Bennis slashes a digger's face and Dunk sends the diggers running | the Chequy Water | Dunk, Egg, Bennis | D&E: The Sworn Sword
+- 211-5-7 | At Standfast Ser Eustace, polishing the Little Lion's shield, calls the dam an insult beyond bearing, will not appeal to Lord Rowan, and orders the villages to send every able man | Standfast | Eustace Osgrey, Bennis, Dunk | D&E: The Sworn Sword
+- 211-5-8 | Dunk and Egg call the villages; eight men come; Egg gives them names; Bennis drills them with cut spears and pinches them; Ser Eustace makes them a speech; that night Dunk dreams of digging Chestnut's grave in the sand with Arlan, Baelor and Valarr watching | Standfast | Dunk, Egg, Bennis, Eustace Osgrey | D&E: The Sworn Sword
+- 211-5-9 | The recruits break before a single horse; Eustace remembers the old custom of a blood price and tells how Lord Wyman Webber laughed at his asking Rohanne for his son; Dunk offers to carry the silver, and Egg talks his way along | Standfast | Eustace Osgrey, Dunk, Egg | D&E: The Sworn Sword
+- 211-5-10 | Dunk rides to Coldmoat in Eustace's green-and-gold cloak, Eustace telling on the way of his sons Addam and Harrold; Ser Lucas Inchfield, the Longinch, passes off Lady Helicent as the widow until Rohanne herself steps in | Coldmoat | Dunk, Egg, Eustace Osgrey, Lucas Inchfield, Rohanne Webber | D&E: The Sworn Sword
+- 211-5-10 | Septon Sefton tells Dunk of the sickness, the Blackwood–Bracken feud and the will that will take Coldmoat to Ser Wendell at the new moon; Rohanne offers Dunk a place, refuses the silver, has Maester Cerrick name Eustace a traitor who fought for the black dragon, shows the royal grant, slaps Dunk for naming Addam, and gives him until the morrow to bring her Bennis | Coldmoat | Dunk, Egg, Rohanne Webber, Sefton, Cerrick, Lucas Inchfield | D&E: The Sworn Sword
+- 211-5-10 | Egg explains the grant: Standfast goes to the crown when Eustace dies without a son; they scout the dam and find it guarded; at Standfast Eustace confesses the black dragon, the sons he lost and the daughter Alysanne he gave as hostage; Dunk says they leave at first light | Standfast | Dunk, Egg, Eustace Osgrey, Bennis | D&E: The Sworn Sword
+- 211-5-10 | That night Wat's Wood burns | Wat's Wood | Bennis | D&E: The Sworn Sword
+- 211-5-11 | Morning: Bennis wants to burn Coldmoat's mill; Dunk drives the villagers home; Eustace and Dunk ride to the stream; Rohanne comes with Inchfield, Sefton, Cerrick and thirty men | the Chequy Water | Dunk, Egg, Eustace Osgrey, Bennis, Rohanne Webber | D&E: The Sworn Sword
+- 211-5-11 | In midstream Dunk shows Rohanne Egg's ring, cuts his own cheek to pay for the digger's, and takes the quarrel as his; she names a trial by combat; Dunk gives Egg the ring and tells him to go to Summerhall if he dies; he and Inchfield fight in the Chequy Water, Dunk drives his dagger under Inchfield's chin, drowns and is brought back by Cerrick | the Chequy Water | Dunk, Egg, Rohanne Webber, Lucas Inchfield, Eustace Osgrey, Cerrick, Sefton | D&E: The Sworn Sword
+- 211-5-12 | Dunk lies senseless in Maester Cerrick's chambers at Coldmoat; Bennis loots Standfast and flees west | Coldmoat; Standfast | Dunk, Cerrick, Bennis | D&E: The Sworn Sword
+- 211-5-13 | Rohanne asks to see Addam's grave among Standfast's blackberries; Eustace asks her to wed him | Standfast | Rohanne Webber, Eustace Osgrey | D&E: The Sworn Sword
+- 211-5-14 | Eustace and Rohanne wed in Coldmoat's sept, inside her father's term, Egg among the guests; the rain comes that night | Coldmoat | Eustace Osgrey, Rohanne Webber, Egg, Sefton | D&E: The Sworn Sword
+- 211-5-18 | Dunk wakes clear-headed; Cerrick tells him he died in the water and lived | Coldmoat | Dunk, Cerrick | D&E: The Sworn Sword
+- 211-5-20 | The dam is pulled down; the Chequy Water runs to both castles | the Chequy Water | — | —
+- 211-5-24 | Dunk walks Coldmoat's walls; Sefton asks him to hunt Bennis and he refuses | Coldmoat | Dunk, Sefton | D&E: The Sworn Sword
+- 211-5-28 | Dunk, mended, leaves Coldmoat; refuses the captaincy and the blood-bay mare, keeps Thunder, kisses the Red Widow and cuts a braid of her hair to keep; Egg on Maester wants to see the Wall | Coldmoat | Dunk, Egg, Rohanne Webber | D&E: The Sworn Sword
+- 211-6-1 | Dunk's split shield is beyond mending; he rides with a bare arm and the elm only in memory | the Reach | Dunk, Egg | D&E: The Mystery Knight
+- 211-6-5 | Lord Rowan hires Dunk as a household knight at Goldengrove on the tale of the Chequy Water | Goldengrove | Dunk, Egg, Lord Rowan | —
+- 211-6-12 | At Goldengrove Dunk buys a used shield from the goods of a dead knight of House Trant, a hanged man on a gallows, and does not repaint it | Goldengrove | Dunk | D&E: The Mystery Knight
+- 211-6-16 | Lord Rowan's household knights rag Dunk for his size and his gallows shield, until he unhorses two of them at the quintain | Goldengrove | Dunk | —
+- 211-6-20 | Rains across the Reach; the second sowing goes in | the Reach | — | —
+- 211-6-27 | Egg serves at Lord Rowan's table among the household squires and keeps his head shaved | Goldengrove | Egg | —
+- 211-7-1 | State, the realm: the drought broken; Bloodraven's rule unbroken; septons in the riverlands preach that the Hand is a sorcerer | King's Landing | Bloodraven | D&E: The Mystery Knight
+- 211-7-1 | State, the Reach: green again; Eustace and Rohanne hold Coldmoat and Standfast together | Coldmoat | Eustace Osgrey, Rohanne Webber | —
+- 211-7-1 | State, the North and the west: Dagon Greyjoy's ironborn raid the Stony Shore and Bear Island | the Stony Shore | Dagon Greyjoy | D&E: The Mystery Knight
+- 211-7-1 | State, the exiles: Bittersteel will not risk the black dragon's sword on Peake's word | Tyrosh | Bittersteel | D&E: The Mystery Knight
+- 211-7-8 | Dunk rides Lord Rowan's bounds with his household knights | Goldengrove | Dunk | —
+- 211-7-15 | Egg asks Dunk again to ride north to the Wall | Goldengrove | Dunk, Egg | D&E: The Sworn Sword
+- 211-7-20 | Dunk rides with Lord Rowan's men after cattle thieves | the Reach | Dunk | —
+- 211-7-27 | The cattle thieves are caught at a ford and hanged | the Reach | Dunk, Lord Rowan | —
+- 211-8-3 | Goldengrove's orchards bear again after the rains | Goldengrove | — | —
+- 211-8-10 | Lord Rowan's master-at-arms sets Dunk to train the castle's squires at the quintain | Goldengrove | Dunk, Egg | —
+- 211-8-14 | Egg learns letters of the Citadel's kind from Lord Rowan's maester | Goldengrove | Egg | —
+- 211-8-19 | Egg copies Lord Rowan's maester's map of the realm and marks the Wall on it | Goldengrove | Egg | —
+- 211-8-24 | Coldmoat's masons rebuild the Osgrey villages' burned barns at Rohanne's cost | Coldmoat | Rohanne Webber, Eustace Osgrey | —
+- 211-8-30 | Ser Eustace Osgrey hangs the Little Lion's shield in Coldmoat's hall | Coldmoat | Eustace Osgrey | —
+- 211-9-1 | Dunk and the Rowan riders set out for Bitterbridge | the Reach | Dunk | —
+- 211-9-2 | Dunk rides escort for Lord Rowan's lady to a wedding at Bitterbridge | Bitterbridge | Dunk, Lord Rowan | —
+- 211-9-6 | At Bitterbridge Dunk keeps out of the lists and guards the lady's litter | Bitterbridge | Dunk | —
+- 211-9-10 | Lord Butterwell settles his old debts and begins to plan a wedding | Whitewalls | Ambrose Butterwell | —
+- 211-9-17 | Dunk and the Rowan party come home to Goldengrove | Goldengrove | Dunk, Egg | —
+- 211-9-24 | Lord Peake writes to Daemon II in Tyrosh that the wedding at Whitewalls will be the time | Starpike | Gormon Peake, Daemon II Blackfyre | —
+- 211-10-1 | State, the realm: a good late harvest; the king's peace holds | King's Landing | Aerys I, Bloodraven | —
+- 211-10-1 | State, the Reach: Dunk and Egg winter at Goldengrove; Eustace and Rohanne rebuild Standfast's villages | Goldengrove; Coldmoat | Dunk, Egg, Rohanne Webber | —
+- 211-10-1 | State, the riverlands: Butterwell, Peake and Frey exchange letters; Septon Moon preaches against the Hand at Stoney Sept and in the villages | Whitewalls; Stoney Sept | Ambrose Butterwell, Gormon Peake, Septon Moon | D&E: The Mystery Knight
+- 211-10-1 | State, the exiles: Daemon II Blackfyre dreams of a dragon hatching at a wedding | Tyrosh | Daemon II Blackfyre | D&E: The Mystery Knight
+- 211-10-8 | Goldengrove brings in its harvest; Dunk guards the grain carts to the mills | Goldengrove | Dunk | —
+- 211-10-13 | Lord Rowan's son, a squire newly knighted, trains with Dunk for the harvest lists | Goldengrove | Dunk | —
+- 211-10-18 | At Goldengrove Dunk rides in a harvest tilt and loses to Lord Rowan's son | Goldengrove | Dunk | —
+- 211-10-25 | Dunk pays his forfeit back with a moon's guard duty at the castle gate | Goldengrove | Dunk | —
+- 211-11-1 | Egg writes to his brother Aemon at the Citadel by Lord Rowan's ravens, under his false name | Goldengrove | Egg | —
+- 211-11-8 | Bloodraven's whisperers send word of Lord Butterwell's letters to Starpike | King's Landing | Bloodraven | —
+- 211-11-12 | Lord Frey agrees to wed his daughter to Lord Butterwell after his little son catches her with a kitchen boy | the Twins | Lord Frey | D&E: The Mystery Knight
+- 211-11-19 | Dunk hunts boar with Lord Rowan's household in the wood | Goldengrove | Dunk | —
+- 211-11-26 | Bloodraven's informers report Septon Moon drawing crowds in the riverlands villages | the riverlands | Bloodraven, Septon Moon | —
+- 211-12-3 | Ser Maynard Plumm leaves King's Landing to walk the riverlands roads for the Hand | the riverlands | Maynard Plumm | —
+- 211-12-9 | Dunk and Egg keep the Stranger's feast at Goldengrove | Goldengrove | Dunk, Egg | —
+- 211-12-16 | Lord Butterwell has Whitewalls whitewashed anew and sends his steward to buy wine for a wedding | Whitewalls | Ambrose Butterwell | —
+- 211-12-20 | Snowless winds sweep the Reach; Goldengrove's hall is hung with greenery for the year's turn | Goldengrove | — | —
+- 211-12-24 | Lord Butterwell names his house's dragon's egg, a royal gift of the last century, as the tourney's prize; Peake sees it as the sign of Daemon's dream | Whitewalls | Ambrose Butterwell, Gormon Peake | D&E: The Mystery Knight
+- 211-12-30 | Goldengrove keeps the year's turn; Egg wins at cyvasse against Lord Rowan's maester | Goldengrove | Egg | —
+
+## 212 AC: Whitewalls
+- 212-1-1 | State, the realm: Aerys I, Bloodraven Hand; Maekar at Summerhall; Prince Rhaegel the king's heir; a wet, cool year | King's Landing | Aerys I, Bloodraven, Maekar, Rhaegel | D&E: The Mystery Knight
+- 212-1-1 | State, the riverlands: Butterwell's ravens summon guests to Whitewalls for his wedding to Lord Frey's daughter; Septon Moon preaching in the villages | the riverlands | Ambrose Butterwell, Lord Frey, Septon Moon | D&E: The Mystery Knight
+- 212-1-1 | State, the North: Lord Beron Stark calls for swords against the ironmen | Winterfell | Beron Stark | D&E: The Mystery Knight
+- 212-1-1 | State, the exiles: Bittersteel in Tyrosh refuses Peake; Daemon II decides to go himself | Tyrosh | Bittersteel, Daemon II Blackfyre | D&E: The Mystery Knight
+- 212-1-8 | Word of Lord Beron Stark's call for swords reaches Goldengrove with a passing hedge knight | Goldengrove | Dunk, Egg | D&E: The Mystery Knight
+- 212-1-15 | Egg presses Dunk: the Stark service and the Wall, both north | Goldengrove | Dunk, Egg | —
+- 212-1-22 | Lord Alyn Cockshaw rides to Starpike to join Lord Peake | Starpike | Alyn Cockshaw, Gormon Peake | —
+- 212-1-29 | Dunk asks Lord Rowan for leave to go north at winter's end | Goldengrove | Dunk, Lord Rowan | —
+- 212-2-5 | Ser Tommard Heddle, Black Tom, Butterwell's goodson, gathers knights at Whitewalls | Whitewalls | Tommard Heddle | —
+- 212-2-10 | Lord Rowan releases Dunk; Dunk and Egg prepare to go north | Goldengrove | Dunk, Egg | —
+- 212-2-12 | Egg turns twelve on the road out of Goldengrove | the Reach | Egg | —
+- 212-2-17 | Dunk and Egg ride up the Mander's banks, Dunk buying oats for Thunder with his Goldengrove silver | the Reach | Dunk, Egg | —
+- 212-2-24 | Dunk and Egg serve a fortnight at a ferry-lord's hall on the upper Mander against river thieves | the Reach | Dunk, Egg | —
+- 212-3-3 | Dunk drives off river thieves at the ferry landing by night | the Reach | Dunk, Egg | —
+- 212-3-6 | Daemon II slips out of Tyrosh as a hedge knight, Ser John the Fiddler | Tyrosh | Daemon II Blackfyre | D&E: The Mystery Knight
+- 212-3-10 | Paid at the ferry, Dunk and Egg ride east along the Mander | the Reach | Dunk, Egg | —
+- 212-3-17 | Dunk and Egg take service with a Reach knight for his spring sowing, guarding his seed-stores | the Reach | Dunk, Egg | —
+- 212-3-20 | Bittersteel's last letter to Peake refuses ships, swords and the sword Blackfyre | Tyrosh | Bittersteel, Gormon Peake | D&E: The Mystery Knight
+- 212-3-27 | Daemon II lands on the Stormlands coast with a few sworn men and rides for Starpike | the Stormlands | Daemon II Blackfyre | —
+- 212-4-1 | State, the realm: Bloodraven's whisperers hear of a hedge knight with purple eyes at Starpike and set Ser Maynard Plumm to follow him | King's Landing | Bloodraven, Maynard Plumm | —
+- 212-4-1 | State, the Marches: Daemon II is guested at Starpike as Ser John the Fiddler; Lord Peake writes to the lords who knelt in 196 | Starpike | Daemon II Blackfyre, Gormon Peake | —
+- 212-4-1 | State, the riverlands: rain after the drought years; Lord Butterwell's masons whitewash Whitewalls for the wedding | Whitewalls | Ambrose Butterwell | —
+- 212-4-1 | State, the North and the exiles: Lord Beron Stark fights the ironmen on the western shore; Bittersteel in Tyrosh waits on news | Winterfell; Tyrosh | Beron Stark, Bittersteel | —
+- 212-4-8 | Dunk ends his sowing service and he and Egg ride north for the riverlands | the Reach | Dunk, Egg | —
+- 212-4-15 | Dunk and Egg rest a week at an inn by the Roseroad, Dunk working the stables for his keep | the Reach | Dunk, Egg | —
+- 212-4-20 | Lord Peake and Ser John ride from Starpike for the riverlands with Lord Alyn Cockshaw | the Reach | Gormon Peake, Daemon II Blackfyre, Alyn Cockshaw | —
+- 212-4-27 | Dunk and Egg cross the Roseroad and ride north by the back lanes | the Reach | Dunk, Egg | —
+- 212-5-4 | Dunk and Egg sleep in a hedge in the rain and wake to Thunder grazing a lord's barley | the Reach | Dunk, Egg | —
+- 212-5-11 | Dunk and Egg come to the headwaters of the Blackwater | the Reach | Dunk, Egg | —
+- 212-5-15 | Dunk and Egg ride north out of the Reach into the riverlands toward Stoney Sept | the riverlands | Dunk, Egg | —
+- 212-5-22 | Hedge knights on the roads talk of a great wedding tourney to come in the riverlands | the riverlands | Dunk, Egg | —
+- 212-5-28 | Dunk and Egg ride the river roads north-east | the riverlands | Dunk, Egg | —
+- 212-6-4 | Lord Peake's party guests at a riverlands holdfast on its way to Whitewalls | the riverlands | Gormon Peake, Daemon II Blackfyre, Alyn Cockshaw | —
+- 212-6-11 | Bloodraven's whisperers bring word to the Hand of the lords riding to Whitewalls | King's Landing | Bloodraven | —
+- 212-6-18 | Dunk and Egg come over the hills toward Stoney Sept | the riverlands | Dunk, Egg | —
+- 212-6-24 | Dunk and Egg reach Stoney Sept and lodge at an inn below its walls | Stoney Sept | Dunk, Egg | —
+- 212-6-25 | In Stoney Sept's market Dunk and Egg hear Septon Moon preach that the Hand is a sorcerer who killed the king's kin with a spell | Stoney Sept | Dunk, Egg, Septon Moon | D&E: The Mystery Knight
+- 212-6-28 | Septon Moon is taken by the Hand's men and beheaded; his head is spiked on the road north of Stoney Sept | Stoney Sept | Septon Moon, Bloodraven | D&E: The Mystery Knight
+- 212-6-30 | Dunk and Egg leave Stoney Sept, passing the septon's head, bound north to serve Lord Beron Stark; Dunk thinks of Bloodraven's thousand eyes | Stoney Sept | Dunk, Egg | D&E: The Mystery Knight
+- 212-7-1 | State, the realm: Bloodraven rides out of King's Landing with a host of knights and Raven's Teeth on word from Ser Maynard Plumm, quietly, by the river road | King's Landing | Bloodraven, Roland Crakehall | D&E: The Mystery Knight
+- 212-7-1 | State, the riverlands: lords and hedge knights converge on Whitewalls for Lord Butterwell's third wedding; a dragon's egg is the tourney prize | Whitewalls | Ambrose Butterwell | D&E: The Mystery Knight
+- 212-7-1 | State, the North: the ironmen raid the Stony Shore; Lord Beron Stark hires every sword that comes up the Kingsroad | the Stony Shore | Beron Stark | D&E: The Mystery Knight
+- 212-7-1 | State, the exiles: Bittersteel keeps Blackfyre and his sellswords in Tyrosh and sends no one | Tyrosh | Bittersteel | D&E: The Mystery Knight
+- 212-7-3 | Dunk and Egg ride north through the riverlands rain, Egg reading the arms on passing lords' banners | the riverlands | Dunk, Egg | —
+- 212-7-6 | On the road Lord Gormon Peake quarrels with Dunk and Ser John the Fiddler smooths it over and asks him to the Whitewalls tourney; Dunk remembers Peake killed Arlan's nephew Roger on the Redgrass Field and decides to go | the riverlands | Dunk, Egg, Gormon Peake, Daemon II Blackfyre, Alyn Cockshaw | D&E: The Mystery Knight
+- 212-7-6 | Turned away from a full inn, they camp with the hedge knights Kyle the Cat, Maynard Plumm and Glendon Ball, Fireball's son, who means to win the egg; Kyle curses the Hand and Egg flares for his father | the riverlands | Dunk, Egg, Kyle the Cat, Maynard Plumm, Glendon Ball | D&E: The Mystery Knight
+- 212-7-7 | At the ferry Egg tells Dunk he has a dragon's egg of his own; they cross the lake to Whitewalls; Dunk feasts below the salt while Egg stays with the squires; Glendon pours out his wine rather than toast the Hand | Whitewalls | Dunk, Egg, Glendon Ball, Ambrose Butterwell, Lord Frey | D&E: The Mystery Knight
+- 212-7-7 | Lord Butterwell weds Lord Frey's fifteen-year-old daughter; Dunk, lost in the keep, overhears Peake and a black-bearded knight speak of Bittersteel, Butterwell's gold and Frey's swords | Whitewalls | Ambrose Butterwell, Lady Butterwell, Lord Frey, Gormon Peake, Tommard Heddle, Dunk | D&E: The Mystery Knight
+- 212-7-7 | At the bedding Ser John has Dunk carry the bride up; in the bridal chamber Dunk lifts the dragon's egg and Black Tom Heddle shouts at him; on the roof Ser John tells Dunk he dreamed him in Kingsguard white and asks him to be his man; Peake drags John off and threatens Dunk, who vomits on his boots | Whitewalls | Dunk, Daemon II Blackfyre, Tommard Heddle, Gormon Peake, Lady Butterwell | D&E: The Mystery Knight
+- 212-7-8 | Morning: Egg comes back with a bruised face from fighting a squire who said Maekar killed Baelor on purpose; Dunk has him enter him as the Gallows Knight | Whitewalls | Dunk, Egg | D&E: The Mystery Knight
+- 212-7-8 | The jousts: Glendon unhorses his man on a poor horse; Kyle loses to Lord Joffrey Caswell, who will not take him into service; Ser Uthor Underleaf, the Snail, strikes Dunk senseless and takes Thunder and his arms; Dunk wakes in a cellar four hours later; Ser John beats Ser Franklyn Frey | Whitewalls | Dunk, Glendon Ball, Kyle the Cat, Joffrey Caswell, Uthor Underleaf, Daemon II Blackfyre, Franklyn Frey | D&E: The Mystery Knight
+- 212-7-8 | Afternoon: Uthor tells Dunk he was paid to kill him and found the price too low; Glendon tells Dunk he refused Peake's offer to lose to the Fiddler; Black Tom beats Ser Clarence Charlton; Butterwell and Frey leave the stands after Egg shows Butterwell his father's ring; Peake tells Dunk the throne belongs to the dreamer and he will not leave alive | Whitewalls | Dunk, Uthor Underleaf, Glendon Ball, Tommard Heddle, Ambrose Butterwell, Lord Frey, Gormon Peake, Egg | D&E: The Mystery Knight
+- 212-7-8 | Ser John beats Ser Galtry the Green; before Uthor can ride against Black Tom, Peake cries that the dragon's egg is stolen and has Glendon seized; Lord Alyn Cockshaw marches Dunk to a well at knifepoint, names John as Daemon, cuts him, and is tipped into the well himself | Whitewalls | Daemon II Blackfyre, Gormon Peake, Glendon Ball, Alyn Cockshaw, Dunk | D&E: The Mystery Knight
+- 212-7-8 | Maynard Plumm binds Dunk's arm and leaves Cockshaw to drown; Dunk finds Egg in the sept with Lord Butterwell, whom Egg has frightened with a tale of his father's host on the march, and Lord Frey has fled; Black Tom comes for Egg and Dunk kills him | Whitewalls | Maynard Plumm, Dunk, Egg, Ambrose Butterwell, Tommard Heddle | D&E: The Mystery Knight
+- 212-7-8 | Night: Dunk sends Egg off with Butterwell for Maidenpool, then accuses Peake before Daemon of planting the egg on Glendon; Daemon refuses to seize Dunk and grants Glendon trial by combat against himself at dawn | Whitewalls | Dunk, Daemon II Blackfyre, Gormon Peake, Glendon Ball, Kyle the Cat | D&E: The Mystery Knight
+- 212-7-9 | Dawn: Dunk squires for the tortured Glendon and gives him a tourney lance; Glendon unhorses Daemon in one pass and the crowd calls him the brown dragon; Bloodraven's host rings Whitewalls and Daemon is put in irons; the lords yield | Whitewalls | Glendon Ball, Daemon II Blackfyre, Bloodraven, Dunk | D&E: The Mystery Knight
+- 212-7-9 | Ser Roland Crakehall brings Dunk to Bloodraven's pavilion, Peake's and Black Tom's heads on spears at its door; Bloodraven spares Butterwell his life and wife but orders Whitewalls razed, fines Lord Frey in gold and hostages, keeps Daemon as a hostage, names Egg the dragon of Daemon's dream, hints the egg went up the privy shaft with the dwarf jesters, and gives Egg the gold to ransom Dunk's arms; Egg will not leave Dunk | Whitewalls | Bloodraven, Roland Crakehall, Gormon Peake, Ambrose Butterwell, Lord Frey, Egg, Dunk | D&E: The Mystery Knight
+- 212-7-10 | Dunk buys back Thunder and his arms from Ser Uthor with Bloodraven's gold; Glendon is given a horse and harness from Butterwell's forfeit | Whitewalls | Dunk, Uthor Underleaf, Glendon Ball | D&E: The Mystery Knight
+- 212-7-11 | Bloodraven's host leaves Whitewalls for King's Landing with Daemon II in chains and the lords' hostages | Whitewalls | Bloodraven, Daemon II Blackfyre | —
+- 212-7-14 | Dunk and Egg ride north for the Twins | the riverlands | Dunk, Egg | —
+- 212-7-19 | Bloodraven brings Daemon II to King's Landing; the Second Blackfyre Rebellion is over | King's Landing | Bloodraven, Daemon II Blackfyre | TWOIAF
+- 212-7-25 | Dunk and Egg reach the Twins and pay the toll over the Green Fork | the Twins | Dunk, Egg | —
+- 212-8-1 | Dunk and Egg ride the causeway north into the Neck's bogs | the Neck | Dunk, Egg | —
+- 212-8-5 | Whitewalls is pulled down and its earth salted on Bloodraven's order | Whitewalls | Bloodraven | D&E: The Mystery Knight
+- 212-8-8 | Dunk and Egg pass through the Neck to Moat Cailin | Moat Cailin | Dunk, Egg | —
+- 212-8-15 | Dunk and Egg ride the Kingsroad north through empty country; Egg has never seen so much sky | the North | Dunk, Egg | —
+- 212-8-22 | They guest a night at a northern holdfast and eat oatcakes and smoked fish | the North | Dunk, Egg | —
+- 212-8-28 | Dunk and Egg reach Winterfell and are taken into Lord Beron Stark's service | Winterfell | Dunk, Egg, Beron Stark | —
+- 212-9-4 | Egg sees the godswood's heart tree and asks Dunk which gods the northmen pray to | Winterfell | Egg, Dunk | —
+- 212-9-10 | Dunk trains in Winterfell's yard with Stark men-at-arms who laugh at his southern seat | Winterfell | Dunk | —
+- 212-9-15 | Dunk rides with Stark men west to the Stony Shore against ironborn raiders | the Stony Shore | Dunk, Egg | —
+- 212-9-22 | The Stark riders search the coves of the Stony Shore for beached longships | the Stony Shore | Dunk, Egg | —
+- 212-9-28 | Ironborn longships burn a fishing village on the Stony Shore; Dunk's company comes too late and buries the dead | the Stony Shore | Dunk, Egg | —
+- 212-10-1 | Bittersteel founds the Golden Company from the Blackfyre exiles and sellswords | the Disputed Lands | Bittersteel | TWOIAF
+- 212-10-1 | State, the realm: the Blackfyre lords broken; Bloodraven's grip harder | King's Landing | Bloodraven | —
+- 212-10-1 | State, the riverlands: House Butterwell landless; House Frey fined | the riverlands | Ambrose Butterwell, Lord Frey | —
+- 212-10-1 | State, the North: autumn on the Stony Shore; ironborn raids slacken | the Stony Shore | Beron Stark | —
+- 212-10-8 | Dunk's company catches an ironborn crew ashore and kills them on the shingle | the Stony Shore | Dunk, Egg | —
+- 212-10-15 | The Stark riders garrison a watchtower above the Stony Shore through the autumn storms | the Stony Shore | Dunk, Egg | —
+- 212-10-22 | Egg learns to sit a northern garron and to keep a fire alight in sea wind | the Stony Shore | Egg | —
+- 212-10-29 | The company is called back to Winterfell before the snows | the Stony Shore | Dunk, Egg | —
+- 212-11-5 | Dunk and Egg ride back east across the wolfswood | the Wolfswood | Dunk, Egg | —
+- 212-11-10 | Dunk and Egg winter at Winterfell, the first snows coming | Winterfell | Dunk, Egg | —
+- 212-11-17 | Dunk learns to shoe Thunder for ice from Winterfell's smith | Winterfell | Dunk | —
+- 212-11-21 | Winterfell's hall fills with Lord Beron's bannermen for a winter council on the ironmen | Winterfell | Beron Stark, Dunk, Egg | —
+- 212-11-25 | Lord Beron Stark sends a raven to King's Landing asking ships against the Greyjoys; Bloodraven promises none | Winterfell; King's Landing | Beron Stark, Bloodraven | —
+- 212-12-2 | Egg reads in Winterfell's library and copies the Stark kings' names | Winterfell | Egg | —
+- 212-12-9 | Lord Beron's huntsmen take Dunk and Egg into the wolfswood after elk | the Wolfswood | Dunk, Egg, Beron Stark | —
+- 212-12-14 | Dunk and Egg ride north with Stark men carrying stores to the Night's Watch | the Gift | Dunk, Egg | —
+- 212-12-20 | Egg sees the Wall from afar on the ride north with Stark men | the Gift | Egg, Dunk | —
+- 212-12-24 | The Stark riders turn back from the Gift for Winterfell | the Gift | Dunk, Egg | —
+- 212-12-28 | Dunk and Egg keep the year's turn in Winterfell's great hall, Dunk at the low end among Lord Beron's sworn swords | Winterfell | Dunk, Egg, Beron Stark | —

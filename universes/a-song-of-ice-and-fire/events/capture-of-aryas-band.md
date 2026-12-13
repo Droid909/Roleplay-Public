@@ -1,0 +1,10 @@
+# The capture of Arya's band
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, riverlands, gods-eye, arya-stark, gendry, hot-pie, lommy, raff, polliver, gregor-clegane, the-tickler, harrenhal
+one-line: Gregor Clegane's men find Arya's band of runaways in a village by the Gods Eye; Raff the Sweetling kills Lommy, Polliver takes Needle, and the children are marched to Harrenhal as captives
+
+date: 302-3-25 to 302-4-6 (canon: ACOK Arya V, VI)   where: a village by the Gods Eye, and the road to Harrenhal   who: Arya Stark, Gendry, Hot Pie, Lommy Greenhands; Raff the Sweetling, Polliver, the Tickler, Gregor Clegane and his men; the villagers
+outcome: Lommy dies; the villagers are questioned and killed. Arya, Gendry and Hot Pie are driven into Harrenhal on 302-4-6 among the riverland captives and put to work as servants, unknown; Arya keeps a list of the men she means to kill: Raff, Polliver, the Tickler and the Mountain among them (canon: ACOK Arya V, VI).
+structure: Arya led the survivors of Yoren's holdfast out through a tunnel on 302-3-8 (see attack-on-yorens-holdfast.md): Gendry, Hot Pie, Lommy with a spear wound in his leg, and the little girl called Weasel. They lay up in the reeds and woods by the lake, living on stolen apples, while Lommy's leg festered (canon: ACOK Arya IV, V).
+On 302-3-25 men-at-arms with a hound found them in a village by the lake. Lommy could not walk; Raff the Sweetling drove a spear through his throat where he lay. Polliver took Arya's sword Needle. The children were roped and marched off with the village's people (canon: ACOK Arya V).
+From 302-3-29 Gregor's men held the captives in a storehouse. Each day the Tickler questioned villagers about hidden gold and the outlaws of the lightning lord, the same questions every time, and killed them one by one. Arya said her prayer of names each night (canon: ACOK Arya V). On 302-4-6 the captives were driven into Harrenhal, where Tywin's host lay; Arya was set to scrubbing under Weese and Gendry sent to the forge (canon: ACOK Arya VI).
+refs: canon: ACOK Arya IV, V, VI; GoT 2.03, 2.04

@@ -1,0 +1,8 @@
+# The android teams of Perseus (2002)
+type: event | src: canon | last: s0000 | tags: nid, androids, mendez, harlan, bra-tac, jaffa, 2002
+one-line: a rogue NID cell builds android copies of SG-1 from Harlan's machines to strip worlds of technology; one massacres Jaffa rebels in SG-1's faces, and a defecting copy helps SG-1 destroy it
+
+date: 2002-1-13 to 2002-1-22 (the machines taken 2001-3-5)   where: Eshet (P3X-5S2, an ice world); SGC; Perseus (P66-421) and the Hawaii site (P7A-025), the cell's bases; Ignis (stripped)   who: Carlos Mendez and his NID cell (one of as many as forty); Theta team (ruthless android SG-1); Alpha "Dan" (a defecting android Jackson); Gamma team; the gate tech Aaronsen (the cell's mole); SG-1; Bra'tac; Col. Albert Reynolds and Marines; Hammond
+outcome: Theta team destroyed; Mendez shot by Gamma O'Neill; the duplication machines smashed; Gamma Carter and Daniel leave through the gate with power cells; Aaronsen arrested; Bra'tac carries the truth back to the Jaffa
+structure: 1-13 Theta team kills villagers and Jaffa rebels on Eshet and takes its technology → 1-14 Bra'tac accuses SG-1 → 1-15 SG-1, Bra'tac and Reynolds's Marines go to Eshet and barely get out → 1-17 Dan stumbles through begging for help and lays out the cell → 1-19 on Perseus Dan lures Theta in and spends his last power sending its shutdown code; Theta Carter's power source fails; Theta O'Neill is wiped out in the ripple; Carter shoots Theta Daniel, holding O'Neill hostage; Teal'c shoots Theta Teal'c → 1-21 Gamma team turns on Mendez at Hawaii → 1-22 SG-1 finds Gamma O'Neill run down with a note of thanks on his chest
+refs: Hydra (tie-in); timeline_2001_sg1b.md

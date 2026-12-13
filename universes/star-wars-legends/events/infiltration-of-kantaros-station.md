@@ -1,0 +1,8 @@
+# Infiltration of Kantaros Station
+type: event | src: canon | last: s0000 | tags: kantaros-station, both-system, whiplash, inquisitorius, vader, antarian-rangers, dark-times
+one-line: Jax Pavan and a small team free Thi Xon Yimmon from Vader's prison station; Probus Tesla dies and a hangar is blown
+
+date: -17-2-12 (canon: The Last Jedi)   where: Kantaros Station, Fervse'dra asteroid belt, Both system   who: Jax Pavan, Den Dhur, I-5YQ (in an astromech body), Sacha Swiftbird, Thi Xon Yimmon, Darth Vader, Probus Tesla, Renefra Ren, Inquisitors, stationmaster Cleben's civilians
+outcome: Yimmon freed on the eve of surgery to separate his two brains; Tesla killed; a hangar bay destroyed; the team escapes to Dathomir
+structure: Kantaros is a former Republic military outpost and medical station, now a prison for high-value captives with a civilian population and Black Sun traders calling. Vader has moved most senior Inquisitors there. Jax, hiding his presence behind Laranth's miisai tree, has tracked the station by Tesla's Force trace. Den, Sacha (in stormtrooper armour) and I-5 come aboard as Black Sun traders. Vader returns and orders Yimmon's cortices cut; while Tesla watches the anaesthesia, Jax projects a false image of himself at the detention level and moves in robed as apprentice Inquisitor Renefra Ren. Tesla stuns Sacha with a Force push, disarms Jax, and is killed from behind by Sacha with Aurra Sing's old red lightsaber. They take Yimmon from the medbay. Jax faces Vader and readies to take him with an explosion; I-5 pulls him out through a sourceless white light; they blow the hangar as they leave.
+refs: The Last Jedi; Infiltration_of_Kantaros_Station; Kantaros_Station; Probus_Tesla; Laranth_Tarak

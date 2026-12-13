@@ -1,0 +1,10 @@
+# The trial of Sandor Clegane
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, trial-by-combat, brotherhood-without-banners, hollow-hill, beric-dondarrion, thoros, sandor-clegane, arya, red-god
+one-line: The Brotherhood without Banners tries the Hound by combat in its hollow hill; he cuts down Beric Dondarrion, Thoros raises Beric, and the Hound goes free
+
+date: 302-11-26 to 302-11-27 (ASOS Arya VI; GoT 3.04–3.05)   where: the Brotherhood's hollow hill, a cave under a hill in the Riverlands   who: Sandor Clegane; Ser Beric Dondarrion, Thoros of Myr, Anguy, Lem Lemoncloak, Harwin, Tom of Sevenstreams and the Brotherhood; Arya Stark, Gendry
+outcome: Beric dies and rises, his sixth life; the gods' verdict clears the Hound, who is let go robbed of his gold and follows the Brotherhood at a distance. Gendry chooses to stay with the outlaws as their smith and is knighted by Beric. On 303-1-15 Arya slips away from the band on a stolen horse and the Hound rides her down (ASOS Arya VIII).
+structure: The Hound had left King's Landing during the Blackwater and was drinking his way through the riverland villages on Joffrey's gold. On 302-11-22 the outlaws took him on the road, drunk and alone, and he named Arya before them (ASOS Arya V).
+On 302-11-26 they brought Arya, Gendry and the hooded Hound into the hollow hill, where Beric sat by a fire among the weirwood roots. The Hound was charged with the crimes of the Lannisters and answered that he did not answer for his family. Arya named the butcher's boy Mycah, whom he had ridden down on the kingsroad for Joffrey, and Beric judged him to trial by combat (ASOS Arya VI).
+On 302-11-27 they fought in a ring in the cave. Beric drew his sword along his palm and it burst into flame. The Hound, who fears fire above all things, fought on with his shield burning and cut Beric down through collarbone and chest. Arya ran forward to finish him and was held back. Thoros knelt by Beric and prayed, and Beric breathed again. The Brotherhood let the Hound go, keeping his gold (ASOS Arya VI).
+refs: ASOS Arya V, VI, VIII; GoT 3.02, 3.04, 3.05

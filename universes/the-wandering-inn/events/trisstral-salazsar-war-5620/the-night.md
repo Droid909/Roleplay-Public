@@ -1,0 +1,14 @@
+# Trisstral–Salazsar War — the night and the surrender
+type: dossier | src: canon | last: s0000 | tags: izril, drakes, salazsar, trisstral, zel-shivertail, ilvriss, periss, ryoka, az-kerash, kerash, bea, venitra, duel, the night and the surrender
+one-line: 5620-13-28 night to 13-32: the warded maze, Periss's last charge, the duel, the surrender and Zel's march with his prisoners
+
+- Night — in the woods the faeries and Teriarch's stone guide Ryoka through an invisible maze that needs left, right and backward steps; a misstep returns her to the clearing. Zel, separated from his army, meets her there and says he owes her for the chaos in Ilvriss's camp (2.30).
+- Ilvriss and Periss arrive with about fifteen elite soldiers, red-eyed and reeking. Ilvriss claims an honour duel with Zel and sends Periss to take Ryoka alive; Ryoka blinds them with a new [Flashlight] spell and runs (2.30).
+- Past the maze a black castle stands in a cleared snowfield. Periss catches Ryoka, sees it, orders retreat, but the maze sends them back. She tells her soldiers to say their last words and tells Ryoka she has always loved her Lord and never told him. A colossal undead giant rises; Kerash names himself and Bea asks if she is beautiful. Learning the delivery is a Dragon's letter, Periss lets Ryoka go and leads her sixteen soldiers in a charge; all die (2.30).
+- In the clearing Zel, in plain steel with his claws, duels Ilvriss's enchanted armour and glowing sword, whose cuts darken his scales. The emerald ring on Ilvriss's hand cracks as Periss dies; he whispers her name and freezes; Zel grabs the blade, bleeding, and knocks him out, and carries him back toward the battle; the broken ring stays in the snow (2.30).
+- Ryoka delivers the letter and ring to Az'kerash and, hasted, runs back across the battlefield in a blur (2.30).
+- With Periss and Ilvriss gone, the Salazsar army crumbles under Zel's Skills; Zel, cut and tired, leads another charge. The army surrenders on learning its lord is taken (2.30, 2.34).
+- Ilvriss's soldiers who died at the castle are those Kerash and Bea disposed of (4.28).
+- 13-29 to 13-30 — Ilvriss, allowed his armour but not his sword, demands to be ransomed in the alliance cities. Zel, with Ilvriss and most of his army as prisoners, follows Ryoka's trail a day behind her, out of curiosity and over Periss's vanishing, fearing an illegal Antinium Hive; his gut tells him something is out there; he sends heavy scouts ahead (2.34).
+- 13-31, night — the Goblin Lord's horde falls on the Stone Spears' camp and kills almost all of them; Zel and Ilvriss, Ilvriss's soldiers now fighting on Zel's side, strike its rear. The Lord chases Zel's army south and gives up (2.35).
+- 13-32 onward — Zel retreats south with Ilvriss toward the Drake cities after heavy losses, taking the surviving Stone Spears children to be placed in Drake cities (2.35, 2.48).

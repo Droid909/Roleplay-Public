@@ -1,0 +1,8 @@
+# The Duelling Club, December 1992
+type: event | src: canon | last: s0000 | tags: year-two, duelling, parseltongue, lockhart, snape, chamber-of-secrets
+one-line: Lockhart's one meeting of a duelling club ends with Malfoy conjuring a snake and Harry speaking Parseltongue before the school
+
+date: 1992-12-17, eight in the evening (canon: CoS 11)   where: Great Hall, the long tables gone, a golden stage along one wall   who: Gilderoy Lockhart, Severus Snape, Harry Potter, Draco Malfoy, Ron Weasley, Seamus Finnigan, Hermione Granger, Millicent Bulstrode, Neville Longbottom, Justin Finch-Fletchley, most of the school
+outcome: The school learns Harry is a Parselmouth, Slytherin's gift; with the Chamber open, most believe him the Heir; Justin hides from him; the next day Justin and Nearly Headless Nick are found petrified.
+structure: Posted on a notice after Colin's petrification, with students wanting real defence. Lockhart and Snape demonstrate: Snape's Disarming Charm throws Lockhart off the stage. Snape pairs the room: Harry with Malfoy, Ron with Seamus, Hermione with Millicent, who gets her in a headlock. Malfoy jinxes before the count; Harry's Tickling Charm answers; the hall turns into a brawl of green smoke. Lockhart wants Neville and Justin on the stage to demonstrate blocking; Snape puts up Harry and Malfoy instead. Malfoy, at Snape's whisper, conjures a long black snake; Lockhart's attempt to banish it flings it higher and it rears at Justin. Harry orders it off in hissing speech and it obeys; Snape vanishes it, watching Harry with a sharp look. Justin flees. Ron and Hermione hurry Harry out and tell him what he did (canon: CoS 11).
+refs: CoS 11; places great-hall

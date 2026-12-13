@@ -1,0 +1,12 @@
+# Lehra Ruinstrider — history
+type: dossier | src: canon | last: s0000 | tags: izril, gnolls, adventurer, named adventurer, ruinstrider, blade of mershi, dragial, history
+one-line: Lehra's life before 5621-7: the Ruinstrider scavengers, the Blade of Mershi choosing her, the feud with Wall Lord Dragial, and Niila's pursuit
+
+- Born into the Ruinstrider tribe, a small Gnoll tribe of ruin-scavengers, under Chieftain Nesiee. She is about Tkrn's age, in her twenties by 5621 (8.02, 8.10, 8.16, 8.42).
+- About 5619 — a Silver-rank adventurer, teamed with Niila. Wall Lord Dragial of Fissival, obsessed with the lost Walled City of Stars, hires the Ruinstrider tribe to search ruins for clues to it (8.10, 8.67, 8.85).
+- The tribe finds the Blade of Mershi, a Relic-class artifact and the last known treasure of the City of Stars. Her scavenging team wants a fair price for it, perhaps an auction; Dragial betrays them. When Lehra picks the Blade up, it wakes and chooses her over him. It sometimes speaks to her, a secret only her team and Dragial know (8.25 KH).
+- Dragial tries to hold her whole tribe hostage, and Fissival casts him off for it, though he keeps his title and his family runs his estates; Fissival will not fund his hunt. For two years he hunts her across Izril, attacking Drake cities and Gnoll tribes on the way. Their running battles become the stuff of stories; he escapes and wins in turn, and vows revenge each time (8.10, 8.84, 8.85).
+- Fissival places a bounty on her for the Blade, which the other cities do not ratify, and Niila, now a Fissival [High Mage], chases her for a year with her team Fissival's Light (8.85; Interlude – The Tribes of Izril).
+- She becomes the youngest Named Adventurer in living memory, Named-rank chiefly through her relic, and forms Stargazer's Promise. Her quest is to find the City of Stars before Dragial can, for her tribe and all Gnolls. The Ruinstrider tribe, once small, now draws crowds (8.02, 8.10, 8.25 KH).
+- She has eaten in Oteslia, which had no popcorn, and gives a first-hand account in the anthology Tales of Adventure and Woe #31,129, on sale by 5621-7-23 (8.02, 8.36 H).
+- 5621-6-25 — in a pottery town in southwest Izril between Manus and Zeres, Dragial attacks with battle Golems and collared monsters to take the Blade; Lehra and Niila call a truce and drive him off together. Stargazer's Promise is bound for the Meeting of Tribes (Interlude – The Tribes of Izril).

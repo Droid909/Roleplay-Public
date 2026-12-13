@@ -1,0 +1,17 @@
+# Oteslia — portrait
+type: dossier | src: canon | last: s0000 | tags: izril, walled city, drakes, gnolls, oteslia, gardens, great tree, portrait
+one-line: what it is like to be in the City of Growth, its tree, its gardens, its people and its pace
+
+Oteslia is the Walled City that grows things. Every other city of the six is known for what it makes or fights with; Oteslia is known for what it plants. A gigantic World Tree rises at its centre, the only one in the Drake south, and the city grew up around it inside the same great walls every Walled City has. Outside those walls the land is field and pasture, because a city famed for crops and animal breeds needs room no wall can hold; the city pays a bonus to anyone willing to work out there tending farms or grazing herds (wiki).
+
+Green is its colour in every sense. Its battle standard shows the city with the huge tree behind it, and its soldiers ride in bright green and white armour made to catch the sun and throw it back. Its [Gardeners] are the best on the continent and can grow plants brought from anywhere in the world; Balerosian wake-beans, chewed to stay alert, grow here. The south's finest produce comes out of Oteslia, and so do some of its most famous [Chefs]. Its ruler's very title is Gardener (5.60; Interlude – Embria; 6.11, 6.30, 6.32; wiki).
+
+The tree is not what it should be. The Drakes drew its strength to hatch a Dragon's egg kept in a secret place within it, and since then it has been stunted; to those who can feel such things it is soulless, and it does not bloom. Most of Oteslia knows the secret that came out of it: the young Earth Dragon Cirediel, raised by one First Gardener after another and passed off to everyone else as the current Gardener's Drake son, minded by the Treewatch (9.30, 9.38 TV; Interlude – The Grove; 8.07 L; wiki).
+
+Oteslia is known as soft, a city that takes more care of its people than the others. It is one of only two Walled Cities with a formal institution for the old, who live in communes that garden and care for animals. Every child goes to school until thirteen. Its prisoners are allowed outside and tend prison gardens, though nothing they could use as a weapon is ever left in their hands. The dead are not boxed: they go into the soil bare, so that plants from Noelictus grow over the graveyards from them (9.25, 9.28, 9.51 Z).
+
+It has more Gnolls for its Drakes than any other Walled City, and one of the biggest [Druid] Circles in Izril, which speaks through an Earthspeaker; the druids keep their own law beside the Treewatch's without either crossing the other. Pegasi, among the rarest animals in the world, are bred in Izril only here, and at least one rider per company of its Winged Riders flies one (5.60, 8.07 L, 8.21 L; Interlude – A Meeting of Druids; wiki).
+
+It is also poor by Walled City standards and weak by their military measure; Manus says it is waiting to be burnt. Oteslians answer with specialists rather than legions, with riders whose horses leap over marching columns, with scouts who see through birds, with swarms of insects, and with ciphers in flowers and scents that no other Walled City can read. It fights its quarrel with Zeres through a hired army, and keeps a quiet line of information open to Magnolia Reinhart in the Human north (5.13, 5.60, 6.33 E, 9.51 Z, 10.43; Interlude – Hectval Pt.2).
+
+Under the gardens runs something less gentle. One of the largest criminal organisations in southern Izril, the Earthtenders, works out of Oteslia, and its head is the city's own Second Gardener (wiki).

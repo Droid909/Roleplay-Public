@@ -1,0 +1,8 @@
+# Duel on the desert moon (19 BBY)
+type: event | src: canon | last: s0000 | tags: vader, celeste-morne, muur-talisman, rakghouls, jebble-chest, uhumele, dark-times
+one-line: Vader opens the Jebble chest on a desert moon, wakes Celeste Morne with the Muur Talisman, and is driven off by the rakghoul plague she unleashes
+
+date: -19-9-3 to -19-9-4 (canon: Dark Times 11–12)   where: an unnamed desert moon   who: Vader, Fane Peturri (dies), Celeste Morne, Vader's stormtroopers (turned), the Uhumele crew, Crys Taanzer (dies)
+outcome: Vader fails to win the Talisman, a weapon he wanted against Palpatine; Peturri, the Emperor's spy, dies; every witness to Vader's ambition is a rakghoul or fled; Celeste remains on the moon with the horde.
+structure: Peturri, using what Janks gave up in ISO-L8 and the old holo-records of Marn Hierogryph and Zayne Carrick, brings Schurk-Heren's chest to a sale where Vader's troops wait. The crew is chained to posts. Vader opens the chest; Celeste Morne wakes after four thousand years, learns the Republic fell to the Sith, and refuses him the Talisman while Karness Muur's spirit urges her to give it up. They duel; Vader disarms her and offers to make her his apprentice, and stops the fleeing Peturri with the Force to make him admit he spies for Palpatine. Muur's spirit urges Celeste to let herself die so the Talisman can pass to Vader; she chooses the lesser evil and turns Peturri, the troopers and Crys Taanzer, the one Human of the crew, into rakghouls. Vader kills Peturri and, overwhelmed, withdraws to his shuttle. Schurk-Heren pulls his post out of the ground, frees the crew and runs for the Uhumele, shooting Crys when she turns on the way.
+refs: Dark Times 11; Dark Times 12

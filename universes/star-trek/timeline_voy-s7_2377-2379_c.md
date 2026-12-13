@@ -1,0 +1,170 @@
+# Timeline — Star Trek, January 2378 – December 2379 (Voyager's return, the postwar Alpha Quadrant and Shinzon's Romulus)
+type: timeline | src: canon | last: s0000 | tags: star-trek, voyager, nemesis, 2378, 2379, earth, romulus, remus, scimitar, enterprise-e, bassen-rift, qonos, cardassia-prime, deep-space-nine, pathfinder
+
+Anchor: see `timeline.md`. *Voyager* comes home on 4 January 2378 and her crew scatters into Starfleet; the Alpha Quadrant spends two years at peace and rebuilding, Bajor a Federation member, Cardassia under its elected castellan, the Klingons under Martok, while on Remus Shinzon builds the *Scimitar*, takes Romulus in October 2379 and dies in the Bassen Rift against Picard's *Enterprise-E*. Before: `timeline_voy-s7_2377-2379_b.md`; after: `timeline_ld-s1-s2_2380-2381_a.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+## 2378
+- 2378-1-2 | Admiral Janeway readies her shuttle; Seven pulls away from Chakotay to spare him the grief she has been told of, and he will not let her go | Voyager | Admiral Janeway, Seven, Chakotay | canon: VOY 7.25, VOY 7.26
+- 2378-1-4 | Janeway injects her older self with a neurolytic pathogen; the admiral flies into a transwarp aperture, offers the Borg Queen a deal by synaptic link, is caught and assimilated, and her pathogen spreads through the Collective; the Queen falls apart and the Unicomplex explodes with the admiral in it | Borg Unicomplex | Admiral Janeway (dies), the Borg Queen (dies), Janeway | canon: VOY 7.25, VOY 7.26
+- 2378-1-4 | Torres goes into true labour as *Voyager* enters the hub; Tuvok's transphasic torpedoes destroy the aperture behind her and the hub collapses; a Borg sphere swallows *Voyager* in the conduit | transwarp hub | Janeway, Tuvok, Paris, Torres, Seven, Kim | canon: VOY 7.25, VOY 7.26
+- 2378-1-4 | A transwarp conduit opens less than a light-year from Earth and Admiral Paris scrambles 27 ships; the sphere comes out and explodes from within, and *Voyager* emerges home after seven years; Miral Paris is born; Janeway sets course for Earth | Sol system | Janeway, Owen Paris, Barclay, Paris, Torres, Miral Paris, Chakotay | canon: VOY 7.25, VOY 7.26
+- 2378-1-6 | *Voyager* reaches Earth under escort; crowds on Earth watch her arrive; the crew is welcomed at Starfleet Headquarters | Earth | Janeway, Owen Paris | —
+- 2378-1-12 | Starfleet Medical examines the crew; the Doctor treats Tuvok's illness until his family can be brought; Seven is placed under Starfleet Medical's care | Earth | Tuvok, Seven, the Doctor | —
+- 2378-1-16 | *Voyager*'s crew go home on leave to their families across the Federation; Kim visits his parents in South Carolina | Earth | Kim | —
+- 2378-1-20 | Starfleet debriefs *Voyager*'s crew; the former Maquis are pardoned and given commissions; Kim is promoted lieutenant; Owen Paris receives his son's 2375 letter | Earth | Janeway, Chakotay, Kim, Owen Paris | canon: VOY 5.09; novel: Homecoming
+- 2378-1-27 | Sek melds with his father on Vulcan and heals Tuvok's degenerative illness | Vulcan | Tuvok, Sek, T'Pel | —
+- 2378-2-1 | On a Federation mining colony hundreds of EMH Mark Is pass around the Doctor's recalled holonovel | Federation mining colony | — | canon: VOY 7.20
+- 2378-2-6 | Starfleet admirals interview Janeway on her seven years' decisions, from the Caretaker's array to the Borg | Earth | Janeway | —
+- 2378-2-12 | Janeway is promoted to vice admiral at Starfleet Command; Chakotay takes *Voyager* | Earth | Janeway, Chakotay | canon: film: Nemesis; novel: The Farther Shore
+- 2378-2-18 | Neelix reports by subspace from the Talaxian colony as Federation ambassador; Pathfinder keeps the Delta Quadrant link open | Pathfinder Project, Earth | Neelix, Barclay | —
+- 2378-2-25 | Icheb enters Starfleet Academy as a cadet | Earth | Icheb | canon: VOY 7.19
+- 2378-3-1 | Starfleet turns down Seven of Nine for a commission because she was Borg, though Janeway threatens to resign over it; Seven gives up and in time joins the Fenris Rangers | Earth | Seven, Janeway | canon: PIC 2.09
+- 2378-3-3 | Martok's High Council grants Klingon colonists on the former Cardassian border worlds their own provincial governors | Qo'noS | Martok | —
+- 2378-3-10 | The Federation Council debates the Doctor's standing as a person; holograms stay property in law | Paris, Earth | the Doctor | novel: The Farther Shore
+- 2378-3-14 | Bajoran and Cardassian delegations meet on Deep Space 9 to plan the return of occupation-era remains | Deep Space 9 | Kira | —
+- 2378-3-18 | Starfleet Intelligence studies *Voyager*'s logs on the Borg and the hub; the Borg are quiet in the Alpha Quadrant | Earth | Janeway | —
+- 2378-3-23 | The *Enterprise-E* escorts relief convoys to Cardassia Prime | Cardassian space | Picard | —
+- 2378-3-28 | Seven of Nine, on Earth and watched by Starfleet Intelligence, is refused a Starfleet commission despite Janeway's backing | Earth | Seven, Janeway | canon: PIC 2.01
+- 2378-4-1 | Chakotay takes *Voyager* to Utopia Planitia for a full survey of her Delta Quadrant modifications | Mars | Chakotay, Torres | —
+- 2378-4-5 | First Contact Day: Earth celebrates with *Voyager*'s crew home | Earth | Janeway | —
+- 2378-4-9 | Reman miners strike on Remus over the cancelled war bonus | Remus | — | —
+- 2378-4-14 | Cardassian ministers visit Bajor for the first time since the occupation, to discuss reparations | Bajor | Alon Ghemor, Shakaar | —
+- 2378-4-20 | Starfleet engineers strip the Borg armour and transphasic torpedoes from *Voyager* for study at Utopia Planitia | Mars | Torres | —
+- 2378-4-25 | *Voyager* is decommissioned as an active ship and laid up for the Fleet Museum | Earth | Chakotay | canon: PIC 3.01
+- 2378-5-2 | The Romulan Senate puts Remus under martial law after strikes in the dilithium mines | Remus | Hiren | —
+- 2378-5-8 | The Doctor tours Federation medical schools speaking on holographic medicine | Earth | the Doctor | —
+- 2378-5-15 | Cardassian veterans form a dissident league; Ghemor's coalition holds; Garak serves in the assembly | Cardassia Prime | Alon Ghemor, Garak | novel: Mission Gamma
+- 2378-5-22 | Deep Space 9 opens a Federation consulate; Starfleet adds engineers to the station | Deep Space 9 | Kira | —
+- 2378-5-27 | Grand Nagus Rom reforms Ferengi labour law; Quark protests | Ferenginar | Rom, Quark | —
+- 2378-5-30 | The *Enterprise-E* surveys the Romulan Neutral Zone | Neutral Zone | Picard | —
+- 2378-6-1 | Adreek-Hu, refusing to let Chakotay give up, goes alone to harvest antimatter from Ysida's lightning storms and is lost in a maelstrom; Chakotay carves his crew as chess pieces and keeps watch over the ship | Ysida | Adreek-Hu, Chakotay | canon: PRO 2.11
+- 2378-6-4 | Starfleet Intelligence reports Reman shipbuilding on Remus but cannot see it | Earth | — | —
+- 2378-6-10 | The Ferengi Alliance under Grand Nagus Rom passes a constitution with a congress of economic advisors and taxation; women trade openly | Ferenginar | Rom, Leeta | canon: DS9 7.24; novel: Ferenginar
+- 2378-6-15 | The Klingon High Council honours *Voyager*'s crew for the Kuvah'magh's cure | Qo'noS | Martok, Torres | —
+- 2378-6-20 | Pathfinder is wound down; Barclay joins Starfleet Communications | Earth | Barclay | —
+- 2378-6-25 | Seven of Nine lives under watch in San Francisco, studying alone | San Francisco | Seven | —
+- 2378-6-30 | Starfleet's new explorer programme: the Luna class is ordered as a peaceful deep-space line after the war's warships | Earth | Starfleet Command | novel: Titan
+- 2378-7-3 | Bajor's Vedek Assembly opens its shrines to Federation pilgrims | Bajor | — | —
+- 2378-7-8 | The Klingon Defence Force rebuilds its fleet yards on Qo'noS with Federation dilithium | Qo'noS | Martok | —
+- 2378-7-15 | The Romulan Senate tightens its grip on Remus; Reman uprisings are put down by the Romulan military; a Reman commander called Shinzon builds a following | Remus | Shinzon, Hiren | canon: film: Nemesis
+- 2378-7-20 | Icheb finishes his first term at the Academy | Earth | Icheb | —
+- 2378-7-25 | Federation President Zife's government funds Cardassia's rebuilding for three more years | Paris, Earth | Zife | —
+- 2378-8-1 | Bajoran officers join Starfleet as the Bajoran Militia merges into it | Bajor | Kira | —
+- 2378-8-6 | The *Enterprise-E* runs survey missions along the Romulan Neutral Zone | Neutral Zone | Picard | —
+- 2378-8-12 | Shinzon's Remans begin building the warbird *Scimitar* with a thalaron generator in a secret Reman shipyard | Remus | Shinzon, the Viceroy | canon: film: Nemesis
+- 2378-8-16 | Federation relief engineers rebuild Cardassia's orbital docks | Cardassia Prime | — | —
+- 2378-8-20 | Karemma traders return through the wormhole to Deep Space 9 under a Federation trade pact; the Dominion stays behind it | Bajoran wormhole; Deep Space 9 | Kira | —
+- 2378-8-25 | The Federation Council debates aid to the Klingon Empire | Paris, Earth | — | —
+- 2378-8-30 | Riker, first officer of the *Enterprise-E*, again declines his own command | Enterprise-E | Riker, Picard | —
+- 2378-9-5 | Martok's warriors hunt Klingon pirates in the Mempa sector | Mempa sector | Martok | —
+- 2378-9-10 | Reman raiders hit Romulan supply convoys; Shinzon's name spreads | Remus | Shinzon | —
+- 2378-9-15 | Starfleet Academy's largest class since the war enters; O'Brien teaches engineering | Earth | O'Brien | —
+- 2378-9-20 | Kira's Deep Space 9 holds its first Federation Day as a Federation station | Deep Space 9 | Kira | —
+- 2378-9-25 | Starfleet ships patrol the Cardassian border to stop raids by Cardassian militants | Cardassian border | — | —
+- 2378-9-30 | The Romulan Senate debates the Reman unrest; Hiren calls for force | Romulus | Hiren | —
+- 2378-10-5 | Romulan commanders Suran and Donatra meet Shinzon | Remus | Shinzon, Suran, Donatra | —
+- 2378-10-10 | The Klingon Empire, its fleet bled white, rebuilds with Federation help; full recovery will take until 2385 | Qo'noS | Martok | canon: DS9 7.16
+- 2378-10-15 | Janeway addresses Starfleet Academy on the Borg | Earth | Janeway | —
+- 2378-10-20 | Paris and Torres settle on Earth with Miral | Earth | Paris, Torres, Miral Paris | —
+- 2378-10-25 | The Doctor lectures at Starfleet Medical on treating former drones with Borg nanoprobes | Earth | the Doctor | —
+- 2378-10-30 | The Breen stay sealed behind their borders and answer no Federation message; Starfleet keeps a picket on the Breen frontier | Breen border | — | —
+- 2378-11-5 | Tuvok, Kim and Paris take Starfleet postings | Earth | Kim, Paris, Tuvok | novel: Homecoming
+- 2378-11-10 | The Ferengi Alliance applies to send observers to the Federation Council | Ferenginar | Rom | —
+- 2378-11-15 | Cardassian courts close the last war-crimes trials | Cardassia Prime | Alon Ghemor | —
+- 2378-11-20 | Shinzon's Remans test the *Scimitar*'s cloak | Remus | Shinzon | —
+- 2378-11-25 | The *Enterprise-E* visits Betazed; Riker and Troi decide to marry | Betazed | Riker, Troi, Picard | —
+- 2378-12-1 | Romulan and Reman dissidents gather around Shinzon; Senate factions use him against Praetor Hiren | Romulus | Shinzon, Tal'Aura | canon: film: Nemesis
+- 2378-12-5 | Data and La Forge refit the *Enterprise-E*'s computer cores | Enterprise-E | Data, La Forge | —
+- 2378-12-10 | Klingons and Cardassians sign a border treaty | Deep Space 9 | Martok, Alon Ghemor | —
+- 2378-12-15 | Vice Admiral Janeway joins the Starfleet staff planning Borg defences from *Voyager*'s logs and the ablative armour she brought home | Earth | Janeway | —
+- 2378-12-20 | The Starfleet Corps of Engineers finishes restoring the Cardassian relief docks at Deep Space 9 | Deep Space 9 | Kira | —
+- 2378-12-25 | In the Great Hall Martok marks the third winter since the war; the great houses pledge new ships to the Defence Force | Qo'noS | Martok | —
+- 2378-12-31 | The year ends: the Federation counts 183 members; the Alpha Quadrant is at peace and rebuilding | Alpha Quadrant | — | —
+
+## 2379
+- 2379-1-6 | Romulan commanders who want war with the Federation, Suran among them, open secret talks with Shinzon | Remus | Shinzon, Suran | —
+- 2379-1-11 | The *Enterprise-E* is overhauled at Earth | Earth | Picard | —
+- 2379-1-15 | Utopia Planitia finishes the Luna-class *Titan* and lays down more Sovereign and Intrepid hulls; the yards work three shifts on the postwar fleet | Mars | Starfleet Command | —
+- 2379-1-22 | Kira's Deep Space 9 hosts the first Gamma Quadrant survey ships to cross the wormhole since the war | Deep Space 9 | Kira | —
+- 2379-1-27 | Garak argues for open trials in the Cardassian assembly | Cardassia Prime | Garak | —
+- 2379-2-1 | Castellan Ghemor's government opens Cardassia's archives on the occupation to Bajoran investigators | Cardassia Prime | Alon Ghemor | —
+- 2379-2-7 | The Romulan Tal Shiar watches Shinzon's following | Remus | — | —
+- 2379-2-11 | Reman miners strike again on Remus; Romulan garrison troops break the strike and Shinzon's fighters vanish into the mines | Remus | Shinzon | —
+- 2379-2-15 | Starfleet reorganises around exploration; the *Enterprise-E* under Picard surveys the Neutral Zone frontier | Romulan border | Picard | —
+- 2379-2-22 | Icheb finishes his first Academy year at the top of his class | Earth | Icheb | —
+- 2379-3-1 | Worf leaves his post as Federation ambassador to Qo'noS and returns to Starfleet as a lieutenant commander aboard the *Enterprise-E* | Qo'noS; Enterprise-E | Worf, Martok, Picard | —
+- 2379-3-6 | Martok honours Worf's return to Starfleet | Qo'noS | Martok, Worf | —
+- 2379-3-12 | The Romulan Senate votes to disband the Reman legions that fought the Dominion and send them back to the dilithium mines; Reman officers swear loyalty to Shinzon instead | Romulus; Remus | Hiren, Shinzon | —
+- 2379-3-16 | The Reman legions return to the mines; strikes follow | Remus | — | —
+- 2379-3-20 | Starfleet tests the Argo, a light buggy carried by Sovereign-class shuttles, aboard the *Enterprise-E* | Enterprise-E | La Forge | —
+- 2379-3-24 | The Federation Council votes a fourth year of the Cardassian relief accord, with Bajor voting yes for the first time | Paris, Earth | Shakaar | —
+- 2379-3-28 | The Klingon High Council refuses Romulan requests for joint patrols along the Neutral Zone | Qo'noS | Martok | —
+- 2379-4-1 | Romulan border patrols increase | Neutral Zone | — | —
+- 2379-4-5 | First Contact Day: a Cardassian civilian delegation attends the celebrations at Bozeman for the first time | Earth | — | —
+- 2379-4-10 | Chakotay serves on Starfleet's Delta Quadrant review board | Earth | Chakotay | —
+- 2379-4-15 | Riker accepts command of the *Titan*, to take effect when she is ready later in the year | Earth | Riker | —
+- 2379-4-20 | The Klingon Empire opens trade with Bajor | Bajor | — | —
+- 2379-4-25 | Bajor's first delegates take their seats on the Federation Council | Paris, Earth | Shakaar | —
+- 2379-5-1 | Ensign Sam Rutherford transfers from Douglas Station to the *USS Cerritos*, a California-class support ship | Douglas Station | Rutherford | canon: LD 3.05
+- 2379-5-1 | DaiMon Nandi sells the boy Dal R'El, whom she raised as a thief aboard the Damsel, to the Diviner, and buys the robot Pik-Pox with the profit | Tars Lamora | Nandi, Dal R'El, Pik-Pox | canon: PRO 1.07
+- 2379-5-5 | Paris joins a Starfleet test-flight programme | Earth | Paris | —
+- 2379-5-10 | Starfleet Intelligence reports new heavy-weapons construction on Remus but can see nothing of it | Earth | — | —
+- 2379-5-15 | Starfleet patrols the Badlands for Maquis remnants | Badlands | — | —
+- 2379-5-20 | Romulan Senator Tal'Aura secretly takes Shinzon's side | Romulus | Tal'Aura, Shinzon | —
+- 2379-5-25 | Shinzon wins Romulan officers to his side | Remus | Shinzon | —
+- 2379-5-30 | The Cardassian assembly passes a law against the True Way after another bombing | Cardassia Prime | Alon Ghemor | —
+- 2379-6-3 | Bajor holds its first elections as a Federation member | Bajor | Shakaar | —
+- 2379-6-8 | The *Enterprise-E* carries Federation mediators to a Neutral Zone border dispute with the Romulans | Neutral Zone | Picard | —
+- 2379-6-15 | Ensign Brad Boimler, newly commissioned from the Academy, is assigned to the *Cerritos* | Earth | Boimler | canon: LD 1.01
+- 2379-6-20 | The Ferengi Alliance opens trade with the Karemma | Ferenginar | Rom | —
+- 2379-6-25 | Klingon shipyards launch the first new Vor'cha-class cruisers since the war | Qo'noS | Martok | —
+- 2379-6-30 | Starfleet's postwar uniforms stay the war's grey-shouldered pattern for another year | Earth | — | —
+- 2379-7-5 | Starfleet Command announces the *Titan*'s first mission will be deep-space exploration | Earth | — | —
+- 2379-7-12 | Kira's Deep Space 9 hosts talks on the wormhole's traffic | Deep Space 9 | Kira | —
+- 2379-7-16 | Tal'Aura's faction in the Senate quietly blocks Hiren's plans to crush Shinzon by force | Romulus | Tal'Aura, Hiren | —
+- 2379-7-20 | Federation President Min Zife resigns after a secret operation on Tezwa comes to light; Nanietta Bacco wins the special election | Paris, Earth | Zife, Bacco | novel: A Time to Heal; novel: Articles of the Federation
+- 2379-7-26 | Bacco's government reviews the Federation's frontier policy | Paris, Earth | Bacco | —
+- 2379-8-1 | The *USS Quito* makes first contact with the Galardonians | Galar | — | canon: LD 1.01
+- 2379-8-5 | The *Enterprise-E* carries diplomats to the Klingon border | Klingon border | Picard | —
+- 2379-8-10 | Beckett Mariner is demoted to ensign and moved from the *Quito* to the *Cerritos*, her mother's ship | USS Quito | Mariner, Freeman | canon: LD 1.01
+- 2379-8-15 | Troi tells Picard she will follow Riker to the *Titan* as her counsellor | Enterprise-E | Troi, Picard, Riker | —
+- 2379-8-20 | Shinzon gathers Reman troops and Romulan officers in the mines of Remus | Remus | Shinzon, the Viceroy | —
+- 2379-8-25 | Remans quietly leave the mines for Shinzon's camps | Remus | Shinzon | —
+- 2379-8-30 | The Romulan Senate debates trade with Celes II and the Tholians while the military grows restless | Romulus | Hiren | —
+- 2379-9-3 | The Klingon Empire celebrates the Day of Honour | Qo'noS | Martok | —
+- 2379-9-8 | Martok's Klingons and the Federation run joint fleet exercises near the Archanis sector | Archanis | Martok | —
+- 2379-9-13 | Romulans kidnap Imperium Magistrate Clar of K'Tuevon and hold him on Romulus | Romulus | Clar | canon: LD 1.08
+- 2379-9-14 | Starfleet sends survey ships beyond the Gamma Quadrant mouth | Bajoran wormhole | — | —
+- 2379-9-20 | The *Scimitar*, a Reman warbird with a perfect cloak and a thalaron generator, is finished in hidden shipyards on Remus; Romulan commanders who want war with the Federation side with Shinzon | Remus | Shinzon, the Viceroy, Donatra, Suran | canon: film: Nemesis
+- 2379-9-25 | Picard names Data as the *Enterprise-E*'s next first officer, to replace Riker | Enterprise-E | Data, Picard, Riker | canon: film: Nemesis
+- 2379-9-30 | Riker and Troi set their wedding for October in Alaska, with a second ceremony to follow on Betazed | Earth | Riker, Troi | —
+- 2379-10-3 | Cardassia Prime's first rebuilt university reopens | Cardassia Prime | — | —
+- 2379-10-8 | Shinzon's forces move from Remus toward Romulus | Romulus; Remus | Shinzon | —
+- 2379-10-15 | Suran and Donatra urge the Senate to ally with Shinzon; Praetor Hiren swears to send him back to Remus by force; Tal'Aura leaves a device behind as she goes, its thalaron radiation kills the Praetor and the whole Senate, and Shinzon takes power as Praetor | Romulus | Hiren (dies), Tal'Aura, Suran, Donatra, Shinzon | canon: film: Nemesis
+- 2379-10-20 | Shinzon asks the Federation for an envoy and talks of peace; Starfleet is puzzled by a Reman in power | Romulus; Earth | Shinzon, Janeway | canon: film: Nemesis
+- 2379-10-20 | Mariner dates Lieutenant Steve Levy, a believer in conspiracy theories | Cerritos | Mariner, Levy | canon: LD 1.10
+- 2379-10-25 | Riker and Troi marry in Alaska; Picard is best man, Data sings, Worf nurses a Romulan ale hangover, and Guinan, La Forge, Crusher and Wesley are there | Alaska, Earth | Riker, Troi, Picard, Data, Worf, Guinan, Wesley Crusher | canon: film: Nemesis
+- 2379-10-28 | On the way to Betazed the *Enterprise-E* picks up a positronic signal from Kolarus III near the Neutral Zone; Picard, Worf and Data land and collect the parts of an android, fleeing Kolaran raiders in the Argo | Kolarus III | Picard, Worf, Data | canon: film: Nemesis
+- 2379-10-29 | The android is assembled and calls himself B-4, Soong's earlier prototype of Data; Vice Admiral Janeway orders Picard to Romulus | Enterprise-E | Data, La Forge, Crusher, Picard, Janeway | canon: film: Nemesis
+- 2379-10-30 | Data briefs the crew on Remus and the Remans; he loads his memories into B-4, and La Forge finds a strange port in B-4's neck | Enterprise-E | Data, La Forge, Riker | canon: film: Nemesis
+- 2379-11-4 | The *Enterprise-E* reaches Romulus and waits seventeen hours for an answer | Romulus | Picard | canon: film: Nemesis
+- 2379-11-5 | The *Scimitar* decloaks; Shinzon receives the away team in the dark, offers peace, and shows them he is Picard's clone; his Viceroy, a Reman telepath, studies Troi | Romulus | Picard, Shinzon, Troi, Riker, Data, Worf | canon: film: Nemesis
+- 2379-11-5 | Crusher confirms the clone; on Romulus Suran presses Shinzon to attack and Shinzon tells Donatra to watch Suran | Romulus | Crusher, Shinzon, Suran, Donatra | canon: film: Nemesis
+- 2379-11-6 | In the Senate chamber Shinzon tells Picard he grew up in the Reman mines; the *Enterprise-E* finds thalaron radiation on the *Scimitar* and an unauthorised entry into its computer | Romulus | Picard, Shinzon, La Forge, Worf | canon: film: Nemesis
+- 2379-11-6 | The Viceroy invades Troi's mind; B-4 is beamed to the *Scimitar* with false data; Picard is taken; Data, posing as B-4, frees him and they escape in a fighter | Enterprise-E; Scimitar | Troi, the Viceroy, Shinzon, Picard, Data | canon: film: Nemesis
+- 2379-11-6 | Crusher finds Shinzon dying and needing Picard's blood; Data shuts down B-4; Picard runs for the fleet in Sector 1045, guessing Shinzon will follow and then strike Earth | Enterprise-E | Crusher, Data, Picard, La Forge | canon: film: Nemesis
+- 2379-11-7 | In the Bassen Rift the cloaked *Scimitar* attacks; Donatra's *Valdore* and a second warbird join the *Enterprise-E*; the *Scimitar* destroys the one and cripples the *Valdore*; Troi finds the Viceroy and Worf hits the *Scimitar* | Bassen Rift | Picard, Shinzon, Donatra, Troi, Worf | canon: film: Nemesis
+- 2379-11-7 | Picard rams the *Scimitar*; Riker kills the Viceroy; Branson is killed; Shinzon arms the thalaron weapon and Picard boards and kills him | Bassen Rift | Picard, Riker, Shinzon (dies), the Viceroy (dies), Branson (dies) | canon: film: Nemesis
+- 2379-11-7 | Data beams Picard home with the one-person transport and destroys the generator, dying with the *Scimitar*; Donatra sends medical help | Bassen Rift | Data (dies), Picard, Donatra, La Forge | canon: film: Nemesis
+- 2379-11-8 | The senior staff hold a wake for Data | Enterprise-E | Picard, Riker, Troi, La Forge, Crusher, Worf | canon: film: Nemesis
+- 2379-11-12 | The *Enterprise-E* limps toward Earth under Romulan and Starfleet escort | Romulan space | Picard | —
+- 2379-11-18 | Starfleet Command takes Picard's report on Shinzon and the *Scimitar* | Earth | Picard, Janeway | —
+- 2379-11-25 | Riker takes command of the *USS Titan* with Troi as counsellor; the *Enterprise-E* is in drydock at Earth; Picard talks to B-4 | Earth | Riker, Troi, Picard, B-4, Worf | canon: film: Nemesis
+- 2379-11-28 | Tuvok joins the *Titan* as her tactical officer | Earth | Tuvok, Riker | novel: Taking Wing
+- 2379-12-5 | Starfleet salvages what it can of Data's work; Picard keeps B-4 aboard | Earth | Picard, La Forge | —
+- 2379-12-10 | The *Titan* leaves Earth for the Neutral Zone | Earth | Riker | —
+- 2379-12-15 | Tal'Aura, a survivor of the Senate, names herself praetor; Donatra holds the fleet; the *Titan* leads ships to the Neutral Zone to open talks | Romulus; Neutral Zone | Tal'Aura, Donatra, Riker | canon: film: Nemesis; novel: Taking Wing
+- 2379-12-22 | The Remans, freed of Shinzon, hold their own mining stations | Remus | — | —
+- 2379-12-27 | Romulan factions argue over who will lead | Romulus | Tal'Aura, Donatra | —
+- 2379-12-31 | The year ends with Romulus leaderless in all but name and the *Titan* on its way | Alpha Quadrant | — | —

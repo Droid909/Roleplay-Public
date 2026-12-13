@@ -1,0 +1,9 @@
+# The coronation of Cersei Lannister
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, kings-landing, red-keep, iron-throne, coronation, cersei, qyburn, robert-strong, lannister
+one-line: With the Great Sept in ashes and all her rivals dead, Cersei is crowned queen in her own right in the Red Keep
+
+date: 305-4-2 (canon: GoT 6.10)   where: the throne room of the Red Keep, King's Landing   who: Cersei Lannister; Qyburn; Ser Robert Strong; a septon of the queen's choosing; the lords left in the city
+outcome: Cersei reigns as Cersei of House Lannister, First of Her Name, Queen of the Andals, the Rhoynar and the First Men. Qyburn is Hand and Robert Strong Lord Commander of the Kingsguard in Jaime's absence. On 305-4-4 she orders the pyromancers to make more wildfire than ever before in every cellar they have, and sends Qyburn's men to find the rest of Aerys's jars. Jaime reaches the city on 305-6-28, not for her but to stop what she is building.
+structure: Tommen died on the day the Great Sept burned, 305-3-9 (see destruction-of-the-great-sept.md). On 305-3-17 Cersei sat the Iron Throne in black at his funeral rites in the Red Keep's sept, and the lords left in the city knelt to her as queen regent of an empty throne. On 305-3-30 her council named her queen in her own right: the only other heir of Robert's blood was Myrcella, in Dorne and at the Martells' mercy, and Cersei would not give the realm to Dorne's hostage (canon: —).
+She was crowned on 305-4-2 in the throne room by a septon she chose, the Faith's leaders being dead. The same day ravens brought word that Roose Bolton was dead, Ramsay fed to his dogs and Winterfell Stark again (see battle-of-winterfell.md). Aegon held Storm's End, Dorne declared for him on 305-3-28, and Olenna was bringing half the Reach to him. Myrcella died at the Water Gardens on 305-5-14, the last of Cersei's three children (see death-of-myrcella-baratheon.md).
+refs: canon: GoT 6.10

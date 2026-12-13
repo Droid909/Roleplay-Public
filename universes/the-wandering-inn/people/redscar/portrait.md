@@ -1,0 +1,15 @@
+# Redscar — portrait
+type: dossier | src: canon | last: s0000 | tags: goblins, redfang, flooded-waters, rags, carn-wolf, portrait
+one-line: what Redscar is like to see, hear and follow: the scar, the wolf, the clipped speech, the temper and the loyalty
+
+Redscar stands out in a Redfang war band by not standing out: among Garen's elite, nearly all Hobs, he is an ordinary Goblin, only tall for one, and still the warrior the others rank second after Garen himself. A scar runs across his face, and he paints a red stripe along his left cheek to match it; Rags gave him his name for it. He wears a chest plate from Tremborag's armoury that shatters ordinary weapons and is too big for him, and he rides Thunderfur, a huge black Carn Wolf he raised from a cub, larger than any wolf in the tribe but Garen's. From the last day of 5621-1 a frost-enchanted longsword glows at his side and numbs whatever it cuts. (3.29 G; 3.31 G; 5.20 G; 5.32 G; 5.47 G; 5.55 G)
+
+He talks in a few words at a time, blunt and practical: his Chieftain needs better warriors; to train is also to win. He reads badly but thinks well; at Erin's inn he argued old battles with adventurers, and when he fights there a glance at Halrac is enough for Pisces to shift the betting odds his way. Daggers move in his hands as tricks. He is impatient for real fights and longs to return to the High Passes. (3.29 G; 3.31 G; 4.32 G; 4.39 G; 5.59; Interlude – Pebblesnatch and Garry; wiki)
+
+His temper is close to the surface. He stabbed Pyrite in a quarrel on the open plains and lost the argument anyway; he rages when his riders die. He respects courage wherever he finds it, and nodded along as the captive knight Kerrig duelled his Redfangs. He kept Garen's ways when he took Garen's place, including a liking for male Goblins. (5.20 G; 5.22 G; 5.23 G; 5.30 G; 5.55 G)
+
+As a commander he is the tribe's eyes and its hammer: his wolves scout without rest, rout Human riders, break out of besieged Lancrel to burn the countryside, and loop through the Goblin Lord's host at Liscor. His horn calls them in with a pair of long blasts and then two short. He was first onto Lancrel's walls, he took Tyrion Veltras's lance through the shoulder and later had his side cut open, and he rode on. (5.19 G; 5.22 G; 5.23 G; 5.32 G; 5.37 G; 5.62)
+
+His loyalty, once given, holds. He left Garen for Rags and denounced his old chief to his face as a coward who hid in a mountain and let Humans be hurt. When the Goblin Lord's aura pressed on him he stabbed his own leg rather than kneel, and started the chant of Rags's name that drowned Garen's. When her tribe broke he led what was left south, and he would not go back to Garen. (5.48 G; 5.50 G; 5.56 G)
+
+His body kept changing after Liscor. Tall for an ordinary Goblin, he became a Hob after the battle; by 5621-5 he was the shortest Hob at Goblinhome, a little taller than Rags, and the strongest Goblin in its valley; by 5621-7 he was lean and far taller, eating triple and looking like Garen; by winter 5621 he stands taller than Erin, wiry and all muscle, red paint criss-crossing his arms and body (5.41; 7.12 G; 8.46 G; Interlude – Relationships; 9.65).

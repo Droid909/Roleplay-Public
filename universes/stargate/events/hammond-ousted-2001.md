@@ -1,0 +1,8 @@
+# Hammond forced out (Chain Reaction)
+type: event | src: canon | last: s0000 | tags: sgc, nid, kinsey, hammond, maybourne, bauer, naquadah-bomb, 2001
+one-line: the NID blackmails Hammond into retiring through his granddaughters; Gen. Bauer's naquadah bomb sets off a planet at the SGC's door; O'Neill and Maybourne blackmail Kinsey and Hammond returns
+
+date: 2000-12-22 to 2001-1-9   where: Colorado Springs; SGC; P3S-452 (a Goa'uld naquadah mine); a test world rich in naquadah; Washington: Maybourne's off-the-books flat, Kinsey's house   who: Hammond, his granddaughters Tessa and Kayla; Maj. Gen. Henry Bauer; O'Neill, Carter, Jackson, Teal'c; Maybourne; Senator Kinsey; SG-3 (Maj. Wade killed, Lt. Morrison wounded); the rogue NID
+outcome: Hammond reinstated, Bauer gone; Kinsey's files tie him to the rogue NID, Siberia and the threat; Maybourne trades his copy for a lighter prison and escapes to a tropical island; the bomb shelved after it set off its test planet
+structure: 12-22 plain-clothes men drive the girls round town and bring them home → 1-2 Hammond opens the iris for SG-1 under fire, then announces his retirement → 1-3 Bauer breaks SG-1 up: Teal'c to SG-3, Jackson to a desk, Carter to build a naquadah-enhanced bomb; O'Neill sent on leave → 1-4 Hammond tells O'Neill the truth → 1-5 SG-3 raids P3S-452 for naquadah; Wade dies → 1-6 O'Neill gets Maybourne out; a black-ops team; escape → 1-8 the bomb sets off the test planet; the wormhole stays open, pouring radiation at the iris; Bauer evacuates; at 38 minutes 34 seconds the gate shuts, Teal'c last at his post → O'Neill and Maybourne hold Kinsey at gunpoint at his party; the password is his dog's name → 1-9 Hammond back
+refs: S4E15; timeline_2000_sg1b.md

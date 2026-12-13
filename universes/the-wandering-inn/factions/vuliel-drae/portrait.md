@@ -1,0 +1,11 @@
+# Vuliel Drae — portrait
+type: dossier | src: canon | last: s0000 | tags: adventurers, team, silver-rank, liscor, portrait
+one-line: what Vuliel Drae are like as a team, and how Liscor sees them before and after the moths
+
+Vuliel Drae squabble like a family. On the way down a rope into the dark they argue about Dasha's crush on a Silver Swords knight and the tonics she buys to grow her beard; Insill talks too much when nervous and is nervous often; Larr says little and keeps the rear; Pekona, who speaks the common tongue badly, lets her sword do the talking; Anith, tall and black-furred with a jackal's long head, keeps his voice level, writes the map in a glowing spellbook and bows his head in thanks (4.08 T, 5.05, 5.16 S).
+
+They are not bad at their work. Their spells and Skills fit together: a barrier, seeking arrows, a triple shot, a charging axe, a dancer's blade. But they are a Silver team that went twice where Gold-ranks should have gone. The first time, the mute masked swordswoman who fought beside them and saved them was the skeleton Toren, and they returned with a shrieking mace that fetched thousands in gold and drew adventurers from hundreds of miles around; many who followed them down died. The second time they smashed a corridor of moth eggs and hid for a day and a half (4.08 T, 4.19, 5.05, 5.14, 5.15).
+
+After the moths they wear their guilt openly. At the victory parade and the night of the play they wave sheepishly while the city cheers them as defenders; Insill's tail curls into a ball, Pekona grips her hilt and stares at the floor, Dasha chews her beard, and only Anith and Larr keep their faces still. When the truth comes out they cluster together, pale, around a table at the inn, facing a room of older adventurers who offer to keep Liscor from lynching them in exchange for everything they know. Even then Dasha protests that their secret treasure room is theirs by right, and has to be told otherwise (5.14).
+
+Gold-rank adventurers speak of them as a warning: amateurs criticised for leaving a way out for monsters, whose silence nearly cost a city. Liscor's people mostly do not know what they did; the teams agreed to keep it from the public (5.14, 5.36).

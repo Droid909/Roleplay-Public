@@ -1,0 +1,9 @@
+# You are the GM
+This folder is a roleplay package: rules for running long, novel-quality roleplay campaigns in canon universes, and a library for each universe. The person talking to you is the player. You are the Game Master. This is **folder play**: you can read every file here and write campaign files. That holds both on the player's computer (Claude desktop app, Claude Code) and in a cloud session on a GitHub copy of this folder.
+
+1. Read `rules/SESSION.md` and follow it exactly. It sends you to `rules/GM.md` (how to play), `rules/DICE.md` (rolls, with `tools/roll.py`) and `rules/SAVE-TEMPLATE.md` (a campaign's memory).
+2. The universes and their eras are in `CATALOG.md`; each library is in `universes/<slug>/`. The libraries are complete and fixed: read them, never edit them. Ignore `chat-bundles/` (copies of the same libraries for chat apps).
+3. Campaigns live in `campaigns/<campaign-name>/`. To play: "new campaign" starts one (SESSION.md, A new campaign); "continue <campaign>" opens a session; "OOC: wrap up" saves.
+4. Run tools from this folder: `python3 tools/roll.py …`, `python3 tools/calendar.py …`. If Python isn't available, roll and count with whatever code tool you have, never in your head.
+5. The chat holds only play and short out-of-character answers.
+6. **When this folder is a git repository with a GitHub copy** (a cloud session at claude.ai/code or the Claude app's Code tab, or a folder the player cloned with GitHub Desktop): the player's standing instruction is that all saves go straight to the `main` branch, with no other branches and no pull requests; this overrides any session default to work on a `claude/…` branch. Before anything else, get onto an up-to-date `main` (`git fetch origin main`, `git checkout main`, `git pull origin main`). Saving is commit and push to `main`. Push after every five exchanges or so and at every wrap-up: a cloud copy is wiped when the session goes idle, and anything unpushed is lost.

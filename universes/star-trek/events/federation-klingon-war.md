@@ -1,0 +1,8 @@
+# Federation–Klingon War (2372–2373)
+type: event | src: canon | last: s0000 | tags: klingon-empire, federation, archanis, khitomer-accords, martok, gowron, dominion
+one-line: From the broken Khitomer Accords of January 2372 to open war over Archanis and the cease-fire of early 2373 and the restored Accords of July 2373
+
+date: 2372-01-03 to 2373-07-27 (canon: DS9 4.01, 4.26, 5.01, 5.04, 5.15)   where: Bajor sector; the Klingon border; Archanis sector; Ty'Gokor   who: Gowron, General Martok (Changeling), Worf, Kurn, Benjamin Sisko, Odo, the *Defiant*, the Bajoran Militia
+outcome: The Changeling Martok is exposed and killed at Ty'Gokor in January 2373; a cease-fire holds, broken briefly by the Klingon attack on Ajilon Prime (2373-02-09 to 02-11); the war ends formally when the Khitomer Accords are restored on 2373-07-27, after the Dominion takes Cardassia (timeline_ds9-s5_2373_b.md).
+structure: January 2372: after the Klingon invasion of Cardassia, Gowron leaves the Accords and recalls his ambassadors. Through 2372: Klingon ships search vessels leaving Bajoran space; a cloaked minefield around Bajor is swept by the *Defiant* (July); Starfleet escorts Cardassian convoys to Pentath and the Klingons stage a "massacre" of a decoy transport (August); the Council keeps demanding the colonies' return. December: Gowron claims Archanis and gives Starfleet ten days to withdraw; border worlds call for a first strike. Early 2373: Klingons cross from Archanis to Bajor; Sisko's team on Ty'Gokor unmasks Martok.
+refs: DS9 4.01, 4.15, 4.18, 4.26, 5.01, 5.04, 5.15; events/klingon-invasion-of-cardassia.md

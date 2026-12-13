@@ -1,0 +1,22 @@
+# Creler attack at the Bloodfields — the road
+type: dossier | src: canon | last: s0000 | tags: izril, liscor, bloodfields, road, pallass, horns-of-hammerad, reikhle, hissle, bevussa, face-eater-moths, watchertree, ensoldier-shields, wistram, silver-rank
+one-line: Liscor's road around the Bloodfields from the first scouting on 5621-4-21 to the Watchertree fight on 4-30 and the thing it woke
+
+## The work
+Liscor, with Antinium and Walled City money, is building a wagon road toward Pallass, about 400 miles off, around the Bloodfields' eastern edge where the ground is rocky and the Bloodfields dislike rock, out to the Drake roads some ten miles past them. Master Builder Reikhle runs a crew of about a hundred Drakes and Gnolls; the Drake [Pathfinder] Hissle scouts; the Horns and nine or more mostly Human Silver teams guard and scout on a city contract. Erin's door, the purple stone on Lyonette's dial, opens on the road head; Reikhle uses it free and Erin is paid in lower taxes. The road is raised dirt with a drainage ditch, two wagons wide, laid along stakes by a Pallass device; Reikhle's [Weather-resistant Structure] makes it last three times as long (6.56, 6.64).
+
+The Bloodfields are a Gold-rank zone: teams keep two miles from the visible edge. Kam's [Long-Range Shot] fell some 9,500 feet short and Ceria's [Dangersense] stirred. Hissle says they are growing and fire only pauses them (6.56).
+
+## By date
+- 4-21: the first scouting, about eight hours: Bevussa's lecture, a bug-pillow plant shot, the eastern rocky route walked; six teams met monsters. At dusk a Watchertree root speared a fox on bare ground and drank it (6.56).
+- 4-22: more scouts out; the road begun on the eastern route. The Horns, nursing bones broken by Wistram's team, lost the day's pay (6.56, 6.62 L).
+- 4-23: Erin sold mystery cookie bags at the road site; nearly a thousand feet built. Two hours out, Hauntgheist found a Face-Eater Moth colony of 23 in hill burrows; Ceria sealed exits with [Ice Wall], Pisces with [Bone Wall], his Warbear Bone Horror held the main one and Alais's lightning killed eight; all died, Calico was bitten, the eggs were burned. Pisces carved a bone rose for Alais (6.62 L).
+- 4-24 to 4-28: the Horns on road-guard duty; Montressa's team watching them; Palt at the inn daily, negotiating (6.64).
+- 4-29: Erin handed out vanilla cookies at the road head three miles south of the Bloodfields and punched Belt of the Ensoldier Shields for slapping her behind. The Horns scouted the rocky hills with Hissle (6.64).
+- 4-30, morning: Yvlon's arm infection was back. The Horns came to work on a bone-and-ice chariot, two undead horses, Ceria's ice wheels and Pisces's [Bone Wheel]; Reikhle allowed it if they covered a mounted team's share (6.64).
+- 4-30, afternoon: Walt's team, set to scouting as punishment, saw a brown dead patch and huge spore sacs. A red pollen haze compelled them toward the Bloodfields; Walt made his team sit, but Tommie and Belt walked in. A root dragged Tommie into a Watchertree's clearing, a tree some forty feet tall with a 200-foot dead radius; roots speared and bled both men while potions kept them alive. The Horns drove their chariot in against Stan's warning; spells failed on the tree, Armored Blood Slimes attacked, and Yvlon cut a root and felled the Watchertree with three blows of her Sword of Weight, taking a gash to the face; her blood watered the soil. Four house-sized insect beds burst over them; Ceria cast [Ice Armor]. Montressa relented, cast [Mass Featherfall], and Isceil led a five-mage link in Frostspark Galebreath, tearing his throat, followed by her [Chain Lightning] and [Valmira's Comets]; everyone escaped, vomiting insects. Yvlon thanked the mages and told them to stay away from her team (6.64).
+- 4-30, evening: at the inn Olesm told the Council the pollen and grabbing roots were new; the Bloodfields were changing. The road would move farther east, perhaps behind a wall, with no team within four miles. Krshia proposed a bonus for the Horns (6.64).
+- 4-30, sunset: the swarm drew back and the damage began to heal; where Yvlon's blood had fallen by the stump the ground drank it, and something in the Bloodfields woke (6.64).
+
+## Wistram, 4-30
+In Wistram the factions debated; the Ullsinoi, under the Elusive Lot, bargained with the Revivalists. Montressa's mandate was rescinded, Pisces's bounty cut from 2,000 to 200 gold, and the matter of Erin left to deals: the Ullsinoi would have plays, use of her door as a hub, and information. Palt learned overnight (6.64, 6.65).

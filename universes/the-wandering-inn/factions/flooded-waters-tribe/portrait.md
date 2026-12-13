@@ -1,0 +1,13 @@
+# Flooded Waters Tribe — portrait
+type: dossier | src: canon | last: s0000 | tags: goblins, rags, flooded-waters, camp, pikes, crossbows, portrait
+one-line: what the tribe is like to meet, march with or fight
+
+The tribe began as forty frightened Goblins in a damp cave on the Floodplains: small and thin, ribs showing, armed with stones and scavenged knives, their Chieftain taking the first and best of every meal. They chased what was weaker and ran from the Antinium and from Relc, whose name they knew better than any guard's. What made them notable was only their smallest member, who watched Humans instead of fearing them (1.02, 1.12, 2.14 G; wiki).
+
+By 5621 a Human knight held captive in its forest camp sees something no one in Izril expects of Goblins. The camp has order: tents, cook stations run by [Cooks] and [Stirrers] who rise an hour before the rest, stores of food, latrines, wagons, lookouts in the trees, a wooden barricade. Goblins fight in squares of twenty-foot pikes carried by teams of four and in lines of crossbows that volley together. Redfang wolf riders, a red fang daubed on each shoulder, come and go. When it comes to it, the children, the elders and the wounded turn crossbows on a cavalry charge. When the order to move comes, the whole camp is packed and walking in minutes (4.32 G, 5.19 G, 5.20 G).
+
+It is not one people. Former Mountain City Goblins bring Tremborag's ways and attack the tribe's prisoners against orders; the Redfangs are proud, male-led and loyal first to their own; the Gold Stone collected shiny stones and never fought Humans; Poisonbite and her raiders want fights, levels and loot; the old Floodplains Goblins are the core. They squabble and brawl, and they copy any good idea at once without being told, so a reed fly whisk invented in a swamp is being made by the whole tribe within the hour, and an idea from Pyrite's games at the lake becomes Hobs throwing Goblins onto a city's walls (3.31 G, 5.19 G, 5.20 G, 5.22 G, 5.23 G; wiki). They take on Rags's own habits: curious, inventive, always trying something (wiki).
+
+Under pressure the tribe holds formation better than most Human levies. It ambushes caravans in the snow, sets pit traps, and lets those who run get away; when Rags is driven to it, its riders scatter to burn villages, fields and forests (3.17 T, 3.31 G, 5.23 G). Its warcry is a high ululation, and its drums sound like crashing metal (1.62, 3.31 G).
+
+To Humans it is still a Goblin tribe, bounty on every head, and most who see it want it dead; a few who are held in its camp, such as the knight Kerrig, come to respect its Chieftain and stay (5.20 G, 5.22 G). To other Goblins it is the tribe that grows, the one that takes in the beaten and feeds them (2.27 G, 5.48 G).

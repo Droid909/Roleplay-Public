@@ -1,0 +1,14 @@
+# The Tower of Joy
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, tower-of-joy, lyanna, rhaegar, jon-snow, aegon, dorne, kingsguard, heart-tree, greensight
+one-line: Ned Stark and six companions fight Rhaegar's last Kingsguard at the Tower of Joy and find Lyanna, Rhaegar's wife, dying after bearing his son Aegon, whom Ned raises as Jon Snow (283-6-17); in 305 Bran sees it all through the weirwood
+
+date: 283-6-17; Bran's visions 305-7-12 and 305-7-19   where: the Tower of Joy, a round red tower in the Red Mountains of Dorne near the Prince's Pass; seen from the Three-Eyed Raven's cave   who: Eddard Stark, Howland Reed, Martyn Cassel, Willam Dustin, Ethan Glover, Mark Ryswell, Theo Wull; Ser Arthur Dayne, Ser Gerold Hightower; Lyanna Stark; her son; the wet nurse Wylla; Bran Stark and Brynden Rivers
+outcome: Only Ned and Howland survive; Dayne and Hightower die; Lyanna dies that day. Ned calls her son Jon Snow and raises him as his own bastard, and keeps the secret all his life. In 305 Bran sees the marriage and the birth; Meera tells him her father has kept the secret all his life (305-7-21). With Maynard's journal, found by Sam at the Citadel, and Howland's witness, it is told to Jon at Winterfell in 306-11 (see revelation-of-jons-parentage.md).
+structure:
+- Before: High Septon Maynard set aside Rhaegar's marriage to Elia Martell in secret, and Rhaegar wed Lyanna before a heart tree by the tower, by a septon not of the Faith's fashion. He left her there with Dayne, Hightower and Oswell Whent when he went north (283-2-1). Whent died of fever (283-5-10). Lyanna bore her son 283-6-14 and named him Aegon; childbed fever took hold.
+- Ned learned the place from a Dornish knight taken at Storm's End and rode from there (283-4-26) with six men.
+- The fight: two Kingsguard in white before the tower, who would not yield; seven against two. Dayne, with Dawn, killed men in moments and disarmed Ned. Howland Reed drove a blade into the back of his neck and Ned finished him. Hightower fell to Ned.
+- The chamber: Ned ran up the tower at Lyanna's cry. She lay in a bed soaked with blood, the baby with Wylla. She told him the boy's name and his father, that Robert would kill him if he learned it, and made Ned promise to protect him. She died holding his hand.
+- After: Ned and Howland pulled down the tower and built cairns from its stones; Ned carried Dawn to Starfall (283-6-22), then rode to King's Landing with the boy and Lyanna's bones (283-7-28), set out north 283-8-1 and reached Winterfell 283-9-15.
+- The visions: on 305-7-12 Bran went back through the weirwood to the tower before the war and saw Rhaegar and Lyanna wed before the heart tree, and her joy. On 305-7-19 he saw the fight, his father run up the stair, and Lyanna, dying in blood, name her son Aegon.
+refs: GoT 6.03, 6.10, 7.07

@@ -1,0 +1,10 @@
+# The taking of the Selaesori Qhoran
+type: event | src: canon | last: s0000 | tags: event, gulf-of-grief, slavers-bay, selaesori-qhoran, tyrion-lannister, penny, jorah-mormont, slavers, greyscale, yunkai
+one-line: Yunkish slavers take the becalmed cog in the Gulf of Grief; Tyrion, Penny and Jorah are chained and sold, and Jorah catches greyscale in the hold
+
+date: 304-3-2 to 304-5-20   where: the Selaesori Qhoran on the Summer Sea and in the Gulf of Grief; the Yunkish siege lines before Meereen   who: Tyrion Lannister; Penny, a dwarf mummer; Jorah Mormont; the cog's crew; Yunkish slavers; Yezzan zo Qaggaz and his overseer Nurse
+outcome: All aboard are enslaved; Jorah is chained beside a greyscaled oarsman and catches it; Yezzan buys Tyrion, Penny and Jorah at the Yunkish camp before Meereen (ADWD Tyrion IX, X).
+structure: The Selaesori Qhoran, a cog bound for Qarth by way of New Ghis, sailed from Volantis 304-3-2 with Jorah, Tyrion and Penny, with her dog Crunch and her pig Pretty Pig. Penny taught Tyrion to ride the dog and joust; the crew rubbed his head for luck. On 304-3-24 a storm drove the cog south off the coast of Valyria and cracked its mast; then it lay becalmed in the Gulf of Grief from 304-3-28 while the water ran short and the crew muttered that the dwarfs were bad luck (ADWD Tyrion VIII, IX).
+On 304-4-13 a slaver galley out of Yunkai took the cog. Jorah killed three slavers before he was beaten down, and Tyrion, Penny and every crewman and passenger were chained in the hold (ADWD Tyrion IX). On 304-4-15 Jorah was chained beside a Lysene oarsman grey to the elbow with greyscale, who died four days later still shackled to him.
+aftermath: The galley landed its captives by the Yunkish siege lines before Meereen 304-5-16. At an auction on 304-5-20 the Wise Master Yezzan zo Qaggaz bought Tyrion and Penny for his collection of freaks, and Tyrion had Nurse buy the beaten Jorah too. They escaped to the Second Sons when Yezzan died of the pale mare (304-9-20). Jorah's greyscale spread until it killed him at sea in 305-12.
+refs: ADWD Tyrion VIII, IX, X

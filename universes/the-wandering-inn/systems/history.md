@@ -1,0 +1,19 @@
+# History and Its Reckoning
+type: system | src: canon | last: s0000 | tags: history, eras, reckoning, gods, god-war, dead-gods, souls, afterlife, dragons, drakes, gnolls, walled-cities, five-families, antinium-wars, waning-world
+one-line: how the world counts and remembers its past, the shape of its ages from the God War to 5620, what people believe of the dead gods, and where souls go (dated events: timeline/to-5546.md, timeline/5547-5571.md, timeline/5572-5587.md, timeline/5588-5595.md, timeline/5596-5599.md, timeline/5600-5601.md, timeline/5602-5611.md, timeline.md, timeline/5613-5617.md, timeline/5618-5620.md)
+
+## Overview
+The world is very old and remembers its past unevenly. People date by eras and great events; the common count is Rhir's Zekol years, and 5620 is the year Erin Solstice arrives. Other peoples keep their own counts and names: northern villagers reckon years After Flos, Drakes date their treaties by their own era, and the Gnolls call the present age the Waning World. History survives in Drake books, Wistram's libraries, Gnoll oral eras, the inherited memories of Goblin Chieftains and the recollection of the last Dragons, and every teller has a side.
+
+At the root lies the God War. The gods built the Grand Design that gives mortals classes and levels; the Elves and Gnomes rebelled; and the Gnomes ended the war by binding every mind to the idea that the gods are dead and shutting them in the land of the dead. Everyone now holds the gods dead and swears by them, and the Antinium keep it secret that something they took for a living god sleeps under Rhir. The dead went to Kasignel, and after Kasigna's fall in 5621 to Hellste, where ghosts keep what strength their souls had, and only at solstices, in breaches of the wall, or through resurrection and the Rite of Anastases do the dead and the living meet.
+
+Civilisation runs back some twenty thousand years. Elves, Gnomes, Harpies and the old undead kingdoms are gone; Dragons are nearly all slain; Rhir was abandoned to its blight about seven thousand years ago, the Crelers it bred brought eight hundred years of war, and Demons came out there about five thousand years ago. Izril was once the Dragons' home: the Drakes raised the Walled Cities against them, the Gnolls rose and fought the Drakes in Izril's bloodiest war, and then Humans under the Five Families took the north and drove both peoples south past the High Passes, leaving Humans and Drakes technically at war ever since. The half-Elves once ruled Terandria with Human slaves. In living memory Flos of Reim conquered Chandrar, the Antinium came from Rhir, and two Antinium Wars, the second with a Goblin King and the Necromancer, swept southern Izril.
+
+## Dossier
+- systems/history/magic-death-and-the-new-age.md — Gnoll eras, the Faded Times or Long Night, old wars, and the Journey of the Living from 5621-8-23
+- `systems/history/ages-and-wars.md` — reckonings and counts, keepers of memory, the long view, Izril's ages, old grudges, the powers of 5620, recent wars.
+- `systems/history/empires-legends-and-the-seas.md` — the Selphid, half-Elven and String People dominions, Rhir and the Creler Wars, legends, Terandria's wars on Izril, the seas.
+- `systems/history/gods-and-the-old-war.md` — the gods as ur-gods, the Grand Design, the God War, the Gnomes' censure and edit, faith and god-words, belief, solstices.
+- `systems/history/the-gods-return.md` — the six gods' return, the Summer Solstice of 5621, the Combined Mind's prophecy, where each god stands at the end of 5621.
+- `systems/history/souls-and-the-dead.md` — Kasignel and Hellste, ghosts, the dead gods' hunger, possession, the Ghosttouched, the ancient dead.
+- Burial and belief about death: `systems/daily-life/funerals-and-beliefs-about-death.md`; the Elves: `systems/peoples/elves.md`; dated lines: `timeline/to-5546.md` to `timeline/5602-5611.md` (the era files listed in `timeline.md`).

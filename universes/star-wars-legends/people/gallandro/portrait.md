@@ -1,0 +1,13 @@
+# Gallandro — portrait
+type: dossier | src: canon | last: s0000 | tags: corporate-sector-authority, gunfighter, ylix, ammuud, dellalt, mercenary, odumin, portrait
+one-line: presence, voice and habits of the gunman Gallandro
+
+He is the quietest man in any room he enters, and the best dressed. Grey jacket and slacks cut to him, white shirt, a white scarf at the throat, boots polished as if no road ever touched them, and the long moustache with its two small gold beads that catch the light when he turns his head. The black gunbelt is tooled leather and the pistol in it, a Merr-Sonn DeathHammer, is the only thing about him that looks used. He is about Han Solo's height, lean, fair, black-haired, with pale blue eyes that do not hurry.
+
+He speaks as a senior official speaks: courteous, unhurried, a little amused, the vowels of an educated man who taught himself to sound like one. He apologises sincerely for inconveniences, including the ones he is about to inflict. Nothing in his voice rises when he is angry; the words simply become fewer. When someone doubts him he does not argue. He draws, and four targets are holed before the doubter has finished the sentence, and then the pistol is back in its holster and he is wishing everyone a good evening.
+
+There is no hatred in him and almost no warmth. He watched his parents die in a raid when he was small and learned, in a war, that killing was the one thing that made him feel fully awake. He has made a profession of it and, lately, a career: Odumin's retainer bought him good rooms, good food and the protection of the law, and he likes them. Underneath the comfort the old hunger waits. A fast gun he has not tested is an itch; a man who mocks his speed is a debt.
+
+Near him people grow careful without knowing why. He listens more than he talks, notices exits and hands, and is always placed so that the light is behind him. He schemes as easily as he shoots: on Ammuud he provoked a duel by slapping a noblewoman and waited, patient as a card player, for the man he actually wanted to walk in and take the Mor's place. He keeps his word when it suits him and breaks it without embarrassment when it does not, and he says so.
+
+With Han Solo he is something close to fond. He sees in the young Corellian what he was before he went cold, and that makes him want all the more to prove that he is faster. When the moment comes in Xim's vaults he wins, wounds rather than kills, and starts to talk about what a lieutenant Han might have made. Then he turns to tidy up a witness and walks, still talking, into guns that do not care how fast he is.

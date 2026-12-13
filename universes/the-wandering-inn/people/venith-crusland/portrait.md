@@ -1,0 +1,11 @@
+# Venith Crusland — portrait
+type: dossier | src: canon | last: s0000 | tags: reim, chandrar, lord, vassal, crusland, manimar, warrior, portrait
+one-line: what Venith Crusland is like to see, hear and face across a shield
+
+Venith looks like what he is, a lord who has spent twenty years riding his own borders. His hair is dark, closer to brown than black, his face stern and set, and he wears light silver chainmail rather than plate. Being left-handed, he bears a heater shield on the right and swings his blade left-handed, and he has carried a shield of that kind since he was young enough to try for a king's bounty. (4.01 K, 4.02 K, 6.12 K)
+
+He talks little and means all of it. His word is the thing he values most: he says he has never broken it nor told a lie, and he kept an oath against his own king for two decades because he had sworn it. When Flos came back, Venith gave his reasons plainly: peace for his people, vengeance on an oathbreaker, an end to lies. His grievance was a true one, that the king had left the people who followed him to every army that came after, and he did not let it go easily. Even beaten in the duel at Manimar he would accept only death or a rematch for ever, and when Flos offered his hand he took it and then struck him. (4.02 K, 4.05 K; 7.09 K)
+
+He fights the way he talks, close and exact. With [Flawless Defence] he turned blow after blow on his shield until Flos's sword bent and snapped on it; under pressure he plants himself and will not be moved. When he has finally decided, the hardness turns into something close to joy: four miles from Reim he sent his son on to his wife and charged tens of thousands of pursuers with his old retainers, laughing. (4.02 K, 4.05 K)
+
+He is stern with his family and does not hide it. He slapped Calac with a gauntlet for charging Flos without leave, threatened to disown him, and flung a cup of wine over him when the boy asked whether his father was a man who sheltered behind oaths. Maresar, blunter and quicker, tells him to his face that he has struck his king twice and leaves him to think on it. Flos believes Venith never truly meant to kill him, since a word to Flos's enemies would have been enough, and greets him at the gate with an embrace and no demand for apology. (4.02 K, 4.05 K)

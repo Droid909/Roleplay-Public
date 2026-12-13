@@ -1,0 +1,8 @@
+# The sting on the rogue NID
+type: event | src: canon | last: s0000 | tags: nid, maybourne, makepeace, oneill, tollana, asgard, 2000
+one-line: O'Neill fakes disgrace and joins Maybourne's off-world theft team so that it can be broken, its mole in the SGC unmasked and the stolen alien goods returned
+
+date: 2000-2-24 to 2000-2-29   where: Tollana; SGC; O'Neill's house; the rogue NID base on Arbella; PX3-595 (the Tiernod's world); a naquadah world used for the drop   who: O'Neill; Hammond; Maybourne; Col. Makepeace; Maj. Dean Newman, Lt. Claire Tobias; Carter, Jackson, Teal'c; High Chancellor Travell; the Tiernod; the Asgard
+outcome: the Arbella base stripped by an Asgard ship; Newman, Tobias and the rogue team arrested; Makepeace, the mole, arrested by O'Neill himself; Maybourne gets away; the sting was asked for by the Tollan and the Asgard; O'Neill restored to SG-1
+structure: 2-24 refused defensive technology on Tollana, O'Neill steals a device that disables weapons → 2-25 the Tollan protest; O'Neill is pushed into early retirement and turns Jackson away with insults → 2-26 Maybourne recruits him; he tells Hammond he is going to Edora and goes to Arbella, where Newman and Tobias show the stolen goods; Makepeace is given SG-1 → 2-27 O'Neill leads the team to PX3-595 and takes the Asgard invisibility device the Tiernod hide in; small goods go to a mole in the SGC → 2-28 O'Neill makes the drop himself; SG-1 comes through and Makepeace takes the device; an Asgard at the DHD notes O'Neill's address home → 2-29 the Asgard strip Arbella; O'Neill holds the gate open to Earth and the rogue team follows him into arrest
+refs: S3E18; timeline_1999_sg1b.md

@@ -1,0 +1,9 @@
+# The fall of the Three-Eyed Raven's cave
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, beyond-the-wall, three-eyed-raven, night-king, white-walkers, children-of-the-forest, bran, hodor, meera, leaf, summer
+one-line: The Night King's dead break into the cave; the Three-Eyed Raven, Leaf, Summer and Hodor die while Meera drags Bran out into the snow
+
+date: 302-4-24 (canon: GoT 6.05)   where: the cave beneath the great weirwood in the far north   who: Bran Stark, Meera Reed, Hodor, Summer; the Three-Eyed Raven, Leaf and the children of the forest; the Night King, White Walkers and the army of the dead
+outcome: The Raven, Leaf, Summer and Hodor die and Bran inherits the Raven's sight; Meera and Bran are overtaken by wights in the snow on 302-4-25 and saved by Benjen Stark, dead but kept from turning (canon: GoT 6.05, 6.06).
+structure: On 302-4-20 the Raven showed Bran the children making the first White Walker by driving dragonglass into a bound man. On 302-4-23 Bran, alone, went into the weirwood's vision and walked among the army of the dead to the Night King, who saw him and gripped his arm; Bran woke with the mark, and the Raven said the dead could now enter the cave (canon: GoT 6.05).
+On 302-4-24, as the Raven poured what he knew into Bran, the dead came. The children's fire failed before the White Walkers. Meera killed one with a dragonglass spear; Summer died holding the passage; Leaf blew herself and the tunnel up; the Night King cut down the Raven in his roots. Bran, still in the past at Winterfell, heard Meera tell him to warg Hodor, and warged into him through the boy Wylis in the yard; Hodor carried the sled out through a back door and held it shut while the dead clawed at it and tore him apart. In the past Wylis fell into a fit, repeating the order to hold the door until it became Hodor (canon: GoT 6.05).
+refs: canon: GoT 6.05, 6.06

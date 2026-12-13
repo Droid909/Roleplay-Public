@@ -1,0 +1,15 @@
+# Reizmelt — portrait
+type: dossier | src: canon | last: s0000 | tags: izril, north, city, runners guild, portrait
+one-line: what Reizmelt is like to live in: wind, brick, Runners, a rough inn, a small underworld
+
+Reizmelt sits on open grassland where the wind never settles, and the wind is the first thing anyone notices: it slaps shutters, lifts washing and changes direction without warning. The city is small and plain, walled to about fifteen feet, its streets paved in brick, with farms on good flat soil running out from the gates and other cities close on every side. It has sewers, and people still empty their chamber pots into the street from upstairs windows (6.00, 6.25).
+
+It is a Runners' town. Bags of bulk letters come down the main road daily, Street Runners loiter in the squares waiting to be sent, and the Runner's Guild, short of Couriers and always competing with Invrisil's, keeps a sharp-eyed receptionist who knows every route and who is lying about their time. In the squares a [Crier] climbs a little stage at evening to give the news of the south, a Griffin killed up north, a toymaker dead; a bard follows him. In spring 5621 the children chase one barefoot Runner through the streets shouting for tornados, and the wind seems to follow her (6.00, 6.25; Interlude – Thereafter).
+
+Its rich keep to Gladwell's Walk, mansions behind lawns, but no [Lady] lives in the city, and a noblewoman renting a house there for a holiday is an event. Its poor and its workers keep everything else: a baker selling pasties from an open front, a butcher who tips in copper, an old alchemist in a stained apron scolding her helper, a smith who will forge anything for gold and keep quiet about it for more (6.01, 6.25, 6.26).
+
+At the Huntress' Haven the innkeeper is a bear of a former adventurer who wakes his guests by pounding on the floor at his own hour, serves last night's stew, and locks the place when he goes hunting; some nights he drinks and smashes the common room, the Watch fines him, and next morning he has swept it and is cooking eggs. Under the respectable town runs a small, mannerly underworld: a gang that drinks behind the false wall of a pleasant bar and avoids the law, a drunk ex-guild mage who will send a [Message] for the underworld cheap, and three Openers who will read a sealed letter and close it again for silver, one of them a pale coughing girl who works by night in a warded room in an alley (6.00, 6.42 E).
+
+By the end of month 4 the air is warming toward summer; the guards say so, and ask the Wind Runner for a breeze (6.60).
+
+By month 14 of 5621 the Wind Runner's fame has made it a tourist stop: colourful sails, townsfolk in copies of Ryoka's windsuit, would-be glider makers bound for Pallass. Food is dear that winter: six copper buys a corn-and-barley soup with slivers of meat, butter a copper more; meat is scarce since the val Lischelles left and the Bakhearts' barn burned; Farmer Lupp's corn feeds much of the city; Potions of Warmth fetch three times their price. North lie a swamp of Wailer Toads, highlands, and the forests where the val Lischelle herders lived (9.54 C).

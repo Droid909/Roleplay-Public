@@ -1,0 +1,10 @@
+# The execution of the Castle Black mutineers
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, castle-black, the-wall, nights-watch, jon-snow, bowen-marsh, mutiny, execution, free-folk
+one-line: Two days after Melisandre brings him back, Jon Snow hangs the brothers who murdered him, gives up his cloak, and declares his watch ended
+
+date: 305-1-5 (canon: —)   where: the gate yard of Castle Black   who: Jon Snow; Bowen Marsh, Othell Yarwyck, Wick Whittlestick and three others of the mutineers; Dolorous Edd; Tormund, Leathers, Satin and the free folk; Melisandre; the brothers of the Watch
+outcome: Marsh, Yarwyck, Wick and three others hang. Jon gives his Lord Commander's cloak to Dolorous Edd and says his watch is ended; death has released him from his vows. Free of the Watch, he resolves on 305-1-18 to march on Winterfell with the free folk (see battle-of-winterfell.md).
+structure: On 304-12-23 Ramsay's letter reached Castle Black, claiming Stannis destroyed and demanding his bride back. Jon read it to the free folk in the Shieldhall and said he would ride to Winterfell himself with any who would follow. At dusk in the yard Wick Whittlestick slashed his throat, Bowen Marsh stabbed him in the belly weeping that it was for the Watch, and four more knives went in. Jon died in the snow calling for Ghost, and his self went into the wolf (canon: ADWD Jon XIII) (see mutiny-at-castle-black.md).
+On 304-12-24 the free folk and Jon's loyal brothers took the castle back from Marsh's faction by force and threw Marsh, Wick and Yarwyck into the ice cells; Melisandre had Jon's body laid in a cell of ice. For ten days Jon lived in Ghost. On the night of 305-1-3 Melisandre washed his wounds, burned his hair and called on her god over the body with Ghost beside it, and Jon woke, cold. On 305-1-4 he walked out into the yard; the free folk fell silent and then roared, and the brothers who had stood by him knelt (see jon-snows-return.md).
+On 305-1-5 Jon had the mutineers brought to the gate before the brothers and the free folk. He hanged them one after another, cutting each rope himself.
+refs: canon: ADWD Jon XIII

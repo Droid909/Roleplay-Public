@@ -1,0 +1,9 @@
+# The King's Landing bread riot
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, kings-landing, riot, high-septon, joffrey, sansa, sandor-clegane, famine
+one-line: Returning from Myrcella's departure for Dorne, Joffrey's party is pelted by the starving city; the mob tears the High Septon apart and nearly takes Sansa before the Hound saves her
+
+date: 299-6-8 (canon: GoT 2.06)   where: the streets between the docks and the Red Keep, King's Landing   who: Joffrey, Cersei, Tyrion, Tommen, Sansa, Sandor Clegane, Bronn, the Kingsguard and Gold Cloaks; the High Septon; the city mob
+outcome: The High Septon is dead; Sansa is saved; Tyrion slaps the king in the street; the city is held by the Gold Cloaks, but the hatred stays and the crown's grip on the poor quarters is weak through the Blackwater (canon: GoT 2.06, 2.09).
+structure: With the war cutting the roads and the Reach behind Renly, then Stannis, King's Landing was starving; bread cost a fortune and the poor ate rats. On 299-6-8 the court saw Myrcella off at the docks for Dorne, where Tyrion had betrothed her to Trystane Martell; Cersei swore never to forgive him (canon: GoT 2.06).
+Riding back through the city, the royal party passed between silent crowds. A cow pat struck Joffrey in the face; he screamed for them all to be killed, and the crowd broke through the guards. The High Septon was pulled from his horse and torn apart. Tyrion slapped Joffrey and called him a fool, and the Kingsguard forced the party through to the Red Keep. Sansa was cut off, dragged from her horse and into an alley by men intending rape; Sandor Clegane rode back alone, cut them down, and carried her to the keep. Tyrion, at the gate, sent men after her before he knew she was safe (canon: GoT 2.06).
+refs: canon: GoT 2.06, 2.09

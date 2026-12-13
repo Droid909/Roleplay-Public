@@ -1,0 +1,8 @@
+# Attack on the Emperor's Villa
+type: event | src: canon | last: s0000 | tags: coruscant, whiplash, palpatine, assassination, western-sea, dark-times
+one-line: Tuden Sal's Whiplash strike on the Emperor's seaside villa is expected and destroyed; most of the Whiplash Council dies
+
+date: -17-2-7 (canon: The Last Jedi)   where: Coruscant, the Emperor's villa by the Western Sea; Whiplash's maglev train in the underlevels   who: Tuden Sal, Acer Ash, Dyat Agni and Whiplash fighters, Pol Haus, Sheel Mafeen, Lieutenant Kalibar Droosh, Sergeant Amry's tactical unit, the Emperor's guards; Xizor (informant)
+outcome: the attack fails with minor damage to the villa; nearly all Whiplash fighters, most of the council and its best operatives die; Sal and Droosh kill each other; Haus keeps his cover; Haus and Mafeen rebuild Whiplash
+structure: Haus learns the Emperor will stay at the villa and hides it; Sal finds out, throws him off the council and plans the strike with Acer Ash. Xizor warns Vader, who flies back to Coruscant. Mafeen passes Sal's plan to Haus; Haus brings a police tactical team to the maglev platform as cover to arrest Sal, but Sal has misled Mafeen too: the train never comes and a decoy car explodes, wounding officers. At the villa the strike runs into a waiting defence and is wiped out; Haus is turned away by ISB guards and sees the bodies. He finds the hidden train down the line and Sal in it; Droosh, an ISB informer, follows and draws on both; Sal and Droosh shoot each other. Haus and Mafeen sink the train's data in the lowest levels.
+refs: The Last Jedi; Attack_on_the_Emperor's_Villa; Pol_Haus; Kalibar_Droosh; Probus_Tesla

@@ -1,0 +1,8 @@
+# Battle of Kathol
+type: event | src: canon | last: s0000 | tags: new-republic, kathol, kathol-sector, kentor-sarne, darkstryder, farstar, bothan, qektoth, 8-aby
+one-line: the last fight of the FarStar's hunt: the ship is lost over Kathol, Sarne's command collapses and the DarkStryder is destroyed
+
+date: 8-13-18   where: the Kathol system and the surface of Kathol, deep in the Kathol Rift   who: Kaiya Adrimetrum and the FarStar crew; the Bothan Combat Response Element under Kursk Mal'ia (flagship Boash'ua); Qektoth Confederation ships; Moff Kentor Sarne's fleet (a Victory-class Star Destroyer, an Immobilizer 418 cruiser, then the Star Destroyers Titania, Raptor and Bastion); the DarkStryder, the Kathol's guardian of the Lifewell
+outcome: FarStar destroyed, its crew safe; Sarne's garrison wiped out by the falling ship; the Lifewell opened and the Kathol freed; DarkStryder destroyed; Sarne's navy scatters and Kathol falls to the New Republic
+structure: Outnumbered two to one, the FarStar is about to die when the Bothans arrive; the Titania joins and is battered by the Bothans but keeps firing until the Raptor and Bastion come; the Qektoth, wanting the DarkStryder technology, side with the New Republic. The crew abandons the crippled corvette, which crashes onto Sarne's garrison and explodes. On the ground the survivors hunt Sarne and the secret of the DarkStryder, the insect-like living machine that had traded its technology to Sarne for a hyperdrive ship he never meant to give.
+refs: Endgame "Endgame", "The Saga Nears Its End"; fandom Battle_of_Kathol_System, DarkStryder (via archivum)

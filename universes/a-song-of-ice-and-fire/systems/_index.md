@@ -1,0 +1,25 @@
+# Index — systems
+type: index | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, systems
+<!-- one line per entry: file | aliases | one-line summary | tags | last:sNNNN -->
+
+dragons.md | Drogon, Rhaegal, Viserion, Dracarys | the three dragons, their growth, control and fire (the dragons of the Conquest and the Dance: targaryen-age_dragons.md) | dragons, Drogon, Rhaegal, Viserion, Dracarys, Targaryen | last:s0000
+faiths.md | Old Gods, Seven, Drowned God, R'hllor, Many-Faced God, Dothraki | what the peoples worship, where, and how a scene shows it | Old Gods, Seven, Drowned God, Lord of Light, Many-Faced God, Dothraki | last:s0000
+law-and-custom.md | guest right, trial by combat, bastards, inheritance, wards | the unwritten rules that bind lords, from guest right to the king's justice | guest right, trial by combat, the Wall, inheritance, marriage, bastards, hostages, kinslaying | last:s0000
+magic.md | wargs, skinchangers, greensight, Three-Eyed Raven, prophecy | how magic works at all, the rules for wargs and greenseers, and prophecy | magic, warg, skinchanger, greensight, Three-Eyed Raven, prophecy | last:s0000
+magic_fire-and-faces.md | red priests, Melisandre, Beric, resurrection, faceless men, warlocks | powers of the Lord of Light, the Many-Faced God's assassins, and the warlocks of Qarth | R'hllor, Melisandre, Beric, resurrection, shadow-birth, faceless men, warlocks | last:s0000
+magic_the-dead.md | White Walkers, wights, Night King, dragonglass, Valyrian steel | the dead, the cold, and the only two things that kill them | White Walkers, wights, Night King, dragonglass, obsidian, Valyrian steel | last:s0000
+medicine-and-maesters.md | maester, wounds, poison, greyscale, milk of the poppy | who heals, with what, and how often it works | maester, healing, poison, greyscale, milk of the poppy, Citadel | last:s0000
+money-and-prices.md | gold dragon, silver stag, penny, groat, Iron Bank, price list | coins, exchange, and what things cost in Westeros and Essos | money, dragons, stags, pennies, prices, Iron Bank | last:s0000
+ravens-and-communication.md | raven, letters, seals, horns, messengers | how news and orders cross the realm | ravens, letters, messengers, seals, Citadel | last:s0000
+seasons-and-weather.md | summer, autumn, winter, snow, harvest | how the long seasons shape the realm year by year | summer, autumn, winter, snow, harvest | last:s0000
+targaryen-age.md | Conquest, Dance, Blackfyre, Targaryen eras | the shared ground of the three Targaryen eras: sources, periods, and pointers to dragons, the realm, custom, coin and war | targaryen, dragons, conquest, dance, blackfyre, dunk-and-egg, houses, custom, coin | last:s0000
+targaryen-age_custom-coin-war.md | old custom, old coin, Conquest war, Dance war, Blackfyre war | custom, coin and the way of war in the Conquest, the Dance and the Blackfyre years | targaryen, custom, coin, war, history | last:s0000
+targaryen-age_dragons.md | dragons of old, Balerion, Vhagar, Caraxes, Sunfyre, Dance dragons | the dragons and riders of the Conquest (2 BC) and the Dance (129–131), and the dragonless years after 153 | targaryen, dragons, conquest, dance, history | last:s0000
+targaryen-age_realm.md | old kingdoms, seven kings, lords paramount 129, Great Bastards | who ruled each kingdom in 2 BC, 129 AC and 196–212 AC, and the crown's offices | targaryen, houses, conquest, dance, blackfyre, history | last:s0000
+the-wall.md | Castle Black, Night's Watch routine, lift | the Wall's daily routine and physical facts, for scenes there | Wall, Night's Watch, ranging, castles | last:s0000
+titles-ranks-and-address.md | king, hand, small council, knights, maesters, Your Grace | who holds what rank and how each is addressed | king, hand, small council, lords paramount, knights, maesters, address | last:s0000
+travel.md | roads, speeds, Kingsroad, ships, raven speed | how fast people, armies, ships, ravens and dragons move; legs are in travel_legs.md (Westeros) and travel_legs_essos.md (Essos and the Narrow Sea) | travel, roads, sea, speeds, distances, dating | last:s0000
+travel_legs.md | distances, days, leagues, sea legs | miles and days between the main places of Westeros by road and sea (rules: travel.md; Essos and the Narrow Sea: travel_legs_essos.md) | travel, distances, dating, timeline | last:s0000
+travel_legs_essos.md | Travel legs: Essos and the Narrow Sea | miles and days across the Narrow Sea and between the Free Cities, the Dothraki sea, Slaver's Bay and Qarth (rules: travel.md; Westeros: travel_legs.md) | travel, distances, essos, free cities, slavers-bay, narrow sea | last:s0000
+war-and-arms.md | army, levy, siege, wildfire, scorpion, armour | how armies are raised, fought and fed, and the weapons of the age | army, levy, siege, wildfire, scorpion, Valyrian steel, battle | last:s0000
+wildfire.md | Wildfire, wildfire, alchemists' guild, pyromancers, substance, hallyne | The green fire of the Alchemists' Guild: how it is made and kept, and where it lay under King's Landing from Aerys's caches to the city's burning. | wildfire, alchemists' guild, pyromancers, king's landing, aerys, blackwater, great sept | last:s0000

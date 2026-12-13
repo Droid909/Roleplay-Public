@@ -1,0 +1,8 @@
+# Battle of Balmorra (10 ABY)
+type: event | src: canon | last: s0000 | tags: balmorra, dark-empire, operation-shadow-hand, sedriss, viper-droids, droids, new-republic-era
+one-line: Sedriss's assault on rebellious Balmorra stalls against its own war droids and ends in an arms deal
+
+date: 10-7-12 (canon: Dark Empire II 1)   where: Balmorra, its foundry cities and the droid works outside them   who: Executor Sedriss; Captain Maximilian Veers; 36,000 stormtroopers; Umak Leth's shadow droids; Governor Beltane; SD-9 and SD-10 battle droids; X-1 Viper Automadons
+outcome: Balmorra keeps its independence; Sedriss buys a shipment of Vipers for Byss; the New Republic learns of the shipment through Beltane and plans to hijack it
+structure: After the Emperor's death over Da Soocha, Beltane declares Balmorra for the New Republic and opens its weapons factories to it. Sedriss, sweeping out from Trellen, picks Balmorra as the example. He offers surrender over the comm; Beltane reminds him the Empire depends on Balmorran arms and refuses. Veers's stormtroopers land with SD-9 droids and meet Beltane's newer SD-10s, which hold the line. Sedriss commits Umak Leth's shadow droids, cyborg fighting machines built around living pilots' brains, and they start to break Balmorra's armour. Beltane then sends out the untested X-1 Vipers, whose molecular shields soak up blaster fire and feed it into their power cores; they destroy the shadow droids. Sedriss calls Beltane again, now asking to buy Vipers, and accepts his terms: Balmorra stays free. He means to use the droids against Balmorra later.
+refs: Dark Empire II 1; Jedipedia Beltane; Jedipedia Operation Shadow Hand

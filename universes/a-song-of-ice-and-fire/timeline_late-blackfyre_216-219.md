@@ -1,0 +1,176 @@
+# Timeline — Game of Thrones: Bloodraven's rule and the Third Blackfyre Rebellion (216–219 AC)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, blackfyre, bloodraven, aerys-i, maekar, dunk-and-egg, golden-company, timeline
+Anchor: see timeline.md (years AC, Y-M-D). Covers 216-1 to 219-12: the deaths that clear Maekar's way (Aelor 217), the winter of 217–218, Egg knighted (218), Haegon crowned in Tyrosh, the Third Blackfyre Rebellion (219), Haegon's death below Bronzegate and Bittersteel's escape at sea; Egg's courtship of Betha Blackwood. Every moon has at least two dated events besides the State lines, most weeks one; State lines at moons 1, 4, 7 and 10. The era opens in timeline_blackfyre.md (196); shared ground in systems/targaryen-age.md.
+Before: timeline_late-blackfyre_213-215.md (213 to 215). After: timeline_late-blackfyre_220-225.md (220 to 225).
+Sides: the crown (Aerys I, Bloodraven, Maekar and his sons, the Raven's Teeth) against the Blackfyre exiles (Bittersteel, Haegon and Daemon III, the Golden Company in Essos) and their friends in the Reach and the Riverlands.
+Seasons: autumn to 216-12; winter 217–218; spring 219.
+Travel used: King's Landing to Winterfell 6 weeks a-horse; King's Landing to Whitewalls 8 days; King's Landing to Summerhall 12 days; King's Landing to Eastwatch 15 days by sea; Tyrosh to the stormland coast 12 days by sail; a host makes 15 miles a day.
+Format: `- Y-M-D | event | where | who | src`
+
+## 216 AC
+- 216-1-1 | State, King's Landing: Aerys I; Aelor heir; Bloodraven Hand; the ironmen quiet after Kayce | King's Landing | Aerys I, Aelor, Bloodraven | —
+- 216-1-1 | State, the North: early frosts; Lord Donnor Stark lays in grain | Winterfell | Donnor Stark | —
+- 216-1-1 | State, the exiles: Haegon's eldest son Daemon is born in Tyrosh | Tyrosh | Haegon Blackfyre, Daemon III Blackfyre | —
+- 216-1-13 | Dunk and Egg winter at Summerhall; Daeron the Drunken comes home for the year's end and is sober three days | Summerhall | Dunk, Egg, Daeron the Drunken | —
+- 216-1-27 | Bloodraven sends the Raven's Teeth to Starfall to watch the Dornish coast | Starfall | Bloodraven | —
+- 216-2-3 | The king's council quarrels over the twins' marriage; Bloodraven says it keeps the blood pure, and Aerys signs | the Red Keep | Bloodraven, Aerys I, Aelor, Aelora | —
+- 216-2-19 | Prince Aelor weds his twin Aelora in the Red Keep's sept | King's Landing | Aelor, Aelora | TWOIAF
+- 216-2-26 | Aelor and Aelora keep a quiet wedding feast; Aelora tells her ladies she has married her own shadow | the Red Keep | Aelor, Aelora | —
+- 216-3-8 | Dunk and Egg ride from Summerhall to Storm's End for the tourney | the Kingswood | Dunk, Egg | —
+- 216-3-22 | Dunk and Egg ride to a tourney at Storm's End; Lyonel Baratheon, the Laughing Storm, now Lord of Storm's End, feasts them | Storm's End | Dunk, Egg, Lyonel Baratheon | —
+- 216-3-29 | At Storm's End Dunk rides with the Laughing Storm and loses to him; they drink until dawn, and Lyonel names Egg his little brother | Storm's End | Dunk, Egg, Lyonel Baratheon | —
+- 216-4-1 | State, the realm: wet autumn; grain stored against winter; Bloodraven's rule unchallenged | the realm | Bloodraven | —
+- 216-4-1 | State, the exiles: Bittersteel trains a new generation of exile knights in the Disputed Lands | the Disputed Lands | Bittersteel | —
+- 216-4-12 | Lyonel Baratheon, now Lord of Storm's End, rides with Dunk to the Kingswood to hunt | the Kingswood | Lyonel Baratheon, Dunk | —
+- 216-4-26 | Dunk and Egg ride north from Storm's End to the Riverlands | the Kingsroad | Dunk, Egg | —
+- 216-5-6 | Bloodraven's spies report Haegon Blackfyre's son born in Tyrosh; Bloodraven tells no one | the Red Keep | Bloodraven, Haegon Blackfyre | —
+- 216-5-15 | Aerion Brightflame, recalled at last, lands at King's Landing from Lys with a train of Lysene friends | King's Landing | Aerion | —
+- 216-5-29 | Aerion, back at court, wears a dragon cloak to his first feast; Daeron the Drunken laughs at it, and they fight | the Red Keep | Aerion, Daeron the Drunken | —
+- 216-6-6 | Dunk and Egg come to Raventree Hall; Betha Blackwood, fifteen, sends Egg away from her dogs | Raventree Hall | Dunk, Egg, Betha Blackwood | —
+- 216-6-10 | Bloodraven puts a gold cloak captain to death for selling the names of his eyes to Tyroshi agents | King's Landing | Bloodraven | —
+- 216-6-27 | Egg and Betha argue about the history of the Blackwoods and the Brackens; she wins | Raventree Hall | Egg, Betha Blackwood | —
+- 216-7-1 | State, the realm: harvest thin; the North lays in for winter; Dunk and Egg on the Kingsroad | the realm | Dunk, Egg | —
+- 216-7-10 | Dunk and Egg ride from Raventree to Riverrun, the summer heat on them | Riverrun | Dunk, Egg | —
+- 216-7-24 | Aerys I spends the summer in his tower, the court thin and bored | the Red Keep | Aerys I | —
+- 216-8-5 | Dunk wins a ram and three silver stags at a Duskendale fair; he sees Aerion maim a horse and turns away | Duskendale | Dunk, Egg, Aerion | —
+- 216-8-14 | Aerion and Daeron quarrel at a tourney at Duskendale; Aerion cripples a horse in the lists for sport | Duskendale | Aerion, Daeron the Drunken | —
+- 216-8-26 | Egg writes to Betha Blackwood; she answers in a fortnight | Raventree Hall | Egg, Betha Blackwood | —
+- 216-9-6 | Bloodraven sends three Raven's Teeth to Castle Black to see the wildling raids with their own eyes | Castle Black | Bloodraven | —
+- 216-9-20 | Ravens from Castle Black report wildling raids across the Gift | Castle Black | — | —
+- 216-9-27 | Dunk and Egg ride north to Harrenhal to winter before the snows; Harrenhal's lord feeds them for guarding the roads | Harrenhal | Dunk, Egg | —
+- 216-10-1 | State, the realm: last autumn harvest gathered; the Citadel warns of winter | the realm | — | —
+- 216-10-1 | State, the exiles: Bittersteel in Braavos seeking a loan | Braavos | Bittersteel | —
+- 216-10-12 | Bloodraven's whisperers lose a Lysene ship that carried Bittersteel to Braavos; he arrives before they find it | Braavos | Bloodraven, Bittersteel | —
+- 216-10-26 | Dunk and Egg winter at Harrenhal; the Black Hall's cold gets into Dunk's bones | Harrenhal | Dunk, Egg | —
+- 216-11-12 | The Iron Bank turns Bittersteel away | Braavos | Bittersteel | —
+- 216-11-26 | Bittersteel leaves Braavos empty-handed and swears never to borrow from bankers | Braavos | Bittersteel | —
+- 216-12-6 | Aelor and Aelora hunt in the Kingswood; Aelora brings down a hart | the Kingswood | Aelor, Aelora | —
+- 216-12-20 | Dunk and Egg ride from Harrenhal to Summerhall through the first snow | the Kingsroad | Dunk, Egg | —
+- 216-12-28 | White ravens fly from Oldtown: winter has come | Oldtown | — | —
+
+## 217 AC
+- 217-1-1 | State, King's Landing: winter; Bloodraven rations the city's grain from the Red Keep's stores | King's Landing | Bloodraven | —
+- 217-1-1 | State, the North and the Riverlands: snow to the saddle on the Kingsroad; the North shut in | the North | — | —
+- 217-1-1 | State, the exiles: Bittersteel plans a landing for the spring after the winter | Tyrosh | Bittersteel | —
+- 217-1-13 | Dunk and Egg winter at Summerhall; Maekar watches Egg in the yard and says only that his feet are slow | Summerhall | Dunk, Egg, Maekar | —
+- 217-1-27 | Aelor rides out to hunt in the snow against his twin's wish | the Kingswood | Aelor, Aelora | —
+- 217-2-11 | Prince Aelor, the heir, is killed by mischance, thrown from his horse on a winter hunt in the Kingswood; Aelora is named heir | the Kingswood | Aelor, Aelora | TWOIAF
+- 217-2-18 | Aelor is burned in the Red Keep; Aelora does not leave her chambers | the Red Keep | Aelor, Aelora | —
+- 217-2-25 | Bloodraven names Aelora heir in the king's name; the court whispers she is mad with grief | the Red Keep | Bloodraven, Aelora | —
+- 217-3-6 | Maekar writes to the king that a weeping girl cannot be heir; Bloodraven writes back that the king decides | Summerhall | Maekar, Bloodraven | —
+- 217-3-20 | Dunk and Egg winter at Summerhall; Egg trains in the yard daily under Maekar's master-at-arms | Summerhall | Dunk, Egg | —
+- 217-3-27 | Ironborn raid a Lannisport fishing fleet trapped by ice | Lannisport | Dagon Greyjoy | —
+- 217-4-1 | State, King's Landing: hard winter; bread dear; Bloodraven buys Braavosi grain | King's Landing | Bloodraven | —
+- 217-4-1 | State, the Reach: snow on the Roseroad; Highgarden feeds the Marches | the Reach | — | —
+- 217-4-12 | Dunk and Egg ride from Summerhall to the Marches with Maekar's grain carts | the Marches | Dunk, Egg | —
+- 217-4-26 | Egg, seventeen, kills a wolf at a Marcher sheepfold with a spear; Dunk says nothing and is proud | the Marches | Egg, Dunk | —
+- 217-5-6 | Bloodraven buys Braavosi grain and has it landed at night to stop riots | King's Landing | Bloodraven | —
+- 217-5-14 | Bread riot in Flea Bottom; gold cloaks break it with clubs | King's Landing | — | —
+- 217-5-27 | Dunk and Egg ride back to Summerhall through snow | the Marches | Dunk, Egg | —
+- 217-6-6 | Shiera Seastar sends Lysene herbs to the queen for her winter cough; Aelinor sends them back | the Red Keep | Shiera Seastar, Aelinor Penrose | —
+- 217-6-22 | Highgarden opens its granaries to the Marcher lords | Highgarden | — | —
+- 217-6-29 | Haegon and Bittersteel ride the Tyroshi coast choosing beaches for a landing | Tyrosh | Haegon Blackfyre, Bittersteel | —
+- 217-7-1 | State, the realm: winter holds; the North snowbound; the ironmen in harbour | the realm | — | —
+- 217-7-1 | State, the exiles: Bittersteel and Haegon agree in Tyrosh to sail when the ice breaks | Tyrosh | Bittersteel, Haegon Blackfyre | —
+- 217-7-10 | Dunk and Egg winter at Summerhall; Egg breaks his arm at the quintain | Summerhall | Dunk, Egg | —
+- 217-7-24 | The Wall reports deep snows; Donnor Stark sends food to Castle Black | Winterfell | Donnor Stark | —
+- 217-8-5 | Egg, his arm healing, reads Summerhall's library through; he asks Dunk if he will knight him | Summerhall | Egg, Dunk | —
+- 217-8-26 | Aerion writes to the king asking for Aelora's hand; Bloodraven answers for the king: no | the Red Keep | Aerion, Bloodraven, Aelora | —
+- 217-8-30 | Bloodraven's spies report Golden Company agents buying ships in Lys | King's Landing | Bloodraven | —
+- 217-9-6 | Ironborn longships winter on Pyke; Dagon is ill, the Westerlands hear | Pyke | Dagon Greyjoy | —
+- 217-9-18 | Aerion burns a Tyroshi woman's hair off in the Red Keep for a jest; the king never hears of it | King's Landing | Aerion | —
+- 217-9-27 | Dunk and Egg ride the Marches on Maekar's business, carrying letters to Nightsong | Nightsong | Dunk, Egg | —
+- 217-10-1 | State, the realm: deep winter; famine in the Vale's hill clans | the realm | — | —
+- 217-10-12 | Betha Blackwood writes to Egg that her father wants her wed to a Mallister; Egg does not answer for a moon | Raventree Hall | Betha Blackwood, Egg | —
+- 217-10-26 | Bloodraven's spies report the Golden Company's agents in Lys buying horse transports | Lys | Bloodraven | —
+- 217-11-6 | Dunk and Egg ride the Kingswood to Storm's End with letters; Lyonel feasts them | Storm's End | Dunk, Egg, Lyonel Baratheon | —
+- 217-11-25 | Aelora withdraws from court; the realm whispers she is unfit to rule | King's Landing | Aelora | —
+- 217-12-6 | Maekar musters Summerhall's knights for the spring | Summerhall | Maekar | —
+- 217-12-20 | Dunk and Egg keep the year's end at Summerhall | Summerhall | Dunk, Egg | —
+- 217-12-31 | Winter festival at the Great Sept of Baelor | King's Landing | — | —
+
+## 218 AC
+- 218-1-1 | State, King's Landing: second winter year; Bloodraven governs; Aelora heir in name | King's Landing | Bloodraven, Aelora | —
+- 218-1-1 | State, the Reach and the Marches: Maekar quietly musters knights at Summerhall | Summerhall | Maekar | —
+- 218-1-1 | State, the exiles: Bittersteel buys ships in Lys and Tyrosh | Tyrosh | Bittersteel | —
+- 218-1-13 | Egg writes to Betha that he will come in spring; she tells her father the Mallister can wait | Raventree Hall | Egg, Betha Blackwood | —
+- 218-1-27 | Bittersteel and Haegon settle the crowning for the second moon | Tyrosh | Bittersteel, Haegon Blackfyre | —
+- 218-2-6 | Dunk and Egg ride the Marches with Maekar's knights against Dornish raiders | the Marches | Dunk, Egg, Maekar | —
+- 218-2-20 | Bittersteel crowns Haegon Blackfyre in Tyrosh as King Haegon I | Tyrosh | Bittersteel, Haegon Blackfyre | TWOIAF
+- 218-2-27 | Shiera Seastar laughs at the news of Haegon's crowning: another dragon of straw, she says | the Red Keep | Shiera Seastar | —
+- 218-3-10 | Maekar writes to the king that Summerhall is ready for the Golden Company | Summerhall | Maekar | —
+- 218-3-25 | Bloodraven's spies bring word of Haegon's crowning; the Hand sends ravens to Maekar and the Marcher lords | King's Landing | Bloodraven, Maekar | —
+- 218-3-31 | Egg rides in the Summerhall lists against his father's household knights and wins three courses | Summerhall | Egg, Maekar | —
+- 218-4-1 | State, the realm: winter softening in the south; Marcher castles man their walls | the realm | — | —
+- 218-4-1 | State, the exiles: the Golden Company drills on Tyrosh's beaches | Tyrosh | Bittersteel | —
+- 218-4-18 | Prince Maekar knights his son Aegon, 18, at Summerhall; Ser Duncan the Tall stands at his side | Summerhall | Maekar, Egg, Dunk | —
+- 218-4-28 | Egg, Ser Aegon now, keeps a vigil in Summerhall's sept; Dunk sits outside the door all night | Summerhall | Egg, Dunk | —
+- 218-5-14 | Bloodraven gives the Raven's Teeth to the Marcher lords and keeps none in the city | the Marches | Bloodraven | —
+- 218-5-30 | Ser Duncan takes service as a household knight in Maekar's train | Summerhall | Dunk, Maekar | —
+- 218-6-6 | Ser Aegon and Ser Duncan ride to Raventree Hall; Ser Aegon asks Lord Blackwood for Betha and is told to win a war first | Raventree Hall | Egg, Dunk, Betha Blackwood | —
+- 218-6-21 | The Golden Company's ships gather in Tyrosh's harbour | Tyrosh | Bittersteel | —
+- 218-6-27 | Ser Aegon and Ser Duncan ride back to Summerhall | the Kingsroad | Egg, Dunk | —
+- 218-7-1 | State, the realm: Bloodraven's galleys guard the Gullet; the Marches muster | the realm | Bloodraven | —
+- 218-7-1 | State, the exiles: some 5,000 swords and their horses ready | Tyrosh | Bittersteel, Haegon Blackfyre | TWOIAF
+- 218-7-10 | Bittersteel holds a feast for his captains in Tyrosh; Haegon sits the high seat | Tyrosh | Bittersteel, Haegon Blackfyre | —
+- 218-7-24 | Daeron the Drunken is sent to the Marches by his father to command a castle and is drunk on his first night | the Marches | Daeron the Drunken | —
+- 218-8-5 | Ser Duncan the Tall trains Maekar's young knights at Summerhall | Summerhall | Dunk | —
+- 218-8-11 | Lord Gareth Peake is summoned to court and kept there through the coming danger | King's Landing | Gareth Peake | —
+- 218-8-26 | Lord Lyonel Baratheon calls his banners to Storm's End against the Golden Company's landing | Storm's End | Lyonel Baratheon | —
+- 218-9-6 | Aelora is seen in the godswood every night; her ladies say she talks to her brother | the Red Keep | Aelora | —
+- 218-9-15 | Autumn storms keep Bittersteel's fleet in harbour | Tyrosh | Bittersteel | —
+- 218-9-27 | The Golden Company's ships are kept in Tyrosh by storms; Bittersteel rages | Tyrosh | Bittersteel | —
+- 218-10-1 | State, the realm: the last winter moons; the realm waits | the realm | — | —
+- 218-10-12 | Maekar marches his household to the coast and back; nothing comes | the Stormlands | Maekar | —
+- 218-10-26 | Aerion and Ser Aegon quarrel in the Summerhall yard; Ser Duncan steps between them | Summerhall | Aerion, Egg, Dunk | —
+- 218-11-6 | Bloodraven sends the Velaryon fleet to the Gullet against a winter crossing | the Gullet | Bloodraven | —
+- 218-11-20 | Aerion is given a command of knights under his father | Summerhall | Aerion, Maekar | —
+- 218-12-6 | Maekar orders his knights to hold through the spring | Summerhall | Maekar | —
+- 218-12-20 | Ser Aegon and Ser Duncan keep the year's end at Summerhall; Egg writes Betha he will come after the war | Summerhall | Egg, Dunk | —
+- 218-12-30 | White ravens fly: spring | Oldtown | — | —
+
+## 219 AC: the Third Blackfyre Rebellion
+- 219-1-1 | State, King's Landing: Bloodraven holds the city; Gareth Peake under watch | King's Landing | Bloodraven, Gareth Peake | —
+- 219-1-1 | State, the Reach and the Marches: spring thaw floods the Mander; Maekar commands for the crown in the south | Summerhall | Maekar | —
+- 219-1-1 | State, the exiles: Bittersteel and Haegon ready some 5,000 swords | Tyrosh | Bittersteel, Haegon Blackfyre | TWOIAF
+- 219-1-13 | Bloodraven sends ravens to every Marcher lord to send men to Summerhall at the first sail sighted | the Red Keep | Bloodraven | —
+- 219-1-27 | Ser Aegon, nineteen, drills Summerhall's young knights with Ser Duncan; Maekar watches from the gallery | Summerhall | Egg, Dunk, Maekar | —
+- 219-2-3 | The Golden Company loads its horses in Tyrosh's harbour by night | Tyrosh | Bittersteel, Haegon Blackfyre | —
+- 219-2-10 | The Golden Company sails from Tyrosh | Tyrosh | Bittersteel, Haegon Blackfyre | TWOIAF
+- 219-2-17 | The company's fleet passes the Stepstones; the Velaryon ships are guarding the Gullet and miss it | the Stepstones | Bittersteel | —
+- 219-2-22 | Haegon and Bittersteel land on the stormland shore of Shipbreaker Bay and march north for King's Landing; few lords join them | the Stormlands | Haegon Blackfyre, Bittersteel | TWOIAF
+- 219-2-26 | Lord Lyonel Baratheon holds Storm's End shut and sends riders to Maekar; a few storm knights ride to Haegon | Storm's End | Lyonel Baratheon | —
+- 219-3-5 | Maekar marches from Summerhall with Aerion, Ser Aegon and Ser Duncan | Summerhall | Maekar, Aerion, Egg, Dunk | TWOIAF
+- 219-3-12 | The Golden Company burns a holdfast on the Wendwater and takes its grain | the Stormlands | Bittersteel, Haegon Blackfyre | —
+- 219-3-20 | Bloodraven rides out of King's Landing with the Raven's Teeth to join Maekar | King's Landing | Bloodraven | TWOIAF
+- 219-3-26 | Maekar joins Lord Lyonel's storm knights on the march; Ser Duncan and the Laughing Storm ride together | the Stormlands | Maekar, Dunk, Lyonel Baratheon | —
+- 219-4-1 | State, the Stormlands: the rebels and the crown's hosts close in the rainwood's edge; villages emptied | the Stormlands | Maekar, Bloodraven, Bittersteel | —
+- 219-4-4 | The hosts find each other below Bronzegate; Haegon offers single combat to Maekar and is refused | Bronzegate | Haegon Blackfyre, Maekar | —
+- 219-4-8 | The battle below Bronzegate: Maekar's host breaks the Golden Company; Bloodraven duels Bittersteel a second time and takes him alive; Haegon gives up his sword and is cut down after he yields by men of Aerion's following | Bronzegate | Maekar, Bloodraven, Bittersteel, Haegon Blackfyre, Aerion | TWOIAF
+- 219-4-9 | Ser Aegon is praised for his courage; Maekar rages at Haegon's murder; Aerion calls it justice | Bronzegate | Egg, Maekar, Aerion | TWOIAF
+- 219-4-15 | Maekar's host buries its dead below Bronzegate; Ser Aegon digs graves beside the levies | Bronzegate | Egg, Maekar | —
+- 219-4-22 | Bittersteel is carried to King's Landing in chains; the city turns out to spit and to stare | King's Landing | Bittersteel | —
+- 219-5-6 | Ser Aegon and Ser Duncan ride with Maekar to King's Landing for the trial | King's Landing | Egg, Dunk, Maekar | —
+- 219-5-15 | Bittersteel is tried in King's Landing; Bloodraven and Aerion urge his death; Aerys spares him and sends him to the Wall | King's Landing | Bittersteel, Aerys I, Bloodraven, Aerion | TWOIAF
+- 219-5-27 | Bittersteel is put on a ship at King's Landing bound for the Wall, his hands chained | King's Landing | Bittersteel | —
+- 219-6-6 | Aerion is praised at court for Haegon's death; Maekar will not sit at table with him | the Red Keep | Aerion, Maekar | —
+- 219-6-10 | The ship carrying Bittersteel north is attacked by Golden Company ships in the narrow sea and he escapes | the narrow sea | Bittersteel | TWOIAF
+- 219-6-24 | Bloodraven hangs the captain of the ship that lost Bittersteel | King's Landing | Bloodraven | —
+- 219-7-1 | State, the realm: peace; rebel lands seized; Maekar the hero of the war | the realm | Maekar | —
+- 219-7-1 | State, the exiles: the company's remnant licks its wounds in Tyrosh | Tyrosh | Bittersteel | —
+- 219-7-10 | Ser Aegon asks Lord Blackwood again for Betha; Lord Blackwood says he will think on it | Raventree Hall | Egg, Betha Blackwood | —
+- 219-7-24 | Lords who rode for Haegon lose their castles; two storm lords are attainted | the Red Keep | Bloodraven | —
+- 219-8-1 | Bittersteel crowns Haegon's young son Daemon as Daemon III in Tyrosh | Tyrosh | Bittersteel, Daemon III Blackfyre | TWOIAF
+- 219-8-14 | Bloodraven's spies report the boy Daemon III crowned in Tyrosh; Bloodraven laughs, for the first time in years | the Red Keep | Bloodraven | —
+- 219-8-28 | Aelora rides to Summerhall to visit her uncle Maekar; she speaks to no one there but Egg | Summerhall | Aelora, Egg | —
+- 219-9-6 | Ser Aegon and Ser Duncan ride to Raventree Hall for the harvest | Raventree Hall | Egg, Dunk | —
+- 219-9-15 | Ironborn reave the Westerlands while the realm looks east | the West | Dagon Greyjoy | —
+- 219-9-27 | Ironborn reavers burn Crakehall's harbour; Bloodraven's galleys catch three longships | the West | Dagon Greyjoy, Bloodraven | —
+- 219-10-1 | State, the realm: harvest of the spring sowing; Maekar at Summerhall; Bloodraven rules | the realm | Maekar, Bloodraven | —
+- 219-10-1 | State, the West: Lannisport arms against the ironmen | the West | — | —
+- 219-10-12 | Betha Blackwood and Ser Aegon ride together in Raventree's woods; her father watches from his tower | Raventree Hall | Betha Blackwood, Egg | —
+- 219-10-26 | Bittersteel gathers the company's survivors in Tyrosh and swears to try again | Tyrosh | Bittersteel | —
+- 219-11-12 | Ser Aegon and Ser Duncan ride to Raventree Hall to visit Lady Betha | Raventree Hall | Egg, Dunk, Betha Blackwood | —
+- 219-11-26 | Lord Blackwood gives his leave; Ser Aegon and Betha are betrothed at Raventree before the heart tree | Raventree Hall | Egg, Betha Blackwood | —
+- 219-12-6 | Aelora keeps the year's end in her chambers | the Red Keep | Aelora | —
+- 219-12-20 | Year's end at Summerhall | Summerhall | Maekar | —

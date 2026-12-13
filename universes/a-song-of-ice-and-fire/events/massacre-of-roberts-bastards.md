@@ -1,0 +1,9 @@
+# The massacre of Robert's bastards
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, kings-landing, gold-cloaks, janos-slynt, joffrey, bastards, barra, gendry
+one-line: On Joffrey's order Janos Slynt's gold cloaks hunt down and kill King Robert's bastard children across King's Landing, the babe Barra among them
+
+date: 302-1-8 (ACOK Tyrion II; GoT 2.01)   where: King's Landing: the brothels of the Street of Silk, Flea Bottom, the Street of Steel   who: Lord Janos Slynt and the City Watch; Joffrey, who gave the order; the babe Barra and her mother Mhaegen; the armourer Tobho Mott; Gendry, sought
+outcome: Every bastard the Watch could find in the city dies; Tobho Mott tells them Gendry went north with the Night's Watch, and gold cloaks overtake Yoren's column on the Kingsroad on 302-1-15 and are seen off (ACOK Arya II). On 302-2-4 Tyrion, acting Hand, gets Slynt to own the killings over supper, has him seized and shipped to the Wall, gives the Watch to Ser Jacelyn Bywater, and tells Cersei the order was Joffrey's and the city hates her for it (ACOK Tyrion II).
+structure: Joffrey's claim rested on his being Robert's son; Ned had died for saying otherwise, and Stannis's letters were spreading the charge. Two days after Cersei slapped Joffrey for taunting her with his father's whores, he had the Watch remove the proof.
+The gold cloaks went through the city in a single day. In a brothel they took the babe Barra from her mother's breast and killed her; elsewhere they killed children in the streets and alleys, every child of the black Baratheon look their informers named. At Tobho Mott's forge they asked after the apprentice with the bull's-head helm. The city saw it done and did not forget it, and the hatred for the crown fed the bread riot of 302-6-8 (see kings-landing-bread-riot.md).
+refs: ACOK Tyrion II; ACOK Arya II; GoT 2.01, 2.02

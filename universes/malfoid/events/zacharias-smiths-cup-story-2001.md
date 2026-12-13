@@ -1,0 +1,8 @@
+# Zacharias Smith's story of the cup, 2001
+type: event | src: malfoid | last: s0000 | tags: year-four, horcrux, cup, hufflepuff, smith, hepzibah-smith, ron, clue
+one-line: drunk in the Hufflepuff common room, Zacharias Smith tells his family's story of Hepzibah's stolen cup and locket, and Ron remembers it
+
+date: 2001-12-28, Friday night, Christmas holidays (malfoid)   where: the Hufflepuff common room by the fire   who: Zacharias Smith, Ron Weasley, Ernie Macmillan, Hannah Abbott, Susan Bones, Cedric Diggory; the next day Harry Potter and Hermione Granger
+outcome: The cup's clue reaches the four. Ron passes it on to Harry and Hermione as a joke on 2001-12-29; Hermione notes that Hepzibah Smith lived in Hampstead, three streets from her own parents. Nobody yet links the young man from Borgin and Burkes to Tom Riddle.
+structure: With the house half empty for Christmas and the Tournament's honour on every Hufflepuff's mind, Zacharias, drunk on Christmas firewhisky, tells the room that Hufflepuff's champion is the least of it: his great-aunt Hepzibah owned Helga Hufflepuff's own cup, a little golden thing with a badger on it, and Slytherin's locket besides. She was poisoned in July 1946, and her house-elf Hokey confessed and was convicted, but the family has always said that the charming young man from Borgin and Burkes called on her that week, and that both treasures were gone when the Smiths came for the house. The room laughs at the Smiths' grievances, Cedric loudest. Ron laughs with them and remembers it (malfoid; the 1946 facts canon: HBP 20).
+refs: people zacharias-smith, hepzibah-smith, hokey, ronald-weasley; systems horcruxes; timeline_2001-02_1

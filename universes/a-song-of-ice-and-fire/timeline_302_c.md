@@ -1,0 +1,149 @@
+# Timeline — 302 AC: The Crag, the Fords and the Blackwater (Seventh to Ninth Moon)
+type: timeline | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, timeline, ac, north, the-wall, beyond-the-wall, riverlands, westerlands, crownlands, stormlands, reach, vale, iron-islands, dorne, essos, house-forrester
+
+Anchor: see timeline.md (years AC, Y-M-D). Theon holds Winterfell with Bran and Rickon hidden in its crypts and Rodrik Cassel gathering levies at Castle Cerwyn; Robb besieges the Crag; Tywin readies to leave Harrenhal; Stannis musters at Storm's End; Qhorin's party hides in the Skirling Pass. This part covers Harrenhal's fall to the north, Robb's marriage to Jeyne Westerling, the Battle of the Fords, Catelyn's freeing of Jaime, the Battle of the Blackwater, the House of the Undying, and the night the Others take the Fist (ACOK; ASOS; GoT 2.07–3.01).
+Before: timeline_302_b.md
+After: timeline_302_d.md
+Format: `- Y-M-D | event | where | who | src`
+
+## Seventh Moon 302
+- 302-7-1 | State, the North: Theon holds Winterfell with a few dozen ironborn and Reek; Rodrik gathers Cerwyn, Tallhart and the hill levies at Castle Cerwyn, slowly, with the harvest in; Asha keeps Deepwood Motte, Victarion Moat Cailin, Dagmer the Stony Shore | the North | Theon, Rodrik Cassel, Asha Greyjoy, Victarion Greyjoy, Dagmer Cleftjaw | —
+- 302-7-1 | State, the Wall and beyond: Qhorin's party lies hidden in the Skirling Pass; no word comes to the Fist; Castle Black sends no more men because it has none | the Frostfangs; the Fist of the First Men | Qhorin Halfhand, Jon, Jeor Mormont | —
+- 302-7-1 | State, the Riverlands: Tywin readies his host at Harrenhal to cross the Red Fork; Edmure gathers the river lords at the fords; Roose Bolton's northmen lie at the Ruby Ford | Harrenhal; Riverrun; the Ruby Ford | Tywin, Edmure Tully, Roose Bolton | —
+- 302-7-1 | State, the Westerlands: Robb's host invests the Crag; the west waits for Tywin | the Crag | Robb | —
+- 302-7-1 | State, the Crownlands: the chain is finished and the walls manned; the city riots for bread; Tommen is held at Rosby, Myrcella in Dorne | King's Landing; Rosby | Tyrion, Cersei, Joffrey | —
+- 302-7-1 | State, the Stormlands: Stannis's host musters at Storm's End and forages | Storm's End | Stannis, Davos | —
+- 302-7-1 | State, the Reach: the Tyrell host, near sixty thousand, waits for Tywin's word to march on the Roseroad; Margaery and Olenna go home to Highgarden | Bitterbridge; Highgarden | Mace Tyrell, Loras, Garlan Tyrell, Olenna, Margaery | —
+- 302-7-1 | State, the Vale: still closed; Littlefinger writes to Lysa | the Eyrie | Lysa Arryn, Littlefinger | —
+- 302-7-1 | State, Dorne: Myrcella is settled at Sunspear, betrothed to Trystane; Oberyn readies to ride for King's Landing when the war allows | Sunspear | Myrcella, Trystane Martell, Doran Martell, Oberyn | —
+- 302-7-1 | State, the Iron Islands: Balon claims the North's coast; reavers run the Stony Shore and the Bay of Ice | Pyke | Balon Greyjoy | —
+- 302-7-1 | State, Essos: Daenerys still in Qarth, her people restless; Illyrio's three ships sail east round Valyria with two men for her | Qarth; the Summer Sea | Daenerys, Illyrio, Strong Belwas, Arstan Whitebeard | —
+- 302-7-1 | State, House Forrester: Ironrath keeps its gates shut while Theon holds Winterfell and Rodrik Cassel gathers men at Castle Cerwyn; Lord Gregor and Rodrik are at the Crag; Mira goes home to Highgarden with Margaery | Ironrath; the Crag; Highgarden | Gregor Forrester, Rodrik Forrester, Elissa Forrester, Mira Forrester | —
+- 302-7-1 | Sansa wakes to her first blood; she and Shae try to burn the sheets, the Hound sees, and Cersei, told, counsels her to love only her children | King's Landing | Sansa, Shae, Sandor Clegane, Cersei | ACOK Sansa V; GoT 2.07
+- 302-7-2 | Cersei wonders aloud to Tyrion over wine whether Joffrey is the gods' price for what she and Jaime did | King's Landing | Cersei, Tyrion | GoT 2.07
+- 302-7-3 | Tyrion wins the city watch's sergeants to his side with gold and Bronn's knives | King's Landing | Tyrion, Bronn | ACOK Tyrion XI
+- 302-7-4 | Ser Rodrik waits at Castle Cerwyn for the levies; with the harvest in the fields and the young men south, they come in by tens, and his scouts watch Winterfell from the wolfswood | Castle Cerwyn | Rodrik Cassel, Cley Cerwyn | —
+- 302-7-5 | Littlefinger writes from Bitterbridge that the Tyrells await Tywin's word | Bitterbridge | Littlefinger | ACOK Tyrion XI
+- 302-7-6 | Rodrik's scouts come back from the wolfswood: two small tarred heads stand on spikes above Winterfell's gate | the wolfswood | Rodrik Cassel | ACOK Theon VI
+- 302-7-8 | Theon takes the bed of Kyra, a winter town girl, and drinks; his ironborn grumble that the sea is far and the castle is a tomb | Winterfell | Theon, Kyra | ACOK Theon V
+- 302-7-10 | Xaro offers Daenerys ships if she will give him a dragon; she refuses and he sulks | Qarth | Daenerys, Xaro Xhoan Daxos | ACOK Daenerys III
+- 302-7-12 | Tywin marches out of Harrenhal with his host for the Red Fork, leaving Ser Amory Lorch as castellan with the prisoners | Harrenhal | Tywin, Kevan Lannister, Amory Lorch, Arya | ACOK Arya VIII; GoT 2.08
+- 302-7-13 | Qhorin's party surprises a wildling watch fire in the Skirling Pass and kills two; Jon cannot kill the third, a red-haired spearwife, Ygritte, and lets her go | the Frostfangs | Jon, Ygritte, Qhorin Halfhand, Ebben, Stonesnake, Dalbridge | ACOK Jon VI; GoT 2.06
+- 302-7-14 | Qhorin tells Jon the wildlings will be on them now; Mance's horns blow behind them | the Frostfangs | Qhorin Halfhand, Jon | ACOK Jon VII
+- 302-7-15 | Robb storms the Crag; an arrow takes him in the arm; Lady Sybell yields the castle and her daughter Jeyne nurses him through the fever | the Crag | Robb, Jeyne Westerling, Sybell Spicer, Raynald Westerling, Brynden Tully | ASOS Catelyn II
+- 302-7-16 | Squire Dalbridge stays behind in the pass with his bow to hold the climb while the others go on; he is not seen again | the Frostfangs | Dalbridge (dies), Qhorin Halfhand, Jon | ACOK Jon VII
+- 302-7-17 | Lady Sybell, by a letter carried out through her kinsman Rolph Spicer, agrees with Lord Tywin: the Westerlings will keep faith with Robb in show, she will put Jeyne in his way, keep her from bearing him a child, and be pardoned when the Young Wolf falls | the Crag | Sybell Spicer, Rolph Spicer, Tywin | —
+- 302-7-18 | At Castle Cerwyn's rookery Rodrik's maester sends Riverrun word of the princes' deaths: Theon killed Bran and Rickon and set their heads above the gate | Castle Cerwyn | Rodrik Cassel | ACOK Catelyn VII
+- 302-7-19 | The northmen and river lords in Harrenhal's dungeons, Robett Glover among them, wait chained | Harrenhal | Robett Glover | ACOK Arya IX
+- 302-7-20 | Arya, wanting Tywin dead and too late to name him, names Jaqen H'ghar himself as her third death and takes the name back only when he agrees to help her free the northern prisoners in the dungeons | Harrenhal | Arya, Jaqen H'ghar | ACOK Arya VIII; GoT 2.08
+- 302-7-21 | The raven from Castle Cerwyn reaches Riverrun; Catelyn tears her face and keeps to her room; Edmure forwards the news to Robb | Riverrun | Catelyn, Edmure Tully, Brienne | ACOK Catelyn VII
+- 302-7-22 | Weasel soup: Arya carries hot broth to the guards at the dungeons; Jaqen, Rorge and Biter kill them, free Ser Robett Glover's northmen, and Vargo Hoat's Brave Companions turn their cloaks in the night; Harrenhal falls to the north | Harrenhal | Arya, Jaqen H'ghar, Rorge, Biter, Robett Glover, Vargo Hoat | ACOK Arya IX
+- 302-7-22 | Vargo Hoat throws Ser Amory Lorch into Harrenhal's bear pit | Harrenhal | Vargo Hoat, Amory Lorch (dies) | ACOK Arya IX
+- 302-7-23 | Jaqen gives Arya an iron coin and the words valar morghulis, tells her to go to Braavos if she would learn, and walks off wearing another face | Harrenhal | Jaqen H'ghar, Arya | ACOK Arya IX; GoT 2.10
+- 302-7-24 | Tywin's host comes down to the Red Fork fords and finds Edmure's river lords holding every one; Robb's word was to let Tywin pass west, and Edmure has not heard it | the Red Fork | Tywin, Edmure Tully, Jason Mallister, Tytos Blackwood | ACOK Catelyn VII
+- 302-7-24 | The news of his brothers' deaths reaches Robb at the Crag; Jeyne comforts him in his grief and they lie together | the Crag | Robb, Jeyne Westerling | ASOS Catelyn II
+- 302-7-25 | Robb weds Jeyne Westerling at the Crag before a septon to save her honour; Black Walder Frey says a widower can wed again and is silenced; the Frey men in Robb's host walk away | the Crag | Robb, Jeyne Westerling, Sybell Spicer, Black Walder Frey, Brynden Tully | ASOS Catelyn II
+- 302-7-26 | Robb frees Lord Gawen Westerling, captured in the Whispering Wood, and takes the Westerlings into his peace | the Crag | Robb, Gawen Westerling | ASOS Catelyn II
+- 302-7-27 | Sansa watches Ser Dontos play the fool for Joffrey and knows he risks his head to help her | King's Landing | Sansa, Dontos Hollard | —
+- 302-7-28 | Battle of the Fords: three days of fighting at the Red Fork end with Tywin's host thrown back from Stone Mill; Edmure's men hold, and Tywin turns away south-east | the Red Fork | Edmure Tully, Tywin, Gregor Clegane, Patrek Mallister, Lymond Goodbrook | ACOK Catelyn VII; GoT 3.03
+- 302-7-29 | Roose Bolton marches from the Ruby Ford for Harrenhal, where Glover's freed men and the Brave Companions hold the walls | the Ruby Ford | Roose Bolton | ACOK Arya IX
+- 302-7-30 | Edmure sends prisoners and ravens of his victory south and west | Riverrun | Edmure Tully | ACOK Catelyn VII
+- 302-7-31 | Edmure feasts his victory at Riverrun; Catelyn, alone, sends wine to Jaime's cell and goes down to him at midnight; he owns that he threw Bran from the tower and swears he sent no assassin | Riverrun | Catelyn, Jaime, Edmure Tully | ACOK Catelyn VII; GoT 2.07
+
+## Eighth Moon 302
+- 302-8-1 | State, the North: Theon's handful hold Winterfell, sullen and short of food; Rodrik's levies gather at Castle Cerwyn; the ironborn hold the coast and the Moat | Winterfell; Castle Cerwyn | Theon, Rodrik Cassel | —
+- 302-8-1 | State, the Wall and beyond: Mormont waits on the Fist, uneasy, the brothers digging ditches and stakes; Qhorin's party is hunted in the Frostfangs; Mance's host gathers on the Milkwater | the Fist of the First Men; the Frostfangs | Jeor Mormont, Qhorin Halfhand, Mance Rayder | —
+- 302-8-1 | State, the Riverlands: Harrenhal is held for Robb by Glover's men and the Brave Companions; Tywin's beaten host marches south-east; Edmure's lords hold the fords | Harrenhal; the Red Fork | Roose Bolton, Vargo Hoat, Tywin, Edmure Tully | —
+- 302-8-1 | State, the Westerlands: Robb holds the Crag with his new wife; the Freys have left his host; Casterly Rock is safe behind its walls | the Crag | Robb, Jeyne Westerling | —
+- 302-8-1 | State, the Crownlands: Tyrion's chain and wildfire wait for Stannis; the city's granaries are near empty | King's Landing | Tyrion, Cersei | —
+- 302-8-1 | State, the Stormlands: Stannis's host is ready to march on the capital; his fleet refits under Imry Florent | Storm's End | Stannis, Imry Florent | —
+- 302-8-1 | State, the Reach: the Tyrell host stirs at Bitterbridge with ravens from Tywin | Bitterbridge | Mace Tyrell, Randyll Tarly | —
+- 302-8-1 | State, the Vale, Dorne and the isles: Lysa closed; Myrcella at Sunspear; Balon's reavers settle in for the autumn on the northern coast | the Eyrie; Sunspear; Pyke | Lysa Arryn, Myrcella, Balon Greyjoy | —
+- 302-8-1 | State, Essos: Daenerys waits in Qarth; Pyat Pree presses her to visit the House of the Undying | Qarth | Daenerys, Pyat Pree | —
+- 302-8-1 | State, House Forrester: Lord Gregor and Rodrik are with Robb at the Crag; Elissa keeps Ironrath; Mira is at Highgarden with Margaery's household | the Crag; Ironrath; Highgarden | Gregor Forrester, Rodrik Forrester, Elissa Forrester, Mira Forrester | —
+- 302-8-1 | In the night Catelyn frees Jaime from his cell and sends him off with Brienne and Ser Cleos Frey to trade him in King's Landing for her daughters; Brienne takes him down the Red Fork in a skiff | Riverrun | Catelyn, Jaime, Brienne, Cleos Frey | ACOK Catelyn VII; ASOS Jaime I; GoT 2.08
+- 302-8-2 | Roose Bolton rides into Harrenhal with his host; Arya, calling herself Nan, is made his cupbearer; he sits in the Kingspyre with leeches at his skin and tells her nothing | Harrenhal | Roose Bolton, Arya, Vargo Hoat, Robett Glover | ACOK Arya IX
+- 302-8-2 | Edmure finds Jaime gone; he confines Catelyn to her father's rooms and sends riders and boats down the river after the Kingslayer | Riverrun | Edmure Tully, Catelyn | ACOK Catelyn VII
+- 302-8-3 | Robb sends word from the Crag to Riverrun: he has wed and will come home in his own time | the Crag | Robb | —
+- 302-8-4 | Ser Robin Ryger's galley comes down the Red Fork after the skiff; Brienne pushes a boulder from a cliff onto it and they get away | the Red Fork | Brienne, Jaime, Cleos Frey, Robin Ryger | ASOS Jaime I
+- 302-8-5 | Qhorin sends Stonesnake back on foot over the mountains to carry word to Mormont that the free folk are gathering; Qhorin and Jon go on with Ebben | the Frostfangs | Qhorin Halfhand, Jon, Stonesnake, Ebben | ACOK Jon VII
+- 302-8-6 | Tywin's host, turned back at the Red Fork, crosses the Gods Eye country south-east for the Blackwater | the Riverlands | Tywin, Kevan Lannister, Gregor Clegane | ACOK Tyrion XII
+- 302-8-7 | The Fist's brothers grow restless; Chett mutters | the Fist of the First Men | Chett, Sam | ASOS Prologue
+- 302-8-8 | Robb hears at the Crag that his mother freed Jaime; Rickard Karstark, whose sons the Kingslayer killed, says she has betrayed him | the Crag | Robb, Rickard Karstark, Brynden Tully | ASOS Catelyn II
+- 302-8-9 | Brienne poles the skiff by night and hides it by day; Jaime taunts her and she will not be baited | the Red Fork | Brienne, Jaime | ASOS Jaime I
+- 302-8-10 | Stannis's host, some twenty thousand with Renly's horse, marches from Storm's End through the kingswood toward the Blackwater's south bank | the Stormlands | Stannis, Guyard Morrigen, Bryan Fossoway | ACOK Davos III
+- 302-8-11 | Theon finds Winterfell's stores running down and sends raiders into the wolfswood for food | Winterfell | Theon | ACOK Theon VI
+- 302-8-12 | Jaime and Brienne leave the river where the Red Fork joins the Trident and go east on foot and horse, Cleos with them, keeping off the roads | the Riverlands | Jaime, Brienne, Cleos Frey | ASOS Jaime I
+- 302-8-13 | Ramsay's Dreadfort is held for Roose by Ramsay's men while Ramsay is believed dead | the Dreadfort | — | —
+- 302-8-14 | The Tyrell host marches north up the Roseroad under Mace, with Garlan, Loras, Randyll Tarly and Littlefinger | the Reach | Mace Tyrell, Garlan Tyrell, Loras, Randyll Tarly, Littlefinger | ACOK Tyrion XII
+- 302-8-15 | Jaime and Brienne pass an inn where three women hang from a tree with a sign that they lay with lions; Brienne cuts them down and buries them | the Riverlands | Brienne, Jaime, Cleos Frey | ASOS Jaime I; GoT 2.10
+- 302-8-16 | Roose sends Vargo Hoat's Brave Companions out to hunt Lannister stragglers, and they bring back hands and feet | Harrenhal | Roose Bolton, Vargo Hoat | ACOK Arya IX
+- 302-8-17 | Tyrion takes the city's food stores into the Hand's keeping and rations the bread | King's Landing | Tyrion | ACOK Tyrion XII
+- 302-8-18 | Robb rides from the Crag to take the surrender of the castles round it, Jeyne left in her mother's keeping | the Westerlands | Robb, Jeyne Westerling | —
+- 302-8-19 | Daenerys walks Qarth's Gardens of Gehane with Xaro and hears of the Undying | Qarth | Daenerys, Xaro Xhoan Daxos | ACOK Daenerys III
+- 302-8-20 | Ebben is killed by the wildlings' outriders in a fight on a mountain ledge; Qhorin and Jon go on alone with Ghost | the Frostfangs | Ebben (dies), Qhorin Halfhand, Jon, Ghost | ACOK Jon VII
+- 302-8-21 | Catelyn sits confined and keeps her own counsel; Brienne is gone with Jaime | Riverrun | Catelyn | —
+- 302-8-22 | Arya watches Roose Bolton's men flay and hang Lannister men in Harrenhal's yard and keeps her silence as Nan | Harrenhal | Arya, Roose Bolton | ACOK Arya IX
+- 302-8-23 | Stannis's host marches through the kingswood | the kingswood | Stannis | ACOK Davos III
+- 302-8-24 | Tyrion hunts old histories with Bronn and Varys for a defence; Varys shows him the map of the tunnels under the Red Keep | King's Landing | Tyrion, Bronn, Varys | ACOK Tyrion XII; GoT 2.08
+- 302-8-25 | Mance's host moves down the Milkwater out of the Frostfangs | the Milkwater | Mance Rayder | ASOS Jon I
+- 302-8-26 | Tywin's host crosses the Blackwater upstream and turns down the south bank toward the Tyrells | the Blackwater | Tywin | ACOK Tyrion XIII
+- 302-8-27 | Arya brings Roose his wine and watches him bleed with leeches | Harrenhal | Arya, Roose Bolton | ACOK Arya X
+- 302-8-28 | Cersei, thinking her Tyrion's whore, has Alayaya seized; Tyrion tells her that whatever is done to the girl will be done to Tommen | King's Landing | Cersei, Alayaya, Tyrion | ACOK Tyrion XIII; GoT 2.08
+- 302-8-28 | Stannis's fleet, some two hundred sail with Salladhor's galleys, puts out from Shipbreaker Bay for Blackwater Bay under Ser Imry Florent; Davos captains the Black Betha with his sons Dale, Allard, Matthos and Maric on other decks | Shipbreaker Bay | Imry Florent, Davos, Matthos Seaworth, Salladhor Saan | ACOK Davos III
+- 302-8-29 | Bran and Rickon hide in the crypts; Rickon grows wild and Osha keeps him quiet | Winterfell | Bran, Rickon, Osha | ACOK Bran VI
+- 302-8-30 | Mira Forrester, a lady in Margaery's household, rides with Margaery and Lady Olenna from Highgarden behind the Tyrell host | the Reach | Mira Forrester, Margaery, Olenna | —
+- 302-8-31 | The Tyrell host passes Tumbleton on the Roseroad | the Reach | Mace Tyrell, Garlan Tyrell | —
+
+## Ninth Moon 302
+- 302-9-1 | State, the North: Rodrik's levies, some two thousand with Manderly knights, are ready to march from Castle Cerwyn; Bran and Rickon live hidden in Winterfell's crypts with Osha, Hodor and the Reeds, Osha stealing food by night | Castle Cerwyn; Winterfell | Rodrik Cassel, Bran, Rickon, Osha, Jojen, Meera, Hodor | —
+- 302-9-1 | State, the Wall and beyond: Chett and other brothers on the Fist plot to kill the Old Bear and desert; Mance's host comes down the Milkwater; Castle Black has no word since spring | the Fist of the First Men | Chett, Jeor Mormont, Mance Rayder | —
+- 302-9-1 | State, the Riverlands: Roose holds Harrenhal; Jaime and Brienne wander the burned country eastward; the Brotherhood rules the back roads | Harrenhal; the Riverlands | Roose Bolton, Jaime, Brienne, Beric Dondarrion | —
+- 302-9-1 | State, the Westerlands: Robb takes castle after castle round the Crag but no host comes to fight him | the Westerlands | Robb | —
+- 302-9-1 | State, the Crownlands: Tywin's and the Tyrells' hosts join on the Roseroad west of the Blackwater; Stannis's host nears the south bank; the city braces | the Crownlands | Tywin, Mace Tyrell, Stannis, Tyrion | —
+- 302-9-1 | State, the Reach, Vale, Dorne and isles: the Reach's strength marches with Tywin; Lysa closed; Dorne watches; Balon holds the northern coast | Highgarden; the Eyrie; Sunspear; Pyke | Mace Tyrell, Lysa Arryn, Doran Martell, Balon Greyjoy | —
+- 302-9-1 | State, Essos: Illyrio's ships near Qarth; Daenerys agrees to go to the House of the Undying | Qarth | Daenerys, Pyat Pree | —
+- 302-9-1 | State, House Forrester: Lord Gregor and Rodrik are with Robb in the west; Elissa keeps Ironrath with Ethan, Talia and Ryon; Mira rides with Margaery behind the Tyrell host | the Westerlands; Ironrath; the Reach | Gregor Forrester, Rodrik Forrester, Elissa Forrester, Mira Forrester | —
+- 302-9-2 | Tyrion goes to Cersei to bargain for Alayaya and finds her drunk with fear | King's Landing | Tyrion, Cersei | ACOK Tyrion XIII
+- 302-9-3 | Stannis's host comes down to the Blackwater's south bank opposite the city and builds rafts while his fleet beats up the bay | the Blackwater | Stannis | ACOK Davos III
+- 302-9-4 | At sea Stannis's ships come together at the river's mouth; Davos misliks the empty river and the new towers | Blackwater Bay | Davos, Imry Florent, Salladhor Saan | ACOK Davos III
+- 302-9-5 | The night before battle Tyrion asks Shae to stay in the keep's safety; Bronn and the Hound nearly come to blows; Cersei gathers the ladies in Maegor's Holdfast with Ser Ilyn Payne at the door | King's Landing | Tyrion, Shae, Bronn, Sandor Clegane, Cersei, Ilyn Payne | ACOK Tyrion XIII; GoT 2.09
+- 302-9-6 | Battle of the Blackwater: Imry Florent takes the fleet up the river against an empty harbour; the hulks in the river spill wildfire, the chain is raised behind them, and the river burns; Davos's Black Betha burns, his sons Dale, Allard, Matthos and Maric die, and Imry dies with the Fury | King's Landing | Imry Florent (dies), Davos, Matthos Seaworth (dies), Dale Seaworth (dies), Allard Seaworth (dies), Maric Seaworth (dies), Tyrion, Hallyne | ACOK Davos III; GoT 2.09
+- 302-9-6 | Stannis's men cross the river by boats and the burning hulks and assault the Mud Gate with a ram; the Hound leads a sortie, breaks at the sight of burning men, quits the Kingsguard and the king, and goes | King's Landing | Stannis, Sandor Clegane, Joffrey | ACOK Tyrion XIV; GoT 2.09
+- 302-9-6 | Cersei calls Joffrey off the walls and the Gold Cloaks waver; Tyrion rallies them himself and leads a sortie out of the King's Gate to drive the attackers from the Mud Gate; Ser Jacelyn Bywater dies | King's Landing | Tyrion, Joffrey, Cersei, Jacelyn Bywater (dies), Lancel | ACOK Tyrion XIV; GoT 2.09
+- 302-9-6 | On the bridge of burning ships Ser Mandon Moore cuts Tyrion across the face; Podrick kills Mandon and pulls Tyrion from the river | King's Landing | Tyrion, Mandon Moore (dies), Podrick | ACOK Tyrion XIV; GoT 2.09
+- 302-9-6 | In Maegor's Holdfast Cersei drinks and tells the ladies what a sack means; Sansa leads them in the hymn to the Mother; Lancel, bleeding, begs Cersei to send men and she leaves | King's Landing | Cersei, Sansa, Lancel, Osfryd Kettleblack | ACOK Sansa VI; GoT 2.09
+- 302-9-6 | Tywin's host and the Tyrells fall on Stannis's flank on the south bank with Garlan Tyrell in Renly's green armour at their head; Stannis's men cry Renly's ghost and break; Stannis's knights drag him to the boats | the Blackwater | Tywin, Garlan Tyrell, Mace Tyrell, Randyll Tarly, Loras, Stannis | ACOK Sansa VII; GoT 2.09
+- 302-9-6 | The Hound comes to Sansa's room drunk and bloody, offers to take her north, and puts a knife to her throat to make her sing; she sings him the hymn to the Mother and he leaves his white cloak | King's Landing | Sandor Clegane, Sansa | ACOK Sansa VII; GoT 2.09
+- 302-9-7 | The Hound leaves King's Landing by the River Gate and goes west into the riverlands | King's Landing | Sandor Clegane | —
+- 302-9-8 | Stannis's surviving ships, a quarter of his fleet, reach Dragonstone with a remnant of his host; Ser Axell Florent and the queen's men hold the island | Dragonstone | Stannis, Axell Florent, Salladhor Saan | ASOS Davos I
+- 302-9-9 | Davos, cast up on a rock in the bay, starving and alone, sees the city's lights | Blackwater Bay | Davos | ASOS Davos I
+- 302-9-10 | Daenerys drinks the shade of evening and walks the House of the Undying: she sees Rhaegar with his son and a third head for the dragon, a corpse at a feast, a blue flower in a wall of ice, and hears of three fires, three mounts and three treasons; the Undying try to keep her and Drogon burns them and their palace | Qarth | Daenerys, Drogon, Pyat Pree | ACOK Daenerys IV; GoT 2.10
+- 302-9-11 | Joffrey's court in the throne room: Tywin rides in to be named Hand and Saviour of the City; Littlefinger gets Harrenhal and the Trident; Mace sits on the council; at Loras's asking Joffrey sets Sansa aside for Margaery | King's Landing | Joffrey, Tywin, Littlefinger, Mace Tyrell, Loras, Garlan Tyrell, Sansa, Cersei | ACOK Sansa VIII; GoT 2.10
+- 302-9-11 | That night Dontos tells Sansa nothing has changed: Joffrey will still use her, and they must wait for the right night to escape | King's Landing | Dontos Hollard, Sansa | ACOK Sansa VIII
+- 302-9-12 | Daenerys at the docks: a Sorrowful Man sends a manticore in a box, and an old squire, Arstan Whitebeard, and the eunuch Strong Belwas save her; they come with three ships from Illyrio to bring her to Pentos | Qarth | Daenerys, Arstan Whitebeard, Strong Belwas, Jorah | ACOK Daenerys V
+- 302-9-12 | Grand Maester Pycelle is freed from the black cells and sits again on the council | King's Landing | Pycelle, Tywin | ASOS Tyrion I
+- 302-9-13 | Jorah kisses Daenerys in her cabin and she does not want it; Xaro's people watch her leave | Qarth | Jorah, Daenerys | ACOK Daenerys V
+- 302-9-14 | Daenerys sails from Qarth on the Balerion with her people and dragons, Illyrio's two other ships behind; the captain is Groleo of Pentos | Qarth | Daenerys, Jorah, Arstan Whitebeard, Strong Belwas, Groleo, Aggo, Jhogo, Rakharo, Irri, Jhiqui | ASOS Daenerys I
+- 302-9-14 | Orell the warg and his wildlings trap Qhorin and Jon on a mountain; Jon kills Orell in the fight, and the warg's spirit passes into his eagle, which flies off to the free folk | the Frostfangs | Jon, Orell (dies), Qhorin Halfhand | ACOK Jon VII
+- 302-9-14 | Robb hears at the Crag of the Blackwater and of the Tyrells' alliance with the Lannisters | the Crag | Robb, Brynden Tully | —
+- 302-9-15 | Rattleshirt's band takes Qhorin and Jon; Ygritte is among them; Qhorin tells Jon quietly that he must do what they ask and join them, whatever it costs | the Frostfangs | Qhorin Halfhand, Jon, Rattleshirt, Ygritte | ACOK Jon VIII; GoT 2.08
+- 302-9-15 | Ser Rodrik's host, some two thousand, marches from Castle Cerwyn for Winterfell | Castle Cerwyn | Rodrik Cassel, Cley Cerwyn, Leobald Tallhart | ACOK Theon VI
+- 302-9-16 | Roose tells Arya that when he marches he will leave Harrenhal to Vargo Hoat, and her with it; that night she kills a guard with a knife, lets Gendry and Hot Pie out by a postern and they ride away on stolen horses | Harrenhal | Arya, Roose Bolton, Gendry, Hot Pie | ACOK Arya X
+- 302-9-17 | Salladhor Saan's men take Davos off his rock half dead; Salladhor tells him Melisandre burns those who speak against her on Dragonstone | Blackwater Bay | Davos, Salladhor Saan | ASOS Davos I; GoT 3.01
+- 302-9-18 | Robb leaves the Westerlands for Riverrun with his host, his wife and her kin | the Westerlands | Robb, Jeyne Westerling, Sybell Spicer, Raynald Westerling, Rolph Spicer, Brynden Tully | ASOS Catelyn II
+- 302-9-18 | Rodrik's host comes to Winterfell and camps in the winter town; he demands its surrender and Theon's head | Winterfell | Rodrik Cassel, Theon | ACOK Theon VI
+- 302-9-19 | Theon has Rodrik's daughter Beth brought onto the walls with a noose round her neck and says she hangs if Rodrik attacks | Winterfell | Theon, Beth Cassel, Rodrik Cassel | ACOK Theon VI
+- 302-9-19 | Reek tells Theon the Dreadfort's men will fight for him for gold; Theon lets him out by a postern to fetch them | Winterfell | Theon, Ramsay | ACOK Theon VI
+- 302-9-20 | Tyrion wakes scarred and noseless in a small room in Maegor's: Tywin is Hand, his hillmen and Bronn's command are gone, and nobody will sing of what he did | King's Landing | Tyrion, Pycelle, Podrick | ACOK Tyrion XV; ASOS Tyrion I
+- 302-9-20 | Margaery, Olenna and their household come to King's Landing; Mira Forrester is among Margaery's ladies | King's Landing | Margaery, Olenna, Mira Forrester | —
+- 302-9-21 | Alayaya is whipped and sent back to Chataya's; Tyrion sends her silver | King's Landing | Alayaya, Tyrion | ASOS Tyrion I
+- 302-9-22 | Davos lands on Dragonstone, goes to Stannis meaning to kill Melisandre, and is thrown into the cells with Ser Alester Florent | Dragonstone | Davos, Stannis, Melisandre, Alester Florent, Axell Florent | ASOS Davos II
+- 302-9-23 | Stannis shuts himself in the Stone Drum; Melisandre says the fire showed her the river burning | Dragonstone | Stannis, Melisandre | ASOS Davos II
+- 302-9-24 | Arya, Gendry and Hot Pie ride hard west and north toward Riverrun, sleeping in the woods | the Riverlands | Arya, Gendry, Hot Pie | ASOS Arya I
+- 302-9-24 | Ramsay, back at the Dreadfort, gathers his father's garrison and mounts them for Winterfell | the Dreadfort | Ramsay | ACOK Theon VI
+- 302-9-26 | Arya, Gendry and Hot Pie ride through rain; Hot Pie weeps and Gendry quarrels with Arya | the Riverlands | Arya, Gendry, Hot Pie | ASOS Arya I
+- 302-9-27 | Before the Lord of Bones Qhorin draws on Jon and taunts him until Jon kills him, as Qhorin meant; the wildlings cut Jon free and Ygritte shows him Mance's host filling the valley of the Milkwater | the Frostfangs | Jon, Qhorin Halfhand (dies), Rattleshirt, Ygritte | ACOK Jon VIII; GoT 2.10
+- 302-9-28 | Theon's ironborn eat their horses inside Winterfell | Winterfell | Theon | ACOK Theon VI
+- 302-9-29 | On the Fist Chett and his friends set the night for murder: when the Old Bear sleeps they will kill him, take the horses and run for the Wall | the Fist of the First Men | Chett, Small Paul, Ollo Lophand | ASOS Prologue
+- 302-9-30 | Night on the Fist: snow falls, three horns blow, and the Others and the dead come up the hill; the Watch's ring of fire and steel breaks; Chett dies in the fight | the Fist of the First Men | Jeor Mormont, Sam, Chett (dies), Thoren Smallwood (dies), Grenn, Dolorous Edd | ASOS Prologue; ASOS Samwell I; GoT 3.01

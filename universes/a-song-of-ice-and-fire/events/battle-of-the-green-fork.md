@@ -1,0 +1,11 @@
+# The Battle of the Green Fork
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, battle, riverlands, green-fork, trident, lannister, roose-bolton, tyrion, hill-clans, war-of-the-five-kings
+one-line: Roose Bolton's northern foot falls on Tywin's host by the Green Fork at dawn; Tywin holds the field but learns that Robb was never there
+
+date: 301-11-25 (canon: AGOT Tyrion VIII)   where: the east bank of the Green Fork of the Trident, along the Kingsroad north of the Inn at the Crossroads   who: Tywin, Kevan Lannister, Gregor Clegane, Tyrion with Bronn, Shagga and three hundred clansmen of the Mountains of the Moon; Roose Bolton with sixteen thousand northern foot, Halys Hornwood, Medger Cerwyn, Harrion Karstark, Wylis Manderly
+outcome: Tywin holds the field. Halys Hornwood dies; Medger Cerwyn, Harrion Karstark and Wylis Manderly are taken. Roose withdraws in good order to the Twins with most of his foot. From the prisoners Tywin learns that Robb and the northern horse were never there, and the same night Jaime is taken in the Whispering Wood (see battle-of-the-whispering-wood.md).
+structure: Robb crossed the Green Fork at the Twins on 301-11-21 by Walder Frey's leave and split his host: he took the horse west for Riverrun, and Roose took the foot, sixteen thousand, down the east bank against Tywin (canon: AGOT Catelyn IX). Tywin's scouts had reported the northmen out of the Neck on 301-11-12, and on 301-11-20 he marched north from the Inn at the Crossroads to meet them (canon: AGOT Tyrion VIII).
+On 301-11-24 Tywin put Tyrion and the clansmen in the van under Gregor, meaning them to break. That night Bronn brought Tyrion the camp girl Shae.
+Roose marched his foot through the night and fell on the Lannister host at dawn. The clans held far better than Tywin intended; Tyrion, in ill-fitting mail, killed a man and took a knight's surrender. The fighting ran along the river until Roose, having bought the time he was meant to buy, drew off in good order toward the Twins, leaving his dead and his captured lords (canon: AGOT Tyrion VIII).
+Tywin turned south and west afterward. His host reached Harrenhal on 301-12-14 and made it his seat (canon: AGOT Tyrion IX).
+refs: canon: AGOT Catelyn IX; AGOT Tyrion VIII, AGOT Tyrion IX

@@ -1,0 +1,86 @@
+# Timeline — Star Trek, January 2155 – December 2155 (Enterprise season 4: Terra Prime, the Coalition of Planets and the Romulan raids; the mirror universe's Defiant)
+type: timeline | src: canon | last: s0000 | tags: star-trek, enterprise, 2155, nx-01, earth, mars, the-moon, san-francisco, coalition-of-planets, terra-prime, romulans, vulcan, andoria, tellar-prime, mirror-universe, uss-defiant
+
+Anchor: see `timeline.md`. Earth hosts the talks that become the Coalition of Planets, survives Terra Prime's threat from Mars, and spends the rest of the year guarding Coalition lanes against raiders run by remote control from Romulus, until the Romulans mass on the border; *Enterprise* and *Columbia* are Starfleet's front line, Gardner commands, Samuels speaks for Earth. In the mirror universe the Terran Empire's officers seize a starship from another century. Before: `timeline_ent-s4_2154-2155_a.md`; after: `timeline_romulan-war-2156-2161.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+## 2155
+- 2155-1-4 | Earth readies San Francisco to host the talks; Terra Prime's cells plan from the Moon's mining colonies | San Francisco; the Moon | Paxton | canon: ENT 4.20
+- 2155-1-8 | The Klingons decline Earth's invitation and call the talks a weaklings' council | Qo'noS | — | —
+- 2155-1-13 | In the mirror universe: the *ISS Enterprise*, out of Gorlan Station for the assault fleet, tests an agony booth on a Tellarite; Commander Archer, refused leave to raid Tholian space for a ship from another universe, takes the ship from Captain Forrest, Hoshi Sato goes to his bed, and a lone Tholian ship is disabled and its pilot tortured for the location | mirror universe: Terran space; Tholian space | Archer, Forrest, T'Pol, Reed, Sato, Tucker, Phlox, Mayweather | canon: ENT 4.18
+- 2155-1-14 | In the mirror universe: T'Pol sabotages the stolen cloak and frames the scarred engineer Tucker; T'Pol's Vulcans free Forrest, who retakes the ship and keeps Archer ten hours in the agony booth, then uses his knowledge of the prize | mirror universe: Tholian space | Archer, Forrest, T'Pol, Tucker, Reed, Phlox | canon: ENT 4.18
+- 2155-1-15 | In the mirror universe: in the Vintaak system the Terrans find the *USS Defiant*, a Starfleet ship of the next century thrown back through interphase, in a Tholian drydock; Archer's team boards her; Tholian ships weave their web and destroy the *ISS Enterprise* with Forrest at the helm; the *Defiant*'s weapons blast her free of the dock | mirror universe: Vintaak system | Archer, T'Pol, Tucker, Reed, Mayweather, Forrest, Sato | canon: ENT 4.18, ENT 4.19
+- 2155-1-16 | In the mirror universe: Archer reads the *Defiant*'s history of a Federation and its Archer, and wears her dead captain's tunic; slave crew from the Terran ship fill her decks; Ensign Kelby dies hunting missing plasma regulators | mirror universe: *Defiant* | Archer, Sato, Tucker, Kelby | canon: ENT 4.19
+- 2155-1-17 | In the mirror universe: the Gorn slavemaster Slar, loose aboard, steals the *Defiant*'s plasma regulators and ambushes Reed's MACOs; Archer, haunted by visions of his prime counterpart, hunts and kills him | mirror universe: *Defiant* | Archer, Slar, Reed | canon: ENT 4.19
+- 2155-1-18 | In the mirror universe: the *Defiant*, her engine restored, saves the *ISS Avenger* from four rebel ships; Admiral Black comes aboard, refuses Archer the ship and means to send her to Earth for study; Archer strangles him, takes command of the *Avenger* too, and tells the assembled crews he will take the Empire | mirror universe: Terran space | Archer, Black, Soval, Mayweather | canon: ENT 4.19
+- 2155-1-19 | In the mirror universe: Black's Vulcan officer Soval and T'Pol lead the *Avenger*'s alien crew in mutiny; Phlox, pressed into their cause, sabotages the *Defiant* until Tucker stops him; the *Defiant* destroys the *Avenger*, and Archer orders the Federation's history deleted | mirror universe: Terran space | Archer, T'Pol, Soval, Phlox, Tucker, Black | canon: ENT 4.19
+- 2155-1-19 | Delegates of Vulcan, Andoria, Tellar, Coridan, Denobula and Rigel V meet in San Francisco under Minister Samuels to talk of a Coalition of Planets; *Enterprise* is called home for it; Susan Khouri, a Terra Prime defector, dies after passing a hair sample from a human-Vulcan child to T'Pol | San Francisco | Archer, Samuels, Soval, Shran, T'Pol | canon: ENT 4.20
+- 2155-1-20 | Phlox finds the child is Tucker's and T'Pol's, made from their DNA; Khouri's autopsy points to the Orpheus mining colony; reporter Gannet Brooks, Mayweather's old lover, tours the ship; Paxton's lieutenant Mercer, who balked at his plans, is found dead in a cave-in | San Francisco; the Moon | Phlox, Tucker, T'Pol, Mayweather, Brooks, Paxton, Mercer | canon: ENT 4.20
+- 2155-1-21 | Tucker and T'Pol go under cover as miners at Orpheus and are taken; Brooks's rigged translator is found and she is held; Paxton warps the whole facility to Mars, takes the verteron array and demands every non-human leave the solar system within a day; he fires a warning beam at *Enterprise* and shows the delegates the child | the Moon; Mars | Paxton, Tucker, T'Pol, Archer, Brooks, Greaves | canon: ENT 4.20, ENT 4.21
+- 2155-1-21 | In the mirror universe: Sato poisons Archer, takes the *Defiant* to Earth with Mayweather and Phlox, and orders Gardner to surrender to her as Empress | mirror universe: Earth orbit | Sato, Archer, Mayweather, Gardner | canon: ENT 4.19
+- 2155-1-22 | Archer, Reed, Mayweather and Phlox ride a shuttlepod in the wake of the comet Burke onto Mars; Mayweather pulls out of a sabotaged dive; they join Tucker, who escaped his cell, and take Orpheus's control room; Paxton fires anyway, Sato on *Enterprise* throws the beam off and it falls harmlessly into San Francisco Bay; Paxton is arrested; T'Pol finds the child, whom she names Elizabeth, dying | Mars; Earth orbit | Archer, Reed, Mayweather, Phlox, Tucker, T'Pol, Paxton, Sato, Samuels | canon: ENT 4.21
+- 2155-1-23 | Elizabeth dies of a flaw in her making that Phlox cannot mend; Ensign Masaro, Paxton's agent aboard and the shuttle's saboteur, is cornered by Archer while the crew guard Samuels, and shoots himself | *Enterprise* | Tucker, T'Pol, Phlox, Reed, Mayweather, Archer, Masaro | canon: ENT 4.21
+- 2155-1-24 | Samuels asks the delegates not to judge humanity by its worst week; Archer's speech on what Earth and its neighbours can build together saves the talks; Brooks, released, tells Mayweather the coalition will happen because of him | San Francisco | Samuels, Archer, Mayweather, Brooks | canon: ENT 4.21
+- 2155-1-25 | The delegates attend Elizabeth's memorial; Tucker and T'Pol grieve her together | San Francisco | Tucker, T'Pol | canon: ENT 4.21
+- 2155-1-28 | Elizabeth is buried beside Tucker's family in Florida; Paxton held for trial; Gannet Brooks returns to Starfleet Intelligence | Florida; San Francisco | Tucker, T'Pol, Brooks | —
+- 2155-2-1 | Vulcan and Andoria praise Earth's handling of Terra Prime; the Tellarites grumble about the delay | San Francisco | Soval, Shran, Gral | —
+- 2155-2-8 | Talks resume: Earth, Vulcan, Andoria and Tellar draft a charter for a Coalition of Planets; Coridan, Denobula and Rigel V sit as observers | San Francisco | Samuels, Soval, Shran, Gral | canon: ENT 4.21
+- 2155-2-14 | Romulan agents on Vulcan go quiet after V'Las's fall | Vulcan | V'Las | —
+- 2155-2-20 | Terra Prime driven underground; Earth's security services round up its cells on the Moon and in Europe | Earth | — | —
+- 2155-2-25 | The Klingons, still hiding their ridgeless, close parts of their border | Qo'noS | — | —
+- 2155-3-1 | Archer and Hernandez meet when they can between the *Columbia*'s patrols and his days at Starfleet Command | San Francisco | Archer, Hernandez | —
+- 2155-3-5 | *Enterprise* in Earth orbit for repairs after Mars | Earth orbit | Tucker | —
+- 2155-3-10 | Delegates settle the last clauses: no member may strike first, and an attack on one is an attack on all | San Francisco | Samuels, Soval, Shran, Gral | —
+- 2155-3-14 | The Coalition Compact signed by Earth, Vulcan, Andoria and Tellar: a mutual-defence pact that bars pre-emptive strikes | San Francisco | Archer, Soval, Shran, Samuels | novel: Kobayashi Maru
+- 2155-3-20 | Valdore wins a second chance; Romulan engineers adapt telecapture to seize any ship's systems from afar | Romulus | Valdore, Nijil | —
+- 2155-3-24 | United Earth's parliament ratifies the Compact over Terra Prime sympathisers' protests | Earth | Samuels | —
+- 2155-3-28 | Coalition liaison officers posted aboard each other's flagships; T'Pol remains first officer of *Enterprise* | Coalition space | T'Pol, Archer | —
+- 2155-4-1 | *Enterprise*, repaired, leaves Earth on her first patrol under the Coalition's flag | Earth orbit | Archer, T'Pol | —
+- 2155-4-5 | Andorian ships take up Coalition pickets on the Coridan route | Coridan | Shran | —
+- 2155-4-12 | Galaxy state: Admiral Gardner commands Starfleet; the *Columbia* patrols Coalition space with *Enterprise*; the Romulans read the Coalition as a threat and build telecapture drones to turn ships against their own | Earth; Romulan space | Gardner, Valdore | novel: Kobayashi Maru
+- 2155-4-16 | The Coalition's first joint council session at Babel sets out shared patrol zones for each member's ships | Babel | Soval, Shran, Gral | —
+- 2155-4-20 | The Klingons raid a Tellarite convoy; the Coalition sends notes, not ships | Klingon border | — | —
+- 2155-4-26 | The NX-03 *Challenger* laid down at Earth's orbital yards | Earth orbit | — | —
+- 2155-5-3 | Vulcan sends a cruiser to join the Coalition's patrols | Vulcan | — | —
+- 2155-5-9 | Coalition freighters vanish near the Romulan border; survivors say their own ships turned on them | Romulan border | Archer | novel: Kobayashi Maru
+- 2155-5-16 | Earth's public calls for action after the first raids; Samuels speaks for calm | San Francisco | Samuels | —
+- 2155-5-23 | A telecaptured ship strikes the Earth colony at Calder II | Calder II | — | novel: Kobayashi Maru
+- 2155-5-28 | Starfleet relief ships reach Calder II with survivors' supplies; the colonists swear the attacker flew Earth colours | Calder II | — | —
+- 2155-6-1 | The reformed Vulcan government cedes Weytahn to Andoria under the Compact | Weytahn | T'Pau, Shran | —
+- 2155-6-8 | The Klingons see Romulan hands in the raids and keep their own counsel | Qo'noS | — | —
+- 2155-6-14 | Andorians and Tellarites accuse each other of the raids; the Coalition's council stalls | Babel | Shran, Gral | novel: Kobayashi Maru
+- 2155-6-20 | Tucker and T'Pol, keeping their bond private, start meditating together again | *Enterprise* | Tucker, T'Pol | —
+- 2155-6-24 | Starfleet starts escorting cargo lanes with every warp-capable ship | Earth | Gardner | novel: Kobayashi Maru
+- 2155-7-1 | Phlox writes to his wives that the coalition has made Earth a friendlier place for a Denobulan | *Enterprise* | Phlox | —
+- 2155-7-4 | *Enterprise* and *Columbia* on picket duty guarding the cargo lanes | Coalition space | Archer, Hernandez, T'Pol | novel: Kobayashi Maru
+- 2155-7-11 | Andorian and Tellarite delegates walk out of a Coalition session over the raids | Babel | Shran, Gral | —
+- 2155-7-15 | Soval asks the Coalition to share sensor logs of every attack; Tellar refuses at first | Babel | Soval, Gral | —
+- 2155-7-19 | Draylax shipping hit by a telecaptured ship | Draylax | — | novel: Kobayashi Maru
+- 2155-7-26 | Romulan agents seed rumours that the Klingons are behind the raids | Coalition space | — | novel: Kobayashi Maru
+- 2155-8-2 | Reed drills the MACOs and his armoury crews against boarding by a crew's own ship | *Enterprise* | Reed | —
+- 2155-8-5 | Vulcan scientists confirm that the raiding ships were run by remote control | Vulcan | — | —
+- 2155-8-11 | Sato works with Vulcan and Andorian linguists on the fragments of transmissions taken from the raiders | *Enterprise* | Sato | —
+- 2155-8-18 | The freighter *Kobayashi Maru* is lost near Romulan space; her distress call is the bait in a trap | Romulan border | Archer, Hernandez | novel: Kobayashi Maru
+- 2155-8-25 | Earth mourns the *Kobayashi Maru*'s crew; recruiting stations fill | Earth | — | —
+- 2155-8-30 | Reed asks Harris for Section 31's file on the raids and is refused | San Francisco | Reed, Harris | —
+- 2155-9-6 | Klingon ships shadow Coalition convoys along their border | Klingon border | — | —
+- 2155-9-12 | Mayweather flies convoy escort runs past the Boomer lanes he grew up on | Coalition space | Mayweather | —
+- 2155-9-15 | Romulan-guided ships strike Coridan's dilithium mines; Coalition ships defend | Coridan | Archer, Shran | novel: Kobayashi Maru
+- 2155-9-22 | Vulcan warns of a Romulan fleet build-up seen at long range | Vulcan | — | —
+- 2155-9-29 | Coridan's government asks Earth for a permanent picket | Coridan | — | —
+- 2155-10-5 | The Andorian Imperial Guard calls back its reserve | Andoria | Shran | —
+- 2155-10-12 | Starfleet expands: more NX hulls ordered, older ships armed for convoy | Earth | Gardner | novel: Kobayashi Maru
+- 2155-10-16 | Shran, back in the Imperial Guard's command, offers Andorian escorts for Earth's convoys | Andoria | Shran, Archer | —
+- 2155-10-20 | Earth's industry turns to war production under Defence Secretary Vanderbilt | Earth | Vanderbilt | —
+- 2155-10-27 | Valdore's drone squadrons pull back to the border to rearm | Romulan space | Valdore | —
+- 2155-11-3 | The Klingons refuse to join any alliance against Romulus | Qo'noS | — | —
+- 2155-11-9 | The Coalition council names the Romulans as the enemy behind the raids, though no one has seen a Romulan face | Babel | Archer, Soval | novel: Kobayashi Maru
+- 2155-11-16 | Tellar agrees to put its fleet under Coalition command if attacked | Tellar Prime | Gral | —
+- 2155-11-20 | *Enterprise* and *Columbia* chase a telecaptured freighter to the border and lose it in a Romulan minefield's edge | Romulan border | Archer, Hernandez | —
+- 2155-11-24 | Andoria and Tellar quarrel over who pays for the war that is coming; Vulcan counsels patience | Babel | Shran, Soval | —
+- 2155-11-28 | Samuels tells Earth's parliament that war with an enemy no one has seen may come within months | Earth | Samuels | —
+- 2155-12-2 | On Vulcan T'Pau speaks for restraint; Soval argues for readiness | Vulcan | T'Pau, Soval | —
+- 2155-12-8 | Earth evacuates its smallest outposts nearest the Romulan border | Romulan border | Gardner | —
+- 2155-12-14 | Starfleet recalls its ships to the Sol system and the Deneva–Alpha Centauri line | Earth | Gardner | —
+- 2155-12-21 | Romulan ships mass on the border; Earth readies Starfleet for war, which opens on 1 February 2156 | Romulan border | Archer, Gardner | —
+- 2155-12-28 | The crew of *Enterprise* spend the year's last days at Earth, the ship rearmed and the MACOs at full strength | Earth orbit | Archer, Reed | —

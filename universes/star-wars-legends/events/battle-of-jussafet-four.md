@@ -1,0 +1,8 @@
+# Battle of Jussafet Four
+type: event | src: canon | last: s0000 | tags: new-republic, jussafet, zsinj, raptors, solo-fleet, project-funeral, rogriss, 8-aby
+one-line: Solo's fleet saves an Imperial-held world from Zsinj's Raptors after two brainwashed Twi'lek pilots fail to kill him and Wedge
+
+date: 8-2-35 (canon: GrS 43:2:7)   where: Jussafet Four and its asteroid field, Jussafet system   who: Han Solo (Mon Remonda), Wedge Antilles; Rogue, Wraith, Polearm and Nova squadrons; New Republic ground troops; Nuro Tualin, Tal'dira; Tyria Sarkin, Corran Horn; Zsinj's Raptors with a corvette, two Carrack cruisers and a modified freighter; afterwards Teren Rogriss (Agonizer)
+outcome: Raptor base taken, many Raptors and Y-4 transports captured, Zsinj's ships driven off; Twi'leks removed from sensitive posts; Rogriss opens talks with Solo
+structure: Duros observers confirm the Raptor assault is real, not a feint. Before the fleet engages, Project Funeral agents trigger: Polearm's Nuro Tualin turns his A-wing on the Mon Remonda's bridge and Tyria Sarkin, warned by a Force premonition, shoots him down; Tal'dira of Rogue Squadron goes for Wedge, half resisting, and Corran Horn shoots him down. Then Polearm hits Raptor sites on the ground, the Wraiths support the troops who take the main base near the capital, and the Rogues and Novas destroy the corvette and TIEs in the asteroid field; the Mon Remonda tracks the remaining ships, which flee. Rogriss arrives after the fighting and asks for an envoy.
+refs: X-wing: Solo Command, middle chapters; fandom Battle_of_Jussafet_Four, Project_Funeral (via archivum)

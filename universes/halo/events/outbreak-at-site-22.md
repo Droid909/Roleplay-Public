@@ -1,0 +1,8 @@
+# Outbreak at Site 22
+type: event | src: canon | last: s0000 | tags: site-22, lv-31, flood, saturn, alvarez, lycaon, atropos, 2556
+one-line: Miners wake the Flood in a buried Forerunner ship; Saturn's captain nukes the colony, kills his crew and lets a Flood ship escape to Atropos
+
+date: 2556-10-4 to 2556-10-31 (canon: Halo: Ascension on Atropos)   where: Site 22 on the asteroid LV-31 by the Elvie habitat, Marcey system; UNSC Saturn; Atropos   who: Captain Pedro Alvarez; AI Lycaon; Lieutenant Anwar Shafiq; Major Moran and the Hellbringers; Spartan Fireteam Leviathan; BXR Mining and Imbrium Machine Complex workers; Kanto'Boreft and the Governors of Contrition
+outcome: LV-31 and its people destroyed by Shiva nukes; 89 dead in the fighting including all four Spartans; one Condor missing; 193 of Saturn's crew spaced on 10-9; Alvarez dies on 10-31 and leaves the drifting ship to Lycaon; the Flood takes root on Atropos.
+structure: A BXR survey finds Grade-K deposits and diggers open a buried Forerunner ship. On 10-4 Lycaon demands sterilisation from orbit; Alvarez refuses to lose the resources, shuts him down and sends Leviathan and the Hellbringers in. A Spartan is infected and his armour's failsafes fail; he turns on his team, and Alvarez nukes the site. Shafiq reports a slipspace-capable Condor unaccounted for. On 10-9 Alvarez claims secret orders; Moran and Shafiq rally the crew to relieve him; he opens the hangar to space. The Condor crashes on Atropos, where Kanto'Boreft feeds his Sangheili faithful to the Flood.
+refs: Halo: Ascension on Atropos; Halopedia Outbreak_at_Site_22

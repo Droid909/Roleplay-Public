@@ -1,0 +1,8 @@
+# The Dragonpit summit
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, dragonpit, kings-landing, truce, wight
+one-line: Daenerys, Jon and Cersei meet in the ruined Dragonpit; the wight is shown and Cersei pledges a truce and her army against the dead, a pledge she means to break, 303-10-4
+
+date: 303-10-4 (GoT 7.07)   where: the Dragonpit on Rhaenys's Hill, King's Landing   who: Cersei, Jaime, Qyburn, the Mountain, Euron; Daenerys (on Drogon, with Rhaegal), Jon, Tyrion, Varys, Missandei, Jorah, Davos, the Hound, Brienne, Theon; Bronn and Podrick at the gate; Grey Worm and the Unsullied and Dothraki drawn up outside the walls
+outcome: Cersei agrees to a truce and promises to send her host north; in truth she means to let her enemies bleed in the North and is buying the Golden Company. Euron feigns flight and sails for Essos. Jaime learns the truth the next day and leaves her, riding north 303-10-5/6.
+structure: Bronn and Podrick wait at the gates while the parties enter the pit's broken dome, Lannister soldiers along one side and Unsullied along the other. Daenerys arrives last on Drogon. The Hound drags the crate to the centre and lets the wight loose; it runs at Cersei until the chain holds and the Hound cuts it apart; Jon burns a hand and stabs another with dragonglass to show how they die. Euron says he will take his fleet home rather than fight the dead. Cersei offers a truce on condition that Jon keep the North out of any war after; Jon says he has bent the knee and will not lie, and Cersei walks out. Tyrion goes alone into the Red Keep to her, risking his life; she tells him she is with child and returns to say she will send her army north. Everyone leaves believing it.
+refs: GoT 7.07; timeline_last-war-303_b.md

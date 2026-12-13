@@ -1,0 +1,8 @@
+# Battle of Suban
+type: event | src: canon | last: s0000 | tags: suban, sanghelios, urs, banished, swords-of-sanghelios, kemuksuru, 2560
+one-line: The Banished strike Sanghelios's blood-moon for its kemuksuru crystal mines as the Created withdraw and the Sangheili keeps split
+
+date: 2560-2-5 onward; still running 2560-6 (canon: Halo: Battle for the Blood-Moon; Halo: Edge of Dawn epilogue)   where: Suban, the blood-moon of Sanghelios, its Mines of Shua'ree and orbit   who: Swords of Sanghelios and the Sanghelios home-defence fleet (Fleetmaster Arkad Nar 'Kulul, Shipmistress Mahkee 'Chava of the blockade runner Scorrin's Blade, Evocati Fahl 'Nto, the Kig-Yar Dahks), UNSC Spartans (Trell, Glyyss), later Spartan Olympia Vale and the Arbiter Thel 'Vadam. Banished: dreadnought Ghost of Barolon with the Sicatt Workshop Alchemists, High Warlord Orna 'Fulsam, Banished Sangheili of the Urs system
+outcome: A long, partial Banished occupation: by June they hold areas of the moon and keep shipping crystal. The Arbiter's strikes fail on the keeps' shifting loyalties; on 6-12 he cancels a strike planned for two weeks when Zeta Halo's coordinates arrive.
+structure: Early 2560 the Created let go of the Urs system; the Banished use sympathetic Sangheili to reach Suban and set up a fast extraction site. Scorrin's Blade spies on Ghost of Barolon; Banshees strike laden siege-haulers at Shua'ree, crystals explode, and the scout team snipes the confused garrison. 'Fulsam offers Mahkee a bargain she refuses. The fleets clash while Ghost of Barolon lands drop bases.
+refs: Halo: Battle for the Blood-Moon; Halo: Edge of Dawn; Halopedia Battle of Suban

@@ -1,0 +1,8 @@
+# Battle of the Great Bear
+type: event | src: canon | last: s0000 | tags: groombridge-1830, great-bear, cole, everest, subject-386, cole-protocol, buck, 2530
+one-line: Cole beats off three Covenant ships at Groombridge-1830 for eleven destroyers, takes a Sangheili prisoner, and learns why the Covenant kill
+
+date: 2530-12-24 to 2530-12-25 (canon: Halopedia Battle of Groombridge-1830)   where: Groombridge 1830 system; Waterford, Lemuria, on Groombridge-1830; Everest's biohazard ward   who: Vice Admiral Preston Cole with seventeen ships; Edward Buck in one of two strike teams; First Lieutenant Richard Barclay (ONI); the AI Solipsil; three Covenant ships including a CAS assault carrier; Subject 386
+outcome: Decisive but costly UNSC victory: two Covenant ships destroyed, the carrier shot down; two Covenant assault waves repelled; eleven destroyers lost. The prisoner's words lead to the Cole Protocol.
+structure: 12-24: the three Covenant ships attack; Cole's seventeen destroy two in orbit; the carrier flees toward the surface, is disabled by pursuers and crashes on Waterford at Lemuria. Two Covenant ground waves are driven off. At about 1805 two heavily armed strike teams pull a living Sangheili from a sealed compartment of the wreck. 12-25, from 0240: in Everest's biohazard ward Cole questions him for 77 minutes in four sessions, Barclay holding a gun, Solipsil recording. The prisoner names himself in an untranslatable word, calls humanity unclean and doomed, mocks Cole's three kills against fifteen, and reveals that Groombridge was found by chance: the Covenant do not know where humanity lives. Cole begins drafting rules to keep it so.
+refs: Halopedia Battle_of_Groombridge-1830, Subject_386, Preston_Cole, Edward_Buck

@@ -1,0 +1,8 @@
+# War of the Young
+type: event | src: canon | last: s0000 | tags: melida-daan, zehava, the-young, cerasi, nield, kenobi, qui-gon, tahl
+one-line: On Melida/Daan the children's army called the Young ends a centuries-old war and takes Zehava; Kenobi leaves the Order for them and comes back after Cerasi is shot, 44 BBY
+
+date: -44-7-1 to -44-9-5 (canon: Jedi Apprentice #5–6)   where: Melida/Daan, a war-scarred world; its capital Zehava, its tunnels and Halls of Evidence   who: Obi-Wan Kenobi, Qui-Gon Jinn, Tahl; the Young under Nield and Cerasi; the Melida and Daan elders and their militias; Wehutti, Cerasi's father
+outcome: The Young take Zehava and end the old war; their new government splits; Cerasi killed; Kenobi, who had left the Order for the Young, asks to return and is taken back on probation
+structure: The Melida and the Daan have fought so long that the city is a monument to its dead. Tahl, a Jedi sent to mediate, is captured and blinded; Qui-Gon and Kenobi come for her and are helped by the Young, children of both sides who have rejected their elders' war (canon: Jedi Apprentice #5). Kenobi, moved by Cerasi and Nield, stays to fight with them while Qui-Gon takes Tahl home. The Young seize the weapons stores and the Halls of Evidence and win the city. Kenobi lays down his Padawan's braid and leaves the Order. The new government soon breaks into factions over the elders' fate; in the street fighting Cerasi is shot dead. Kenobi asks the Council to take him back; Qui-Gon, hurt, agrees after a probation (canon: Jedi Apprentice #6). The split between master and Padawan is mended only after the Temple crisis that follows.
+refs: Jedi Apprentice #5 The Defenders of the Dead; #6 The Uncertain Path; people/tahl.md

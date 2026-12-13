@@ -1,0 +1,8 @@
+# Siege of Olympia
+type: event | src: canon | last: s0000 | tags: olympia, iron-warriors, perturabo, iron-empire, medrengard, ultramarines, imperial-fists, perdita, scouring, 30017, 30019, 30021
+one-line: after the Iron Cage the loyalists besiege Perturabo's Iron Empire for two years; Olympia's garrison ends it by firing its own nuclear stockpiles, and the Iron Warriors go into the Eye to Medrengard
+
+date: 30019-8-1 to 30021-8-1; the outer worlds besieged from 30017-1-15 (canon: Index Astartes: Iron Warriors; The Scouring timeline)   where: Olympia, the Iron Warriors' mountain homeworld, and the Olympian worlds of the Iron Empire around it   who: Perturabo, newly a daemon prince, and the Iron Warriors' Olympian garrison; Ultramarines, Imperial Fists and loyal forces
+outcome: Olympia a radioactive waste, listed Perdita by the Inquisition; Perturabo leads the Iron Warriors into the Eye and takes the daemon world Medrengard (30021-8-15).
+structure: From 30017 Ultramarines and Imperial Fists took the Iron Empire's outer conquests world by world. After the Iron Cage (events/iron-cage.md) Perturabo, raised a daemon prince for the Fists' gene-seed (30019-7-10), went back to Olympia to hold it, and the siege of the homeworld began (30019-8-1). The garrison fortified its lines anew each month through 30020. On 30021-8-1, with the siege two years old, it detonated its missile stockpiles rather than be taken. Olympia had been the Iron Warriors' home since Perturabo's youth; he had purged it himself in 30005 (events/olympian-revolt.md).
+refs: Index Astartes: Iron Warriors; places/olympia.md; people/perturabo.md

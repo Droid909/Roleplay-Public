@@ -1,0 +1,8 @@
+# Plague War
+type: event | src: canon | last: s0000 | tags: plague-war, human-forerunner-war, ancient-humanity, san-shyuum, flood, didact, forthencho
+one-line: The ecumene destroys humanity's ancient empire, which had been burning Flood-infested Forerunner worlds; humanity is devolved and exiled to Earth
+
+date: -107564 to -107472 (canon: Halo: Primordium ch. 21; Halo Encyclopedia 2022)   where: the Orion Arm: human space around Charum Hakkor, the Forerunner border, Erda, Faun Hakkor, Nov Thasta   who: the Didact, the Librarian, Faber, the Confirmer; Forthencho (Lord of Admirals), Yprin Yprikushma; the San'Shyuum; the Flood
+outcome: Human and San'Shyuum power broken; the San'Shyuum quarantined at Janjur Qom; humanity devolved and exiled to Erde-Tyrene under the Librarian; human minds composed; the Flood withdraws by choice, believed cured; the Didact's children all dead.
+structure: Precursor powder from crashed Path Kethona ships infects pheru, then humans (by -108764). Fleeing the Flood, humans seize fifty Forerunner-protected systems and Forthencho's fleets sterilize infected Forerunner worlds without warning. Yprikushma brings the Primordial to Charum Hakkor (-107564). The Council declares war (-107525); the Didact star-hops to key worlds, Erda falls early. Forerunner fleets meet the Flood and learn of the logic plague. Humanity sacrifices a third of its people altered from the captive's lore; the Flood recedes. Faun Hakkor falls (-107476), then the three-year siege of Charum Hakkor. Play hooks: border worlds caught between Forthencho's firebreaks and the Didact's legions; Lifeworkers hunting the 'cure'.
+refs: Halo: Cryptum; Halo: Primordium; Halo 4 terminals; Halopedia Human-Forerunner war

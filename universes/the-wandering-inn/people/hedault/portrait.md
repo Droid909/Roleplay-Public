@@ -1,0 +1,15 @@
+# Hedault — portrait
+type: dossier | src: canon | last: s0000 | tags: invrisil, enchanter, artisan, human, portrait
+one-line: how Invrisil's best [Enchanter] looks, talks and works
+
+Hedault is a man of about thirty who looks as if he rarely sees daylight: pale skin, hair of a washed-out orange, a clean-shaven face and thin pale lips. The ring finger of his left hand is missing, and he still uses that hand constantly, tapping whatever he is examining twice with a fingertip before he speaks of it. He handles objects without touching them as often as with his hands, lifting a buckler out of a wrecked table or floating a saucer to a guest by telekinesis (3.36; 3.40).
+
+His house is part of his work. It stands in Invrisil's wealthy district, plain grey granite that looks cut from one block, to keep leaking magic in; a lion knocker on the stone door talks and rolls its eyes. Inside are rosewood floors, mage-light in glass globes, and weapons and armour hung as both decoration and stock. The workroom down the left hallway holds a glowing magic circle, basins of iron dust that take on the pattern of an enchantment, and an anvil and hammer. Wards keep every word spoken there private, and he says so before business begins. He receives clients only in daylight hours (3.36; 3.37).
+
+He runs an appraisal like a lecture. He lists each item's properties first, then its damage, then the cost of repair, and he asks not to be interrupted. When interrupted, he answers with a flat, unblinking stare, an eye that twitches, and finally a promise to silence the speaker with a spell. He does not waste words on what is worthless: a ruined blade is dismissed in a sentence. What is competent he explains with care, and what is fine he admires aloud. He knows the enchantment style of a ruin by sight, and he tests a weight-enchanted sword by breaking a table with its flat (3.36).
+
+Under the formality he is an enthusiast. Ordinary pieces bore him. A rare one makes his eyes glitter, and a true marvel breaks his composure: he stammers over a bag of holding beyond his skill, and he offers a fortune for a wand unasked, then cannot hide his disappointment when he is refused. Once started on artifacts he can talk for well over an hour. His art is reading and altering enchantments more than making them. He would rather take a find that interests him than gold, and he will make a large bargain for one, outfitting a whole team and recording a debt to them to get it, provided he learns what it truly is (3.36; 3.40).
+
+His reputation rests on trust. He is scrupulously honest and discreet; Reynold recommends him as the city's best and as a man who never repeats what he is told. He matches a set of gear so that no enchantment works against another, and he quotes repair costs in the hundreds to thousands of gold without softening them. Guests are offered dried prunes (3.36; 3.40; 4.10).
+
+In battle he casts [Impact Shield], [Second Skin: Film Weave], [Invisibility], [Sticky Web], [Grease], [Cushion], [Featherweight] and lightning, and carries an ironwood Living Wand (7.38; 7.62; Interlude – A Meeting of [Druids]). By 5621-7 he carries a grey wand (8.14 N).

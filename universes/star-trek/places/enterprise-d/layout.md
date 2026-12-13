@@ -1,0 +1,5 @@
+# Enterprise-D — layout
+type: dossier | src: canon | last: s0000 | tags: starfleet, starship, galaxy-class, enterprise, flagship, layout
+one-line: every deck and space aboard
+
+Galaxy class, 642 m long, 42 decks, launched from Utopia Planitia in 2363; cruise at warp six, maximum warp 9.6 for twelve hours (canon: TNG; ex-astris-scientia). The saucer separates from the stardrive section in a crisis and lands on a planet only by crashing. Deck 1: main bridge, the captain's ready room, the observation lounge aft with its curved windows. Deck 8: the battle bridge in the stardrive section. Deck 10: Ten Forward, the crew lounge at the saucer's leading edge. Decks 11–12: holodecks and sickbay. Main engineering on deck 36 around the two-storey warp core and the master situation table. Shuttlebays 1–3; the captain's yacht *Calypso* under the saucer. Arboretum, gymnasium, schoolrooms, a nursery, transporter rooms (Three is the one in use), Jefferies tubes, turbolifts everywhere. Phaser arrays and fore and aft torpedo launchers.

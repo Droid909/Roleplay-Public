@@ -1,0 +1,15 @@
+# Great Plains — portrait
+type: dossier | src: canon | last: s0000 | tags: izril, gnolls, plains, south, tribes, portrait
+one-line: what it is like to cross the Gnoll Plains and to stay in a tribal camp
+
+The Plains are wide and flat, a sea of grass cut by rivers, with few trees. Mountains break the land in two places, the eastern and southern arms of the High Passes, and beyond the grass on every side lie other people's countries: the Drake cities, with Oteslia the nearest Walled City. Gnolls build no cities and rarely any permanent structure at all; what rises from the grass is a camp, and many tribes move theirs at least once a year. (wiki; 2.28)
+
+A Gnoll camp is a ring of hide tents and round huts, large and small, set so that the outer ones break the wind for the rest. Communal tents hold the whole tribe at once, and the tribe raises livestock as well as hunting. Somewhere a store of pemmican waits for the lean weeks, a food every tribal Gnoll eats when there is nothing else and dislikes for the memory. Children carry and fetch, elders keep working until they die, and every adult has a few levels in many trades, because in a camp everyone does a little of everything. When the tribe decides to move, the tents come down onto carts, sleds and sleighs, and the whole settlement walks on. (wiki Gnolls)
+
+Strangers are noticed long before they arrive. A Gnoll smells fear, sickness and a recent fight on whoever walks in, and some tribes welcome outsiders while others do not. Gnoll voices are loud and deep, the women's too, and growls run through their talk, more so when they are agitated or their Common is poor. Gnolls say plainly what they mean, and a Gnoll who is not being direct is usually hiding something. A debt must be honoured, though not always in the same coin, and a guilt is a debt like any other. Tribes that meet in peace swap gifts, and when two chieftains cannot settle a quarrel they declare war to each other's faces and part for a day before the fighting starts. White fur is a bad sign: it is said no Gnoll has it except those touched by disaster, those who have lost their tribe, or those who bring calamity, and such a Gnoll is called a Doombringer. (wiki Gnolls; 2.28)
+
+Death is met with the herds. A mourning tribe feeds and pampers its animals for days and tells stories of the one who died: first a silly story, then a story of some failure the dead never told, then on the third day the story of how they triumphed and how they fell. (wiki Gnolls)
+
+Once a century the whole Plain blooms. Every twenty years the tribes come together for the Meeting of Tribes, and for weeks the grass carries a city of tents, each tribe camped in its own ground and the spaces between turned into a fair of booths, events and common meals. (10.17; wiki; wiki Meeting_of_the_Tribes)
+
+To the tribes this land is what is left. Gnolls once held far more of Izril; the Plains are a fifth of their old country, pressed between Human lands to the north and Drake cities to the south, and the tribes know it. They sing of it, in the song Great Plains Sing. (8.02; 8.30)

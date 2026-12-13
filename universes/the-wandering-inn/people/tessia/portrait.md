@@ -1,0 +1,11 @@
+# Tessia — portrait
+type: dossier | src: canon | last: s0000 | tags: riverfarm, laken, engineer, tinkerer, trebuchet, human, portrait
+one-line: what Tessia is like to see, hear and work beside, the quiet farm girl who became Riverfarm's first [Engineer]
+
+Tessia is a young red-haired woman of Riverfarm, raised as a farmer's daughter and never anything else until the trebuchets. She dresses for work, in loose clothing and, in winter, trousers and thick layers like the other village women. She came out of the avalanche of 5620-14 with a splinter of wood driven through her leg, dug from the snow by Laken's people, and she has not forgotten it: introduced to him later, she bent deeply over his offered hand and could not get her thanks out steadily (4.21 E; 5.09 E; wiki).
+
+Then she was quiet, with a soft voice and a timid manner. The trebuchet changed her. From the first small model, whose stone she sent flying over the village, bright-eyed, and which nearly split Mister Helm's skull, she has thrown herself at siege engines. She pours out talk of range and ballistas to anyone, noble or not, without caring who outranks her. She explains gravity to new volunteers and talks of physics, balance and ratios until even Tyrion's [Mages] are lost. Laken calls her manic now (4.35 E; 5.09 E; 5.21 E; 5.60).
+
+She is careful with the machines and the people around them. When the foreman had trouble with lads rushing the work, she took over keeping the crew clear of the swinging arm, and she checks the wood itself: her first Skill lets her feel a bad cut or rot. She has the best eye on the team and pulls the rope herself at demonstrations. On a battlefield she runs the crews, reloading slings and winding arms, and shouts orders at the Riverfarm [Builders] and [Engineers] as they range their shots. When asked for more than she can give, more machines from untrained soldiers, she says so honestly and trails off (4.35 E; 5.09 E; 5.21 E; 5.31 G; 5.32 G; 5.61).
+
+She and Gamel have been close since childhood; she is his sweetheart and was over the moon when Laken made him a [Knight]. Laken values her highly and sends for her when he decides to act. To the nobles who come to watch the trebuchets she is a commoner to be looked past, though Lady Bethal happily lets her teach her to aim (4.35 E; 5.21 E; 5.62).

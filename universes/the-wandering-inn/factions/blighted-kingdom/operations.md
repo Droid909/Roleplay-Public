@@ -1,0 +1,18 @@
+# The Blighted Kingdom — operations
+type: dossier | src: canon | last: s0000 | tags: rhir, blighted-kingdom, pact-of-rhir, demons, heroes, summoning, economy, roshal, operations
+one-line: how the Kingdom fights, pays for its war, summons Heroes and deals with the world
+
+## The war
+An endless war of attrition with the Demon Kingdom: raids at dusk on the walls, monsters out of the wastes, the Fearless thrown in only for real pushes (7.34 C). All attacks end at the walls, and behind them the land is fairly stable (wiki). Commanders on the Fourth Wall are trained to paranoia and keep huge stockpiles (wiki). The King's plan is a Fifth Wall to nearly double the Kingdom's land and cripple the monster tide, then a sixth and onward until the Demon King is cornered; work begins 5621-1-1, a hundred miles beyond the Fourth, with anti-magic buried for hundreds of miles against Silvenia (1.00 C, 7.34 C; wiki). It murders Demon envoys (wiki). Captured Fearless are shown to the public and butchered for their dark-grey meat (1.02 C; wiki).
+
+## The Pact of Rhir
+Under old treaties nearly every nation sends yearly aid and soldiers on year-long tours: Manus sends a few thousand to season them, and in all-out war two Drake armies under a [General]; Flos sends aid even while conquering; Drowned Folk nations, Drath and the Dullahans refuse, and the Iron Vanguard sends no tithe (1.02 C, 7.34 C). Foreign soldiers off duty crowd Paranfer's port quarter (1.02 C). It receives about one in ten of an Archmage's scrolls (wiki).
+
+## Economy
+Agriculture and food first, to feed the army, by farmers who can work Rhir's poisoned ground; great smiths and mages; [Flesh Reapers] who butcher and sell Demon meat, sold in a food street of Paranfer; metal and weapons bought from Pallass (1.02 C; wiki). Roshal donates goods; the Kingdom buys slaves from it, who earn freedom and citizenship by service or by joining the army, and sells Roshal its criminals (10.51 T; wiki). Abroad it is thought poor and slowly losing; its capital says otherwise (wiki).
+
+## Heroes
+Decades of preparation went into the summoning of 5620-11-7, worked from an ancient scroll by High Mages under Nereshal and paid for with ten thousand of the Kingdom's unborn, which the King called a Demon curse; he planned one of a hundred thousand for an army (Interlude – The Great Ritual; 1.05 C). The Heroes were armed and blooded; those who would not fight lost the class (1.00 C, 1.05 C). On 5621-2-19 he orders a second summoning, the next Heroes to be raised with more care (Interlude – Thereafter). By spring 5621 seven High Magi stand accused of high treason for opposing a repeat of the ritual, which by their account would cost a million unborn lives and tear a hole into a void through which another world's weapons might come; High Magus Arneit has confessed, High Magus Laisa is tortured for answers on Lord Hayvon Operland's estate, and others are hiding (6.68).
+
+## Customs
+By royal decree the Blighted King honours everyone who kills an Adult Creler, with a title that may upgrade a class, and Rhir pays a worldwide bounty on every Creler on top of local and guild bounties; in 5621-4 the King celebrates the news of the Horns of Hammerad's kill at Liscor and sends them a commendation and reward, naming them Hell's Wardens (6.67, 6.68). The Creler Wars lasted eight hundred years; the first Blighted King, who settled Rhir, was one of several then past Level 80 (6.68). Year-round tournaments; any foreigner who will teach or show a Skill is paid in coin; feasts end with champions sparring in wooden arms (1.03 C). The bereaved of the ritual wear crimson or black (7.34 C).

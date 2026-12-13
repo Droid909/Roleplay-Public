@@ -1,0 +1,8 @@
+# Battle of Tenupe
+type: event | src: canon | last: s0000 | tags: swarm-war, tenupe, killiks, chiss, lomi-plo, alema-rar, pellaeon, luke, leia, kolosolok
+one-line: The Chiss try to exterminate the Colony on a jungle world; Leia beats Alema and Luke kills Lomi Plo
+
+date: 36-9-12 to 36-11-20 (final battle 36-11-20)   where: Tenupe, a jungle world of the Colony, and the space above it; the captured Admiral Ackbar   who: Chiss fleet; UnuThul and thousands of dartships and nest ships; Han and Leia (Chiss prisoners), Saba, Jaina, Zekk, Alema Rar; Luke, Mara; Gilad Pellaeon with the Alliance ships Megador, Elegos A'Kla and Mon Mothma; Lomi Plo (dies), Raynar Thul
+outcome: Chiss poison neutralised; Alema beaten and left for dead; Lomi Plo killed; Raynar carried out unconscious and removed as UnuThul; Chiss–Alliance truce ends the Swarm War
+structure: The Chiss landed 36-9-12 and the ground war ran for weeks of attrition. The Kolosolok broke the Chiss shield line 36-9-25; by 36-10-5 the Chiss were pushed onto river islands, and that day hit-Squibs went after Jaina. Jaina's flood ran 36-11-8 to 36-11-16. The Chiss came with a weapon to wipe out the Killiks and on 36-11-4 took Han, Leia and Saba to prove the Alliance was not the Colony's ally; the Baltke action followed 36-11-18. On the ground the Solos broke out with Jaina, Zekk and Alema and stopped the poison's release; Leia, Saba's student, beat Alema in a duel. Above, UnuThul threw most of the Colony's ships at the Chiss until Pellaeon's fleet arrived to back the Jedi and the Chiss. Luke boarded the Admiral Ackbar, beat Lomi Plo by refusing her his doubt, killed her, and brought out Raynar (canon: The Swarm War).
+refs: The Swarm War; fandom Swarm_War, Dark_Nest_Crisis

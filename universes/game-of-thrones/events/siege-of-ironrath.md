@@ -1,0 +1,14 @@
+# The siege of Ironrath
+type: event | src: canon | last: s0000 | tags: north, ironrath, forrester, whitehill, siege, asher, ludd
+one-line: Asher Forrester calls off his plan at the marriage feast, but Elissa cuts Ludd Whitehill's face and the hall breaks; Asher kills Gryff, the Whitehill host storms Ironrath, Elissa, Harys and Amaya die, the castle burns and Asher escapes wounded with Gwyn, 300-7-24
+
+date: 300-7-24 (canon: GoT:TT 6)   where: Ironrath, the Forrester seat in the wolfswood   who: Forresters: Lord Asher, Lady Elissa, Talia, Duncan Tuttle, Beskha, Amaya, Bloodsong and the pit fighters, Elaena Glenmore. Whitehills: Lord Ludd, Gryff, Gwyn, Harys and five hundred men with a ram; Ryon Forrester, their hostage
+outcome: Ironrath is taken and burned and its garrison and smallfolk slaughtered; Gryff, Harys, Elissa and Amaya die; Ludd lives with his face cut open; Ryon is carried off by Beskha; Gwyn leaves her house for Asher; Asher is lord of a burned castle and an outlaw.
+structure:
+- 300-7-24, morning: Ludd comes before the gates with his host, Harys holding Ryon on his saddle. He gives back Rodrik's body and offers peace and Gwyn's hand if Asher kneels as his bannerman, and grants an hour. Asher's council weighs poison and an ambush at the marriage feast; Asher agrees to the feast and asks Beskha to get Ryon out whatever happens.
+- The feast: Gwyn begs Asher to keep the peace, and he calls off the plan. Elissa will not break bread with the man who took her sons and slashes Ludd's face open with a knife. The hall breaks into fighting; Ludd gets out to his host; Asher kills Gryff by the hearth. Beskha carries Ryon away in the chaos (canon: GoT:TT 6).
+- The storm: the Whitehill host attacks. Asher's flaming cart breaks Ludd's archers in the yard, but Harys beats Asher down; Elissa stabs Harys from behind and he cuts her down; Asher kills him with the greatsword. A Whitehill soldier runs Asher through the side, and Gwyn kills the man. The gate falls, Amaya dies, and the Whitehills slaughter the garrison and the smallfolk. Duncan throws the bleeding Asher onto a horse and he rides out as Ironrath burns.
+- 300-7-25: Asher falls from his horse in the forest; Gwyn and Talia find him and bring him to Duncan. Beskha rides west with Ryon.
+the dead: Gryff Whitehill; Harys; Lady Elissa Forrester; Amaya; the garrison and smallfolk of Ironrath.
+aftermath: Ludd holds burned Ironrath for the Boltons and disinherits Gwyn (300-8-3). Asher, Gwyn, Talia, Duncan and Bloodsong raid the Whitehill ironwood trains from the wolfswood; Beskha takes Ryon to Bear Island; Gared holds the North Grove. Mira weds Rickard Morgryn in King's Landing a week later (events/marriage-of-mira-forrester.md). Asher kills Ludd at the Battle of the Bastards (302-2-8) and Jon gives Ironrath back to the Forresters (302-2-25).
+refs: canon: GoT:TT 6; timeline_five-kings-300_c.md; timeline_last-war-302.md; places/ironrath.md

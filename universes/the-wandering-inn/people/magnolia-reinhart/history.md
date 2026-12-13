@@ -1,0 +1,38 @@
+# Magnolia Reinhart — history to 5611
+type: dossier | src: canon | last: s0000 | tags: izril, five-families, reinhart, invrisil, first-landing, liscor, antinium-wars, teriarch, ladies, crown-of-flowers, sacrifice-of-roses, history
+one-line: Magnolia Reinhart's family, wild girlhood, the coup and the relief of Liscor in the First Antinium War, and the first decade of her rule, to 5611; the years from 5612 are in history_5612_5620.md
+
+By autumn 5620 Magnolia has headed House Reinhart, one of the Five Families and among the richest houses on the continent, for twenty years; she is the Deadly Flower Blooming in the North (1.27 R, 2.37, 4.26 M). From 5612: history_5612_5620.md.
+
+## Family
+- Born 5584-8-20: fifteen when she takes House Reinhart and sixteen when she first sees Liscor, both in 5600 (9.32; 9.34). Father Norlis Reinhart (wiki). Her mother is dead by 5620 (4.06 KM). She has four sisters, whom she dislikes, and brothers (4.26 M; wiki).
+- Regis Reinhart, the ancestor who died 3,800 years ago and is kept in the First Landing vault as a soul-memory, is the one she calls "grandfather"; she credits him with saving her from being born a pauper (4.26 M, 6.27 M).
+- Regis first gathered the Circle of Thorns and paid for its hidden stronghold. Her great-grandmother fought it and called that war a nightmare in her diary; her grandmother destroyed it and died under its curse on the family. That grandmother employed Selphid [Assassins] and a Minotaur [Butler] and taught that each job needs the right maid (Interlude – Paradigm Shift (Pt. 1); 2.48, 3.14, 4.26 M, 5.10 E).
+- The Reinharts are poisoners and schemers by tradition, and over the two centuries before her slid into ruling by terror; her parents ruled by poison and intimidation. An [Assassin] is a Reinhart child's nanny, and she once watched a Reinhart mother let her children burn their hands and then heal them (6.27 M; Interlude – The Competition; Interlude – The Great Race).
+
+## Girlhood
+- She grew up wild beside Ressa, now her [Head Maid] and just as bad, trained in the Assassin's Guild while it stood friendly with the Reinharts; they share a story about a granary (Interlude – Quiet Discussions; Interlude – The Competition; wiki).
+- She ran with Bethal Walchaís, Ressa, Wuvren and Pryde, dodging Lady Zanthia, who is said to have bullied young Magnolia for filching sweets. She ran about naked with Bethal, and as a child she once led an army herself (4.26 M, 4.48, 9.39, 9.43 L).
+- Like several Reinharts she went to Calanfer to sharpen her wits (9.17 R). She took cooking lessons, and they never stuck (1.27 R). Zanthia Okreis taught her posture (6.27 M). Old Ullim of House Veltras remembers her from her birth on as a natural at diplomacy (6.45 E).
+- On her fourteenth birthday, 5598-8-20, her father sends [Mercenaries] to murder her, with only Ressa, a barely graduated [Assassin], beside her; the family stays bloody until she takes it over (Interlude – Paradigm Shift (Pt. 1)).
+- At sixteen she met Teriarch by chance, a surly old man in a cave; her awe, like Rafaema's later, turned to exasperation at an elder who did nothing; she kept him secret. He showed her his Dragonthrone, a pink-skied world ten miles across, and taught her chess, and she has played one good opponent regularly since. For her sixteenth birthday she got ten massive plate-armour Golems. Later he became her lover (2.12, 2.38, 3.14, 4.26 M, 9.17 R, 9.38 TV Pt. 2).
+- Over nali-sticks Teriarch tells her of the Dragonlord who flew toward a purple star and returned five hundred years later as the first Void Dragon, while her grim young [Maid] watches him warily. In her youth she imports Yellats, studies the stars with an ancient astrolabe, and keeps his sweet tooth for nali-sticks (8.12 T).
+- His pranks: once a teleported slice of steak with a Face-Eater Moth grub, after which she ate no steak for eight years; after the Wuvren incident, when Wuvren levelled four times, they did not speak for two years (9.38 TV Pt. 2; 9.39).
+
+## The First Antinium War (5599–5601)
+- 5599 — Warned early, perhaps by magic, she takes the Antinium more seriously than anyone else and lobbies the northern lords, with little success (Antinium Wars Pt. 1).
+- About 5600-8 — No contract forces her to march, and the Five Families weigh letting the Walled Cities fall. At fifteen she takes House Reinhart in a swift, bloodless coup, wresting it from her parents, who take to their beds in shock, and facing down every relative and [Assassin] of the house. Before a conclave of the Five Families she demands they ride to their enemies' aid; Linter Veltras pledges second, though young Tyrion stays. She raises more than 160,000 soldiers, paying every Gold-rank and Named adventurer in the north (Antinium Wars Pt. 2; 8.45 O; 9.13; 9.32; 9.34; 9.38 TV Pt. 2).
+- 5600-10-10 — Sixteen, in a hot helmet kept on for fear of arrows, she first sees Liscor. Fulviolo El, Maviola's older brother, commands and keeps her by him: the Terland twins Petra and Ulva the centre, Veltras and Wellfar the walls and south, El and Terland the vanguard. At dawn the army comes down a northern pass under concealment spells onto the Antinium rear. The Slayer cuts Fulviolo's Vortex Bolt from the air; Petra rides a spider-Golem; Nalthal becomes a great bear; Reinhart [Assassins] fight with mithril wires. Riding too fast, she finds herself at the vanguard's head holding up a sword, Ressa shouting beside her, the image Liscor remembers; then she watches from behind her guard and does not fight. The siege breaks; Quail Valerund dies. Teriarch wakes late and burns two armies to ash, killing the Prognugator Devrkr (Antinium Wars Pt. 2; 9.30; 9.34; 9.38 TV Pt. 2).
+- 5600-10-11 — Sserys finds her pale among the dead, where she has wept and been sick (Antinium Wars Pt. 2).
+- 5600-10-12 to 10-15 — She stands between the Drake and Human commanders through four days of talks, and the Southern Alliance is sealed (Antinium Wars Pt. 2).
+- 5600-10-18 — She goes home north, done with fighting, and serves only as a diplomat for the rest of the war; the north calls her a traitor on her return (Antinium Wars Pt. 2; 8.45 O).
+- 5601-3-10 — She signs the peace with the Walled Cities and the Grand Queen for the Human coalition (Antinium Wars Pt. 2).
+- About 5601-5 — She pays the young [Writer] Krsysl Wordsmith to write the war's history. The book is praised and makes him rich (Antinium Wars Pt. 5; 3.13).
+
+## The first years of her rule (about 5601–5611)
+- About 5601 — she binds her family with a Skill kept active for half her life, later named [The Binding of House Reinhart]: unseen pink ribbons suppress their natures, and for two decades they read, sulk, live on their riches and leave the world to her, a trusted few speaking for the house abroad. No servant of the house dies from about 5606, and Cecille fires none for over a decade (9.67 Pt. 2; Volume 9 Epilogue).
+- About 5601 — seeing too few [Healers] able to treat grave wounds without potions, she helps create the Healer of Tenbault, meant to replace potions (8.00).
+- About 5604 — she walks out of her twentieth birthday as head of House Reinhart, with a tame Dragon and all Izril hailing her as the hero of the Antinium Wars (Interlude – Paradigm Shift (Pt. 1)).
+- In her generation her circle of [Ladies] ends slavery in northern Izril (4.06 KM).
+- She models her servants on the Golems of House Terland (Interlude – Mundanity and Memorials).
+- When she was young she watched Niers Astoragon try to change hearts about Goblins in Velan the Kind's day, when Velan's tribe was a recognised people (9.31).

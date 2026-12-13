@@ -1,0 +1,17 @@
+# Hawk — portrait
+type: dossier | src: canon | last: s0000 | tags: liscor, runner, courier, beastkin, rabbit, portrait
+one-line: what Hawk is like to see, hear and be near: the tall, jumpy, carrot-loving Rabbit Beastkin who is the fastest thing in Liscor
+
+He looks like a rabbit stretched into a tall, powerful man. He stands on two legs that curve forward at the knee, ending in huge furred feet wrapped in leather, with four toes and pads beneath; his hands are furred paws with five fingers. His fur is light brown with dark spots, one patch over an eye; his eyes are brown, his nose pink, and long floppy ears rise from his head and droop when he is wet or tired. He has a fluffy tail. He is heavily muscled, with a six-pack he shows off without meaning to: he wears a loose shirt and pants, or a runner's jacket that shifts open as he walks to show it off (2.13; 2.18; 4.36 O; 5.01; 5.33 B).
+
+He seems always to be humming with energy. In a street he moves at twice anyone else's pace with long, easy strides; when he leaves a stall he is gone in a blur, and a call on a speaking stone brings him in seconds. Loud noise makes him flinch and jump, and he thinks little of people who are loud; he pays for expensive silence spells just to sleep (2.13; 2.18; 4.36 O).
+
+He talks easily and casually, a little cocky, with Liscor's Drake turns of phrase, swearing by the Ancestors. He is good-natured and proud of his work, and on the job he is all business, quietly producing his proofs of delivery and asking for nothing more than a signature. He keeps clients' secrets, as every Courier must, and watches other Couriers' discretion with care. Afterwards he whistles at a famous seal, gossips about the Goblins at Erin's inn, or grumbles that no one pays him enough (2.18; 4.36 O; 5.00; 5.33 B).
+
+His caution is his reputation. He will not run anywhere the Goblin Lord's army might be, will not take Ilvriss home to Salazsar, and some call him a coward for it. Those who know him call it pragmatism: he has seen what that army did to a Wall Lord, a [General] and two Drake armies, and he is not about to gamble his ears on it. Yet when Liscor is attacked he is there, killing undead in the streets, carrying a hundred people to safety, kicking moths apart from the rooftops, and grumbling that he has now had to defend the place twice in a few months. When armed Drakes rush him in Pallass he drops two of them with kicks, then puts his hands up and groans at the whole affair (1.55 R; 2.13; 4.36 O; 5.01; 5.08).
+
+He is sentimental under it. He wept for Zel Shivertail in a Pallass street, not having known he was dead until that morning, and he tells Erin plainly that she works too hard and needs more staff. Left behind in Pallass he is not angry, only footsore, hungry and a little hurt, and resolved to bill triple (3.42; 5.01).
+
+He loves carrots and mostly avoids meat, cooks carrot dishes for anyone who will eat them and dreams of becoming a [Chef]. He likes Drakes, and Drake women most, which goes badly: Drakes care little for vegetables and he little for meat, and the romances rarely last a month. He does not like anyone touching his tail (2.13; 2.18; wiki).
+
+To Liscor's Drakes he is a fixture and a curiosity, the only Beastkin they know; to young Street Runners at the Guild he is a celebrity they point at. A fellow Courier, Baiss of Oteslia, greets him with plain relief. Erin thinks him cute (2.17; 5.33 B).

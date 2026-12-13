@@ -1,0 +1,11 @@
+# Riverfarm banquet — aftermath
+type: dossier | src: canon | last: s0000 | tags: izril, riverfarm, laken, bethal, thomast, magnolia, sacra, trebuchets, circle-of-thorns, aftermath
+one-line: from the salt circle that night to Magnolia's offer and the nobles' departure
+
+- 1-29, late night — Laken draws a salt circle round the village; the nobles sleep in the new houses; Sacra's audience is set for the next day. By amulet Bethal tells Magnolia that Laken passed; Thomast says the fae warrior would have killed him and asks if cold iron means anything, and Magnolia swears (5.11 E).
+- Privately Bethal believes the poison was meant for her, that her rings would probably have protected her, and that Circle of Thorns spies may be behind it; she keeps it from Magnolia. She and Thomast had been sent to kill Laken in an honour duel if he proved too dangerous (5.11 E).
+- 1-30, morning — a full trebuchet throws a stone of over a hundred pounds at least 700 feet; Pattin finds no magic in it; Laken shows a special round of hand-sized stones for use against armies and says he will sell engineered devices to chosen clients. Bethal wants the first six. No noble mentions the night before. Laken senses many presences entering the edge of his domain and plans quietly with Wiskeria, Beniar and Prost (5.21 E).
+- 1-30, evening — Sacra presents Magnolia's peace: no hostilities without formal notice, recognition of his sovereignty, trade and political support, in return for four months in which he spreads no trebuchet or war-weapon secrets in Izril, bound by a contract a third party such as Wistram authenticates; the answer is due when she leaves. Durene licks the letter to test for poison (5.21 E).
+- 1-31 — Laken plays bigger bait to the nobles; Bethal bids from 4,000 to 16,000 gold for a trebuchet and leaves within the hour with two Knights of the Petal, west by Yaist; Laken borrows Bevia's [Mage] (5.21 E).
+- 1-32 — he proposes teaching mathematics and blueprints so anyone can become an [Engineer]; Tourant and Fel offer families; that night he tells the nobles his six hundred killed over a thousand Goblins and about 8,000 more are camped 42 miles north (5.21 E, 5.22 G).
+- 2-5 — Tyrion and Laken shake hands and Laken pledges his trebuchets (5.32 G, 5.37 G).

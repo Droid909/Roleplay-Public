@@ -1,0 +1,9 @@
+# The fight in the Water Gardens
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, dorne, water-gardens, martell, sand-snakes, jaime, bronn, myrcella, areo-hotah
+one-line: Jaime and Bronn try to take Myrcella from the Water Gardens just as the Sand Snakes try to seize her; Areo Hotah's guards take them all
+
+date: 301-5-5 (canon: GoT 5.06)   where: the Water Gardens, Doran Martell's palace of pools and fountains by the sea in Dorne   who: Jaime Lannister, Bronn; Obara, Nymeria and Tyene Sand, Ellaria Sand; Myrcella Baratheon, Trystane Martell; Areo Hotah and the Martell guards; Doran Martell
+outcome: All are taken; Jaime is held as a guest; Bronn and the Sand Snakes go to the cells, where Tyene's poisoned dagger nearly kills Bronn until she gives him the antidote (301-5-14); Doran lets Jaime take Myrcella home with Trystane to sit on the council, and Ellaria poisons her on the voyage (see death-of-myrcella-baratheon.md) (canon: GoT 5.07, 5.09).
+structure: Cersei had been sent a viper with an orange in its mouth around Myrcella's necklace; Jaime went to Dorne secretly with Bronn to bring her home. They landed on 301-4-5, killed a Dornish patrol on 301-4-6 and took their horses and cloaks. Meanwhile Ellaria and the Sand Snakes, avenging Oberyn, swore on 301-4-7 to take Myrcella and force the war Doran would not fight (canon: GoT 5.04).
+On 301-5-5 Jaime and Bronn, in Martell cloaks, found Myrcella with Trystane in the gardens. Bronn knocked Trystane down; Myrcella refused to leave. Then the Sand Snakes came for her: Obara with her spear against Jaime, Nymeria with her whip and Tyene with her knives against Bronn, who was cut. Areo Hotah's guards came in and seized everyone, and Ellaria with them (canon: GoT 5.06).
+refs: canon: GoT 5.04, 5.06, 5.07, 5.09

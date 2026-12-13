@@ -1,0 +1,13 @@
+# Sserys — portrait
+type: dossier | src: canon | last: s0000 | tags: izril, drakes, liscor, general, antinium-wars, spear-of-the-drakes, portrait
+one-line: how Sserys looked, talked and led, and how those who knew him remember him
+
+Sserys is not a big Drake. He stands shorter than Zel Shivertail and taller than a Human, slim but plainly built for fighting, his orange-red scales shading to green at their edges and his blue eyes ringed with a faint pink. He carries old damage openly: one neck-spine, the third from the top, is gone, and so is the second finger of his right hand. His armour is gilded and pale green-silver, with Liscor's city-on-the-waters set above the sigils of all six Walled Cities, a shortsword at his side and his real weapon, a spear, slung across his back so it clears the ground and his tail (8.11 E; wiki).
+
+His legend and his manner do not match. The Drakes remember a hero; those who stood near him heard a soldier who swore freely, called juniors rookie and brat, and spoke to cities and generals as bluntly as to his own ranks. Told by two Walled Cities to sit on the defensive, he sent back a one-line refusal that became a national motto, and he later scorned the shortened slogan, since any real commander knows when to fall back and regroup (Interlude – The Antinium Wars Pt. 1; 5.18 S; 8.81; wiki).
+
+On the field he leads from the front. At Shivering Falls he made a short speech and then led fifteen charges himself; at Liscor he fought through to the southern gate and held there, encircled, through a night of assaults. He was daring rather than reckless: Xrn, who fought him, calls him more careful than Zel, and he learned the enemy as he went, collapsing tunnels, forming kill-teams of high-level warriors, killing a dual-bladed Prognugator that came back weaker to their second duel and shunned him at the third (Pt. 1–2; 3.42).
+
+His private side shows in his diary, which he kept through the war and which was found beside his body: reflective, frank about fear, and fond of the city that bore him. He could be shaken. He told Zel that the girl Magnolia Reinhart, who had raised an army to save the Drakes and been sick among the dead afterward, frightened him; she had spoken of peace and of saving the world, and offered him her hand (Pt. 2; 4.38 B).
+
+To Zel he was mentor, commander and, in secret, the love of his life; Zel kept his lessons, among them that a commander's work is to find someone with the spark to surpass him, and died with Sserys's name on his lips. Liscor buried him under a grand stone, and the soldiers of its army still invoke him when they want to sound proud (4.15 L; 4.49; 5.13; 5.18 S).

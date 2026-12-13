@@ -1,0 +1,15 @@
+# Ruins of Liscor — portrait
+type: dossier | src: canon | last: s0000 | tags: liscor, floodplains, ruins, crypt, tomb, dungeon, undead, portrait
+one-line: what it is like to stand at the mouth of the buried tomb and go down into it, in each season it was known
+
+From the grass of the Floodplains the place looks at first like any other hill some ten miles from Liscor, until the pit opens in front of you: a raw excavation three times the size of a sports stadium, and at its bottom a wall of black rock with a carved stone doorway. The doors dwarf even a crowd standing before them; two wagons could pass between them abreast. Whatever was painted or sculpted on the front has worn to nothing, and what stands behind it is plainly a massive structure. The hill is not covering the building. The hill is the building (1.41, 1.57 H; wiki).
+
+In the last weeks of autumn 5620 the rim was loud with people. A hundred adventurers, most of them Human, camped in tents among [Traders] and diggers, and a small market village grew up selling to them and to the watchers who came to see. Carts ran out from the city all day. Drakes and Gnolls of the Watch and hired Bronze-rank teams stood at the doors because something came out every few days, and the talk was of caskets of silver, of teams that went too deep and never came back, and of the ones who did come back walking wrong (1.41, 1.57 H).
+
+Inside, light is the first thing missing. Spell-light orbs, [Illumination] or a simple [Light], show cathedral-like halls of dusty quarters and storerooms still half full of mud and dirt, an audience chamber with an altar, and a confusing tangle of tunnels cut by the diggers. Sound carries and echoes. Crypt beetles crawl in the stripped rooms, giant rats and Shield Spiders nest in the upper floor, and the corridors hide alcoves where the dead stand packed and silent until they move (1.57 H, 1.58 H, 2.03, 4.37 O).
+
+Going down means a long slope to the second floor and the room of stone slabs where the old builders cleansed their dead. Beyond lies the tomb hall: hundreds of stone coffins in rows, and on the wall a rhyme cut deep in a flowing, foreign script that, read aloud, is a children's warning about Skinner and his door. When Skinner stirred, everyone there with [Dangersense] was seized by terror, and Olesm, who had lived through the Necromancer's attack as a child, knew no feeling like it but that (1.59 H, 2.04).
+
+After 5620-12-16 the place carries its dead. The corridor before the vault was a carnage of skinless remains that could not be told apart for burial; the vault behind its rune-cut doors held only an enamelled urn and other plain antiquities. Most coffins stood open. Survivors spoke of the hall afterwards with a fear that came back to them in dreams (2.03, 2.04, 2.13).
+
+By late winter the ruins are only a cold, cleared crypt in wet melting snow, guarded and inventoried, dust and fear in the air for anyone who walked it in the bad days; and in spring the floodwater rises around the hill until it stands half-drowned in a lake, a place reached by boat by those who know it hides a way down into the dungeon (4.37 O, 5.28).

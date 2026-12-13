@@ -1,0 +1,8 @@
+# Battle of Lostwithiel
+type: event | src: canon | last: s0000 | tags: lostwithiel, cornwall, restormel, oni, fireteam-hedge, cole-protocol, glassing, 2530
+one-line: To keep its navigation archive from the Covenant, ONI's Fireteam Hedge destroys Lostwithiel's capital with a nuke before the glassing, February 2530
+
+date: 2530-2-8 to 2530-2-9 (canon: Halopedia Battle of Lostwithiel)   where: Lostwithiel, Cornwall system: Restormel, the Hensbarrow uplands, the river Fowey, the colonial government building   who: ONI Fireteam Hedge from the prowler Redacted; the Army garrison; a CAA deputy; 4,000 sheltering civilians; Huragok; Vice Admiral Cole's battle group
+outcome: Restormel and everyone in it destroyed by a Fury at dawn; the navigation data denied; six Covenant capital ships glass the remainder.
+structure: 2-8: the Covenant hit Restormel hard without glassing; ground skirmishes go against the Army; the 1800 order to sanitise local data fails at the government building, whose Army defenders are killed. 2-9: the Covenant take orbit. From 0000 Hedge lands on the Hensbarrow side of the Fowey, learns from dead soldiers that the data centres were never wiped and that the Covenant have it, comes up a storm drain beside the government building, tells a CAA deputy no help is coming (he stays), finds Huragok in the data centre stripping the servers, and plants a Fury. They fight clear; the bomb kills city, civilians and Covenant at dawn. Cole's ships, applying the same new rule, purge the colony's slipspace records. Oleg Beloi, there on a construction job, is never seen again.
+refs: Halopedia Battle_of_Lostwithiel, Preston Cole

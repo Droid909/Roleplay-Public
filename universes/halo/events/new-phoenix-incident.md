@@ -1,0 +1,8 @@
+# New Phoenix Incident
+type: event | src: canon | last: s0000 | tags: new-phoenix, earth, composer, didact, cortana, home-fleet, infinity, halo-4, 2557
+one-line: The Didact composes New Phoenix's seven million; John-117 destroys Mantle's Approach and Cortana dies saving him
+
+date: 2557-7-25, 0600 to 0651 hours (canon: Halo 4 "Midnight")   where: Earth orbit over North America; Mantle's Approach; New Phoenix, URNA   who: John-117, Cortana (dies); the Ur-Didact; UNSC Infinity under newly made Captain Thomas Lasky; the Home Fleet and Earth's orbital defence grid; the people of New Phoenix, among them Gabriel Thorne's grandmother Ayres
+outcome: Seven million composed; Mantle's Approach and the Composer destroyed by John's HAVOK; the Didact falls into a slipspace rupture to Installation 03; Cortana dies, a fragment secretly reaching Genesis. The Security Council blames the Covenant; ONI quarantines the city until 2558-3-24.
+structure: The fleet and the defence platforms cannot touch the Forerunner ship. John, in a Broadsword riding its hull, flies under the shields and kills its point defences; Infinity holes the hull; the Broadsword crashes in the breach and John carries the bomb in on foot. At 0640 the Composer fires on New Phoenix, leaving the city intact and its streets ash. Cortana binds the Didact in hard light, John's pulse grenade drops him into the rupture, and John triggers the nuke by hand; Cortana translocates him clear and says goodbye. Pelican Nine-Sixer recovers him by 0900. The same evening the Didact kills Black Team on Gamma Halo, and a Covenant portal opens into New Phoenix's ONI facility (closed 7-26 by a Spartan with the Conduit).
+refs: Halo 4; Halo: Escalation 8; Halo: Spartan Strike; Halopedia New_Phoenix_Incident

@@ -1,0 +1,27 @@
+# The Water Gardens
+type: place | src: canon | last: s0000 | tags: dorne, palace, martell, gardens
+one-line: The Martell pleasure palace of pink marble, pools and orange groves on the coast three leagues from Sunspear, where Doran lives and dies.
+
+## Layout
+A palace of pink marble on the shore: open colonnades and arcades, cool tiled halls, terraces of shallow pools and fountains stepping down to the sea, orange, lemon and pomegranate groves, shaded walkways of lattice and vine. Doran's terrace overlooks the pools. A wall on the landward side with two gates; a garden gate to the beach. Full rooms and guards: sunspear/layout.md.
+
+## Texture
+Splashing water, children's laughter in the pools, sea wind through arches, bees in the blossom, blood oranges in bowls, the faint creak of Doran's wheeled chair. The light is golden and the shade blue.
+
+## Customs & rules
+Built by a Martell prince for his Targaryen bride, who wanted no more snow. Children of nobles and of servants bathe together in the pools by old custom. Weapons are left at the gate except by the guard. Visitors come by invitation; the Prince receives here, not in Sunspear's halls.
+
+## Roster
+282–283: Doran's retreat; Elia played here as a girl.
+301–306-6: Prince Doran, gouty, in a wheeled chair; Areo Hotah, captain of guards; Trystane; Myrcella and her septa from 302.
+304-5-17: Hotah brings Myrcella back from Shandystone with her face cut; Maester Caleotte sews it.
+304-6-20: Doran tells Arianne of the secret pact with Viserys and takes her into his counsels.
+305-5-14: the Darkstar comes over the wall by night and cuts Myrcella's throat in her bed; he flees through the pools.
+306-6-11: Doran dies in his chair in the cold.
+306–308: kept by servants for Princess Arianne.
+
+## Facts
+- Doran's chair sits in the shade of the same orange tree in every season.
+
+## By era
+282–283: a quiet family retreat. 301–306: Doran's real court. 305-5-14: Myrcella's death. 306–308: Arianne's, little used.

@@ -1,0 +1,10 @@
+# The seizure of Tyrion Lannister
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, inn-at-the-crossroads, riverlands, tully, lannister, catelyn, tyrion, eyrie
+one-line: Catelyn Stark arrests Tyrion at the Inn at the Crossroads for the attempt on Bran's life and carries him to her sister at the Eyrie, starting the war between Stark and Lannister
+
+date: 298-7-16 (canon: GoT 1.04)   where: the Inn at the Crossroads, on the kingsroad in the Riverlands; then the high road through the Mountains of the Moon to the Eyrie   who: Catelyn Stark, Ser Rodrik Cassel; Tyrion Lannister, Yoren of the Night's Watch; Bronn, the singer Marillion, Masha Heddle, Willis Wode, Kurleket and other Tully men at the inn
+outcome: Tyrion is held at the Eyrie in a sky cell (298-7-30); Yoren carries the news to King's Landing (298-7-21) and Tywin calls his banners and sends Gregor Clegane to burn the Riverlands (298-7-24) (canon: GoT 1.05, 1.06).
+structure: Catelyn was riding home from King's Landing with Ser Rodrik, travelling in secret after learning from Littlefinger that the dagger used on Bran was Tyrion's. They were eating at the inn when Tyrion, coming south from the Wall with Yoren, walked in and knew her. She stood, named herself, and called on the men in the room sworn to her father Hoster Tully to take Tyrion for the attempt on her son; several rose for her, and the sellsword Bronn joined them for pay (canon: GoT 1.04).
+Next day (298-7-17) she gave out that they rode for Winterfell, then turned east onto the high road for the Vale, to her sister Lysa; Yoren rode hard south with the word. On 298-7-22 hill clansmen fell on the party in the mountains; Tyrion fought, saved Catelyn's life, and Willis Wode and Kurleket died (canon: GoT 1.05). On 298-7-30 they climbed to the Eyrie, where Lysa, nursing her son Robin, threw Tyrion into a sky cell (canon: GoT 1.05).
+He bought his way to a trial and won it by Bronn's sword (see trial-by-combat-at-the-eyrie.md).
+refs: canon: GoT 1.04, 1.05, 1.06

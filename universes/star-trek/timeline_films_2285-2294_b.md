@@ -1,0 +1,173 @@
+# Timeline — Star Trek, November 2286 – December 2288 (the *Enterprise-A* and Sha Ka Ree)
+type: timeline | src: canon | last: s0000 | tags: star-trek, tos-films, 2286, 2287, 2288, nimbus-iii, sha-ka-ree, enterprise-a, excelsior, klingon-empire, romulan-star-empire, temaris, klingon-neutral-zone
+
+Anchor: see `timeline.md`. The *Enterprise-A* is laid up and rebuilt, crosses the Great Barrier with Sybok in August 2287, then patrols a Klingon border cooling under the new Chancellor Lorak; Sulu takes the *Excelsior* in November 2287; Hiram Roth dies in office in 2288 and Ra-ghoratreii succeeds him. Before: `timeline_films_2285-2294_a.md`; after: `timeline_films_2285-2294_c.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+## 2286
+- 2286-11-1 | Finnegan, from the Academy days, comes aboard to plague Kirk | Enterprise-A | Kirk | comic: Finnegan's Wake
+- 2286-11-5 | Ensign Bearclaw is charged with trying to murder Kirk aboard the *Enterprise-A*; Commander Finnegan, Kirk's Academy tormentor, comes aboard to investigate | Enterprise-A | Kirk, Spock | comic: Finnegan's Wake
+- 2286-11-10 | McCoy treats the shapeshifter's victims aboard the *Enterprise-A* | Enterprise-A | McCoy | comic: Finnegan's Wake
+- 2286-11-15 | The killer is a shapeshifter wearing Ensign Bloemker's face; it is caught and Bearclaw cleared | Enterprise-A | Kirk, Spock | comic: Finnegan's Wake
+- 2286-11-20 | The *Enterprise-A* sails for home, her systems failing one by one | Enterprise-A | Kirk, Scott | canon: film: The Final Frontier
+- 2286-11-24 | Chancellor Kesh, weakened by the Genesis affair, faces open challenge in the High Council | Qo'noS | Kesh | —
+- 2286-11-30 | Kesh's rivals on the High Council call Genesis his failure | Qo'noS | Kesh | —
+- 2286-12-5 | The *Enterprise-A* returns to Spacedock with a long list of faults | Earth Spacedock | Scott | canon: film: The Final Frontier
+- 2286-12-10 | Scott tells Starfleet the ship was built by a team of monkeys | Earth Spacedock | Scott | canon: film: The Final Frontier
+- 2286-12-14 | Scott begins rebuilding the *Enterprise-A*'s systems and bridge; the ship laid up for months | Earth Spacedock | Scott | canon: film: The Final Frontier
+- 2286-12-18 | Uhura and Scott, laid up with the ship, share dinners in the docked *Enterprise-A* | Earth Spacedock | Uhura, Scott | canon: film: The Final Frontier
+- 2286-12-22 | Kirk takes Christmas leave in San Francisco | San Francisco | Kirk | —
+- 2286-12-29 | Year's end: Earth's coasts rebuilt; the Klingons nurse the Genesis grievance; Starfleet's new *Enterprise* sits half-finished in dock | Earth | Kirk, Scott | —
+
+## 2287
+- 2287-1-4 | Galaxy state: Klingon captains want Kirk's head for Kruge; the *Enterprise-A* and the *Excelsior* both laid up in Spacedock; Nimbus III, founded twenty years before as the Planet of Galactic Peace, a lawless desert of drifters | Federation space | Kirk | canon: film: The Final Frontier
+- 2287-1-10 | The *Enterprise-A* crew is dispersed to other ships for training while she is rebuilt | Earth Spacedock | — | —
+- 2287-1-15 | With the ship in dock, Kirk, Spock, McCoy and Sulu take the cruiser *Yakima* to Ceti Alpha V and recover Khan's journals of the exile | Ceti Alpha V | Kirk, Spock, McCoy, Sulu | novel: To Reign in Hell
+- 2287-1-20 | The *Yakima* comes home with Khan's journals | Earth | Kirk, Spock | novel: To Reign in Hell
+- 2287-1-26 | Kirk reads Khan's journals and learns how Joachim and the children of the exile grew up under Khan | Earth | Kirk | novel: To Reign in Hell
+- 2287-1-31 | Klingon raiders test the Federation's eastern border for weak points | Klingon border | — | —
+- 2287-2-1 | The *Excelsior* receives her new conventional warp core; Scott, consulted, calls the transwarp design a grandmother with wheels | Earth Spacedock | Styles, Scott | canon: PIC 2.01
+- 2287-2-6 | The Klingon government authorizes Kamarag to put a price on Kirk's head; Federation councillors call it nearly an act of war | Earth | Kamarag | comic: The Sentence
+- 2287-2-11 | Sulu takes leave in San Francisco | San Francisco | Sulu | —
+- 2287-2-16 | Bounty hunters across the frontier start asking where the *Enterprise-A* will be | Federation space | — | comic: The Sentence
+- 2287-2-21 | Kirk reads the bounty notices and laughs | Earth | Kirk | comic: The Sentence
+- 2287-2-25 | Sybok, Spock's half-brother, exiled from Vulcan for rejecting logic, crosses the deserts of the frontier, freeing strangers of their pain | Federation frontier | Sybok | canon: film: The Final Frontier
+- 2287-3-3 | A Federation starship suffers an unexplained ship-wide systems failure; none will again for seventy-nine years | Federation space | — | canon: TNG 3.01
+- 2287-3-8 | Starfleet's Chief of Staff, Admiral Robert Bennett, signs the *Enterprise-A*'s next orders; she will not be ready for months | Starfleet Command | Bennett | canon: film: The Final Frontier
+- 2287-3-13 | Spock lectures at the Academy while the ship sits in dock | Starfleet Academy | Spock | —
+- 2287-3-18 | Klingon Birds-of-Prey test the border near the Mutara sector | Klingon Neutral Zone | — | —
+- 2287-3-23 | Starfleet withdraws its last observers from Nimbus III; the Paradise City consulates are left to themselves | Nimbus III | — | canon: film: The Final Frontier
+- 2287-3-28 | Nimbus III's drought drives its drifters to Paradise City | Nimbus III | — | canon: film: The Final Frontier
+- 2287-4-1 | Scott certifies the *Enterprise-A*'s warp engines and nothing else | Earth Spacedock | Scott | canon: film: The Final Frontier
+- 2287-4-5 | Kirk asks Bennett for his ship back on the line and is told to wait for Scott | Starfleet Command | Kirk, Bennett | canon: film: The Final Frontier
+- 2287-4-10 | McCoy takes leave in Georgia | Earth | McCoy | —
+- 2287-4-14 | Sybok reaches Nimbus III and rides out to a scavenger, J'onn, digging in the desert; he takes away J'onn's pain and wins his first follower for what he calls the Galactic Army of Light | Nimbus III | Sybok, J'onn | canon: film: The Final Frontier
+- 2287-4-19 | Sybok's converts from the scavenger camps swear themselves to him | Nimbus III | Sybok, J'onn | canon: film: The Final Frontier
+- 2287-4-24 | Gorkon, elected to the High Council, argues for cooperation with the Federation | Qo'noS | Gorkon | novel: In the Name of Honor
+- 2287-4-29 | Sulu passes his captain's board | Starfleet Command | Sulu | —
+- 2287-5-5 | Caithlin Dar named the new Romulan representative to Nimbus III | Romulus | Caithlin Dar | canon: film: The Final Frontier
+- 2287-5-10 | The Romulan Senate sends Dar with orders to make something of Nimbus III | Romulus | Caithlin Dar | canon: film: The Final Frontier
+- 2287-5-16 | Sybok's army grows in the desert; the three consuls of Paradise City ignore it | Nimbus III | Sybok, Korrd, St. John Talbot | canon: film: The Final Frontier
+- 2287-5-21 | Klingon patrols shadow Federation convoys near the Neutral Zone | Klingon Neutral Zone | — | —
+- 2287-5-27 | Scott's crews strip and refit the *Enterprise-A*'s bridge and controls | Earth Spacedock | Scott | canon: film: The Final Frontier
+- 2287-6-1 | Talbot asks Earth to be recalled from Nimbus III; no answer comes | Nimbus III | St. John Talbot | canon: film: The Final Frontier
+- 2287-6-7 | Klaa, a gunner famous for three Orion kills on the Romulan border, made the youngest captain in the fleet and given a Bird-of-Prey, Vixis his first officer | Klingon space | Klaa, Vixis | comic: The Sentence
+- 2287-6-12 | Uhura's communications fit on the *Enterprise-A* still fails its checks | Earth Spacedock | Uhura | canon: film: The Final Frontier
+- 2287-6-18 | Sybok's followers train with stolen weapons in the desert outside Paradise City | Nimbus III | Sybok | canon: film: The Final Frontier
+- 2287-6-23 | Korrd, a legend of the Klingon fleet, drinks his posting away on Nimbus III | Nimbus III | Korrd | canon: film: The Final Frontier
+- 2287-6-28 | The *Excelsior*'s new warp drive passes its bench tests; Styles takes her for short runs in the Sol system | Sol system | Styles | canon: PIC 2.01
+- 2287-7-3 | Chekov and Sulu plan a hiking leave in Yosemite | San Francisco | Sulu, Chekov | canon: film: The Final Frontier
+- 2287-7-9 | Caithlin Dar arrives on Nimbus III full of plans; Korrd, the drunken Klingon consul, belches at her and Talbot, the Federation's, ignores her | Nimbus III | Caithlin Dar, Korrd, St. John Talbot | canon: film: The Final Frontier
+- 2287-7-14 | Spock buys levitation boots for the leave | San Francisco | Spock | canon: film: The Final Frontier
+- 2287-7-20 | The *Enterprise-A*'s crew is sent on shore leave; the ship is left in Scott's hands | Earth Spacedock | Kirk, Scott | canon: film: The Final Frontier
+- 2287-7-25 | Sybok marches his army toward Paradise City | Nimbus III | Sybok | canon: film: The Final Frontier
+- 2287-7-30 | Klaa takes his Bird-of-Prey on her first long patrol | Klingon space | Klaa | comic: The Sentence
+- 2287-8-2 | Kirk, Spock and McCoy pack for Yosemite | San Francisco | Kirk, Spock, McCoy | canon: film: The Final Frontier
+- 2287-8-7 | Kirk, Spock and McCoy go camping in Yosemite; Sulu and Chekov hike elsewhere in the park | Yosemite, Earth | Kirk, Spock, McCoy, Sulu, Chekov | canon: film: The Final Frontier
+- 2287-8-11 | McCoy watches Kirk's climbs through binoculars, cursing | Yosemite, Earth | McCoy, Kirk | canon: film: The Final Frontier
+- 2287-8-15 | Kirk free-climbs El Capitan; Spock, in levitation boots, hovers beside him; Kirk falls and Spock catches him a few metres above the ground | Yosemite, Earth | Kirk, Spock, McCoy | canon: film: The Final Frontier
+- 2287-8-15 | Sybok's ragged army takes Paradise City and its three consuls hostage: Korrd for the Klingons, Caithlin Dar for the Romulans, St. John Talbot for the Federation | Nimbus III | Sybok, Korrd, Caithlin Dar, St. John Talbot | canon: film: The Final Frontier
+- 2287-8-16 | Kirk, Spock and McCoy round the campfire on beans laced with bourbon; Spock cannot follow a round song; that night Uhura lands the shuttle *Galileo* at the camp with Bennett's orders; the *Enterprise-A*, half working, leaves for Nimbus III; Sulu and Chekov are fetched from the woods, lost in a blizzard they invented | Yosemite, Earth | Kirk, Spock, McCoy, Uhura, Bennett, Sulu, Chekov | canon: film: The Final Frontier
+- 2287-8-16 | Klaa, bored of shooting the old Earth probe *Pioneer 10* for practice, learns of the hostages and that Kirk's ship is coming; he sets course for Nimbus III | Klingon space | Klaa, Vixis | canon: film: The Final Frontier
+- 2287-8-18 | The *Enterprise-A* reaches Nimbus III; with the transporter down Kirk raids Paradise City by shuttle; the hostages are in on it, Sybok turns out to be Spock's brother, and Spock, his gun on Sybok, will not fire; Sybok lands the *Galileo* in the shuttlebay as Klaa's ship fires and seizes the *Enterprise-A* | Nimbus III | Kirk, Spock, Sybok, Korrd, Caithlin Dar, St. John Talbot, Klaa, Chekov, Scott | canon: film: The Final Frontier
+- 2287-8-19 | Sybok frees the crew of their pain one by one, McCoy reliving his father's death and Spock his own birth; Kirk refuses; Scott frees Kirk from the brig; Kirk's call for help is answered by Vixis posing as Starfleet; the *Enterprise-A* crosses the Great Barrier at the galaxy's center | Great Barrier | Sybok, Kirk, Spock, McCoy, Scott, Vixis | canon: film: The Final Frontier
+- 2287-8-20 | On Sha Ka Ree a being calling itself God asks for the ship; Kirk asks why God needs a starship; Sybok grapples with it and dies with it; Klaa, ordered by Korrd to stand down, lets Spock man the Bird-of-Prey's guns, and Spock destroys the being and saves Kirk | Sha Ka Ree | Sybok, Klaa, Korrd, Kirk, Spock, McCoy | canon: film: The Final Frontier
+- 2287-8-20 | The crews of both ships, the consuls and Sybok's followers share a reception aboard the *Enterprise-A*; Klaa apologizes to Kirk as one warrior to another | Sha Ka Ree | Kirk, Klaa, Korrd, Caithlin Dar, St. John Talbot | canon: film: The Final Frontier
+- 2287-8-24 | The *Enterprise-A* back in Federation space; Korrd, Dar and Talbot leave Nimbus III's consulates with her | Federation space | Korrd, Caithlin Dar, St. John Talbot | canon: film: The Final Frontier
+- 2287-8-28 | The senior crew sits for a portrait on the *Enterprise-A*'s bridge; Spock keeps the picture all his life | Enterprise-A | Kirk, Spock, McCoy, Scott, Sulu, Uhura, Chekov | canon: film: The Final Frontier
+- 2287-9-4 | Kirk, Spock and McCoy finish their Yosemite leave by the campfire, Spock at his lyre | Yosemite, Earth | Kirk, Spock, McCoy | canon: film: The Final Frontier
+- 2287-9-8 | Caithlin Dar files her report on Sybok in the Romulan Senate | Romulus | Caithlin Dar | —
+- 2287-9-12 | Bennett tells Sulu the *Excelsior* will be his when Styles stands down | Starfleet Command | Sulu, Bennett | canon: PIC 2.01
+- 2287-9-16 | Sybok's followers dispersed on Nimbus III; the colony's consulates reopen | Nimbus III | J'onn | —
+- 2287-9-20 | The *Enterprise-A* ferries diplomats to a Federation–Klingon conference at Starbase 49; Kirk and Koloth secretly enter Klingon space and free survivors of the *Gagarin* from a prison camp, helped by intelligence from Gorkon | Starbase 49; Klingon space | Kirk, Koloth, Gorkon, Bennett | novel: In the Name of Honor
+- 2287-9-25 | The *Gagarin* survivors reach Starbase 49 | Starbase 49 | Kirk | novel: In the Name of Honor
+- 2287-9-29 | Klaa's own third officer tries to garrotte him; Klaa kills him | Klingon space | Klaa | comic: The Sentence
+- 2287-10-4 | The *Enterprise-A* enters dock for repairs after Sha Ka Ree | Earth Spacedock | Scott | —
+- 2287-10-9 | The *Enterprise-A* escorts Sarek to New Ketira for its admission to the Federation and is caught in a succession crisis with the Sancti fleet | New Ketira | Kirk, Sarek, McCoy | comic: DC TOS vol. 2
+- 2287-10-15 | Klaa resumes his hunt for Kirk on his own account | Klingon space | Klaa | comic: Going, Going... Gone!
+- 2287-10-20 | A bounty hunter, Sweeney, takes Kirk on Tau Gamma II; Klaa and Nasgulian ships bid and fight over him; Kirk gets away | Tau Gamma II | Kirk, Klaa | comic: Going, Going... Gone!
+- 2287-10-25 | Kirk returns to the *Enterprise-A* from Tau Gamma II | Enterprise-A | Kirk | comic: Going, Going... Gone!
+- 2287-10-30 | Korrd's report on Sha Ka Ree gives the High Council its first good word of Kirk; he urges new talks with the Federation | Qo'noS | Korrd | novel: In the Name of Honor
+- 2287-11-2 | Sulu promoted captain and given the *Excelsior*; Styles leaves her for a diplomatic posting with the admiralty | Earth Spacedock | Sulu, Styles | canon: PIC 2.01
+- 2287-11-8 | Off Casmus III the *Enterprise-A* rescues a Nasgulian dissident; a Nasgul warship rams her shields and dies; the Salla himself comes for the dissident | Casmus III | Kirk, Spock | comic: The Sentence
+- 2287-11-13 | Sulu takes his leave of the *Enterprise-A*; Kirk wishes him the luck of a captain | Earth Spacedock | Sulu, Kirk | canon: PIC 2.01
+- 2287-11-19 | Klaa, shamed at Sha Ka Ree, takes his ship back to border patrol | Klingon space | Klaa | —
+- 2287-11-24 | The Nasgul quarrel reaches Earth | San Francisco | Kirk | comic: The Sentence
+- 2287-11-29 | Kirk surrenders at Starfleet Headquarters to stop a Klingon–Nasgul quarrel spreading; Kamarag, the Salla and President Roth face him; Sarek promises to speak for him | San Francisco | Kirk, Kamarag, Hiram Roth, Sarek | comic: The Sentence
+- 2287-12-4 | Kirk's hearing opens before the Council | San Francisco | Kirk, Sarek | comic: Trial and Error!
+- 2287-12-8 | Kirk cleared again; the bounty stands | Earth | Kirk | comic: Trial and Error!
+- 2287-12-15 | A coup topples Chancellor Kesh; the aged councillor Lorak becomes Chancellor, with Gorkon his chief adviser and General Chang his sworn man | Qo'noS | Kesh, Lorak, Gorkon, Chang | novel: In the Name of Honor; game: Klingon Academy
+- 2287-12-21 | Sulu takes the *Excelsior* on her first shakedown cruise under him, a month in the inner Federation | USS Excelsior | Sulu | canon: PIC 2.01
+- 2287-12-28 | The *Enterprise-A* back at Spacedock for repairs and maintenance | Earth Spacedock | Scott | comic: The Sentence
+
+## 2288
+- 2288-1-1 | Kirk sees in the new year with McCoy in San Francisco | San Francisco | Kirk, McCoy | —
+- 2288-1-5 | Galaxy state: the cold war cools a little after Sha Ka Ree; Lorak rules the High Council cautiously, Gorkon at his side; the *Enterprise-A*, repaired, patrols; Sulu's *Excelsior* works up in the inner Federation; the Klingons build ships faster than they can fuel them and their military budget eats the Empire | Federation space | Kirk, Sulu, Lorak, Gorkon | canon: film: The Undiscovered Country
+- 2288-1-10 | Uhura takes over the *Enterprise-A*'s helm rota as Sulu's replacements rotate through | Enterprise-A | Uhura | —
+- 2288-1-14 | The Romulan Praetor dies; the Romulans propose a peace conference on Temaris Four in the Neutral Zone | Romulus | — | novel: Probe
+- 2288-1-20 | The *Excelsior* returns from shakedown; Sulu lists her faults, fewer than the *Enterprise-A*'s | Earth Spacedock | Sulu | —
+- 2288-1-26 | The *Enterprise-A* brings Federation archaeologists and musicians to Temaris Four | Temaris Four | Kirk | novel: Probe
+- 2288-2-1 | Romulan and Federation delegates open the Temaris talks in a ruined amphitheatre | Temaris Four | Kirk, Spock | novel: Probe
+- 2288-2-4 | Romulan hardliners sabotage the Temaris Four talks with murder | Temaris Four | Kirk | novel: Probe
+- 2288-2-8 | Kirk and the Romulan commander bury the dead of Temaris together | Temaris Four | Kirk | novel: Probe
+- 2288-2-12 | The whale probe returns, wrecks a Romulan colony and carries the *Enterprise-A* and a Romulan Bird-of-Prey across the galaxy to its dead homeworld; Spock opens real contact with it | the probe's homeworld | Kirk, Spock | novel: Probe
+- 2288-2-18 | At the probe's homeworld the two crews work together to send it home | the probe's homeworld | Kirk, Spock | novel: Probe
+- 2288-2-24 | The *Enterprise-A* and the Romulan ship return; Romulan–Federation talks resume for a season | Romulan Neutral Zone | Kirk | novel: Probe
+- 2288-3-1 | Sulu's *Excelsior* takes her first patrol on the Romulan Neutral Zone | Romulan Neutral Zone | Sulu | —
+- 2288-3-6 | The *Enterprise-A* returns to the rift near Vega IX that Pike found, carrying Commodore José Tyler, Richard Daystrom and Ambassador Robert Fox, to meet the Calligar again | Vega IX | Kirk, Spock, Scott | novel: The Rift
+- 2288-3-12 | Daystrom studies the rift's readings; Fox wants the Calligar kept at arm's length | Vega IX | Kirk, Spock | novel: The Rift
+- 2288-3-17 | A Calligar envoy asks asylum aboard the *Enterprise-A*; Fox opposes it | Vega IX | Kirk | novel: The Rift
+- 2288-3-22 | Kirk's 55th birthday passes on the bridge | Enterprise-A | Kirk | —
+- 2288-3-28 | Diverted from a medical run, the *Enterprise-A* proves the chroniton particle exists, using a hull fragment of Kruge's Bird-of-Prey | uninhabited planet | Spock | novel: Provenance of Shadows
+- 2288-4-4 | Klingon patrols near Sherman's Planet grow; Starfleet sends the *Enterprise-A* to the line | Klingon Neutral Zone | Kirk | —
+- 2288-4-11 | The *Enterprise-A* takes station on the Klingon Neutral Zone for a season of patrols | Klingon Neutral Zone | Kirk | —
+- 2288-4-18 | Chekov runs boarding drills against a mock Klingon party in the *Enterprise-A*'s corridors | Enterprise-A | Chekov | —
+- 2288-4-25 | A Klingon cruiser and the *Enterprise-A* shadow each other for three days along the line; neither fires | Klingon Neutral Zone | Kirk | —
+- 2288-5-1 | The *Excelsior* relieves a border picket at Gamma Hydra | Gamma Hydra | Sulu | —
+- 2288-5-6 | Admiral Patterson of Starfleet Medical sends the *Enterprise-A* from Starbase 11 to Datugad, a world poisoned by strip-mining | Starbase 11 | Kirk, McCoy | comic: DC TOS vol. 2
+- 2288-5-10 | The *Enterprise-A* reaches Datugad and lands McCoy's medical team | Datugad | McCoy | comic: DC TOS vol. 2
+- 2288-5-14 | Rioters on Datugad kill members of the medical team and seize the rest; Chekov's security team brings them out | Datugad | Chekov | comic: DC TOS vol. 2
+- 2288-5-20 | McCoy's team isolates Datugad's poison | Datugad | McCoy | comic: DC TOS vol. 2
+- 2288-5-27 | The Datugad cure begins | Datugad | McCoy | comic: DC TOS vol. 2
+- 2288-6-3 | Shore leave at Ishtar Station over Venus; Chekov picks up a contagion | Venus | Chekov | novel: Foul Deeds Will Rise
+- 2288-6-8 | McCoy cures Chekov and the crew sails for Savinia | Enterprise-A | McCoy, Chekov | novel: Foul Deeds Will Rise
+- 2288-6-12 | The *Enterprise-A* hosts peace talks between Oyolo and Pavak in the Savinia system, with Ambassador Kevin Riley | Savinia system | Kirk, Kevin Riley | novel: Foul Deeds Will Rise
+- 2288-6-18 | The Savinia talks stall over water rights | Savinia system | Kevin Riley | novel: Foul Deeds Will Rise
+- 2288-6-24 | Kirk meets Lenore Karidian, released from care and acting in *The Tempest* for relief workers; murders follow and are solved | Savinia system | Kirk, Lenore Karidian | novel: Foul Deeds Will Rise
+- 2288-6-30 | The Oyolo–Pavak treaty signed aboard the *Enterprise-A* | Savinia system | Kirk, Kevin Riley | novel: Foul Deeds Will Rise
+- 2288-7-5 | Ordered to test the secret Lamver unit at Claneia, the *Enterprise-A* finds a three-century-old Karimean sleeper ship and refuses to use the device | Claneian system | Kirk, Scott | comic: DC TOS vol. 2
+- 2288-7-11 | The Karimean sleepers are woken and settled | Claneian system | McCoy | comic: DC TOS vol. 2
+- 2288-7-16 | The admiral who pressed the Lamver test is exposed as an altered Klingon spy | Starfleet Command | Kirk | comic: DC TOS vol. 2
+- 2288-7-22 | Klingon diplomats deny all knowledge of the spy | Earth | Kamarag | —
+- 2288-7-28 | Starfleet Intelligence warns of Klingon agents inside Starfleet | Starfleet Command | — | —
+- 2288-8-3 | The *Enterprise-A* is ordered to the Tholian border | Tholian border | Kirk | —
+- 2288-8-7 | With Tholian ships, the *Enterprise-A* enters the interphase rift in the Horan system and recovers the lost *USS Defiant* (NCC-1764) | Horan system | Kirk, Scott, McCoy | comic: DC TOS vol. 2
+- 2288-8-13 | Scott walks the *Defiant*'s empty decks, twenty years out of time | Horan system | Scott | comic: DC TOS vol. 2
+- 2288-8-19 | The *Defiant*'s hulk towed home for study | Federation space | — | —
+- 2288-8-25 | Sulu's *Excelsior* carries Federation envoys to Vulcan | Vulcan | Sulu | —
+- 2288-8-30 | Valeris graduates from Starfleet Academy at the top of her class, the first Vulcan to do so; Spock sponsors her | San Francisco | Valeris, Spock | canon: film: The Undiscovered Country
+- 2288-9-3 | Valeris posted to Starfleet Command's staff | San Francisco | Valeris | —
+- 2288-9-8 | Klaa leads four Birds-of-Prey to warn the *Enterprise-A* off unclaimed space near Mardelva; Kirk ignores him | Mardelva | Klaa, Kirk | comic: Coup d'État
+- 2288-9-12 | The *Excelsior* answers a distress call near the Tholian border | Tholian border | Sulu | —
+- 2288-9-16 | Spock and Saavik's shuttle is shot down in a coup on Mardelva; they are recovered | Mardelva | Spock, Saavik | comic: Coup d'État
+- 2288-9-21 | Mardelva's new junta asks Federation recognition | Mardelva | Kirk | comic: Deceptions
+- 2288-9-27 | Kirk pulls the stolen EX-300 prototype back into Mardelvan space, under Klaa's guns | Mardelva | Kirk, Klaa | comic: Deceptions
+- 2288-10-1 | Saavik transfers to a survey command after Mardelva | Federation space | Saavik | —
+- 2288-10-5 | At Starbase 79 Cartwright sends the *Enterprise-A* to watch the *USS Pacific* test a protomatter weapon; Kirk objects; Scott and Chekov go aboard | Starbase 79 | Cartwright, Kirk, Scott, Chekov | comic: The Peacekeeper
+- 2288-10-11 | The *Pacific*'s weapon is armed for its first trial | USS Pacific | Scott, Chekov | comic: The Peacekeeper
+- 2288-10-17 | The protomatter weapon proves unstable; the test ends in near disaster | USS Pacific | Scott, Chekov | comic: The Peacekeeper
+- 2288-10-23 | The *Enterprise-A* returns Scott and Chekov to Starbase 79 | Starbase 79 | Scott, Chekov | comic: The Peacekeeper
+- 2288-10-29 | Starfleet shelves the protomatter weapon | Starfleet Command | Cartwright | comic: The Peacekeeper
+- 2288-11-3 | The *Enterprise-A* docks at Spacedock for maintenance | Earth Spacedock | Scott | —
+- 2288-11-8 | Hiram Roth re-elected President of the Federation in a landslide and dies on the day the result is announced | Earth | Hiram Roth | reference: Federation: The First 150 Years
+- 2288-11-12 | Roth lies in state in Paris; Kirk among the honour guard | Paris | Kirk | —
+- 2288-11-17 | A dilithium shortage forces three Klingon colonies to evacuate; the Empire blames Federation trade rules | Klingon space | — | —
+- 2288-11-22 | The *Excelsior* rescues a Federation freighter from Orion raiders near the Triangle | the Triangle | Sulu | —
+- 2288-11-26 | Kirk and Chekov teach at the Academy's command school while the ship is in dock | Starfleet Academy | Kirk, Chekov | game: Starfleet Academy
+- 2288-12-1 | The Federation Council sets a special presidential election | Earth | — | reference: Federation: The First 150 Years
+- 2288-12-6 | Special election: Ra-ghoratreii of Efros elected President of the Federation | Earth | Ra-ghoratreii | reference: Federation: The First 150 Years
+- 2288-12-10 | Ra-ghoratreii takes office in Paris | Paris | Ra-ghoratreii | reference: Federation: The First 150 Years
+- 2288-12-15 | Kirk summoned to Sigma Iotia II by a lawsuit over the *Enterprise*'s visit twenty years before; he wins | Sigma Iotia II | Kirk, Spock | short story: Legal Action
+- 2288-12-21 | The *Excelsior* winters at Starbase 24 | Starbase 24 | Sulu | —
+- 2288-12-27 | Lorak falls ill; his councillors begin to plan for his death | Qo'noS | Lorak | game: Klingon Academy
+- 2288-12-31 | Kirk sees the old year out on the docked *Enterprise-A* | Earth Spacedock | Kirk | —

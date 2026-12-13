@@ -1,0 +1,10 @@
+# The storming of the Crag
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, siege, westerlands, the-crag, westerling, robb-stark, jeyne-westerling, sybell-spicer, tywin-lannister, war-of-the-five-kings
+one-line: Robb Stark storms the Westerling seat of the Crag and is wounded by an arrow; Lady Sybell yields it, puts her daughter Jeyne at his bedside, and secretly sells her house's faith to Tywin
+
+date: 302-7-15 (canon: ASOS Catelyn II)   where: the Crag, the Westerlings' castle on the sea cliffs of the Westerlands   who: Robb Stark, Grey Wind, Brynden Tully, the Greatjon and the northern horse; Lady Sybell Spicer (born Spicer), her daughter Jeyne, her son Raynald, her kinsman Rolph Spicer; Tywin Lannister by letter
+outcome: The Crag falls; Robb takes an arrow in the arm and lies feverish, nursed by Jeyne. He weds her on 302-7-25 and breaks his pact with the Freys (see wedding-of-robb-and-jeyne.md), which leads to the Red Wedding. Lady Sybell's bargain with Tywin (302-7-17) buys her house's pardon when Robb falls (canon: ASOS Catelyn II, Jaime VII).
+structure: After Oxcross (302-3-20) Robb campaigned in the Westerlands, taking castles and gold while Tywin was held in the Riverlands. On 302-6-14 the raven of Winterfell's fall reached him before the Crag; he went on with the siege, and from 302-6-30 his sappers mined its walls (canon: ACOK Catelyn VI).
+On 302-7-15 the northmen stormed the breach. An arrow took Robb in the arm, and the wound festered. Lady Sybell yielded the castle and had her daughter Jeyne nurse him through the fever (canon: ASOS Catelyn II).
+On 302-7-17 Sybell, by a letter carried out by her kinsman Rolph Spicer, came to terms with Tywin: the Westerlings would keep faith with Robb in show, she would put Jeyne in his way and keep the girl from bearing him a child with moon tea, and her house would be pardoned when the Young Wolf fell (canon: ASOS Jaime VII). When word of his brothers' deaths reached Robb on 302-7-24, Jeyne comforted him and they lay together; he married her the next day for her honour (canon: ASOS Catelyn II).
+refs: canon: ACOK Catelyn VI; ASOS Catelyn II; ASOS Jaime VII

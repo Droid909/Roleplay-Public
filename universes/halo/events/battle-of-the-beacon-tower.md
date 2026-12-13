@@ -1,0 +1,8 @@
+# Battle of the beacon tower
+type: event | src: canon | last: s0000 | tags: zeta-halo, installation-07, boat-crew, beacon-tower, conspectus, banished, 2560
+one-line: The boat crew uses a Forerunner beacon tower to send Zeta Halo's coordinates to human space, at heavy cost
+
+date: 2560-5-14 (canon: Halo: The Rubicon Protocol ch. 35–38)   where: a beacon tower near the Conservatory, its wooded ravine approach and translocation pads   who: Spartans Nina Kovan and Tomas Horvath; Lt. TJ Murphy, Erik Bender, Robin Dimik, Isaiah Cameron; Sub-monitor 091 Adjutant Veridity. Banished: Sangheili Enforcers guarding the tower; Blademaster Jega 'Rdomnai's reinforcements from the Conservatory dig; Bloodstar Gorian; a Terror Wraith
+outcome: The ring's position and a UNSC distress call go out; it reaches Sanghelios and the Arbiter by 6-12. Murphy, Cameron and Gorian die; Horvath is flung across the ring; Veridity teleports Kovan, Bender and Dimik to safety.
+structure: Stone's data chip (taken 4-26) holds the Conspectus coordinates; 5-9 Pyre decrypts it and gives a key for a tower plinth. Horvath clears the approach and covers Dimik and Cameron as they mine the ravine. Kovan works the plinth while Bender and Murphy hold the chamber door; Bender loses his burning chestplate; Murphy blocks the shots at the plinth with his body. The tower fires. 'Rdomnai's host arrives; Cameron is run down; Horvath kills Gorian with Bender's energy sword on a pad that fires as a Thrasher missile destroys it. Veridity strikes with her focus beam and teleports the survivors.
+refs: Halo: The Rubicon Protocol; Halopedia Battle of the beacon tower

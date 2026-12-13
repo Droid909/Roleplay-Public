@@ -1,0 +1,8 @@
+# Battle of Tarsus
+type: event | src: canon | last: s0000 | tags: tarsus, maiden-world, eldar, eldrad-ulthran, khiraen-goldhelm, avatar-of-khaine, emperors-children, fulgrim, vespasian, solomon-demeter, phoenix-guard, virus-bombing, 30004
+one-line: Fulgrim answers Eldrad Ulthran's warning of Horus's fall with an attack, kills Khiraen Goldhelm and an Avatar, loses his Phoenix Guard and virus-bombs the maiden worlds
+
+date: 30004-12-15 to 30004-12-24; the battle 30004-12-20 to 12-21 (canon: Fulgrim)   where: Tarsus, an Eldar maiden world, and the other maiden worlds the 28th Expedition finds near it   who: Fulgrim, Lord Commander Vespasian, Solomon Demeter, the Phoenix Guard and the Emperor's Children; the farseer Eldrad Ulthran, the wraithlord Khiraen Goldhelm and an Avatar of Khaine with the Eldar host
+outcome: Khiraen Goldhelm and the Avatar destroyed; every Phoenix Guardsman dead; Eldrad withdraws knowing another Primarch is lost; Tarsus and its neighbours virus-bombed by Vespasian against his conscience.
+structure: The 28th Expedition makes landfall on Tarsus on 12-15 and a farseer asks to speak with Fulgrim. On 12-20 Eldrad Ulthran comes to warn him that Horus has fallen; the daemon in Fulgrim's blade urges him on, and he attacks the envoys instead of hearing them. The battle spreads across the maiden world. Fulgrim kills Khiraen Goldhelm in single combat; the Emperor's Children bring down an Avatar of Khaine beside him on 12-21, and the Phoenix Guard die to the last man. Eldrad withdraws, his warning wasted. Fulgrim orders Tarsus and the other maiden worlds the fleet has found virus-bombed; on 12-24 Vespasian carries the order out.
+refs: Fulgrim; timeline_heresy_30004.md

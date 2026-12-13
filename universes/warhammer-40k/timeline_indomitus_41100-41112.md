@@ -1,0 +1,172 @@
+# Timeline — Warhammer 40,000: the Era Indomitus at war, 41100–41112
+type: timeline | src: canon | last: s0000 | tags: warhammer-40k, timeline, plague-wars, vigilus, psychic-awakening, nachmund, sangua-terra, charadon, octarius, nephilim, arks-of-omen, lion-el-jonson, leviathan, pariah-nexus, armageddon, m42
+
+Anchor: absolute Terran years (000.M42 = 41000); see timeline.md. Covers 41100 to the end of 41112, the present, month by month: the Plague Wars, Vigilus, the Psychic Awakening, the Nachmund Rift War and Sangua Terra, Charadon, Octarius, the Nephilim War, the Arks of Omen and the Lion's return, Leviathan's return and the Pariah Nexus war. Before: timeline_indomitus_41011-41099.md. In Imperium Sanctus warp passages take a quarter longer than the tables in systems/warp-travel/routes-and-times.md; inside Nihilus two to three times as long; the Nachmund Gauntlet crossing 3–6 weeks.
+Format: `- Y-M-D | event | where | who | src`
+
+## 41100–41101: the Plague Wars and Vigilus
+- 41100-1-15 | The Plague Wars begin: Mortarion's three Plague Fleets strike Iax, Parmenio and Espandor | Ultramar | Mortarion, Ku'gath, Typhus | canon: Dark Imperium; events/plague-wars.md
+- 41100-2-20 | Espandor's hive cities close their gates; Ultramar's Auxilia and a few Primaris companies hold them against Typhus's Destroyer Plague | Espandor | Typhus | canon: Dark Imperium
+- 41100-3-15 | Ku'gath Plaguefather's daemon host rings Parmenio's hives; plague-pits dug in the agri-belts around them | Parmenio | Ku'gath | canon: Dark Imperium: Plague War
+- 41100-4-10 | Guilliman's Fleet Primus reaches Ultramar; Espandor's siege broken | Espandor | Guilliman | canon: Dark Imperium
+- 41100-5-12 | Fleet Primus's battlegroups spread through Ultramar; Guilliman holds council on Macragge with Calgar, Tigurius and Agemman | Macragge | Guilliman, Calgar, Severus Agemman | canon: Dark Imperium
+- 41100-6-9 | Iax's orchards and grain-belts turn to fungus forests; refugees from its cities choke the void stations | Iax | Mortarion | canon: Dark Imperium: Plague War
+- 41100-7-20 | Parmenio relieved; Ku'gath's hold broken | Parmenio | Guilliman | canon: Dark Imperium: Plague War
+- 41100-8-18 | Typhus breaks off from Espandor and slips into the warp ahead of Guilliman's fleets | Espandor | Typhus | canon: Dark Imperium: Plague War
+- 41100-9-6 | Chaplain Ortan Cassius and the Ultramarines' Primaris burn the last plague-camps on Espandor | Espandor | Ortan Cassius | —
+- 41100-10-1 | Iax's garden of rot; Mortarion's own forces dig in | Iax | Mortarion | canon: Dark Imperium: Plague War
+- 41100-11-14 | Fleet Primus lands on Iax; the Ultramarines fight through flyblown woods toward Mortarion's citadel | Iax | Guilliman | canon: Dark Imperium: Plague War
+- 41100-12-10 | Calgar sails for Vigilus at Guilliman's order | Macragge | Calgar | canon: War of Vigilus; events/war-of-vigilus.md
+- 41101-1-10 | Guilliman's assault reaches the heart of Iax's rot; Mortarion stands to meet him | Iax | Guilliman, Mortarion | canon: Dark Imperium: Plague War
+- 41101-2-15 | Guilliman duels Mortarion on Iax; Mortarion withdraws; the Plague Wars end | Iax | Guilliman, Mortarion | canon: Dark Imperium: Plague War
+- 41101-3-1 | Vigilus: Krooldakka's Speedwaaagh! and the Pauper Princes' uprising rise in the hives | Vigilus | Calgar, Krooldakka | canon: War of Vigilus
+- 41101-4-6 | Vigilus: the Pauper Princes break out of Oteck's underhive; Governor Lucienne Agamemnus IX's Aquilarian Council splinters | Vigilus | Lucienne Agamemnus IX | canon: War of Vigilus
+- 41101-5-2 | Calgar reaches Vigilus, takes command as Lord Defender over the Aquilarian Council and rebuilds the hive-shields | Vigilus | Calgar, Lucienne Agamemnus IX | canon: War of Vigilus
+- 41101-6-1 | Vigilus Ablaze: Abaddon's Black Legion strikes the planet | Vigilus | Abaddon, Calgar | canon: War of Vigilus
+- 41101-7-9 | Dontoria Hivesprawl burns; a plague-hulk crashes there and the Death Guard's daemons follow | Vigilus | Abaddon | canon: War of Vigilus
+- 41101-8-14 | Calgar badly wounded fighting Abaddon's forces; carried from the field | Vigilus | Calgar | canon: War of Vigilus
+- 41101-9-20 | Haarken Worldclaimer's raptors attack Hyperia's spires from the top down; Calgar topples and burns the spires under them | Vigilus | Haarken Worldclaimer, Calgar | canon: War of Vigilus
+- 41101-10-12 | Krooldakka's Speedwaaagh! breaks on the Storvhal plains; the Speedlord escapes into the Gauntlet's wastes | Vigilus | Krooldakka | —
+- 41101-11-1 | Abaddon draws off; Vigilus holds; the Gauntlet's corridor unsecured | Vigilus | Abaddon | canon: War of Vigilus
+- 41101-12-1 | The Psychic Awakening: psykers flare everywhere | the galaxy | — | canon: Phoenix Rising; events/psychic-awakening.md
+
+## 41102–41104: the Psychic Awakening and the Nachmund Rift War
+- 41102-1-15 | Phoenix Rising: Asurmen gathers the Phoenix Lords; Aeldari fight the Death Guard | the webway; Ulthwé | Asurmen, Yvraine | canon: Phoenix Rising
+- 41102-2-10 | Calgar carried to Macragge aboard Guilliman's fleet; the Apothecaries ready the Rubicon | Macragge | Calgar | canon: Codex Space Marines
+- 41102-3-1 | Calgar crosses the Rubicon Primaris on Macragge, dies on the table and is brought back; he rises in the Armour of Heraclus | Macragge | Calgar | canon: Codex Space Marines
+- 41102-4-10 | Faith and Fury: the Talledus sub-sector; Word Bearers strike; Black Templars and Sisters fight | Talledus sub-sector | Helbrecht | canon: Faith and Fury
+- 41102-5-22 | Gathalamor: Celestine breaks a Chaos rite meant to corrupt her, with Vahl and the Sororitas | Gathalamor | Celestine, Morvenn Vahl | canon: Faith and Fury
+- 41102-6-15 | Faith and Fury ends: Helbrecht's Black Templars and the Sisters hold the Talledus shrine-worlds | Talledus sub-sector | Helbrecht | canon: Faith and Fury
+- 41102-7-1 | Ritual of the Damned: the Grey Knights fight the Thousand Sons; Magnus calls psykers to him | Segmentum Solar | Draigo, Magnus | canon: Ritual of the Damned
+- 41102-8-1 | The Nachmund Rift War begins: Black Legion warbands under Haarken strike the Gauntlet's worlds from the Rift's far side | Nachmund Gauntlet | Haarken Worldclaimer, Abaddon | canon: War Zone Nachmund
+- 41102-9-8 | Magnus's call: psykers from a hundred worlds flee toward the Planet of the Sorcerers; Grey Knights intercept the ships they can find | Segmentum Solar | Magnus, Draigo | canon: Ritual of the Damned
+- 41102-10-20 | Engine War: Mechanicus and Knights against Iron Warriors and Dark Mechanicum | Segmentum Obscurus | Mechanicus | canon: Engine War
+- 41102-11-11 | Engine War: the Mechanicus and House Raven hold the forge worlds of the Obscurus rim against Iron Warriors and Dark Mechanicum | Segmentum Obscurus | Mechanicus | canon: Engine War
+- 41102-12-3 | The Castellans of the Rift and other Primaris Chapters form the Wardens of the Gauntlet at Vigilus | Vigilus | Wardens of the Gauntlet | canon: War Zone Nachmund
+- 41103-1-12 | Blood of Baal: Dante's Host against Necrons and Tyranid splinter fleets in Nihilus | Imperium Nihilus | Dante | canon: Blood of Baal
+- 41103-2-1 | Mephiston crosses the Rubicon Primaris | Baal | Mephiston | canon: Codex Blood Angels
+- 41103-3-1 | Nachmund: Sangua Terra's hives and the Vigilus convoys fought over | Nachmund Gauntlet | Imperial Navy, Haarken Worldclaimer | canon: War Zone Nachmund
+- 41103-3-1 | Gabriel Seth holds Ashallon against Chaos and Tyranids in the dark of Nihilus | Ashallon | Gabriel Seth | canon: Angel's Halo
+- 41103-4-1 | War of the Spider: Fabius Bile and the Emperor's Children; renegade Chapters | Segmentum Obscurus | Fabius Bile | canon: War of the Spider
+- 41103-5-14 | Godblight: Mortarion's agents loose a plague made to kill a Primarch in Ultramar; Guilliman is struck and survives it | Ultramar | Mortarion, Guilliman | canon: Godblight
+- 41103-6-1 | The Nephilim War begins: the Imperium, Chaos warbands and rival Necron dynasties fight over the Nephilim Sector around the Pariah Nexus | Nephilim Sector | Azrael, Abaddon's warbands, Szarekh | canon: War Zone Nephilim
+- 41103-7-1 | Saga of the Beast: the Space Wolves against the Orks | Fenris | Grimnar | canon: Saga of the Beast
+- 41103-8-20 | Haarken, with the Planet Killer as his flagship and a pact with the daemon prince Tchorr'Kan, overruns Sangua Terra; the Imperials flee its capital Urbanosprawl | Sangua Terra | Haarken Worldclaimer | canon: War Zone Nachmund
+- 41103-9-2 | Canoness Superior Junith Eruita raises the Sanctus Wall across Sangua Terra; Celestine arrives to hold it | Sangua Terra | Junith Eruita, Celestine | canon: War Zone Nachmund
+- 41103-10-1 | Pariah: the Necrons gather blanks; the Pariah Nexus deepens | Nephilim Sector | Szarekh | canon: Pariah
+- 41103-11-15 | Fabius Bile's harvests among the Primaris Chapters; renegades stripped of their gene-seed | Segmentum Obscurus | Fabius Bile | canon: War of the Spider
+- 41103-12-22 | The Speedwaaagh!'s remnants raid the Gauntlet's way-stations | Nachmund Gauntlet | Krooldakka | —
+- 41104-1-1 | The Psychic Awakening at its height; Black Ships cannot keep pace | the Imperium | — | canon: Pariah
+- 41104-2-3 | Black Ships fill with new psykers by the tens of thousands; Terra's Scholastica Psykana overflows | Terra | Adeptus Astra Telepathica | canon: Pariah
+- 41104-3-19 | Haarken's Bringers of Plague, Terror and Doubt raid the Gauntlet's worlds ahead of his main host | Nachmund Gauntlet | Haarken Worldclaimer | canon: War Zone Nachmund
+- 41104-4-1 | The Inquisition purges Sanctus worlds of rogue psykers | Imperium Sanctus | Inquisition | —
+- 41104-5-1 | Kayvaan Shrike steps aside as Chapter Master of the Raven Guard for the Primaris Aethon Shaan and returns to the field as a Shadow Captain | Raven Guard fleet | Shrike, Aethon Shaan | canon: Codex Space Marines
+- 41104-6-1 | Nachmund: Dark Angels and the Black Legion meet in the Gauntlet's void | Nachmund Gauntlet | Azrael | canon: War Zone Nachmund
+- 41104-7-1 | The Awakening subsides; the Ynnari and Phoenix Lords part ways | the webway | Yvraine, Asurmen | —
+- 41104-8-12 | Guilliman sails from Macragge to the Rift's eastern crossings; Calgar, a Primaris now, governs Ultramar | Ultramar | Guilliman, Calgar | —
+- 41104-9-25 | The Sanctus Wall holds through a winter of assaults; Tigurius fights on Sangua Terra | Sangua Terra | Junith Eruita, Tigurius | canon: War Zone Nachmund
+- 41104-10-1 | Guilliman visits Ultramar's rebuilt worlds | Ultramar | Guilliman | —
+- 41104-11-7 | Ghazghkull's Waaagh! burns three worlds on the Rift's Sanctus edge | Segmentum Solar | Ghazghkull | —
+- 41104-12-18 | Typhus, sent by Abaddon, opens the warp-wound the defenders call the Sore at the edge of the Charadon sector | Charadon | Typhus | canon: Charadon Act I: Book of Rust
+
+## 41105–41108: Charadon, Octarius, Nachmund, Nephilim
+- 41105-1-1 | Charadon: Death Guard strike the Charadon sector; the Iron Hands fight back | Charadon | Kardan Stronos | canon: Charadon Act I: Book of Rust
+- 41105-2-14 | Typhus's host takes the hive world Munis Ferrum | Charadon | Typhus | canon: Charadon Act I: Book of Rust
+- 41105-3-6 | Black Legion, Word Bearers and Alpha Legion warbands join the Charadon invasion; Drukhari and Ork pirates raid behind it | Charadon | Typhus | canon: Charadon Act I: Book of Rust
+- 41105-4-1 | Octarius: Leviathan's splinter and the Orks fight on as the Imperium holds the cordon | Octarius Sector | Inquisition | canon: War Zone Octarius
+- 41105-5-21 | The quarry world Plenitas falls; the road to Metalica is open | Charadon | Typhus | canon: Charadon Act I: Book of Rust
+- 41105-6-10 | Fabricator-General Heptus Khleng of Metalica calls every forge's Skitarii to the walls | Metalica | Heptus Khleng | canon: Charadon Act I: Book of Rust
+- 41105-7-1 | Charadon's forge worlds burn; the Death Guard dig in | Charadon | Death Guard | canon: Charadon Act II: Book of Fire
+- 41105-8-17 | Octarius: the Swarmlord kills the Overfiend and Octaria, the Ork empire's capital world, is devoured | Octarius Sector | the Swarmlord | canon: War Zone Octarius Book 1: Rising Tide
+- 41105-9-3 | Morvenn Vahl's Indomitus battle group reaches Charadon | Charadon | Morvenn Vahl | canon: Charadon Act II: Book of Fire
+- 41105-10-1 | Iron Hands and Salamanders retake Charadon's capital | Charadon | Iron Hands | —
+- 41105-11-28 | Be'lakor comes out of the warp to fall on Kolossi, homeworld of House Raven | Kolossi | Be'lakor | canon: Charadon Act II: Book of Fire
+- 41105-12-12 | Typhus prepares the Nemesis Wurm, a plague to rot Metalica slowly from within | Metalica | Typhus | canon: Charadon Act II: Book of Fire
+- 41106-1-1 | Octarius war's Ork side swells; Beast Snagga clans arrive | Octarius Sector | Beast Snagga | canon: War Zone Octarius
+- 41106-2-9 | Nachmund: the Wardens of the Gauntlet break a Black Legion strike at Vigilus's Mortwald | Vigilus | Wardens of the Gauntlet | canon: War Zone Nachmund
+- 41106-3-24 | Metalica's siege: Space Marines of several Chapters and House Raven's Knights break through to the forge world | Metalica | Heptus Khleng | canon: Charadon Act II: Book of Fire
+- 41106-4-1 | Leagues of Votann strike the Imperium's core-ward worlds | Segmentum Tempestus | the Kin | canon: Codex Leagues of Votann
+- 41106-5-30 | The Nemesis Wurm is burnt out of Metalica's lower forges; Typhus withdraws into the Sore | Metalica | Typhus, Morvenn Vahl | —
+- 41106-6-11 | Octarius: the Leviathan splinter swells on Ork biomass; Ork warbosses unite against it | Octarius Sector | Leviathan | canon: War Zone Octarius Book 2: Critical Mass
+- 41106-7-1 | Charadon's war ends; the sector a ruin | Charadon | Iron Hands | —
+- 41106-8-19 | House Raven's Knights retake Kolossi; Be'lakor departs having taken what he came for | Kolossi | Be'lakor | —
+- 41106-9-6 | The Leagues of Votann win a core-ward war against Ork empires | Segmentum Tempestus | Ûthar the Destined | canon: Codex Leagues of Votann
+- 41106-10-1 | The Nachmund Rift War ends in exhaustion: the Imperium holds Vigilus, Haarken's Black Legion holds Sangua Terra's upper hive | Nachmund Gauntlet | Haarken Worldclaimer | canon: War Zone Nachmund
+- 41106-11-21 | Leontus's armies garrison the Gauntlet's Sanctus mouth | Vigilus | Leontus | —
+- 41106-12-14 | Vashtorr's agents first seen in the Eye's forges | Eye of Terror | Vashtorr | —
+- 41107-1-1 | Nephilim War: Imperial crusade forces and Chaos warbands fight around the pylon worlds while Necron dynasties war on each other | Nephilim Sector | Azrael | canon: War Zone Nephilim
+- 41107-2-17 | Octarius: Inquisitorial kill-fleets reinforce the cordon around the sector | Octarius Sector | Inquisition | canon: War Zone Octarius
+- 41107-3-8 | Sangua Terra: the Sanctus Wall holds; the Black Legion keeps the upper hive | Sangua Terra | Junith Eruita | —
+- 41107-4-1 | Octarius: Leviathan's swarms grow fat on Ork biomass and the Orks grow bigger fighting them | Octarius Sector | Leviathan | canon: War Zone Octarius
+- 41107-5-25 | Dante's Host fights Leviathan splinters returning to the Baal sectors | Baal | Dante | —
+- 41107-6-13 | T'au Fourth Sphere fleets strike Imperial worlds on the Ultima rim | Segmentum Ultima | Shadowsun | canon: Codex T'au Empire
+- 41107-7-1 | Nachmund: Navy convoys run the contested Gauntlet under Black Legion raids from Sangua Terra | Nachmund Gauntlet | Imperial Navy | —
+- 41107-8-29 | Ghazghkull's warbands and Beast Snagga hunters gather on the Octarius border | Octarius Sector | Ghazghkull | canon: War Zone Octarius
+- 41107-9-18 | Charadon's ruined forges rebuilt under Khleng's orders | Metalica | Heptus Khleng | —
+- 41107-10-1 | Ghazghkull's Waaagh! moves toward Octarius | Octarius Sector | Ghazghkull | canon: War Zone Octarius
+- 41107-11-4 | Necron dynasties fight each other over the Nephilim pylon worlds | Nephilim Sector | Szarekh | canon: War Zone Nephilim
+- 41107-12-20 | Black Templars launch a new crusade toward the Gauntlet | Nachmund Gauntlet | Helbrecht | —
+- 41108-1-1 | Nephilim War: the Black Legion and the Silent King's dynasties fight for the Nexus's blackstone | Nephilim Sector | Szarekh | canon: War Zone Nephilim
+- 41108-2-6 | The Votann and the Imperium sign new trade-pacts in Tempestus | Segmentum Tempestus | the Kin | —
+- 41108-3-22 | Octarius: Zodgrod Wortsnagga's Beast Snagga clans hunt Tyranid bio-titans | Octarius Sector | Zodgrod Wortsnagga | canon: War Zone Octarius
+- 41108-4-1 | Fulgrim's daemon court stirs; Emperor's Children raid | Eye of Terror | Fulgrim | —
+- 41108-5-15 | World Eaters' warbands burn a Nihilus sector | Imperium Nihilus | Khârn | —
+- 41108-6-9 | Guilliman orders the Gauntlet's garrisons doubled | Vigilus | Guilliman | —
+- 41108-7-1 | Octarius war's cordon strained | Octarius Sector | Inquisition | —
+- 41108-8-27 | Leviathan's first scouts seen at the galaxy's southern edge, unrecognised | Segmentum Tempestus | — | canon: Leviathan
+- 41108-9-14 | The Ynnari raid Commorragh's slave-markets | Commorragh | Yvraine | —
+- 41108-10-1 | Vashtorr's agents approach Abaddon | Eye of Terror | Vashtorr | canon: Arks of Omen: Abaddon
+- 41108-11-30 | Abaddon prepares the Black Legion's fleets | Eye of Terror | Abaddon | canon: Arks of Omen: Abaddon
+- 41108-12-17 | The Pariah Nexus's Stilling silences another Nephilim world | Nephilim Sector | Szarekh | —
+
+## 41109–41110: the Arks of Omen and the Lion
+- 41109-1-1 | Vashtorr's pact with Abaddon; the Ark hunt begins | the Eye | Abaddon, Vashtorr | canon: Arks of Omen; events/arks-of-omen.md
+- 41109-2-12 | The first Ark of Omen breaks into realspace and falls on a shrine world | Segmentum Obscurus | Vashtorr | canon: Arks of Omen: Abaddon
+- 41109-3-5 | Black Legion fleets raid forge worlds for the Ark's pieces | Segmentum Obscurus | Abaddon | canon: Arks of Omen: Abaddon
+- 41109-4-1 | Angron returns to realspace and gathers the World Eaters | the Rift | Angron | canon: Arks of Omen: Angron
+- 41109-5-18 | Angron's World Eaters burn a sector on their way toward Terra | Segmentum Solar | Angron | canon: Arks of Omen: Angron
+- 41109-6-26 | Vashtorr's Arks raid the Mechanicus's vaults | Segmentum Obscurus | Vashtorr | canon: Arks of Omen: Vashtorr
+- 41109-7-1 | Grey Knights and Custodes hunt Angron | Segmentum Solar | Draigo, Valoris | canon: Arks of Omen: Angron
+- 41109-8-14 | Khârn's warbands join Angron's march | Segmentum Solar | Khârn | canon: Arks of Omen: Angron
+- 41109-9-2 | Grey Knights hunt Angron through the Segmentum's border worlds | Segmentum Solar | Draigo | canon: Arks of Omen: Angron
+- 41109-10-1 | Black Legion raids for Ark fragments | the Imperium | Abaddon | canon: Arks of Omen: Abaddon
+- 41109-11-17 | Black Legion fleets raid the Gauntlet's worlds | Nachmund Gauntlet | Abaddon | canon: Arks of Omen: Abaddon
+- 41109-12-6 | Ark raids reach Imperium Nihilus | Imperium Nihilus | Vashtorr | canon: Arks of Omen: The Lion
+- 41110-1-1 | Lion El'Jonson wakes in the forests of Camarth | Camarth | the Lion | canon: Arks of Omen: The Lion; events/return-of-the-lion.md
+- 41110-2-15 | The Lion walks the forest-roads and saves worlds from Ark raids | Imperium Nihilus | the Lion | canon: Arks of Omen: The Lion
+- 41110-3-1 | Angron's rampage is stopped at the edge of the Segmentum Solar: Custodes and Grey Knights force his banishment into the warp | Segmentum Solar | Angron, Valoris, Draigo | canon: Arks of Omen: Angron
+- 41110-4-1 | The Lion crosses the Rift and gathers lost Imperial forces | Imperium Nihilus | the Lion | canon: Arks of Omen: The Lion
+- 41110-5-28 | The Lion's host gathers stranded regiments and Astartes in Nihilus | Imperium Nihilus | the Lion | canon: The Lion: Son of the Forest
+- 41110-6-14 | The Dark Angels learn the Lion is living | the Rock | Azrael | canon: Codex Dark Angels
+- 41110-7-1 | The Lion meets Guilliman | Macragge | the Lion, Guilliman | —
+- 41110-8-1 | Vashtorr's Arks of Omen assault the Rock; the Dark Angels hold, and Be'lakor, out of rivalry, breaks the attack | the Rock | Vashtorr, Azrael, Be'lakor | canon: Arks of Omen: Vashtorr
+- 41110-9-1 | The Nephilim War ends: the Imperium's crusade forces withdraw from the Nexus's edge, the pylons standing | Nephilim Sector | Azrael | canon: War Zone Nephilim
+- 41110-10-1 | Abaddon wins his prize; Vashtorr's plans continue | the Eye | Abaddon, Vashtorr | canon: Arks of Omen: Vashtorr
+- 41110-11-9 | The Lion meets Azrael and the Dark Angels; he takes the war in Nihilus on himself | Imperium Nihilus | the Lion, Azrael | canon: Codex Dark Angels
+- 41110-12-20 | Guilliman reorganises the Crusade's fronts around the Lion's war | Macragge | Guilliman | —
+
+## 41111–41112: Leviathan and the Pariah Nexus
+- 41111-1-1 | Leviathan returns from below the galactic plane | Segmentum Tempestus | Leviathan | canon: Leviathan; events/leviathan-returns.md
+- 41111-2-22 | Leviathan's first worlds in southern Tempestus go silent | Segmentum Tempestus | Leviathan | canon: Leviathan
+- 41111-3-11 | Leviathan's Shadow in the Warp blinds the Navigators of southern Tempestus | Segmentum Tempestus | Leviathan | canon: Leviathan
+- 41111-4-1 | Fulgrim seen; the Emperor's Children's raids increase | Segmentum Ultima | Fulgrim | canon: Codex Emperor's Children
+- 41111-5-9 | Guilliman orders worlds in Leviathan's path fortified in depth or burned | Macragge | Guilliman | canon: Leviathan
+- 41111-6-19 | The Leagues of Votann fight Leviathan's swarms in the core-ward worlds | Segmentum Tempestus | Ûthar the Destined | canon: Codex Leagues of Votann
+- 41111-7-1 | Pariah Nexus war begins; Cawl's armada enters the Nexus | Nephilim Sector | Cawl | canon: Pariah Nexus; events/pariah-nexus-war.md
+- 41111-8-4 | Cawl's armada reaches the Nexus's first pylon fields | Nephilim Sector | Cawl | canon: Pariah Nexus
+- 41111-9-23 | The Lion and the Dark Angels storm a pylon world | Nephilim Sector | the Lion | canon: Pariah Nexus
+- 41111-10-1 | Leviathan's swarms break worlds across Imperium Sanctus | Imperium Sanctus | Leviathan | canon: Leviathan
+- 41111-11-12 | Szarekh's legions fight Leviathan's swarms in the Ultima | Segmentum Ultima | Szarekh | canon: Codex Necrons
+- 41111-12-29 | The Crusade's fleets in Sanctus pulled back to hold Leviathan's line | Imperium Sanctus | Guilliman | canon: Leviathan
+- 41112-1-1 | Pariah Nexus war: the Stilling deepens | Nephilim Sector | Szarekh | canon: Pariah Nexus
+- 41112-2-15 | Leviathan's swarms meet Necron pylons at the Pariah Nexus's edge | Nephilim Sector | Leviathan, Szarekh | canon: Leviathan
+- 41112-3-8 | Ghazghkull's Ork fleets break into Sanctus behind Leviathan's line | Segmentum Solar | Ghazghkull | —
+- 41112-4-1 | Leviathan's tendrils reach Ultramar's rim | Ultramar | Leviathan | canon: Leviathan
+- 41112-5-20 | Guilliman fights Leviathan on Ultramar's rim worlds | Ultramar | Guilliman | canon: Leviathan
+- 41112-6-11 | Pariah Nexus: Iron Hands clan-companies hold Cawl's flank | Nephilim Sector | Kardan Stronos | canon: Pariah Nexus
+- 41112-7-1 | Dark Angels and Blood Angels lead the war against Leviathan in Nihilus | Imperium Nihilus | Dante, the Lion | canon: Codex Blood Angels
+- 41112-8-27 | Dante's Host breaks a Leviathan splinter at Baal | Baal | Dante | canon: Codex Blood Angels
+- 41112-9-14 | Ghazghkull, back from the Sanctus raids, gathers the ash wastes' tribes around his besieged hive-city on Armageddon | Armageddon | Ghazghkull | canon: Armageddon
+- 41112-10-30 | Yarrick, given up for dead beyond the Rift, returns to Armageddon to face Ghazghkull | Armageddon | Sebastian Yarrick | canon: Armageddon: The Return of Yarrick
+- 41112-11-18 | The Pariah Nexus war: Cawl's armada breaks a second pylon field | Nephilim Sector | Cawl | canon: Pariah Nexus
+- 41112-12-31 | The present: Leviathan and the Pariah Nexus war; the Imperium fights on | the galaxy | — | —

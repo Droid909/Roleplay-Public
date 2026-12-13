@@ -1,0 +1,13 @@
+# Kingdom of Reim — portrait
+type: dossier | src: canon | last: s0000 | tags: chandrar, reim, flos, the-seven, court, army, portrait
+one-line: what Reim's court and army are like to stand among
+
+Before the waking, Reim's palace is a quiet ruin. Thin, ageing servants keep a throne room where the windows and the art have been sold, and dozens of soldiers stand at doors that open on a man sitting in a plain chair below his own throne, staring at nothing. Orthenon runs everything with a bitterness that has had twenty years to set (Interlude – The Great Ritual; Interlude – King Edition).
+
+After it, the place changes in a day. Once he takes the throne, the King's presence is felt across the city. He is over six feet, red-gold-haired, loud, and talks to servants and to twins from another world as plainly as to his generals; disguised among the servants, he let a balding old soldier punch and kick him for calling the King unworthy and did not hit back. Councils happen at the throne with the King uncrowned; mornings begin with training, and late mornings bring a story hour in his room. He laughs loudly and weeps openly, over a friend's head kept in a block of ice (Interlude – King Edition; 4.00 K, 4.01 K, 4.03 K).
+
+His people are strange company. Gazi watches with too many eyes and tells hard truths about slavery; Mars is a cheerful killer who tests newcomers by never letting them touch her; Takhatres rides off to his tribe the night war is declared; Orthenon counts soldiers and grain and disapproves of everything the King does that he cannot stop. Venith Crusland swore to kill his king and rode back to him instead, with his wife Maresar, an archer accurate at a thousand feet. Two Earther teenagers stand beside the throne, one learning the sword, the other refusing to call the man his king after he sold prisoners to Roshal (4.00 K, 4.02 K, 4.05 K, 4.06 KM).
+
+Its army in 5620 is small and uneven: a veteran core in good armour, then raw recruits from the refugee columns, then old soldiers such as the retired [Sergeant] Tengrip. It wins by nerve and by surprises left behind long ago: fog arrows, a king who rides out against orders, and towers that call down lightning when Gazi wakes the sigil (4.03 K, 4.05 K).
+
+To its neighbours it is a nightmare come back. Envoys declare war in its throne room as if hurrying to be first; Germina sends a child assassin; others send threats and goats' hearts. Within a season Reim has broken a coalition, sold its captives to Roshal, and taken two of the nations that declared on it, Hellios and Germina (4.04 K, 4.06 KM; Interlude – Flos).

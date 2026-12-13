@@ -1,0 +1,8 @@
+# Buckbeak and Draco, Hagrid's first lesson
+type: event | src: canon | last: s0000 | tags: year-three, buckbeak, hippogriff, hagrid, draco, care-of-magical-creatures
+one-line: at Hagrid's first lesson Harry rides Buckbeak; Draco insults the hippogriff, is slashed, and the Malfoys bring a case against the beast
+
+date: 1993-9-2, afternoon (canon: PoA 6)   where: a paddock at the edge of the Forbidden Forest; Hagrid's hut   who: Rubeus Hagrid, Buckbeak and a dozen hippogriffs, the Gryffindor and Slytherin third-years: Harry Potter, Ron Weasley, Hermione Granger, Draco Malfoy, Vincent Crabbe, Gregory Goyle, Pansy Parkinson
+outcome: Draco makes the most of a mended arm for weeks; Lucius complains to the governors and the Ministry and the Committee for the Disposal of Dangerous Creatures takes up the case; Hagrid loses his nerve and teaches flobberworms.
+structure: The day has begun with Trelawney seeing the Grim in Harry's teacup. After lunch Hagrid, thrilled to teach, has the class open their Monster Books by stroking the spines and brings out the hippogriffs: grey, bronze, storm-coloured horse-bodies with eagle fronts. You bow and wait for the bow back. Harry bows to Buckbeak, is bowed to, and rides him once round the paddock and over the Forest edge. Draco, scornful, walks up to Buckbeak calling him an ugly great brute; a flash of talons, and Draco is on the grass with a gashed arm, screaming that he is dying. Hagrid carries him up to the castle. The trio find Hagrid that evening drunk in his hut over a tankard, sure he will be sacked; Hermione pours the jug out (canon: PoA 6).
+refs: PoA 6-7, 11, 14; people buckbeak, rubeus-hagrid; events buckbeak-trial; timeline_1993-94

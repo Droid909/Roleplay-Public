@@ -1,0 +1,5 @@
+# Teriarch's haste potion
+type: item | src: canon | last: s0000 | tags: teriarch, ryoka, octavia, saliss oliwing, potion, haste
+one-line: a top-grade [Haste] potion from Teriarch's stores
+
+A shimmering orange-and-pink potion; heated, the pink darkens to red and the orange glows. A few gulps let the drinker outrun any monster (1.43 R; 2.30). Teriarch gave it to Ryoka Griffin on 5620-12-9; Rags's Goblins stole it and it was back with her by 12-18 (1.43 R, 1.52 R, 2.06, 2.08). On 5620-12-19 she traded five teaspoons to Octavia for alchemy lore; on the night of 5620-13-28 she drank the rest and blurred across the battlefield, needing two days' rest (2.12, 2.30, 2.34). Octavia judged it a Potion of Haste or better, worth over 200 gold, and kept her tiny sample in a hidden drawer, still vivid in 5621-2 (6.02). On 5621-5-19 she traded it to Saliss of Lights for recipes and teaching; he tested it as top-grade, likely Greater Haste and near relic-class (Interlude – Chocolate Alchemy; Interlude – Lifting Ants).

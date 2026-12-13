@@ -1,0 +1,8 @@
+# Borg–Species 8472 war
+type: event | src: canon | last: s0000 | tags: borg, species-8472, fluidic-space, delta-quadrant, voyager, northwest-passage
+one-line: Species 8472 invade the Delta Quadrant from fluidic space and destroy Borg fleets; *Voyager* allies with the Borg (2373–2374)
+
+date: 2373-7-25 to 2374-1-2 (canon: VOY 3.26, VOY 4.01)   where: Borg space; the Northwest Passage; fluidic space   who: Species 8472, the Borg Collective, Janeway, *Voyager*'s crew
+outcome: the Borg lose every clash until *Voyager*'s modified nanoprobe weapon drives Species 8472 back into fluidic space (canon: VOY 4.01).
+structure: After Borg attempts on fluidic space, Species 8472, three-legged beings with ships of living tissue and cells that reject any assimilation, came through quantum singularities in the Northwest Passage. They beat the Borg twelve times in five months to December 2373, cutting cubes apart with bio-ships that fly in formation to destroy planets. On 2373-12-25 *Voyager* found fifteen destroyed cubes and Kim was infected; the Doctor learned to fight the cells with reprogrammed nanoprobes; 133 bio-ships came out of the Passage. On 2373-12-28 Janeway offered the Borg the weapon in return for safe passage; nine bio-ships destroyed an assimilated world and all but one cube, which fled with *Voyager* in tow. On 2374-1-2 a class 10 nanoprobe warhead destroyed thirteen bio-ships and Species 8472 withdrew into fluidic space; that day Seven of Nine turned on *Voyager* and was cut from the Collective (VOY 4.01). One wounded 8472 left behind was hunted by the Hirogen and died in their hands on 2374-8-27 (VOY 4.16).
+refs: VOY 3.26, VOY 4.01, VOY 4.16

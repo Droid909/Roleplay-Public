@@ -1,0 +1,8 @@
+# Loss of the USS Yamato
+type: event | src: canon | last: s0000 | tags: iconia, iconians, romulan-neutral-zone, starfleet, disaster, haakona
+one-line: An Iconian probe's program destroys the Galaxy-class Yamato with all hands in the Neutral Zone; the Enterprise-D wrecks Iconia's last gateway under Romulan eyes
+
+date: 2365-8-11 (TNG 2.11)   where: Romulan Neutral Zone; Iconia   who: Varley, Picard, Taris, Data, Worf, La Forge, Riker, O'Brien
+outcome: The *Yamato* and over a thousand aboard lost; the Iconian installation destroyed; war with the Romulans avoided; the *Haakona* saved by Riker's purge procedure
+structure: Varley, following Iconian legends, finds Iconia inside the zone; on 2365-8-7 a probe scans the *Yamato* and its program rewrites her systems one by one. He calls Picard; at the meeting her antimatter containment fails and she explodes. The Romulan warbird *Haakona* under Taris arrives and the two captains trade accusations. The *Enterprise-D*, which downloaded the *Yamato*'s logs, begins to fail the same way. At Iconia, bombed to ruin two hundred thousand years before, Worf destroys a second probe. Picard, Data and Worf beam down and find a gateway to distant worlds; the program strikes Data. Worf carries him home through the gateway; Data's self-repair wipes the infection and La Forge does the same to the ship. Picard fires the Iconian probes into their closed bays to destroy the station and steps through the gateway onto the *Haakona*, whose self-destruct is locked on; O'Brien beams him back and Riker sends Taris the cure. Both ships leave Iconia in flames.
+refs: TNG 2.11

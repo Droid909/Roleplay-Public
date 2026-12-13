@@ -1,0 +1,13 @@
+# Ressa — history
+type: dossier | src: canon | last: s0000 | tags: reinhart, maid, assassin, magnolia reinhart, drath, history
+one-line: Ressa's life before 5620-11: girlhood with Magnolia, her training, and the names she earned
+
+Ressa grows up with Magnolia Reinhart, heir of the Reinharts of First Landing, as her childhood friend; the two are wild girls together, and Magnolia remembers an incident with a granary. Magnolia later says Ressa was obnoxious when young (Interlude – Quiet Discussions, 3.14, 5.10 E). Her family serves the Reinharts (1.27 R).
+
+As girls they run with Bethal Walchaís and Wuvren, the troublemakers who had to dodge Lady Zanthia (9.43 L). She is trained by the Assassin's Guild, one of its most talented graduates in the years when the Guild was friendly with Magnolia, and spends a sabbatical in Drath (6.27 M; Interlude – The Competition). A dagger she once used is kept among the trophies in the glass cases of the Invrisil mansion (9.31). By her own account her skills are tea, the household, and cutting throats (5.10 E). In her youth Tyrion Veltras, who admires women of her kind, writes her love letters so bad that she is mortified by them ever after (8.43).
+
+Over the years she is given many names, none of which sticks for long: the Dagger of House Reinhart, the Flowered Blade of the North, the Bloom of Drath, Maid-Assassin, Deadly Elegance, the Invisible Edge, the Ninja of Izril, Lioness of the Five Families, the Edged Creler. One, the Unstoppable Woman, comes from the time she was thrown off a mountain, climbed back up through a storm with a dagger in her teeth, and attacked a whole camp alone (9.53, wiki).
+
+She becomes Magnolia's [Head Maid], master of a household spread across many residences in the north (a winter home and permanent residence near Invrisil, a vacation house in Celum, the family estate at First Landing), and the manager of Magnolia's maids, servants, spies and [Assassins] (1.27 R, Interlude – Quiet Discussions). She carries Magnolia's sapphire-and-silver Runner's seal and writes notes for large sums under it (1.63). With Magnolia she counts on an "old man" they both like, as distinct from "the pervert" and "the lazy one", who can be asked to look into people when he is awake (1.27 R).
+
+Magnolia fought in the Antinium Wars, at the pass at Liscor in the first. When the Five Families' army relieved Liscor in the First Antinium War, Ressa rode at young Magnolia's side into the Antinium lines, throwing knives and covering her with a shield (9.34). Ressa calls the wars ancient history and Magnolia a hero of them, and keeps her mistress's first sword in the gallery of the Invrisil mansion (1.27 R, 2.37).

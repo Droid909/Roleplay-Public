@@ -1,0 +1,10 @@
+# The crossing of the Black Gate
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, the-wall, nightfort, black-gate, nights-watch, coldhands, samwell-tarly, gilly, bran-stark, hodor, jojen-reed, meera-reed
+one-line: Samwell Tarly brings Gilly south through the Black Gate under the Nightfort, and leads Bran's party north through it to Coldhands
+
+date: 303-3-19 to 303-3-20 (canon: ASOS Bran IV; ASOS Samwell III)   where: the Nightfort, the oldest and largest abandoned castle of the Wall; the Black Gate in the well beneath it   who: Samwell Tarly, Gilly and her son; Bran Stark, Hodor, Jojen and Meera Reed, Summer; Coldhands
+outcome: Bran passes north of the Wall with Coldhands, toward the cave of the three-eyed crow. Sam and Gilly turn east for Castle Black, where Sam keeps Bran's secret. The Black Gate is how Bran crosses the Wall both ways; his return through it on 306-8-13, bearing the Night King's mark, breaks the ward (canon: ASOS Bran IV; ASOS Samwell III).
+structure: After the mutiny at Craster's Keep (302-11-15) Sam fled with Gilly and her son. Coldhands, a dead rider in black on an elk, saved them from the dead (303-2-8) and led them along the Wall's north side to the Nightfort, but would not come nearer. On 303-3-14 he told Sam the gate below would open for a man of the Watch who said the words (canon: ASOS Samwell III). The Black Gate is a weirwood door, a white face with eyes, that opens only to a sworn brother.
+Bran's party came to the Nightfort on 303-3-19, after Queenscrown (see fight-at-queenscrown.md); Bran told the others the tale of the Rat Cook. In the night Sam climbed out of the well with Gilly and the baby, and Meera had her spear at his throat before he named himself. He knew who Bran was and swore to keep it secret (canon: ASOS Bran IV).
+At first light on 303-3-20 Sam led Bran's party down the well to the Black Gate and said the words; the door opened for him. Coldhands was waiting on the far side and took Bran, Hodor and the Reeds north. Sam went east with Gilly for Castle Black (canon: ASOS Bran IV).
+refs: canon: ASOS Samwell III; ASOS Bran IV; GoT 3.10

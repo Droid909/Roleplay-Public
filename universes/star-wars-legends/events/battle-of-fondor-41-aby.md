@@ -1,0 +1,8 @@
+# Second Battle of Fondor
+type: event | src: canon | last: s0000 | tags: second-galactic-civil-war, fondor, caedus, niathal, pellaeon, tahiri, daala, mandalorians, imperial-remnant, confederation, corellia
+one-line: Caedus's assault on Confederation Fondor splits the Alliance fleet; Tahiri kills Pellaeon and Caedus seizes Coruscant
+
+date: 41-4-20   where: Fondor and its shipyards; the Imperial flagship Bloodfin; afterward Coruscant   who: Darth Caedus on the Anakin Solo, Tahiri Veila; Cha Niathal; the Fondorian fleet; Gilad Pellaeon (dies), Moff Quille and the Moff Council; Natasi Daala with Pellaeon loyalists, Baltan Carid, and a hundred Mandalorians under Boba Fett, Mirta Gev among them
+outcome: The Alliance fleet splits two-thirds to Caedus, one-third to Niathal; Pellaeon killed and buried on Corellia; Daala's people kill the Moffs who backed the murder; Caedus takes sole power on Coruscant
+structure: Fondor had sided with the Confederation since 40-9, and Caedus came to punish it and break its yards. The minelayers vanished and a Fondorian fleet hidden in the shipyards opened fire; Niathal, wanting a surrender, leaked plans and arranged a ceasefire without him. Caedus bombarded the cities; Niathal relieved him; he refused and her loyal ships turned on the Anakin Solo, Pellaeon backing her. Aboard the Bloodfin Tahiri shot Pellaeon. Daala arrived with his loyalists and Fett's Mandalorians, killed Quille and the Moffs, and her experimental weapons drove the Alliance off. In the fighting Baltan Carid shot Caedus in the knee and Mirta cut Tahiri's thigh. Caedus and Tahiri escaped to Coruscant (canon: Revelation).
+refs: Legacy of the Force: Revelation; fandom Second_Galactic_Civil_War

@@ -1,0 +1,9 @@
+# Timeline — Star Wars Legends: the New Republic, 12–15 ABY (Daala, Darksaber, the Remnant, the Praxeum's first Knights)
+type: timeline | src: canon | last: s0000 | tags: star-wars-legends, new-republic, imperial-remnant, jedi-praxeum, daala, pellaeon, timeline
+
+Anchor: see timeline.md (years from the Battle of Yavin, 0-3-29; GrS stamps converted by the rule in calendar.json; M is the segment index: 1 Fete Week, 2–7 Months 1–6, 8 Festival of Life, 9–11 Months 7–9, 12 Festival of Stars, 13 Month 10, 14 Year's End). Part of timeline_new-republic_12-25.md. Covers 12 ABY Fete Week to 15 ABY Year's End, month by month, in three part files:
+Format: `- Y-M-D | event | where | who | src`
+
+- 12-1-1 | timeline_new-republic_12.md — 12 ABY: Children of the Jedi (12-2-4 to 12-3-3, the Eye of Palpatine destroyed), "Simple Tricks" (12-2-20), Darksaber (12-3-8 to 12-5-20: Tsoss Beacon 12-3-22, the Darksaber crushed 12-5-6, Assault on Yavin 4 12-5-8, the Imperial Remnant 12-5-20), "Murder in Slushtime" (12-6-10), "Shades of Gray" (12-7-5), Jedi Outcast (12-9-2 to 12-10-2, Desann killed 12-9-15), Leviathan (12-10-12 to 12-10-21), Rebel Jedi and Nightsaber, the Orinda campaign (12-11-1 to 12-11-29) | — | — | —
+- 13-1-1 | timeline_new-republic_13.md — 13 ABY: Starfighters of Adumar (13-1-3 to 13-2-28), Planet of Twilight (13-2-3 to 13-2-22, Battle of Nam Chorios), "The Third Time Pays for All" (13-2-10), Crimson Empire III (13-2-25 to 13-3-24, Devian killed at Orinda), the Celanon campaign (13-6-10 to 13-7-22, the Reaper lost) | — | — | —
+- 14-1-1 | timeline_new-republic_14-15.md — 14 ABY: Wedge marries Iella (14-3-22), The Crystal Star (14-4-10 to 14-5-25, Hethrir's end), Jedi Academy (14-6-3 to 14-13-10, Korriban 14-11-28); 15 ABY: Brakiss's flight (15-5-8), the Veilas killed (15-6-12), the Forethought lost (15-9-8), "Collapsing New Empires" (15-10-5), the Fifth Fleet laid down (15-10-15) | — | — | —

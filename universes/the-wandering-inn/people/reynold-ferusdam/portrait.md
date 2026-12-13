@@ -1,0 +1,16 @@
+# Reynold Ferusdam — portrait
+type: dossier | src: canon | last: s0000 | tags: izril, reinhart, butler, combat-butler, driver, portrait
+one-line: what Reynold is like on the driver's bench, in a great house, and in a fight
+
+Reynold looks exactly like what he is: a butler of a great house. He is trim and elegant, with a neat moustache and dark hair combed flat, in a black uniform over a white shirt, gloved and lightly scented with cologne; on the road he puts a pale grey jacket over his dark clothes. He moves quickly and quietly, and his speech is crisp and correct. In front of Ressa, who heads Magnolia's maids, he becomes stiffer still, formal to the point of silence, saying what he has been told to say and nothing else; he is afraid of her and does not hide it well. (2.33; 2.37; 3.09; 3.35; 3.36)
+
+Alone on the driver's bench, he softens. A guest who keeps at him for an hour or two gets him talking about wine and food, about the family he serves, about how bad a day on the road can get. He will pass a bottle to a shaken passenger, though he will not drink while he drives. He lowers his voice to defend his mistress: Magnolia, he insists, is not a bad woman, and she cares for her servants and for the whole continent. He believes it. (2.37; 3.10; 3.13; 4.38 B)
+
+He is also a spy, and an honest one about it when pressed. Sent to guide a guest around Invrisil, he follows her everywhere, writes down everything she does and carries with quill and inkpot, and admits it when confronted, as he was told to. He bows very low to people who matter and he feels the presence of power the way servants do: meeting the young [Emperor] Laken left him shaken, feeling he ought to have prostrated himself. Then he plunges into haggling over barley for that same [Emperor], citing weevils and warehouse pests, because it needs doing. When startled he swears an oath on blood and his own grave. (3.36; 3.37)
+
+Under the polish is a soldier. He once led cavalry against Drakes at the Bloodfields, and he fights with a shortsword and buckler or a lightning sword, alongside the maid Sacra. When he finds a Goblin vanguard on giant spiders butchering a fleeing village, nobody orders him in; he chooses to drive the carriage through them again and again, taking arrows and black magic, until the villagers are clear. He arrives at his destination bleeding, pulls an arrow out of his own thigh, finishes the job, apologises to his mistress for the state of his uniform, and faints. In a pitched battle he asks to be sent after trapped riders who are not his own, and flies the carriage into the enemy. (3.14; 4.38 B; 4.44 M; 4.48)
+
+To Magnolia he is a valued special aide and the only one trusted with the pink carriage at full speed; Lady Bethal jokes about stealing him. To Erin he is the servant whose name she thought to ask, something no Earther had done. (2.38; 4.38 B)
+
+He exclaims "Blood on my grave" when startled, and knows his wine pairings as well as any sommelier (2.37; 3.36). By 5621-7 he looks older and tired; he idealizes someone he loved who is dead (8.44 O; 8.45 O).
+He exclaims "Blood on my grave" (3.36). He watches and writes everything down for his mistress (3.36; 3.37), and knows how to pair wine and food (2.37).

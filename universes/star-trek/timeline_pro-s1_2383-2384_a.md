@@ -1,0 +1,96 @@
+# Timeline — Star Trek, January 2383 – December 2383 (Prodigy season 1: Tars Lamora, the Protostar's escape and its months in the Gamma Quadrant)
+type: timeline | src: canon | last: s0000 | tags: star-trek, prodigy, 2383, uss-protostar, tars-lamora, delta-quadrant, gamma-quadrant, vau-nakat, the-unwanted, romulan-evacuation, starfleet, uss-dauntless
+
+Anchor: see `timeline.md`. The Federation spends its yards and hulls on Picard's evacuation of the Romulan worlds while the Protostar, lost with Chakotay, lies buried in the Diviner's slave mine on Tars Lamora; in June five young prisoners and the Diviner's daughter fly it out and spend the year learning to be a crew under its training hologram. Before: `timeline_ld-s3-s5_2381-2382_b.md`; after: `timeline_pro-s1_2383-2384_b.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+- 2383-1-3 | The year opens on Tars Lamora as every year has: the Unwanted cut chimerium in shifts deep in the core while the Diviner, failing in his fluid tank, drives the dig toward the ship he has hunted for twenty years | Tars Lamora | the Diviner, Drednok | —
+- 2383-1-10 | Vice Admiral Janeway asks Starfleet Command for a ship to search the Delta Quadrant for the missing Protostar; Command, its yards and hulls given over to the Romulan evacuation, leaves the ship on the missing list | San Francisco, Earth | Janeway | —
+- 2383-1-15 | The Romulan Senate opens Imperial space to the Verity's fleet; the evacuation reaches the inner colonies | Romulan space | Picard, Raffi Musiker | novel: The Last Best Hope
+- 2383-1-19 | Gwyn walks the upper galleries with a Watcher escort, learning the prisoners' languages one by one and longing to see the stars beyond the cloak | Tars Lamora | Gwyn | —
+- 2383-1-24 | A Kazon trader lands at Tars Lamora with a hold of orphans and convicts; Gwyn interprets the bargaining for Drednok | Tars Lamora | Gwyn, Drednok | —
+- 2383-1-31 | The Klingon High Council keeps its fleet on the Romulan border and lends no transports to the evacuation | Qo'noS | Martok | —
+- 2383-2-7 | Dal R'El, caught on the outer rim in another escape attempt, is thrown into detention; from the cell he watches the star cluster he calls the Window of Dreams | Tars Lamora | Dal R'El | —
+- 2383-2-10 | Tal Shiar troops take over the evacuation of Nimbus III and massacre citizens in Paradise City; Lieutenant Koli Jocan leaks the records and resigns | Nimbus III | Picard, Koli Jocan, Tal Shiar | novel: The Last Best Hope
+- 2383-2-15 | Starfleet recalls more frontier patrols to escort the evacuation convoys | San Francisco, Earth | — | —
+- 2383-2-21 | Zero, the Medusan the Diviner has used to break prisoners' minds, slips their handlers in a crude containment suit and hides in the mine; Drednok posts them as Fugitive Zero | Tars Lamora | Zero, Drednok | —
+- 2383-2-28 | The Federation Council votes the relocation fleet another year's funding over the border worlds' protests | Paris, Earth | — | —
+- 2383-3-1 | A500 synths work every shift on the Utopia Planitia yards; the first Wallenberg transports are launched | Mars | Maddox, La Forge | canon: PIC 1.01
+- 2383-3-8 | Rok-Tahk, a Brikar child sold to the mine by a Kazon slaver, works the deep core seams alone, speaking to no one | Tars Lamora | Rok-Tahk | —
+- 2383-3-15 | Jankom Pog, a Tellarite boy who argues with every order, is kept on the loaders because he can fix any machine in the mine | Tars Lamora | Jankom Pog | —
+- 2383-3-20 | A cave-in on a deep seam kills a shift of prisoners; Drednok has the dead replaced from the Kazon's next delivery | Tars Lamora | Drednok | —
+- 2383-3-25 | Olivia Quest, councillor for the border colony of Estelen, opens a committee into the cost of the rescue | Paris, Earth | Olivia Quest | novel: The Last Best Hope
+- 2383-3-31 | Starfleet Command marks the Protostar's crew as presumed lost six months after the launch; Janeway refuses to sign off on it | San Francisco, Earth | Janeway | —
+- 2383-4-5 | First Contact Day: the relocation fleet's first squadrons parade over Mars | Mars | — | —
+- 2383-4-12 | Vice Admiral Janeway takes the USS Dauntless (NCC-80816), a quantum-slipstream ship, as her flagship, with the Andorian Commander Tysess as first officer and Ensign Asencia at navigation | Earth | Janeway, Tysess, Asencia | —
+- 2383-4-19 | The Romulan Senate closes the Hobus approaches to Starfleet survey ships | Romulus | — | —
+- 2383-4-26 | Drednok's Watchers sweep the lower levels for Fugitive Zero and find nothing; prisoners whisper that the Medusan cannot be caught | Tars Lamora | Drednok, Zero | —
+- 2383-5-3 | Grand Nagus Rom leases Ferengi freighters to the relocation fleet at cost | Ferenginar | Rom | —
+- 2383-5-10 | Picard's fleet evacuates the Qowat Milat of Inxtis; their abbess Zani becomes his confidante | Inxtis | Picard, Zani | novel: The Last Best Hope
+- 2383-5-17 | The Dauntless runs fleet exercises along the Federation's frontier while Janeway keeps Chakotay's file open on her desk | Federation space | Janeway, Tysess | —
+- 2383-5-24 | The Diviner orders the deep-core crews pushed toward the Northwest Crevasse, where his sensors read a buried mass of chimerium | Tars Lamora | the Diviner, Drednok | —
+- 2383-5-31 | Starfleet Command reports the first Wallenberg squadrons crewed and on their way to the Romulan colonies | San Francisco, Earth | — | —
+- 2383-6-7 | Dal times the mining machinery and the anklet relays for an escape, and notices a hooded figure watching him across the cavern | Tars Lamora | Dal R'El, Zero | —
+- 2383-6-11 | Gwyn asks her father again what plan he keeps for her, and again he will not say | Tars Lamora | Gwyn, the Diviner | —
+- 2383-6-15 | The Qowat Milat and their charges settle on Vashti, the hub of the resettlement; Picard's Verity calls there often | Vashti | Picard, Raffi Musiker, Zani | canon: PIC 1.04
+- 2383-6-19 | Zero blows a manacle antenna to save Dal from Drednok; Dal's anklet drops off and he runs, hijacks Jankom Pog's loader and falls just short of the rim when his gravity chute is cut | Tars Lamora | Dal R'El, Zero, Drednok, Jankom Pog | canon: PRO 1.01, PRO 1.02
+- 2383-6-19 | Gwyn buys a Caitian child from a Kazon trader and warns him never to bring one so young again; the Diviner, from his tank, lets her question Dal; she gives him one day to find Fugitive Zero | Tars Lamora | Gwyn, the Diviner, Drednok, Dal R'El | canon: PRO 1.01, PRO 1.02
+- 2383-6-20 | Shackled to Rok-Tahk in the Northwest Crevasse, Dal brings down the cavern roof; she shields him, and the fall opens a geode in which lies the USS Protostar; a combadge wakes the ship and its translator, and Zero joins them | Tars Lamora | Dal R'El, Rok-Tahk, Zero | canon: PRO 1.01, PRO 1.02
+- 2383-6-20 | Dal talks Jankom Pog into fixing the ship by arguing that he cannot; Rok-Tahk brings aboard Murf; Drednok sends Dal to the outer rim, where Gwyn and Drednok stage a quake to let him run and follow him to the ship | Tars Lamora | Dal R'El, Jankom Pog, Rok-Tahk, Murf, Gwyn, Drednok | canon: PRO 1.01, PRO 1.02
+- 2383-6-20 | Drednok names the ship the Protostar and the Diviner's long search is laid bare to Gwyn; the escapees seize Gwyn as hostage, Zero flies the Protostar down the mine shafts, Dal raises the shields outside against Drednok, and Murf fires the phasers that blast the exit open | Tars Lamora | Dal R'El, Zero, Gwyn, Drednok, Murf | canon: PRO 1.01, PRO 1.02
+- 2383-6-20 | Out among the stars the ship's training hologram, modeled on Captain Janeway, takes the escapees for Starfleet cadets; Dal names himself captain and puts Gwyn in the brig; on Tars Lamora the Diviner breaks out of his tank and demands his ship | Protostar; Tars Lamora | Dal R'El, Hologram Janeway, Gwyn, the Diviner | canon: PRO 1.01, PRO 1.02, PRO 1.03
+- 2383-6-20 | Drednok puts down the riot the escape set off among the Unwanted; the Diviner, armored in a biosuit, orders them worked to exhaustion and the Rev-12 readied | Tars Lamora | the Diviner, Drednok | canon: PRO 1.03
+- 2383-6-21 | Dal's random course runs the Protostar into a binary system where a white dwarf is tearing its red giant apart; he dumps the escape pods, Gwyn breaks out and starts replicating a shuttle, Rok-Tahk pins her, and Dal at last asks the hologram for help; the ship rides the shockwave out | binary star system, Delta Quadrant | Dal R'El, Gwyn, Rok-Tahk, Zero, Jankom Pog, Hologram Janeway | canon: PRO 1.03
+- 2383-6-21 | The Rev-12 lifts off Tars Lamora under the chimerium cloak with the Diviner aboard, hunting his ship and his daughter | Tars Lamora | the Diviner, Drednok | canon: PRO 1.03
+- 2383-6-28 | Hologram Janeway teaches the escapees autopilot, course plotting and the replicator; Jankom Pog eats his way through Tellarite dishes he can order for nothing | Protostar | Hologram Janeway, Jankom Pog, Dal R'El | —
+- 2383-7-5 | Rok-Tahk carries meals to Gwyn in the brig and asks why she never helped the prisoners | Protostar | Rok-Tahk, Gwyn | —
+- 2383-7-12 | The Protostar runs on autopilot away from Tars Lamora while Dal keeps the crew moving and out of trouble | Delta Quadrant | Dal R'El, Zero | —
+- 2383-7-15 | Romulan governors on the inner colonies demand that their households sail first on the Verity's transports | Romulan space | Picard | —
+- 2383-7-19 | Zero and Jankom Pog study the glowing orb in engineering without learning what it is | Protostar | Zero, Jankom Pog | —
+- 2383-7-26 | Dal records his first captain's log; the Protostar finds a green Class M world in the Hirogen system with thoron emissions and no sentient life, and Hologram Janeway insists on an away mission | Hirogen system | Dal R'El, Hologram Janeway | canon: PRO 1.04
+- 2383-7-26 | The planet, a single predatory organism, lures each of them with a desire: Zero a copy of the ship's engine, Jankom a stew from his sleeper ship, Rok-Tahk soft creatures, Dal figures of his parents; Dal breaks free and gathers the others | Hirogen system | Dal R'El, Zero, Jankom Pog, Rok-Tahk | canon: PRO 1.04
+- 2383-7-26 | Gwyn frees herself with her heirloom, takes command access and calls Drednok; she rejects a false Diviner the planet sends her and lifts off, but vines foul the nacelles and the hologram forces her out in the unfinished shuttle with Murf; it crashes, stranding everyone | Hirogen system | Gwyn, Murf, Hologram Janeway | canon: PRO 1.04
+- 2383-7-26 | At nightfall the stranded crew and the injured Gwyn hike toward the Protostar through shifting terrain; a giant Watcher sent by the planet drives them into a ravine; aboard, Hologram Janeway scrubs the vines off the hull | Hirogen system | Dal R'El, Gwyn, Rok-Tahk, Zero, Jankom Pog, Hologram Janeway | canon: PRO 1.05
+- 2383-7-26 | In a downed Klingon Bird-of-Prey Jankom cooks gagh from emergency rations; Dal and Gwyn make peace and steer by the stars, which the planet cannot move | Hirogen system | Dal R'El, Gwyn, Jankom Pog | canon: PRO 1.05
+- 2383-7-27 | The Diviner beams down; Drednok shatters Gwyn's heirloom brace, and when she calls to her father he goes for a false ship instead; the crew reach the real Protostar, snatch Gwyn from the vines and run | Hirogen system | the Diviner, Drednok, Gwyn, Dal R'El | canon: PRO 1.05
+- 2383-7-27 | The Rev-12's tractor beam catches the Protostar; Gwyn refuses her father and fires the proto-drive, and the ship vanishes from his sensors at proto-warp | Hirogen system | Gwyn, the Diviner, Dal R'El | canon: PRO 1.05
+- 2383-7-27 | The Protostar drops out nearly four thousand light-years away in the Gamma Quadrant with the proto-drive dead; the crew want to seek out the Federation and Dal refuses | Gamma Quadrant | Dal R'El, Jankom Pog, Zero, Rok-Tahk, Hologram Janeway | canon: PRO 1.06
+- 2383-7-28 | Murf wanders onto the holodeck; Dal starts the Kobayashi Maru with holographic Spock, Uhura, Beverly Crusher and Odo and loses it again and again, while Gwyn mends in sickbay and Zero talks her toward the crew | Protostar | Dal R'El, Jankom Pog, Gwyn, Zero | canon: PRO 1.06
+- 2383-7-31 | Murf eats a crate of photon grenades and survives the blast unhurt; Rok-Tahk declares him indestructible | Protostar | Rok-Tahk, Murf | canon: PRO 1.06
+- 2383-8-3 | After ninety-nine failures Dal throws Jankom off his simulated bridge and replaces him with a hologram of Scott | Protostar | Dal R'El, Jankom Pog | canon: PRO 1.06
+- 2383-8-5 | Gwyn opens the locked part of Hologram Janeway's memory with a Vau N'Akat phrase in the language of Solum; the fragments show the Protostar is Starfleet's fastest prototype | Protostar | Gwyn, Zero, Hologram Janeway | canon: PRO 1.06
+- 2383-8-5 | Dal blows up the Klingons, then his own ship, and learns from a holographic Spock that a captain listens; Rok-Tahk finds Chakotay's mayday as boarders take the ship, and the hologram realizes these children are not her first crew | Protostar | Dal R'El, Rok-Tahk, Hologram Janeway | canon: PRO 1.06
+- 2383-8-12 | Hologram Janeway replays Chakotay's recordings over and over while the crew leave their mess across the ship | Protostar | Hologram Janeway | —
+- 2383-8-15 | The Dauntless escorts a Wallenberg convoy to the Romulan border | Romulan Neutral Zone | Janeway, Tysess | —
+- 2383-8-19 | Gwyn takes a bunk among the crew and starts teaching them to read Klingon script | Protostar | Gwyn | —
+- 2383-8-20 | Commodore Oh, Starfleet Security, a Zhat Vash agent posing as a Vulcan, watches the Daystrom synth programme | Earth | Oh | canon: PIC 1.08
+- 2383-8-24 | The crew play with the transporter, beaming a pie from deck to deck and then Murf, who lands outside the bridge window unhurt | Protostar | Dal R'El, Murf | canon: PRO 1.07
+- 2383-8-25 | A distress call turns out to be DaiMon Nandi, the Ferengi who raised Dal, aboard her ship Damsel; she offers a Klingon cloaking device for a remalite crystal from a nearby world no one has contacted | Damsel | Nandi, Dal R'El, Gwyn | canon: PRO 1.07
+- 2383-8-25 | On the planet the crew talk with sand-shaping beings through tricorder harmonics; Rok-Tahk names them the Cymari, who sing for their guests; Nandi steals a crystal and runs | Cymari world | Dal R'El, Gwyn, Rok-Tahk, Nandi | canon: PRO 1.07
+- 2383-8-25 | Nandi admits she sold Dal to the Diviner and escapes cloaked on the chimerium she stole from the Protostar; Dal's combadge on the crystal lets the crew beam it back, but the Cymari's first meeting with outsiders is spoiled | Cymari world | Nandi, Dal R'El, Hologram Janeway | canon: PRO 1.07
+- 2383-8-26 | Nandi's robot partner Pik-Pox tells her the Diviner has a bounty out on the Protostar's crew | Damsel | Nandi, Pik-Pox | canon: PRO 1.07
+- 2383-9-2 | The crew drift apart after the failure with the Cymari; Hologram Janeway worries the setback is breaking them | Protostar | Hologram Janeway | canon: PRO 1.08
+- 2383-9-6 | Each of the crew keeps to their own corner of the ship; Rok-Tahk refuses the post of security officer the others press on her | Protostar | Rok-Tahk, Gwyn | —
+- 2383-9-10 | Nandi sells the Diviner the Protostar's position; too far to reach for months, the Diviner and Drednok load a copy of Drednok into the Protostar's vehicle replicator | Rev-12 | Nandi, the Diviner, Drednok | canon: PRO 1.08
+- 2383-9-15 | The Romulan Senate admits Starfleet engineers to the outer shipyards to speed the evacuation | Romulan space | — | —
+- 2383-9-17 | A teambuilding puzzle on the holodeck collapses into chaos; Dal confesses to Hologram Janeway that they were never cadets | Protostar | Dal R'El, Hologram Janeway, Zero | canon: PRO 1.08
+- 2383-9-17 | A tachyon storm unsettles the proto-drive and its pulse splits the crew into separate time phases; Jankom, Zero and Dal each die in the warp breach while Zero designs and Dal builds a warp matrix by hand | Protostar | Jankom Pog, Zero, Dal R'El, Hologram Janeway | canon: PRO 1.08
+- 2383-9-17 | In Gwyn's phase the replicated Drednok wakes, deletes Hologram Janeway with Chakotay's codes and takes a coupler; Gwyn vents engineering to space to throw him out and sends Rok-Tahk the plans before her own phase ends | Protostar | Gwyn, Drednok | canon: PRO 1.08
+- 2383-9-17 | In the slowest phase Rok-Tahk, alone for what feels an age, teaches herself quantum science, engineering and mathematics, rebuilds Hologram Janeway on the two hundred seventy-sixth try and fits the warp matrix; time heals and the crew live again | Protostar | Rok-Tahk, Hologram Janeway | canon: PRO 1.08
+- 2383-9-24 | The crew bring the wreck of the second Drednok up from the shuttlebay and keep its head as a trophy; one red eye still glows | Protostar | Dal R'El, Gwyn | —
+- 2383-10-1 | With the proto-core slowly recharging, the Protostar cruises the Gamma Quadrant at ordinary warp, far from any power that knows the Federation | Gamma Quadrant | Dal R'El, Zero | —
+- 2383-10-8 | Rok-Tahk keeps studying the ship's science library; Hologram Janeway starts her on xenobiology through Murf | Protostar | Rok-Tahk, Hologram Janeway | —
+- 2383-10-15 | The Romulan government brands Safadi's supernova findings Federation propaganda and threatens war if they cause panic | Romulus | — | novel: The Last Best Hope
+- 2383-10-22 | Zero learns to fly the Protostar by hand through an asteroid field; Dal lets the pilot pick the course | Gamma Quadrant | Zero, Dal R'El | —
+- 2383-10-29 | Jankom Pog tunes the second warp core and argues every repair with the hologram | Protostar | Jankom Pog, Hologram Janeway | —
+- 2383-11-5 | The Diviner's Rev-12 crawls back toward Tars Lamora, its master too weak to keep up the chase | Delta Quadrant | the Diviner, Drednok | —
+- 2383-11-12 | Gwyn teaches herself the ship's command systems and the Vau N'Akat words hidden in them | Protostar | Gwyn | —
+- 2383-11-15 | Starfleet Command, short of hulls, folds most deep-space exploration into the evacuation and recalls survey ships | San Francisco, Earth | — | —
+- 2383-11-19 | Dal runs holodeck drills with the crew, now asking each of them before he gives an order | Protostar | Dal R'El, Hologram Janeway | —
+- 2383-11-26 | The Protostar trades for supplies at an outpost far from any Federation chart and moves on | Gamma Quadrant | Dal R'El, Jankom Pog | —
+- 2383-12-3 | The Diviner returns to Tars Lamora and drives the Unwanted to dig more chimerium for the hunt | Tars Lamora | the Diviner, Drednok | —
+- 2383-12-10 | Murf takes to sleeping coiled on the warp core casing; Rok-Tahk logs his strange growth | Protostar | Murf, Rok-Tahk | —
+- 2383-12-15 | Cardassia and the Klingon Empire press for a fairer share of Federation resources as the rescue absorbs Starfleet's yards | Cardassia Prime; Qo'noS | — | —
+- 2383-12-17 | Zero marks the proto-core's charge: enough for one jump | Protostar | Zero | —
+- 2383-12-24 | The crew keep a holiday each from their own worlds, as Hologram Janeway suggests | Protostar | Hologram Janeway | —
+- 2383-12-31 | The Romulan Senate still insists the Hobus star is stable as the relocation fleet's second year ends | Romulus | — | —

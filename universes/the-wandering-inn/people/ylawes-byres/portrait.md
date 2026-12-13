@@ -1,0 +1,15 @@
+# Ylawes Byres — portrait
+type: dossier | src: canon | last: s0000 | tags: byres, knight, silver-swords, gold-rank, portrait
+one-line: how Ylawes looks and moves, how he talks, what he does under pressure, and how others see him
+
+Ylawes looks like the knight on the cover of a children's book. He is tall and fair, with darker blond hair, an angular face and light blue eyes, and he goes about in mirror-bright silver plate with a crested shield and a gleaming longsword, keeping a visored knight's helm for real battle. After weeks on the road he wears a shadow of stubble; at the inn he is clean-shaven again. Beside Dawil's stocky bulk and Falene's half-Elf poise he is the one people look at first, and Vuliel Drae's Dasha has a crush on him (4.45, 5.05, 5.27, 5.08).
+
+He talks the way he fights: straight ahead. His speech is formal and courteous, full of honour and duty, and he means every word. He introduces himself by name, house and class. In Esthelm, struck twice on the head by a gang of desperate citizens, he stayed on his feet, disarmed the man who hit him, told the rest they should be ashamed of abandoning their own families, and asked them to follow him; most did. He takes things at face value and is baffled when people refuse the help he offers, Yvlon most of all (3.18 T, 4.45, wiki).
+
+His certainty makes him brave and sometimes blind. He takes on causes with no thought of payment, committing his team to search for a stranger's Minotaur captain in a deadly dungeon because it is right. He thinks in black and white, despises cowardice and tricks, and is uneasy with undead and Goblins both, since his family has fought the dead for generations. Yet he can change his mind when he sees the truth: at Esthelm he fought the Redfang band, then praised their dead leader, their archer and their kill, and let them walk away. At Erin's inn he read the No Killing Goblins sign, sheathed his sword and sat down, though he would not sleep under that roof (3.20 T, 4.45, 5.07).
+
+In a fight he is superb and simple. He charges, plants his shield, throws enemies back with a wall of wind and calls monsters onto himself so they leave others alone; a giant moth snatched him into the sky and he hacked its belly open until it fell, Falene slowing his drop and Dawil finishing it. Outside a fight he is slow and unsubtle. In the dungeon he walked onto rune traps that a [Rogue] would have seen, and the Horns, who have learned caution the hard way, scolded his team for it (3.20 T, 5.08, 5.29).
+
+With Yvlon his good intentions turn heavy. He loves her and has hunted the whole north for her, but he treats her as the younger sister who should be brought home, healed and kept safe, and cannot see how much that weighs on someone who grew up being compared to him. His anger, which he rarely shows, comes out on behalf of others; when he finally grabbed her arm to drag her away from a war, it took her whole team and two Gold-rank adventurers to face him down. A day later he was back on the walls beside her (5.27, 5.59, 5.60, 5.61, wiki).
+
+He prefers vegetables to meat (6.60).

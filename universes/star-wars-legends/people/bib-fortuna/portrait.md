@@ -1,0 +1,7 @@
+# Bib Fortuna — portrait
+type: dossier | src: canon | last: s0000 | tags: ryloth, tatooine, jabbas-palace, twi-lek, portrait
+one-line: Jabba's majordomo up close: his look, his gear, his voice and the ambition under it
+
+He is tall for a Twi'lek, about 1.8 m, his skin a corpse-white, two thick lekku laid over his shoulders like a stole, meant to be seen. A high bony crest and knobbed brow frame red eyes; his mouth shows fangs, and at his throat hangs the goitre that Twi'lek males such as Nawara Ven and Kopecz also carry (canon: fandom Bib_Fortuna/Legends §Personality). He dresses in black Jalavash-silk robes of Ryloth cut, half-gloves and silver slaver bracelets, and wears soft-soled shoes so he can come up behind people in the palace corridors unheard. A dagger with a poisoned edge rides in the folds of his robe (canon: same §Equipment).
+
+He speaks Rylothean and Huttese and understands Basic without troubling to use it; by Twi'lek standards he is darkly elegant. Under the courtesy he is all appetite for power. He means to grow rich enough to take Ryloth, to make his people into the spies, hunters and mercenaries the Empire pays for rather than the dancers it buys, and to restore his name; his people hate him for what he has already sold of them. He has tried many times to have Jabba killed and failed each time, and every night before sleep he counts over to himself the day's annoyances (canon: same §Personality).

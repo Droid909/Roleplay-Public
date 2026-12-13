@@ -1,0 +1,8 @@
+# The raid on Elekba (2000)
+type: event | src: canon | last: s0000 | tags: tok-ra, anatapas, heru-ur, yu, slaves, moradh, 2000
+one-line: hunting willing hosts for the Tok'ra, SG-1 is caught in Anatapas's raid on Yu's slave farm; an SGC strike force and the Tok'ra storm his fortress and free seven hundred slaves
+
+date: 2000-7-22 to 2000-7-24   where: Panotek (a gateless moon of Yu's, his slave-breeding farm run for the underlord Choulai by the Jaffa Hol'c); Elekba, Anatapas's fortress and its stone cells; Vorash   who: O'Neill, Jackson (as slaves); Carter, Teal'c; Jacob/Selmak, Martouf; Anatapas (Heru'ur's minor Goa'uld) and three al'kesh; Hol'c; Moradh of the Tok'ra (as Anatapas's lady Dedra, host Leith); an SGC strike force
+outcome: Anatapas's Jaffa and six Goa'uld killed, an al'kesh destroyed; Anatapas flees to Heru'ur; seven hundred slaves freed, three in four choosing to join the Tok'ra; Moradh dead by her own hand; the farm's infants lost to Heru'ur's farm on Banto
+structure: 7-22 with Kinsey after O'Neill, Jacob borrows SG-1: find slaves on Panotek who do not believe in the gods → 7-23 O'Neill and Jackson go in; Anatapas raids the farm, levels Hol'c's palace and carries off its people; Carter, Jacob and Martouf find the farm dead and leave the bodies so Choulai suspects nothing; on Elekba Jackson reaches Dedra, but Anatapas knows her for a spy → 7-24 Moradh, refused a quick death by O'Neill, kills herself rather than be broken; the feverish Jackson keeps O'Neill alive in the cell → the strike force attacks through the gate while Jacob, Carter, Teal'c and Martouf ring into the fortress from a tel'tak
+refs: Alliances (tie-in); timeline_2000_sg1a.md

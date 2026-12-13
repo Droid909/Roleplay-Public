@@ -1,0 +1,11 @@
+# Bees of the Floodplains
+type: dossier | src: canon | last: s0000 | tags: izril, liscor, floodplains, monsters, ashfire-bee, cave-bees, honey, frost-faeries, antinium, alchemy, bounties
+one-line: the giant cave bees and the fire-bearing Ashfire Bees of the hills around Liscor, their hives, how they fight and what they are worth (other hill beasts: systems/monsters/beasts-of-liscor-hills.md)
+
+## How it works
+- **Giant cave bees**: bees bigger than a hand that winter in caves; a swarm can lift a skeleton and drop it, and without mages they are near impossible to fight (2.42, 2.43). They and the Frost Faeries are enemies: the faeries freeze them by touch and eat bees and larvae as a delicacy (2.42; systems/peoples/fae-bargains-and-powers.md).
+- **Ashfire Bees**: a hand to a hand and a half long, with black stingers, in soldiers and workers, with queens twice the size of a hand or more, nesting by hundreds and thousands on cave walls; rival queens fight to the death (2.44, 4.24, 3.21 L, 6.08, 6.16). They are generally peaceful, but a single sting is agony and the venom deadly; one bee is a Silver-rank threat and a hive of hundreds is lethal (6.08, 6.16). They are heat-proof and immune to fire and smoke and can burst into flame by mana; a swarm makes heat enough to crack solidified bone and melt ice; lightning is their weakness; in warm seasons their swarms start fires and have burned forests (2.44, 5.24 L). They are unafraid of fire and come out to put fires out and scatter smoke, so smoking a hive does not quiet it; they stab into snow to find intruders and lift and drop what they cannot sting (3.21 L). Foragers range twenty miles and more at thirty miles an hour, and they are good for flowers (5.24 L, 6.08, 6.16). Smoke of dead faerie flowers sends them to sleep (3.21 L). Bees sealed in a jar with no air inside still lived (3.21 L). A hive is Gold-rank work (3.38).
+- **Worth**: Antinium love the bees and their grubs, alchemists pay well for parts, Octavia offered 5 gold for a jar of Ashfire Bees, and Celum taxes a jar of them at its gate (2.44; systems/peoples/antinium.md; systems/economy/prices-of-gear-and-magic.md). Ashfire honey is rare (5.61).
+
+## How it appears
+- A hive is heard before it is seen: a hum in the rock, then heat on the face where no fire is.

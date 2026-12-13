@@ -1,0 +1,13 @@
+# Shadow Crusade
+type: event | src: canon | last: s0000 | tags: shadow-crusade, word-bearers, world-eaters, lorgar, angron, ultramar, astagar, armatura, nuceria, percepton, kronus, ruinstorm, guilliman, heresy, 30006, 30007
+one-line: Lorgar and Angron's Word Bearers and World Eaters burn through Ultramar's worlds, feeding the Ruinstorm, and end on Nuceria with Angron made a daemon
+
+date: 30006-7-15 to 30007-2-3 (canon: Betrayer)   where: Ultramar; Astagar; Armatura; Kronus; Percepton; Nuceria   who: Lorgar, Zardu Layak, Erebus, Argel Tal and the Gal Vorbak; Angron, Khârn, Lotara Sarrin and the World Eaters; Word Bearers hosts under Sor Talgron and Torquill Eliphas; Roboute Guilliman, Lucretius Corvo and the Ultramarines
+outcome: Dozens of Ultramar's worlds burned, the Ruinstorm fed; Angron a daemon prince; Argel Tal dead; Lorgar beaten by Guilliman; the hosts scattered as raiders.
+structure: After Calth the two Legions cut through Ultramar, each burned world a sacrifice that thickens the Ruinstorm. At Astagar (30006-8-12) Lucretius Corvo's Ultramarines and Light Rangers break a landing in six days. On 9-10 the hosts storm Armatura; on 9-12 its defenders bring the capital down on the World Eaters; Angron digs himself out, and Khârn takes up one of his broken axes as Gorechild. Lorgar's purpose is Angron: the Butcher's Nails are killing his brother, and Lorgar means to save him by giving him to the Blood God; on 11-20 he persuades Angron to return to Nuceria.
+- 30006-7-20 to 12-29: Sor Talgron's company destroys an Ultramarines chapter on Percepton Primus (events/battle-of-percepton-primus.md).
+- 30007-1: on Kronus Torquill Eliphas's Ark of Testimony Chapter raises the Templum Daemonarchia to draw the warp into the world (canon: Inheritor).
+- 30007-1-8 to 1-18: Nuceria. The hosts arrive 1-8; Angron purges his homeworld 1-15; Guilliman's fleet arrives 1-16; on 1-17 Guilliman beats Lorgar in single combat, Angron rises a daemon prince of Khorne by Layak's rites and carries his brother off, and Erebus kills Argel Tal (events/battle-of-nuceria.md).
+- 30007-1-29 to 2-3: Lorgar recalls the hosts; Kronus's temple is left unfinished; by 2-3 both Legions have scattered into the Ruinstorm.
+After: warbands left behind raid Ultramar for years; Guilliman sets Aeonid Thiel to write an order of battle against them (canon: Stratagem), and the Dark Angels destroy one on Zephath (30008-4). Kor Phaeron, fled from Calth to Sicarus in the Eye, has no part in the crusade's end.
+refs: Betrayer; Butcher's Nails; The Laurel of Defiance; Know No Fear; The Purge; places/nuceria.md; factions/word-bearers/heresy.md; factions/world-eaters.md

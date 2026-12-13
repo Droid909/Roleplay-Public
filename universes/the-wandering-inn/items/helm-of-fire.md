@@ -1,0 +1,5 @@
+# Helm of Fire
+type: item | src: canon | last: s0000 | tags: drake, heartflame set, helm, village of the dead, drake revenant, keldrass, flamewardens, horns of hammerad, erin, relic, selys, empire of sands, auction
+one-line: the Heartflame Set's helm, from the Village of the Dead
+
+The Drakes' Heartflame relic helm, placed by Selys's [Legacy Whispers] in the Village of the Dead; on 5621-7-3 the Horns sought it for Erin's cure (8.00). Keldrass took it from the unmade Drake Revenant on 5621-7-14 (8.19 H). Drakes and Flamewardens claimed it, Magnolia backed a Walled City bid (8.21 L), Jelaqua blocked its sale, and on 8-11 Ceria had Typhenous hold it (Interlude – Conversations; 8.53 FH). Az'kerash freed Pisces from seeking it; Selys and Elia's team pressed for it (9.02, 9.05 NPR). Auctioned at over a million gold's value (9.07), it drew Walled Cities against a Roshal Emir (Interlude – Adventurers Pt. 1); the Empire of Sands won at 2,431,000 gold (9.32) and shipped it from Zeres (9.41 Pt. 3).

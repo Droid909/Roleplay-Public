@@ -1,0 +1,8 @@
+# Lifeworker Central rally
+type: event | src: canon | last: s0000 | tags: zeta-halo, installation-07, lifeworker-central, john-117, joyeuse, search-and-rescue, 2560
+one-line: The Chief brings Browning to the survivors' hidden camp; after Browning's death the camp finds hundreds more survivors and the UNSC call reaches Sanghelios
+
+date: 2560-6-5 to 2560-6-12 (canon: Halo: Edge of Dawn ch. 30–42, epilogue)   where: Rdomnai Keep; Lifeworker Central, its dazzlers, Monolith Adjunct and hidden labs; the Lifeworker Archive; the Silent Auditorium; an alpine rock-canyon camp   who: John-117, Joyeuse, Fernando Esparza, Lucas Browning; Tomas Horvath; Cdr. Wes Thompson, Dr. Shoff, Janina Yu, ODSTs Gainey and Hightower, Dr. Genie Dawson's archived team; Nina Kovan, Erik Bender, Robin Dimik; four Swords of Sanghelios ('Kor); Jega 'Rdomnai; the Huragok Rises High; on Sanghelios Thel 'Vadam and Olympia Vale
+outcome: Browning dies on 6-7 with the Harbinger's geas unread; the scattered survivors are united at Lifeworker Central; Dawson's team, in a sub-monitor carapace, finds large survivor groups (6-12) and search and rescue begins. Joyeuse keeps Pyre's encephalon. The Arbiter learns where Zeta Halo is.
+structure: 6-5 Browning freed; 6-6 Horvath helps down five Banshees and leaves; Lifeworker Central takes the group in; Dawson points to the Archive. 6-7 Rises High, under a geas, sends them to the Auditorium's Grand Edict record; 'Rdomnai stabs Browning; Esparza, downed, is saved by the Swords and fetches the Chief. 6-8 funeral; hidden labs opened. 6-9 to 6-11 raids with Kovan; a carapace repaired. 6-12 the survey and the volunteers; Vale learns the news.
+refs: Halo: Edge of Dawn; Halopedia Lifeworker Central

@@ -1,0 +1,11 @@
+# Cirediel — history
+type: dossier | src: canon | last: s0000 | tags: oteslia, dragon, earth dragon, great tree, treewatch, first gardener, history
+one-line: Cirediel's century in Oteslia before 5621: the egg in the Great Tree, the friends who are his handlers, and the losses kept from him
+
+- About 5521 — Oteslia's First Gardeners find his egg in a sealed room in the roots of the Great Tree, while Manus is raising its own hatchling; no one remembers who put it there, and his parents are lost to time. Manus and Oteslia have not fought each other since (8.21 L). He hatches about 5527–5528, when the Drakes drain the World Tree, and is stunted since (9.30; Interlude – The Grove).
+- Through the century — he passes for a child of the city, his "friends" a secret circle of young Drakes chosen by the city to keep him company and watch him, each First Gardener in turn fostering him; when they grow old they are replaced. He has seen a full dance of Oteslia's colours eighteen times in over a hundred years (8.07 L, 8.21 L).
+- About 5561 — he spends his days with Eshell, a Gnoll [Shopkeeper's Apprentice] at the sweet shop his group frequents; sixty years later she still remembers him (8.44 O).
+- About 5595 — he tells Mivifa, eighteen and his girlfriend, that he is more than he seems; she is let into the secret and becomes one of his handlers, rising in the Treewatch. They are a couple then and again some years later; he behaves as if no time has passed (8.07 L).
+- He believes the First Gardeners before the present one went travelling about the world. Once the city and a First Gardener try to make him face that they are dead; it is a disaster: he nearly starves to death in mourning, takes six years to recover, and that First Gardener resigns in shame (8.07 L). Afterward the last five First Gardeners who foster him, Yasyiin the last before Shaerrha, each leave the city in their last years to die away from him and spare him the heartbreak (Interlude – Food and Growth).
+- About 5607 — Fetale, about sixteen, is chosen for his circle of friends (8.07 L).
+- 5613–5620 — still in Oteslia among the same circle of friends, Mivifa and Fetale among them, minded by the Treewatch; the city's secret holds (8.07 L).

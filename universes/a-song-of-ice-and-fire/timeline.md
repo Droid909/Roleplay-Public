@@ -1,0 +1,168 @@
+# Timeline — A Song of Ice and Fire
+type: timeline | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, westeros, essos, timeline, ac
+
+Anchor: years AC (After the Conquest). 1 AC = Aegon the Conqueror's anointing in the Starry Sept at Oldtown (1-1-1); earlier years are BC, written negative (the Pact 10,000 BC; the Long Night 8000 BC; the Doom of Valyria 102 BC; Aegon's landing 2 BC). Dates are Y-M-D on the twelve-moon calendar (calendar.json): 301-4-8 is Fourth Moon, day 8, 301 AC. Seasons 289–308: the long summer 289–301; autumn 302-1 to 304-8; the Conclave declares winter 304-9-1; the Long Night falls 306-10-1 and ends at dawn on 307-4-9 with the Battle of the Long Night at Winterfell; winter holds through 308. The story runs 301 AC to 308 AC, the novels and the show merged and carried to an end; dates before 301 AC are fixed from the backstory the sources give.
+Format: `- Y-M-D | event | where | who | src`
+
+## Period files
+In story order; each file's header names its neighbours.
+- `timeline_age-of-heroes.md`: -14000 to -3000, the Dawn Age, the First Men and the Pact, the Age of Heroes, the Long Night and the Wall, the Andals, Valyria's rise.
+- `timeline_conquest.md`: 2 BC, Aegon's landing and the year of fire.
+- `timeline_conquest-dorne.md`: 1 BC to 1 AC, Dorne, the anointing at Oldtown, the first year of the reign.
+- `timeline_dance.md`: 129-1 to 129-6, the Old King's death and two crowns.
+- `timeline_dance_b.md`: 129-7 to 129-12, Rook's Rest to the eve of the Gullet.
+- `timeline_dance-war.md`: 130-1 to 130-4, the Gullet and Rhaenyra's city.
+- `timeline_dance-war_b.md`: 130-5 to 131-12, Tumbleton to Aegon III's crowning and the regency's first year.
+- `timeline_blackfyre.md`: the Blackfyre era's frame and 196, the First Blackfyre Rebellion.
+- `timeline_daerons-peace.md`: 197 to 199, the peace after the Redgrass Field.
+- `timeline_daerons-peace_200-202.md`: 200 to 202, Egg's birth, the last summer and the first autumn.
+- `timeline_daerons-peace_203-205.md`: 203 to 205, autumn's end and the hard winter.
+- `timeline_daerons-peace_206-208.md`: 206 to 208, the wet spring to the eve of Ashford.
+- `timeline_dunk-and-egg.md`: 209, Ashford and the sickness.
+- `timeline_dunk-and-egg_b.md`: 210, the road years.
+- `timeline_dunk-and-egg_211-212.md`: 211 to 212, the Sworn Sword and Whitewalls.
+- `timeline_late-blackfyre_213-215.md`: 213 to 215, Bloodraven's rule, Dunk and Egg in the North and on the road.
+- `timeline_late-blackfyre_216-219.md`: 216 to 219, Egg knighted and the Third Blackfyre Rebellion.
+- `timeline_late-blackfyre_220-225.md`: 220 to 225, Maekar comes to the throne.
+- `timeline_late-blackfyre_226-231.md`: 226 to 231, Maekar's peace and Brightflame's rise.
+- `timeline_late-blackfyre_232-236.md`: 232 to 236, Starpike, the Great Council, Aegon V crowned, Wendwater.
+- `timeline_late-blackfyre_237-239.md`: 237 to 239, Aegon V's reforms, the broken betrothals, the Laughing Storm.
+- `timeline_late-blackfyre_240-245.md`: 240 to 245, Aegon V's middle years and the new generation.
+- `timeline_late-blackfyre_246-251.md`: 246 to 251, Aegon V and the dragon eggs.
+- `timeline_late-blackfyre_252-256.md`: 252 to 256, Bloodraven lost, Barristan knighted, Maelys rising.
+- `timeline_late-blackfyre_257-260.md`: 257 to 260, Summerhall and the Ninepenny Kings.
+- `timeline_roberts-rebellion.md`: the rebellion's frame, 281 to 283.
+- `timeline_roberts-rebellion_281.md`: 281, the Tourney at Harrenhal.
+- `timeline_roberts-rebellion_282.md`: 282, the rising.
+- `timeline_roberts-rebellion_283.md`: 283, the Trident, the Sack and Robert's crowning.
+- `timeline_roberts-peace.md`: 284, the new king's first year.
+- `timeline_301.md`: 301 AC: The Hand's death and the king's ride north (First to Fifth Moon).
+- `timeline_301_b.md`: 301 AC: The Hand's fall (Sixth to Eighth Moon).
+- `timeline_301_c.md`: 301 AC: The King in the North (Ninth to Twelfth Moon).
+- `timeline_302.md`: 302 AC: Tyrion's Hand and the Kings at Storm's End (First to Third Moon).
+- `timeline_302_b.md`: 302 AC: Renly's Shadow and the Fall of Winterfell (Fourth to Sixth Moon).
+- `timeline_302_c.md`: 302 AC: The Crag, the Fords and the Blackwater (Seventh to Ninth Moon).
+- `timeline_302_d.md`: 302 AC: Winterfell Burned and Robb's Will (Tenth to Twelfth Moon).
+- `timeline_303.md`: 303 AC: The Climb and the Fall of Yunkai (First to Second Moon).
+- `timeline_303_b.md`: 303 AC: The Red Wedding (Third to Fourth Moon).
+- `timeline_303_c.md`: 303 AC: The Purple Wedding and Meereen (Fifth to Sixth Moon).
+- `timeline_303_d.md`: 303 AC: Ironrath Burns (Seventh Moon).
+- `timeline_303_e.md`: 303 AC: The Trial, the Wall and Tywin's Death (Eighth to Ninth Moon).
+- `timeline_303_f.md`: 303 AC: Toward Winter (Tenth to Twelfth Moon).
+- `timeline_304.md`: 304 AC: The Crow's Eye comes home (First Moon).
+- `timeline_304_b.md`: 304 AC: The kingsmoot (Second to Third Moon).
+- `timeline_304_c.md`: 304 AC: The Faith Militant and Riverrun (Fourth to Fifth Moon).
+- `timeline_304_d.md`: 304 AC: The griffin reborn and the queen taken (Sixth to Eighth Moon).
+- `timeline_304_e.md`: 304 AC: Winter declared, Daznak's Pit and Hardhome (Ninth to Tenth Moon).
+- `timeline_304_f.md`: 304 AC: Storm's End and the knives in the dark (Eleventh to Twelfth Moon).
+- `timeline_305.md`: 305 AC: Jon's return and the Battle of the Ice (First to Second Moon).
+- `timeline_305_b.md`: 305 AC: The Battle of Winterfell and the Great Sept (Third to Fifth Moon).
+- `timeline_305_c.md`: 305 AC: Shireen, the Tower of Joy and Rickon home (Sixth to Eighth Moon).
+- `timeline_305_d.md`: 305 AC: The siege of King's Landing and the dragon queen's sailing (Ninth to Twelfth Moon).
+- `timeline_306.md`: 306 AC: The Dragon Queen Lands (First and Second Moon).
+- `timeline_306_b.md`: 306 AC: Dragonstone and the Wendwater (Third to Fifth Moon).
+- `timeline_306_c.md`: 306 AC: The Cave Falls and the City Burns (Sixth and Seventh Moon).
+- `timeline_306_d.md`: 306 AC: The Wall Falls (Eighth to Tenth Moon).
+- `timeline_306_e.md`: 306 AC: Jon's Truth and the Dark (Eleventh and Twelfth Moon).
+- `timeline_307.md`: 307 AC: The Long Night (First to Fourth Moon).
+- `timeline_307_b.md`: 307 AC: The Great Council (Fifth to Eighth Moon).
+- `timeline_307_c.md`: 307 AC: The new reign (Ninth to Twelfth Moon).
+- `timeline_308.md`: 308 AC: King Bran's first year.
+
+## Before the span
+- -12000-1-1 | The First Men cross the Arm of Dorne into Westeros and begin two thousand years of war with the Children of the Forest, who hold it with the giants | Westeros | First Men, Children of the Forest | canon: GoT 6.05; timeline_age-of-heroes.md
+- -10400-9-21 | The Children of the Forest make the Night King, the first of the White Walkers, from a captive man of the First Men at a heart tree, as a weapon against men | the far north | Leaf, the Night King | canon: GoT 6.05; timeline_age-of-heroes.md
+- -10000-4-20 | The Pact on the Isle of Faces ends the war: the open lands to the First Men, the deep forests to the Children; the First Men take the old gods | the Isle of Faces | Children of the Forest, First Men | canon: GoT 6.06; timeline_age-of-heroes.md
+- -8000-1-1 | The Long Night: the Others and their dead host cover the world in a winter of years; the First Men and the Children of the Forest ally, and the Last Hero's company drives them back; the Wall raised and the Night's Watch founded afterward | Westeros north of the Neck | First Men, Children of the Forest, the Night King, Brandon the Builder | canon: GoT 1.03, 8.03; timeline_age-of-heroes.md
+- -6000-1-1 | The Andals cross the Narrow Sea in longships and take the south, carry the Faith of the Seven, burn the heart trees; the North never falls to them | Westeros south of the Neck | Andals, First Men kings | canon: GoT 1.01; timeline_age-of-heroes.md
+- -5000-3-1 | The shepherds of the Valyrian peninsula tame the dragons of the Fourteen Flames, and the dragonlords of Valyria begin their rise over Essos | Valyria | Valyrian dragonlords | timeline_age-of-heroes.md
+- -1230-1-1 | Gerhard the Tall founds House Forrester in the wolfswood; the Forresters become foresters of the rare ironwood, which they cut sparingly and replant | the wolfswood | Gerhard Forrester | GoT:TT 1
+- -1200-1-1 | Cedric Forrester and his three sons, born at one birth, raise Ironrath in a valley on the edge of the greatest ironwood stand in Westeros; the Forresters swear to the Glovers of Deepwood Motte under the Starks | Ironrath | Cedric Forrester | GoT:TT 1
+- -700-1-1 | Nymeria's ten thousand ships carry the Rhoynar, driven from the Rhoyne by Valyria's dragonlords, across the sea to Dorne, where they settle and bring the customs that set Dorne apart | Dorne | Nymeria, Rhoynar | canon: GoT 5.04
+- -400-1-1 | The Whitehills of Highpoint clear-cut the ironwood granted to them and leave their hill bare; they say the Forresters took the best groves, the Forresters say the Whitehills squandered theirs, and the feud between the two houses begins | Highpoint | House Whitehill, House Forrester | GoT:TT 1
+- -102-1-1 | The Doom of Valyria: the Fourteen Fires erupt and the Freehold dies in a day; Targaryens, already on Dragonstone, survive | Valyria; Dragonstone | House Targaryen | canon: GoT 6.07, 5.09, 7.03
+- -2-3-12 | Aegon Targaryen lands at the mouth of the Blackwater with Visenya and Rhaenys and three dragons; Harren the Black burned in Harrenhal by Balerion -2-6-1; the Field of Fire -2-8-14; Torrhen Stark kneels -2-10-20 | Blackwater Bay; Harrenhal | Aegon, Visenya, Rhaenys | timeline_conquest.md
+- 1-1-1 | Aegon anointed and crowned at Oldtown; the Seven Kingdoms united except Dorne; the Iron Throne forged of swords 1-5-10 | Oldtown; King's Landing | Aegon I | timeline_conquest-dorne.md
+- 50-1-1 | Rhaena Targaryen, daughter of King Aenys, takes shelter at Harrenhal with Dreamfyre after her daughter's death; Dreamfyre lays five eggs there that stay hidden in the castle | Harrenhal | Rhaena Targaryen, Dreamfyre | canon: HotD 3.06
+- 58-1-1 | King Jaehaerys and Queen Alysanne visit the Wall, and their dragons refuse to fly over it | the Wall | Jaehaerys I, Alysanne | canon: HotD 2.01
+- 95-1-1 | The girl Mysaria is raped by her own father in Lys; the beating he gives her when she is with child leaves her barren and near death; she lives, and swears never to trust anyone | Lys | Mysaria | canon: HotD 2.06
+- 105-1-1 | Lord Boremund Baratheon, Lord Grover Tully, the Starks, the Arryns, the Hightowers and the Velaryons swear to uphold Rhaenyra as Viserys's heir; Grover is an old friend of the king | King's Landing | Viserys, Rhaenyra, Boremund Baratheon, Grover Tully | canon: HotD 1.10, 2.04
+- 105-6-1 | Prince Baelon, Viserys's newborn son, dies with his mother Aemma; Daemon mocks him in a brothel as the heir for a day, and Viserys, told of it, banishes Daemon to Runestone | King's Landing | Daemon, Viserys | canon: HotD 2.06
+- 109-1-1 | The girls Rhaenyra and Alicent read the history Ten Thousand Ships together in the Red Keep's godswood; Alicent keeps a torn page of it for twenty years | the Red Keep | Rhaenyra, Alicent | canon: HotD 1.10
+- 113-1-1 | Ser Willem Blackwood, then a young knight, seeks Rhaenyra's hand among the suitors of her youth and is turned away | the Riverlands | Willem Blackwood, Rhaenyra | canon: HotD 2.04
+- 120-6-1 | Lord Lyonel Strong and his heir Harwin burn in a fire at Harrenhal, the first fire there since Aegon burned Harren; Ser Simon Strong blames his great-nephew Larys, who becomes lord | Harrenhal | Lyonel Strong, Harwin Strong, Larys, Simon Strong | canon: HotD 2.03
+- 128-1-1 | Ulf White grows up on Dragonstone beaten and used by the red priest who keeps him | Dragonstone | Ulf | canon: HotD 3.01
+- 128-9-1 | In a Triarchy ambush in the Stepstones Lord Corlys's throat is cut and he goes overboard from the Sea Snake; Alyn of Hull dives after him and brings him up; he is carried to Evenfall Hall on Tarth | the Stepstones | Corlys, Alyn of Hull | canon: HotD 2.01, 2.02
+- 128-11-1 | Hugh the smith and his wife Kat live in King's Landing with their small daughter; his mother, a whore of the city, had Targaryen blood | King's Landing | Hugh, Kat | canon: HotD 2.02, 2.07
+- 129-3-3 | The Dance of the Dragons: Viserys I dies; Aegon II and Rhaenyra both crowned and fight over the Iron Throne; dragons fall on both sides | Westeros | Targaryen factions | timeline_dance.md
+- 131-6-20 | The Dance ends: Aegon II dies poisoned 131-6-3; Aegon III crowned and wed to Jaehaera; the last Targaryen dragon dies in 153 | King's Landing | Aegon III | timeline_dance-war_b.md
+- 196-3-10 | Daemon Blackfyre crowned at Starpike against Daeron II; he dies on the Redgrass Field 196-11-14; Blackfyre risings follow to 260 and leave House Blackfyre exiled in Essos; Dunk and Egg meet at Ashford 209-3 | Westeros | Daemon Blackfyre, Dunk, Egg | timeline_blackfyre.md
+- 242-2-11 | Tywin Lannister, later Hand to Aerys, born to Tytos Lannister's wife; the Rains of Castamere break House Reyne at Castamere in his youth | Casterly Rock; Castamere | Tywin | timeline_late-blackfyre_240-245.md
+- 262-1-1 | Aerys II Targaryen crowned; Tywin Lannister serves as his Hand until he resigns at the Tourney at Harrenhal (281-6); the burning of lords begins in the king's last years | King's Landing | Aerys II, Tywin | canon: GoT 6.10, 1.06
+- 262-1-1 | Robert Baratheon born at Storm's End | Storm's End | Robert | —
+- 263-1-1 | Eddard Stark born at Winterfell; Stannis Baratheon born the year after | Winterfell; Storm's End | Ned; Stannis | —
+- 265-1-1 | Young Gregor Forrester wins the right to squire for the Lord of Deepwood Motte by beating him at arm-wrestling; the lord later calls it his luckiest defeat | Deepwood Motte | Gregor Forrester | GoT:TT 1
+- 266-1-1 | Jaime and Cersei Lannister born as twins | Casterly Rock | Jaime, Cersei | —
+- 266-6-1 | Varys, a boy slave of a mummers' troupe, is sold in Myr to a sorcerer who cuts him and burns his parts in a brazier; a voice answers from the flames, and the sorcerer throws him into the street, where he lives by begging, theft and secrets | Myr | Varys | canon: GoT 3.04
+- 269-1-1 | Brynden Tully quarrels with his brother Hoster and takes the name Blackfish in mockery; they stay estranged thirty years | Riverrun | Brynden Tully, Hoster Tully | canon: GoT 3.03
+- 270-1-1 | Rhaegar, a young prince, slips out of the Red Keep with Ser Barristan to sing in the streets for coin, which he gives to minstrels, a Flea Bottom orphanage, or one night's drinking | King's Landing | Rhaegar, Barristan Selmy | canon: GoT 5.04
+- 271-1-1 | Ned Stark, eight, leaves Winterfell to be fostered at the Eyrie by Jon Arryn, who raises him beside Robert Baratheon | Winterfell; the Eyrie | Eddard Stark, Jon Arryn, Robert Baratheon | canon: GoT 1.01
+- 272-1-1 | Gregor Forrester fathers a bastard son, Josera Snow; a daughter, Elsera, follows in 273; he keeps them hidden from his household | the wolfswood | Gregor Forrester, Josera Snow, Elsera Snow | GoT:TT 6
+- 273-1-1 | Tyrion Lannister born; his mother Joanna dies in the birth, and Tywin means to carry the infant to the sea and drown him, keeping him only because he is a Lannister | Casterly Rock | Tyrion, Tywin, Joanna Lannister | canon: GoT 1.07, 3.10
+- 273-4-1 | The young Oberyn and Elia visit Casterly Rock with their mother; Cersei shows them the newborn Tyrion, tells them he killed her mother and twists him until Jaime stops her | Casterly Rock | Oberyn, Elia, Cersei, Jaime, Tyrion | canon: GoT 4.07
+- 274-1-1 | Ned, home from the Eyrie for a season, spars with Benjen in Winterfell's yard under Ser Rodrik while Lyanna rides; Wylis, a stableboy, can still speak | Winterfell | Eddard Stark, Benjen Stark, Lyanna Stark, Rodrik Cassel, Hodor, Old Nan | canon: GoT 6.02
+- 274-1-1 | Gregor Forrester weds Elissa Branfield, daughter of a southron house loyal to the Targaryens; she comes north feeling a prisoner and learns to love him | Ironrath | Gregor Forrester, Elissa Forrester | GoT:TT 1
+- 274-3-1 | Ned rides back to the Vale, Rickard seeing him off; in that hour Wylis falls in a fit and is left able to say only Hodor | Winterfell | Eddard Stark, Rickard Stark, Hodor | canon: GoT 6.05
+- 275-1-1 | Rodrik Forrester born at Ironrath, Gregor's heir | Ironrath | Elissa Forrester, Rodrik Forrester | —
+- 276-1-1 | Viserys Targaryen born to Aerys and Rhaella | King's Landing | Viserys | —
+- 276-6-10 | Cersei, ten years old, drags her friend Melara Hetherspoon through the woods to the hut of Maggy the woods witch, makes her taste blood and answer three questions: she will not wed the prince but the king; the king will have twenty children and she three, crowned and shrouded in gold; a younger, more beautiful queen will cast her down | the Westerlands, near Casterly Rock | Cersei, Melara Hetherspoon, Maggy | canon: GoT 5.01
+- 277-1-1 | Renly Baratheon born | Storm's End | Renly | —
+- 277-10-1 | Roose Bolton hangs a miller who married without his leave and rapes the widow under the tree; a year later she brings the infant Ramsay to the Dreadfort and Roose keeps the boy | the Dreadfort lands | Roose Bolton, Ramsay's mother | canon: GoT 5.05
+- 280-1-1 | Gregor Clegane, a boy, presses his younger brother Sandor's face into a brazier for playing with one of his toys; Sandor's face is burned for life, and their father tells the household the boy's bedding caught fire | the Clegane keep, the Westerlands | Gregor Clegane, Sandor Clegane | canon: GoT 1.04, 4.07
+- 280-1-1 | Young Tyrion watches his simple cousin Orson Lannister smash beetles with a rock day after day and never learns why | Casterly Rock | Tyrion, Orson Lannister | canon: GoT 4.08
+- 280-1-1 | Lord Thorren Forrester, called the Bold, takes back from the Whitehills the river valley between Ironrath and Highpoint | the wolfswood | Thorren Forrester | GoT:TT 1
+- 280-1-1 | Asher Forrester born at Ironrath | Ironrath | Asher Forrester | —
+- 281-6-1 | Tourney at Harrenhal (281-6-1 to 281-6-10): Rhaegar Targaryen wins the lists and crowns Lyanna Stark queen of love and beauty over his wife Elia; Tywin resigns as Hand | Harrenhal | Rhaegar, Lyanna, Elia, Tywin | canon: GoT 5.04; timeline_roberts-rebellion.md
+- 282-1-15 | Rhaegar and Lyanna vanish together; the realm calls it an abduction | the Riverlands | Rhaegar, Lyanna | canon: GoT 7.07
+- 282-2-20 | Aerys burns Lord Rickard Stark and has Brandon strangled in the throne room | King's Landing | Aerys, Rickard, Brandon | canon: GoT 1.03
+- 282-3-1 | Aerys demands Robert's and Ned's heads; Jon Arryn calls his banners and Robert's Rebellion begins; the Tullys join through Ned's and Jon Arryn's marriages to Catelyn and Lysa (282-5-10) | the Eyrie; Riverrun | Jon Arryn, Robert, Ned, Hoster | canon: GoT 1.01
+- 283-1-1 | Gregor Forrester's bastards Josera and Elsera Snow are sent beyond the Wall to keep the North Grove | the wolfswood | Gregor Forrester, Josera Snow, Elsera Snow | GoT:TT 6
+- 283-1-20 | Robb Stark born at Riverrun | Riverrun | Catelyn, Robb | —
+- 283-3-14 | Battle of the Trident: Robert kills Rhaegar | the Trident | Robert, Rhaegar | canon: GoT 1.01
+- 283-4-1 | Sack of King's Landing: Jaime kills Aerys; Gregor Clegane kills Elia and her children | King's Landing | Tywin, Jaime, Gregor Clegane, Elia | canon: GoT 3.05, 4.01
+- 283-6-1 | Robert crowned; weds Cersei Lannister 283-7-10 | King's Landing | Robert, Cersei, Jon Arryn | canon: GoT 1.01
+- 283-6-17 | Tower of Joy: Lyanna dies three days after bearing Jon (283-6-14); Ned takes him north as his bastard | the Tower of Joy, Dorne | Ned, Howland Reed, Lyanna, Jon | canon: GoT 6.10
+- 284-1-10 | Daenerys born on Dragonstone in a storm; Rhaella dies; Ser Willem Darry flees with her and Viserys to Braavos 284-3-10 | Dragonstone | Daenerys, Rhaella, Viserys | canon: GoT 1.01
+- 284-4-22 | Cersei bears Robert a son, Steffon, who dies of a fever 284-7-28 | King's Landing | Cersei, Robert | canon: GoT 1.02; timeline_roberts-peace.md
+- 285-1-8 | Sansa Stark born at Winterfell | Winterfell | Catelyn, Sansa | —
+- 285-3-20 | Joffrey born, Cersei's son by Jaime, proclaimed Robert's | King's Landing | Cersei, Joffrey | —
+- 287-1-1 | Arya Stark born | Winterfell | Arya | —
+- 287-1-1 | Raiders take the small girl Missandei from Naath and sell her into slavery in Astapor | Naath; Astapor | Missandei | canon: GoT 4.04, 7.04
+- 288-1-1 | Bran Stark born; Myrcella Baratheon born | Winterfell; King's Landing | Bran, Myrcella | —
+- 288-1-1 | A boy born in the Summer Isles is taken by slavers, cut in Astapor and raised Unsullied, later named Grey Worm | Astapor | Grey Worm | canon: GoT 4.04
+- 288-1-1 | Daario, a boy slave of ten, fights for his life in the fighting pits of Slaver's Bay, where he learns the skills that later win him his freedom and a place in the Second Sons | Slaver's Bay | Daario | canon: GoT 5.01
+- 288-6-1 | Young Jon Snow takes the pox at Winterfell; Catelyn prays for his death, then plaits a prayer wheel and nurses him through the night, vowing to have him made a Stark if he lives, and does not keep the vow | Winterfell | Catelyn, Jon, Luwin | canon: GoT 3.02
+- 288-6-1 | A Dornish trader gives the infant Shireen a wooden doll carrying greyscale; she sickens; Stannis refuses to send her to the Stone Men and brings every healer and maester until she lives, scarred | Dragonstone | Stannis, Shireen | canon: GoT 5.04
+- 289-1-1 | Greyjoy Rebellion (289-1-1 to 289-9-1): Balon crowns himself, Robert's host breaks the fleet and takes Pyke, Theon taken hostage to Winterfell | Iron Islands | Balon, Robert, Ned, Theon | canon: GoT 2.01, 1.02; events/greyjoy-rebellion.md
+- 289-1-1 | Tyrion and Jaime, riding near Casterly Rock, save the girl Tysha from outlaws; Tyrion weds her in secret before a drunken septon; a fortnight later Tywin has Jaime say she was a whore Jaime hired and gives her to his guards while Tyrion watches | near Casterly Rock | Tyrion, Jaime, Tywin, Tysha | canon: GoT 1.09
+- 289-5-1 | At a ball Lord Selwyn holds on Tarth to find Brienne a husband, the young lords mock her; Renly takes her by the hand and dances with her | Tarth | Brienne, Renly | canon: GoT 5.03
+- 289-5-1 | The ironborn murder Royland Degore's family; he burns a dozen longships at Sea Dragon Point by night, fights in the siege of Pyke, is knighted by King Robert, and comes to Ironrath as master-at-arms | Sea Dragon Point; Pyke | Royland Degore | GoT:TT 1
+- 289-8-1 | At the siege of Pyke Thoros of Myr is first through the breach with his burning sword, too drunk to remember it after, and Jorah Mormont second; Robert knights Jorah on the field; Barristan Selmy commands the assault on Old Wyk | Pyke; Old Wyk | Thoros, Jorah, Robert, Barristan Selmy | canon: GoT 3.05, 7.05, 7.06
+- 290-1-1 | Tommen Baratheon born | King's Landing | Tommen | —
+- 290-1-1 | Young Tyrion, set by Tywin to the drains and cisterns of Casterly Rock, builds a hidden passage from a sea cove into the castle for smuggling in whores | Casterly Rock | Tyrion, Tywin | canon: GoT 7.03
+- 290-1-1 | Ethan and Talia Forrester born as twins, Ethan first | Ironrath | Ethan Forrester, Talia Forrester | GoT:TT 1
+- 293-1-1 | Ser Jorah Mormont sells poachers taken on Bear Island to a slaver to pay for his wife's tastes; he flees to Essos ahead of Ned Stark's justice | Bear Island | Jorah, Ned | canon: GoT 1.02
+- 293-1-1 | Beskha, a Meereenese girl taken at three by the slaver Dezhor zo Raza and made to fight children in his pit from seven, escapes his house and becomes a sellsword | Meereen | Beskha, Dezhor zo Raza | GoT:TT 4
+- 294-1-1 | Rickon Stark born | Winterfell | Rickon | —
+- 294-1-1 | Pypar is sent to the Wall for refusing a lord's advances, not, as he tells it, for stealing cheese | the Westerlands | Pyp | canon: GoT 1.07
+- 295-1-1 | Arya steals Bran's bow and hits the target in the Winterfell yard; Ned, watching, claps for her | Winterfell | Arya, Ned | canon: GoT 7.06
+- 296-1-1 | Ryon Forrester born, Gregor's youngest | Ironrath | Ryon Forrester | —
+- 297-1-1 | The Westerlands gold mines run dry and House Lannister hides that it lives on credit | the Westerlands | Tywin | canon: GoT 4.05
+- 297-1-1 | Asher Forrester, seventeen, falls in love with Gwyn Whitehill; blood is shed between the houses and Lord Gregor exiles Asher across the Narrow Sea rather than go to war, the one choice of his life he names a regret | Ironrath | Asher Forrester, Gwyn Whitehill, Gregor Forrester, Ludd Whitehill | GoT:TT 1
+- 298-1-1 | Karl Whitehill, Ludd's eldest, dies of greyscale; his brother Ebbert goes to the Citadel and Torrhen becomes heir | Highpoint | Karl Whitehill, Ebbert Whitehill, Torrhen Whitehill | GoT:TT 4
+- 299-1-1 | Asher and Beskha join swords as sellswords in Essos, make enemies of the Lost Legion and rob Croft of the Second Sons; a free-folk clan from the ice rivers sets out to find the North Grove and is never seen again; Duncan Tuttle has Gregor take his nephew Gared Tuttle as squire | Essos; beyond the Wall; Ironrath | Asher Forrester, Beskha, Croft, Gared Tuttle, Duncan Tuttle | GoT:TT 1; GoT:TT 2; GoT:TT 6
+- 300-1-1 | Lady Elissa places Mira Forrester as a handmaiden to Margaery Tyrell at Highgarden to learn southron courts; Mira later follows Margaery to King's Landing | Highgarden | Mira Forrester, Margaery | GoT:TT 1
+- 300-9-1 | Jon Arryn, prompted by a doubt he shares with Stannis, begins quietly to look into the king's children and his bastards | King's Landing | Jon Arryn, Stannis | AGOT Eddard IV
+- 300-11-1 | Littlefinger, who has made Lysa his creature through her old love for him, begins to work on her fear of losing her son | King's Landing | Littlefinger, Lysa Arryn | ASOS Sansa VII
+- 300-12-1 | Mhaegen, fifteen, a girl at Chataya's, bears Robert's daughter Barra | King's Landing | Mhaegen, Barra | AGOT Eddard IX
+- 301-2-14 | Jon Arryn, Hand of the King, dies at the Red Keep; Lysa blames the Lannisters | King's Landing | Jon Arryn, Lysa Arryn | canon: GoT 1.01

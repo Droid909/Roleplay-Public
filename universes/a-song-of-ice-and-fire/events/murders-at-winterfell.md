@@ -1,0 +1,11 @@
+# The murders at Winterfell
+type: event | src: canon | last: s0000 | tags: event, winterfell, north, house-bolton, house-frey, house-manderly, roose-bolton, ramsay-bolton, wyman-manderly, hosteen-frey, little-walder-frey, snow
+one-line: Snowbound after Ramsay's wedding, Winterfell's garrison finds its men murdered one by one; the Freys blame Wyman Manderly and fight his men across the hall
+
+date: 304-10-26 to 304-11-22   where: Winterfell   who: Roose Bolton; Ramsay Bolton; Wyman Manderly; Ser Hosteen Frey; Little Walder and Big Walder Frey; Yellow Dick; the northern lords and their men in the castle
+outcome: Yellow Dick, a Ryswell man and Little Walder Frey die; Wyman Manderly is stabbed in the belly and lives; men of both houses die in the hall; Roose sends the Freys and Manderlys out together to fight Stannis (ADWD A Ghost in Winterfell).
+structure: After Ramsay wed Jeyne Poole as Arya Stark on 304-10-20, snow closed on Winterfell and the lords and their households were penned in the half-ruined castle together, waiting on Stannis's march. On 304-10-26 Yellow Dick, one of Ramsay's men, was found frozen in a drift with his manhood cut off and stuffed in his mouth (ADWD The Turncloak).
+On 304-11-10 a stable collapsed under the weight of snow, and a Ryswell man was found beneath it with his skull caved in. On 304-11-20 Little Walder Frey was found dead in the snow of the yard with his head broken; his cousin Big Walder said nothing. Who killed them was never settled (ADWD A Ghost in Winterfell).
+On 304-11-21, in the great hall, Ser Hosteen Frey blamed Lord Wyman for the murders, for the Freys who had vanished on the road to White Harbor and for the pies at the wedding feast, and stabbed him in his fat belly. The Freys and the Manderlys fought across the tables, and men died before Roose's guards stopped it (ADWD A Ghost in Winterfell).
+aftermath: On 304-11-22 Roose ordered the Freys and the Manderlys out to fight Stannis together once the storm broke, and set Ramsay's hounds to hunt the castle's murderer. The Manderly knights turned on the Freys in the field at the Battle of the Ice (305-1). Mance Rayder's spearwives, in the castle as washerwomen, took Jeyne out over the walls 304-12-5.
+refs: ADWD The Turncloak; ADWD A Ghost in Winterfell

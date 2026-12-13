@@ -1,0 +1,241 @@
+# Timeline — Star Trek, January 2289 – December 2292 (the *Enterprise-A* and the Klingon succession)
+type: timeline | src: canon | last: s0000 | tags: star-trek, tos-films, 2289, 2290, 2291, 2292, korvat, enterprise-a, excelsior, klingon-empire, klingon-succession-war, tal-ihnor, praxis, klingon-neutral-zone
+
+Anchor: see `timeline.md`. Kirk's *Enterprise-A* patrols the Klingon border; the Korvat talks are bombed by the Albino; Sulu's *Excelsior* surveys the Beta Quadrant from March 2290; Lorak's death in December 2291 opens a three-way Klingon war that ends with Gorkon as chancellor and Praxis mined beyond its limits. Before: `timeline_films_2285-2294_b.md`; after: `timeline_films_2285-2294_d.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+## 2289
+- 2289-1-4 | Galaxy state: Ra-ghoratreii takes office; the Klingon economy strains under its fleet; Lorak ails; Gorkon argues for peace, Chang for war | Klingon space | Ra-ghoratreii, Lorak, Gorkon, Chang | game: Klingon Academy
+- 2289-1-10 | The *Enterprise-A* back on the line after her winter maintenance | Klingon Neutral Zone | Kirk | —
+- 2289-1-17 | Klingon cruisers mass briefly at the Zone opposite Archanis | Archanis | — | —
+- 2289-1-24 | The *Excelsior* sails to the Romulan Neutral Zone outposts | Romulan Neutral Zone | Sulu | —
+- 2289-1-31 | Ra-ghoratreii's first Council address calls for talks with the Klingons | Paris | Ra-ghoratreii | —
+- 2289-2-6 | Federation Council approves lending the *Enterprise-A* to the Academy | Earth | — | game: Starfleet Academy
+- 2289-2-13 | With the Federation Council's backing, the *Enterprise-A* is lent for two months to Cadet David Forester's Academy team, who find Meclanti settlers in a dilithium dispute on the Klingon border and stop a renegade Klingon plan to destroy them; Gorkon sends thanks | Klingon Neutral Zone | Gorkon | game: Starfleet Academy
+- 2289-2-20 | Kirk and Spock take leave on Earth while the cadets have the ship | San Francisco | Kirk, Spock | game: Starfleet Academy
+- 2289-2-27 | McCoy visits his daughter on Earth | Earth | McCoy | —
+- 2289-3-6 | Klingon renegades arrested by their own Council for the Meclanti plot | Qo'noS | Gorkon | game: Starfleet Academy
+- 2289-3-13 | The *Enterprise-A* returned to Kirk's crew | Earth Spacedock | Kirk | game: Starfleet Academy
+- 2289-3-17 | Saavik, back on Earth, sees Kirk for the first time since Vulcan | San Francisco | Saavik, Kirk | comic: Class Reunion
+- 2289-3-21 | At the Academy reunion Kirk meets Saavik, Styles and Victoria Leigh-Kegin of the old *Farragut* | San Francisco | Kirk, Saavik, Styles | comic: Class Reunion
+- 2289-3-28 | The *Enterprise-A* patrols the Rigel colonies | Rigel | Kirk | —
+- 2289-4-4 | The *Excelsior* charts the Hydra sector's nebulae on a month's survey | USS Excelsior | Sulu | —
+- 2289-4-11 | Uhura trains the *Enterprise-A*'s new communications officers | Enterprise-A | Uhura | —
+- 2289-4-18 | Chekov leads a landing party to a Federation outpost silenced by storms | Federation space | Chekov | —
+- 2289-4-22 | Klingon raiders hit Federation dilithium freighters near the Neutral Zone; Starfleet adds escorts | Klingon border | — | —
+- 2289-4-29 | The *Enterprise-A* escorts dilithium freighters out of the Zone | Klingon border | Kirk | —
+- 2289-5-6 | The *Excelsior* rejoins the border convoys | Klingon border | Sulu | —
+- 2289-5-13 | Uhura goes missing on a survey in the Quatrin system | Quatrin system | Uhura | comic: DC TOS vol. 2
+- 2289-5-18 | Uhura, breaking the Prime Directive to save an injured shipmate, is recovered | Quatrin system | Uhura | comic: DC TOS vol. 2
+- 2289-5-25 | Kirk reviews Uhura's report and lets it stand | Enterprise-A | Kirk, Uhura | comic: DC TOS vol. 2
+- 2289-6-1 | Amanda Grayson falls ill on Vulcan | Vulcan | Amanda Grayson | —
+- 2289-6-5 | Spock hurries to Vulcan to his mother's bedside | Vulcan | Spock | —
+- 2289-6-10 | Amanda Grayson dies on Vulcan | Vulcan | Amanda Grayson, Sarek, Spock | —
+- 2289-6-17 | Spock takes leave on Vulcan; Sarek and he speak little | Vulcan | Spock, Sarek | —
+- 2289-6-24 | The *Enterprise-A* goes into dock for a major refit | Earth Spacedock | Scott | comic: DC TOS vol. 2
+- 2289-7-1 | Scott tears out the *Enterprise-A*'s old bridge | Earth Spacedock | Scott | comic: DC TOS vol. 2
+- 2289-7-6 | The *Enterprise-A* crew is given leave during the refit | Earth | — | —
+- 2289-7-12 | The *Enterprise-A* refitted: a new bridge, bare-metal corridors in place of carpet | Earth Spacedock | Scott | comic: DC TOS vol. 2
+- 2289-7-19 | The *Enterprise-A*'s new systems pass their trials | Sol system | Kirk, Scott | —
+- 2289-7-26 | Klingon border colonies short of fuel ration power | Klingon space | — | —
+- 2289-8-2 | The *Excelsior* carries Sarek to his Council duties | Earth | Sulu, Sarek | —
+- 2289-8-9 | Sarek lobbies the Council for Klingon talks | Earth | Sarek | novel: Forged in Fire
+- 2289-8-15 | The President names Sarek to lead talks with the Klingons; Kamarag speaks for Qo'noS | Earth | Sarek, Kamarag | novel: Forged in Fire
+- 2289-8-22 | The *Enterprise-A* patrols the Klingon border | Klingon border | Kirk | —
+- 2289-8-29 | Kirk spends leave at his farm in Iowa | Iowa | Kirk | —
+- 2289-9-5 | Gorkon presses Lorak to send captains to talk with the Federation | Qo'noS | Gorkon, Lorak | novel: Forged in Fire
+- 2289-9-9 | Curzon Dax arrives on Earth to brief with Sarek | Earth | Curzon Dax, Sarek | novel: Forged in Fire
+- 2289-9-14 | The Federation and the Klingons agree to talks at the Klingon colony of Korvat; Curzon Dax named Sarek's deputy | Korvat | Sarek, Curzon Dax, Kamarag | novel: Forged in Fire
+- 2289-9-21 | Styles, now on the admiralty's diplomatic staff, joins Sarek's team | Earth | Styles, Sarek | novel: Forged in Fire
+- 2289-9-28 | The *Enterprise-A* charts a dust nebula beyond the Rigel colonies | Federation space | Spock | —
+- 2289-10-5 | Klingon raiders under an outlaw known as the Albino strike a Klingon colony | Klingon space | — | canon: DS9 2.19
+- 2289-10-12 | The Albino's raids spread along the Klingon frontier | Klingon space | — | canon: DS9 2.19
+- 2289-10-19 | Kor, Kang and Koloth named the Klingon captains at Korvat | Qo'noS | Kor, Kang, Koloth | novel: Forged in Fire
+- 2289-10-26 | The *Excelsior* assigned to guard the Korvat conference | Korvat | Sulu | novel: Forged in Fire
+- 2289-11-2 | The *Enterprise-A* hunts Orion slavers in the Rigel colonies | Rigel | Kirk | —
+- 2289-11-9 | Delegations gather at Korvat | Korvat | Sarek, Curzon Dax, Kamarag | novel: Forged in Fire
+- 2289-11-16 | Korvat talks open in a Klingon fortress hall | Korvat | Sarek, Kamarag | novel: Forged in Fire
+- 2289-11-23 | Curzon Dax befriends Kor, Kang and Koloth over bloodwine | Korvat | Curzon Dax, Kor, Kang, Koloth | novel: Forged in Fire
+- 2289-11-30 | The Korvat talks recess for consultations | Korvat | Sarek | novel: Forged in Fire
+- 2289-12-7 | The *Enterprise-A* returns to Spacedock | Earth Spacedock | Kirk | —
+- 2289-12-14 | Korvat talks resume | Korvat | Sarek, Kamarag | novel: Forged in Fire
+- 2289-12-21 | Kirk keeps Christmas in San Francisco | San Francisco | Kirk | —
+- 2289-12-27 | The Korvat conference is bombed by the Albino: Styles killed, Sarek and Kamarag hurt; the *Excelsior* joins Kor, Kang, Koloth and Curzon Dax hunting him into Klingon space | Korvat | Styles, Sulu, Sarek, Kamarag, Curzon Dax, Kor, Kang, Koloth | novel: Forged in Fire
+
+## 2290
+- 2290-1-1 | Sulu's *Excelsior* pursues the Albino's raiders across the Klingon frontier beside Kor, Kang and Koloth, with Klingon leave | Klingon space | Sulu, Kor, Kang, Koloth, Curzon Dax | novel: Forged in Fire
+- 2290-1-5 | Galaxy state: Lorak still chancellor and failing; the Korvat talks broken but not dead; the cold war steady; the Romulans quiet after Temaris | Federation space | Lorak | —
+- 2290-1-12 | Sarek recovers from his Korvat wounds on Vulcan | Vulcan | Sarek | novel: Forged in Fire
+- 2290-1-19 | Styles is buried on Earth with the honours of a starship captain | Earth | Styles, Sulu | novel: Forged in Fire
+- 2290-1-26 | Kamarag, healed, credits Sulu's ship before the Council; the Korvat talks are adjourned, not ended | Earth | Kamarag, Sulu | novel: Forged in Fire
+- 2290-2-2 | Kor's, Kang's and Koloth's warships close on the Albino's stronghold | Klingon space | Kor, Kang, Koloth | canon: DS9 2.19
+- 2290-2-8 | At Spacedock Starfleet sends the *Excelsior* and *Enterprise-A* to the Tabukan system near the Romulan Neutral Zone, where warheads have gone missing | Tabukan system | Sulu, Kirk, Rand | comic: The Tabukan Syndrome
+- 2290-2-14 | The missing Tabukan warheads are recovered | Tabukan system | Kirk, Sulu | comic: The Tabukan Syndrome
+- 2290-2-20 | Kor, Kang and Koloth break the Albino's power base but he escapes; his last message swears revenge on each captain's firstborn son | Klingon space | Kor, Kang, Koloth | canon: DS9 2.19
+- 2290-2-27 | Starfleet gives the *Excelsior* her first long assignment: a three-year survey of gaseous planetary anomalies in the Beta Quadrant | Starfleet Command | Sulu | canon: film: The Undiscovered Country
+- 2290-3-1 | A Klingon sect that holds the Empire has lost its way sets out in a D7 battle cruiser for a distant region to find the Kuvah'magh, the promised saviour; the ship's people live aboard it for four generations | Klingon Empire | Kohlar's great-grandfather | canon: VOY 7.14
+- 2290-3-6 | Rand, a lieutenant commander, joins the *Excelsior* as communications officer | USS Excelsior | Rand, Sulu | canon: film: The Undiscovered Country; VOY 3.02
+- 2290-3-10 | Valtane, the *Excelsior*'s science officer, fits her sensors for gas sampling | USS Excelsior | Valtane | canon: film: The Undiscovered Country
+- 2290-3-14 | Sulu takes the *Excelsior* out on her three-year survey; Lojur at the helm, Valtane at science, Rand at communications | USS Excelsior | Sulu, Rand, Lojur, Valtane | canon: film: The Undiscovered Country; VOY 3.02
+- 2290-3-21 | The *Enterprise-A* patrols the Klingon Neutral Zone | Klingon Neutral Zone | Kirk | —
+- 2290-3-28 | The *Excelsior* catalogues her first gas giant on the survey | USS Excelsior | Sulu, Valtane | canon: film: The Undiscovered Country
+- 2290-4-4 | The *Enterprise-A* ferries Federation diplomats to Vulcan | Vulcan | Kirk | —
+- 2290-4-10 | Kalnor of the House of G'Iogh raises ships against the ailing Lorak | Qo'noS | Kalnor, Lorak | game: Klingon Academy
+- 2290-4-17 | Over Qo'noS Chang beams to Kalnor's crippled flagship and kills him in a blood duel, losing his left eye | Qo'noS | Chang, Kalnor, Lorak | game: Klingon Academy
+- 2290-4-24 | Lorak names Chang his champion | Qo'noS | Chang, Lorak | game: Klingon Academy
+- 2290-5-1 | The *Excelsior* surveys a chain of ionized nebulae | USS Excelsior | Sulu | canon: film: The Undiscovered Country
+- 2290-5-1 | During the Klingon–Federation hostilities the cruiser *T'Ong* leaves Qo'noS on a long mission of exploration, its crew in cryogenic sleep | Qo'noS | K'Temoc | canon: TNG 2.20
+- 2290-5-6 | Saavik asks for a posting on the *Enterprise-A* | Earth | Saavik | comic: Debt of Honor
+- 2290-5-12 | Saavik joins the *Enterprise-A* as an officer under Spock | Enterprise-A | Saavik, Spock | comic: Debt of Honor
+- 2290-5-19 | Valeris, on Starfleet Command's staff, comes aboard for an inspection and meets Saavik; neither warms to the other | Enterprise-A | Saavik, Valeris | —
+- 2290-5-26 | Klingon raiders test the Federation border | Klingon border | — | —
+- 2290-6-2 | The *Excelsior* puts in at Deep Space 3 for stores | Deep Space 3 | Sulu | novel: War Dragons
+- 2290-6-9 | Anjiri and Nykkus raiders attack Deep Space 3 and the *Excelsior* near the Klingon Neutral Zone; the *Enterprise-A* tows the damaged *Excelsior* to the station; Chekov, taken hostage, is rescued at Kreth | Deep Space 3; Kreth | Kirk, Sulu, Chekov | novel: War Dragons
+- 2290-6-16 | The repaired *Excelsior* resumes her survey | USS Excelsior | Sulu | novel: War Dragons
+- 2290-6-23 | The *Enterprise-A* returns to the Klingon line | Klingon Neutral Zone | Kirk | —
+- 2290-6-30 | Chang opens his Elite Command Academy | Qo'noS | Chang | game: Klingon Academy
+- 2290-7-7 | McCoy takes leave on Earth | Earth | McCoy | —
+- 2290-7-14 | The Albino, hiding beyond Klingon reach, waits on his vengeance | Klingon space | — | canon: DS9 2.19
+- 2290-7-21 | The *Excelsior* finds a nebula rich in sirillium | USS Excelsior | Sulu, Valtane | —
+- 2290-7-28 | The *Enterprise-A* carries a survey team to the old Nimbus III colony | Nimbus III | Kirk | —
+- 2290-8-4 | The Federation Council debates closing Nimbus III | Earth | — | —
+- 2290-8-11 | Klingon colonies near the Zone short of fuel | Klingon space | — | —
+- 2290-8-15 | Chekov and Uhura take leave on Earth | Earth | Chekov, Uhura | —
+- 2290-8-20 | The *Enterprise-A* ferries a Federation delegation to Nimbus III to wind down the failed colony | Nimbus III | Kirk | —
+- 2290-8-27 | The *Excelsior* charts a dark nebula | USS Excelsior | Sulu | —
+- 2290-9-3 | The *Enterprise-A* back in dock for routine maintenance | Earth Spacedock | Scott | —
+- 2290-9-10 | Chang's Elite Command Academy drills cadets in a lightning war across the Neutral Zone | Qo'noS | Chang | game: Klingon Academy
+- 2290-9-17 | The *Enterprise-A* sails for Nara | Enterprise-A | Kirk | —
+- 2290-9-24 | Federation trade envoys refused at Qo'noS | Qo'noS | — | —
+- 2290-10-1 | Lorak recovers enough to sit the Council again | Qo'noS | Lorak | game: Klingon Academy
+- 2290-10-8 | Ambassador Stonn falls ill at Nara | Nara | Stonn | comic: DC TOS vol. 2
+- 2290-10-15 | At Nara the *Enterprise-A* untangles the poisoning of Ambassador Stonn | Nara | Kirk, Spock, McCoy | comic: DC TOS vol. 2
+- 2290-10-22 | The *Excelsior* surveys gas giants on the far rim of the Beta Quadrant | USS Excelsior | Sulu | —
+- 2290-10-29 | Klingon pilgrims report the *tIq'a* stolen from Boreth | Boreth | — | comic: DC TOS vol. 2
+- 2290-11-5 | The *Enterprise-A* is sent after the stolen relic | Enterprise-A | Kirk | comic: DC TOS vol. 2
+- 2290-11-12 | The trail of the *tIq'a* leads to Zantak Prime | Zantak Prime | Kirk, Uhura | comic: DC TOS vol. 2
+- 2290-11-18 | The *tIq'a*, a relic of Kahless stolen from Boreth, is recovered at Zantak Prime and returned to the Klingons | Zantak Prime | Kirk, Uhura | comic: DC TOS vol. 2
+- 2290-11-25 | Gorkon thanks the Federation for the relic's return | Qo'noS | Gorkon | comic: DC TOS vol. 2
+- 2290-12-2 | Starfleet sends Spock to Talos IV | Starfleet Command | Spock | comic: Door in the Cage
+- 2290-12-7 | Spock's shuttle reaches Talos IV's quarantine line | Talos IV | Spock | comic: Door in the Cage
+- 2290-12-12 | Spock visits Talos IV for Starfleet and offers Pike a way home; Pike stays | Talos IV | Spock, Pike | comic: Door in the Cage
+- 2290-12-19 | Spock rejoins the *Enterprise-A* | Enterprise-A | Spock | —
+- 2290-12-26 | The *Excelsior* winters at a Beta Quadrant starbase | USS Excelsior | Sulu | —
+- 2290-12-31 | Kirk sees the year out aboard the *Enterprise-A* | Enterprise-A | Kirk | —
+
+## 2291
+- 2291-1-4 | Galaxy state: Klingon reports of failing energy output are kept secret; Lorak weakens; Chang watches the Federation; the *Excelsior* in the second year of her survey | Klingon space | Lorak, Gorkon, Chang, Sulu | —
+- 2291-1-11 | The *Enterprise-A* back on the Neutral Zone line | Klingon Neutral Zone | Kirk | —
+- 2291-1-18 | Curzon Dax urges Ra-ghoratreii toward secret Klingon talks | Paris | Curzon Dax, Ra-ghoratreii | novel: The Blood-Dimmed Tide
+- 2291-1-25 | The *Excelsior* resumes her survey | USS Excelsior | Sulu | —
+- 2291-2-1 | Morrow, retired, gathers private citizens who want peace | Earth | Morrow | novel: The Blood-Dimmed Tide
+- 2291-2-8 | Ra-ghoratreii approves the secret mission | Paris | Ra-ghoratreii | novel: The Blood-Dimmed Tide
+- 2291-2-12 | Spock leaves the *Enterprise-A* on detached duty for the secret meeting | Enterprise-A | Spock | novel: The Blood-Dimmed Tide
+- 2291-2-16 | At Curzon Dax's urging, President Ra-ghoratreii sends Spock to meet General Navok in secret; Morrow speaks for private citizens who want peace | Klingon Neutral Zone | Spock, Morrow, Curzon Dax, Ra-ghoratreii | novel: The Blood-Dimmed Tide
+- 2291-2-23 | Spock reports to Kirk that the Klingons are weaker than they admit | Enterprise-A | Spock, Kirk | novel: The Blood-Dimmed Tide
+- 2291-3-2 | The *Enterprise-A* patrols the Varba sector | Varba | Kirk | —
+- 2291-3-9 | Klingon convoys carry dilithium home under heavy guard | Klingon space | — | —
+- 2291-3-16 | The *Enterprise-A* answers a distress call from Varba II | Varba II | Kirk | comic: DC TOS vol. 2
+- 2291-3-19 | The *Enterprise-A*'s shuttle *Galileo* crashes in a Varba II swamp answering the distress call; Spock leads the survivors out | Varba II | Spock | comic: DC TOS vol. 2
+- 2291-3-26 | The *Galileo*'s crew recovered | Varba II | Kirk, Spock | comic: DC TOS vol. 2
+- 2291-4-2 | The *Excelsior* maps a nebula's gas currents | USS Excelsior | Sulu | —
+- 2291-4-9 | Klingon envoys meet Federation diplomats on a neutral world | Federation space | Curzon Dax | novel: The Blood-Dimmed Tide
+- 2291-4-16 | The *Enterprise-A* hosts cadets for a training run | Enterprise-A | Kirk, Saavik | —
+- 2291-4-19 | Valeris promoted lieutenant; she grows close to Admiral Cartwright's circle | Starfleet Command | Valeris, Cartwright | —
+- 2291-4-26 | Cartwright speaks against any détente in a closed Starfleet session | Starfleet Command | Cartwright | —
+- 2291-5-3 | The *Enterprise-A* sent to Starbase 40 | Starbase 40 | Kirk | comic: DC TOS vol. 2
+- 2291-5-8 | The *Enterprise-A* runs cloak-detection drills off Starbase 40 | Starbase 40 | Kirk, Spock | comic: DC TOS vol. 2
+- 2291-5-14 | Exercises at Starbase 40 against rumoured Romulan cloaked ships; an alien takes Spock and he is recovered | Starbase 40 | Kirk, Spock, Saavik | comic: DC TOS vol. 2
+- 2291-5-21 | The *Excelsior* reports a nebula's collapse | USS Excelsior | Sulu | —
+- 2291-5-28 | Mestiko's scientists report a weapon stolen | Mestiko | — | novel: The Blood-Dimmed Tide
+- 2291-6-4 | The *Enterprise-A* sails for Mestiko | Mestiko | Kirk | novel: The Blood-Dimmed Tide
+- 2291-6-11 | The Torye flee with the weapon toward Klingon space | Mestiko | — | novel: The Blood-Dimmed Tide
+- 2291-6-18 | The Torye steal a subspace-compression weapon from Mestiko and carry it to a Klingon mobile battle base; the *Enterprise-A* and Kang's *K'tanco* stop them; Klaa is found among young officers plotting against the Council | Mestiko | Kirk, Kang, Klaa | novel: The Blood-Dimmed Tide
+- 2291-6-25 | Klaa answers to the High Council for his part in the young officers' plot | Qo'noS | Klaa | —
+- 2291-7-2 | The *Enterprise-A* back in Federation space | Federation space | Kirk | —
+- 2291-7-9 | K'mpec enters Chang's Elite Command Academy | Qo'noS | K'mpec, Chang | game: Klingon Academy
+- 2291-7-16 | The *Excelsior* passes the halfway point of her survey | USS Excelsior | Sulu | —
+- 2291-7-23 | McCoy leads a medical team to a Federation colony plague | Federation space | McCoy | —
+- 2291-7-30 | Kirk's crew takes leave on Earth | Earth | Kirk | —
+- 2291-8-3 | Chekov takes the *Enterprise-A*'s security teams through boarding drills | Enterprise-A | Chekov | —
+- 2291-8-8 | A K't'inga and a Starfleet cruiser exchange fire at the Neutral Zone; both commanders reprimanded | Klingon Neutral Zone | — | —
+- 2291-8-15 | The *Enterprise-A* takes the cruiser's station on the Zone | Klingon Neutral Zone | Kirk | —
+- 2291-8-22 | The *Excelsior* surveys a protostar cloud | USS Excelsior | Sulu | —
+- 2291-8-29 | Cartwright and Romulan contacts begin quietly to talk | Starfleet Command | Cartwright, Nanclus | canon: film: The Undiscovered Country
+- 2291-9-5 | Klingon colonies cut power to save fuel | Klingon space | — | —
+- 2291-9-12 | Melkor, Kalnor's half-brother, meets four Great Houses in secret; Chang's student Torlek spies on him | Qo'noS | Melkor, Chang | game: Klingon Academy
+- 2291-9-19 | The *Enterprise-A* patrols the Klingon border | Klingon border | Kirk | —
+- 2291-9-26 | Spock briefs Starfleet on Klingon energy weakness | Starfleet Command | Spock | —
+- 2291-10-3 | The *Excelsior* catalogues a sirillium-rich nebula | USS Excelsior | Sulu | —
+- 2291-10-10 | Klingon raiders test the convoy corridor | Klingon Neutral Zone | — | —
+- 2291-10-16 | The *Enterprise-A* escorts convoys through the Neutral Zone corridor | Klingon Neutral Zone | Kirk | —
+- 2291-10-23 | Lorak's health fails again | Qo'noS | Lorak | game: Klingon Academy
+- 2291-10-30 | The convoys reach Federation space | Federation space | Kirk | —
+- 2291-11-6 | The *Excelsior* surveys a ringed giant's halo | USS Excelsior | Sulu | —
+- 2291-11-13 | Kirk, nearing sixty, looks toward retirement; the *Enterprise-A* crew all expect to stand down within two years | Enterprise-A | Kirk | canon: film: The Undiscovered Country
+- 2291-11-20 | Scott buys a boat for his retirement | Earth | Scott | canon: film: The Undiscovered Country
+- 2291-11-27 | Melkor gathers ships at Tal'Ihnor | Tal'Ihnor | Melkor | game: Klingon Academy
+- 2291-12-4 | Gorkon and Chang prepare for Lorak's death | Qo'noS | Gorkon, Chang | game: Klingon Academy
+- 2291-12-11 | The *Enterprise-A* in dock for the holidays | Earth Spacedock | Kirk | —
+- 2291-12-15 | Lorak lies dying; the Great Houses arm | Qo'noS | Lorak | game: Klingon Academy
+- 2291-12-19 | Lorak dies; Melkor proclaims himself Emperor; Gorkon, Lorak's heir, and Chang, who opposes both, raise their own forces: civil war | Qo'noS | Melkor, Gorkon, Chang | game: Klingon Academy
+- 2291-12-26 | Starfleet raises the border alert as the Klingon succession war begins | Klingon border | — | game: Klingon Academy
+- 2291-12-31 | Klingon ships fire on each other near the Federation border | Klingon border | — | game: Klingon Academy
+
+## 2292
+- 2292-1-5 | Galaxy state: the Klingon Empire split three ways; the cold war at its coldest in a decade; the *Excelsior* far out on survey | Federation space | Gorkon, Chang, Melkor, Sulu | game: Klingon Academy
+- 2292-1-12 | The *Enterprise-A* patrols the Klingon border as the succession war burns | Klingon border | Kirk | game: Klingon Academy
+- 2292-1-19 | Melkor's ships take Tal'Ihnor's energy works | Tal'Ihnor | Melkor | game: Klingon Academy
+- 2292-1-26 | Chang drives toward Tal'Ihnor | Tal'Ihnor | Chang | game: Klingon Academy
+- 2292-2-2 | Federation colonies on the border evacuate children | Klingon border | — | —
+- 2292-2-6 | Chang's fleet reaches Tal'Ihnor | Tal'Ihnor | Chang | game: Klingon Academy
+- 2292-2-10 | Melkor destroys the star of Tal'Ihnor rather than lose its energy works to Chang; the Empire's main power source gone, Praxis is mined beyond its limits | Tal'Ihnor | Melkor, Chang | game: Klingon Academy
+- 2292-2-17 | The Federation Council protests Tal'Ihnor | Earth | Ra-ghoratreii | —
+- 2292-2-24 | The *Excelsior* surveys a dying nebula | USS Excelsior | Sulu | —
+- 2292-3-2 | Romulan ships gather near Klingon space | Romulan Neutral Zone | — | game: Klingon Academy
+- 2292-3-9 | Melkor bargains for a Romulan fleet | Klingon space | Melkor | game: Klingon Academy
+- 2292-3-14 | Melkor brings in a Romulan fleet and ambushes Chang; Torlek and Gorkon's ships drive him off, leaving Chang in Gorkon's debt | Klingon space | Melkor, Chang, Gorkon | game: Klingon Academy
+- 2292-3-21 | The *Enterprise-A* shadows the Romulan ships at the Zone | Romulan Neutral Zone | Kirk | —
+- 2292-3-28 | Gorkon's forces push toward the First City | Qo'noS | Gorkon | game: Klingon Academy
+- 2292-4-4 | Starfleet halts convoys near the Klingon border | Klingon border | — | —
+- 2292-4-11 | Melkor's last fleet broken | Klingon space | Melkor, Gorkon | game: Klingon Academy
+- 2292-4-18 | The *Enterprise-A* in dock for repairs | Earth Spacedock | Scott | —
+- 2292-4-24 | The *Excelsior* charts a chain of nebulae beyond the Beta Quadrant line | USS Excelsior | Sulu | —
+- 2292-5-1 | Melkor captured by Gorkon's men | Qo'noS | Melkor, Gorkon | game: Klingon Academy
+- 2292-5-8 | The High Council meets to choose a chancellor | Qo'noS | Gorkon, Chang | game: Klingon Academy
+- 2292-5-14 | Chang swears to Gorkon | Qo'noS | Chang, Gorkon | game: Klingon Academy
+- 2292-5-20 | Melkor beaten; Gorkon becomes Chancellor; Chang his chief of staff; K'mpec graduates from the Academy | Qo'noS | Gorkon, Chang, K'mpec | game: Klingon Academy
+- 2292-5-27 | Gorkon's first council calls the Empire's energy crisis grave | Qo'noS | Gorkon | canon: film: The Undiscovered Country
+- 2292-6-3 | The *Enterprise-A* back on the border | Klingon border | Kirk | —
+- 2292-6-10 | The *Excelsior* surveys a Beta Quadrant protostar | USS Excelsior | Sulu | —
+- 2292-6-15 | Ra-ghoratreii re-elected President | Earth | Ra-ghoratreii | novel: Articles of the Federation
+- 2292-6-22 | Saavik prepares a cadet training cruise on the *Enterprise-A* | Earth Spacedock | Saavik | comic: A Question of Loyalty
+- 2292-6-29 | Valeris named a junior instructor on Saavik's cruise | Earth | Valeris | comic: A Question of Loyalty
+- 2292-7-3 | Saavik's training cruise leaves Spacedock | Enterprise-A | Saavik | comic: A Question of Loyalty
+- 2292-7-10 | On the cadet cruise Saavik saves the science ship *Tinian*; she and Valeris clash and Saavik asks to transfer | Enterprise-A | Saavik, Valeris, Kirk | comic: A Question of Loyalty
+- 2292-7-17 | Saavik leaves the *Enterprise-A* | Earth | Saavik | comic: A Question of Loyalty
+- 2292-7-24 | Valeris returns to Cartwright's staff | Starfleet Command | Valeris, Cartwright | —
+- 2292-7-31 | The *Excelsior* begins her final survey year | USS Excelsior | Sulu | canon: film: The Undiscovered Country
+- 2292-8-7 | A Federation trade mission sails for Qo'noS | Qo'noS | — | —
+- 2292-8-14 | The Federation trade mission to Qo'noS ends without agreement | Qo'noS | Gorkon | —
+- 2292-8-21 | Klingon mining crews press Praxis harder | Praxis | — | canon: film: The Undiscovered Country
+- 2292-8-28 | The *Enterprise-A* patrols near the Romulan Neutral Zone | Romulan Neutral Zone | Kirk | —
+- 2292-9-4 | The *Enterprise-A* assigned to patrol near Earth | Sector 001 | Kirk | comic: Bloodline
+- 2292-9-11 | The *Enterprise-A* rescues the survey ship *Feynman* and Kirk's nephew Peter | Sector 001 | Kirk, McCoy, Chekov, Peter Kirk | comic: Bloodline
+- 2292-9-18 | Peter Kirk recovers in sickbay | Enterprise-A | Peter Kirk, McCoy | comic: Bloodline
+- 2292-9-25 | Kirk takes leave with Peter | Earth | Kirk, Peter Kirk | comic: Bloodline
+- 2292-10-2 | The *Excelsior* surveys a wandering gas giant | USS Excelsior | Sulu | —
+- 2292-10-9 | Klingon dissidents on Qo'noS speak against Gorkon's caution | Qo'noS | Gorkon | —
+- 2292-10-12 | Kirk and Peter at the graves of Sam and Aurelan Kirk | Earth | Kirk, Peter Kirk | comic: Bloodline
+- 2292-10-19 | The *Enterprise-A* back on the Klingon line | Klingon Neutral Zone | Kirk | —
+- 2292-10-26 | Cartwright tells his circle the Klingons must be broken, not saved | Starfleet Command | Cartwright | canon: film: The Undiscovered Country
+- 2292-11-2 | Klingon border ships thinned for want of fuel | Klingon border | — | —
+- 2292-11-9 | Romulan agents meet Klingon officers in secret | Klingon space | Nanclus, Chang | canon: film: The Undiscovered Country
+- 2292-11-16 | The *Excelsior* turns for home on the last leg of her survey | USS Excelsior | Sulu | canon: film: The Undiscovered Country
+- 2292-11-20 | Valeris, on Cartwright's staff, joins his circle's plotting against any Klingon peace | Starfleet Command | Valeris, Cartwright | canon: film: The Undiscovered Country
+- 2292-11-27 | Starfleet sets the *Enterprise-A*'s decommissioning for the spring of 2293 | Starfleet Command | Kirk | canon: film: The Undiscovered Country
+- 2292-12-4 | Chang builds a prototype Bird-of-Prey that can fire while cloaked | Klingon space | Chang | canon: film: The Undiscovered Country
+- 2292-12-11 | The *Enterprise-A* in dock for the holidays | Earth Spacedock | Kirk | —
+- 2292-12-14 | Praxis's mining crews push its output past every safety limit to make up for Tal'Ihnor | Praxis | Gorkon | canon: film: The Undiscovered Country
+- 2292-12-21 | Kirk keeps Christmas in San Francisco | San Francisco | Kirk | —
+- 2292-12-28 | Year's end: the Empire's energy short; the *Excelsior* homeward; the *Enterprise-A* in her last months | Federation space | Gorkon, Sulu, Kirk | —

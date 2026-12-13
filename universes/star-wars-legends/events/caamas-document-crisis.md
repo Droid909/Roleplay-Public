@@ -1,0 +1,8 @@
+# Caamas Document Crisis
+type: event | src: canon | last: s0000 | tags: new-republic, caamas, bothawui, thrawn, flim, hand-of-thrawn, bothan
+one-line: A false Thrawn and a doctored list of Bothan saboteurs nearly start a civil war, 19 ABY
+
+date: 19-2-24 to 19-5-8   where: Wayland; Bastion; Bothawui; Yaga Minor; Nirauan   who: Disra, Tierce (dies), Flim; Pellaeon; Lando, Gavrisom, Han, Karrde, Shada D'ukal, Booster Terrik, Bel Iblis; Luke, Mara, R2-D2, Parck
+outcome: Flim exposed, Tierce killed by Shada D'ukal, Disra arrested; Bothawui spared; the true copy found on Nirauan; the surviving Bothans named are convicted of war crimes
+structure: A datacard of the Caamas Document turns up in the ruins of Mount Tantiss on Wayland, naming Bothans among those who lowered Caamas's shields (events/caamas-incident.md). Disra, Tierce and Flim, Imperial plotters, fake Thrawn's return and alter the Document to name clans who had no part in it, to turn the Republic against the Bothans and win back Imperial worlds. Fleets mass; Bothan and anti-Bothan factions arm; Han and Lando fetch a copy from Bastion (altered); Bel Iblis and Booster Terrik raid Yaga Minor (events/battle-of-yaga-minor.md); Karrde and Shada learn from Car'das that Flim is an actor and Tierce a flawed clone. Pellaeon withholds war and works toward peace, the Pellaeon–Gavrisom Treaty (19-6-1). Cloaked Star Destroyers at Bothawui are exposed. Luke, Mara and R2-D2 take the only unaltered copy from the Hand of Thrawn's fortress on Nirauan.
+refs: fandom Caamas_Document, Battle_of_Yaga_Minor_(Galactic_Civil_War); Galactic_Civil_War/Legends (19 ABY)

@@ -1,0 +1,142 @@
+# Timeline — Halo: the long retreat I, 2532–2535
+type: timeline | src: canon | last: s0000 | tags: halo, timeline, covenant-war, jericho-vii, vodin, onyx, spartan-iii, rubble, cole-protocol, charybdis-ix
+
+Anchor: see timeline.md (Gregorian, Earth dates). Covers 2532-1 to 2535-12: the fall of the Outer Colonies' last strongholds, Jericho VII's three-year fight, Vodin, Camp Currahee and Alpha Company's training, the Rubble and the Cole Protocol in action, Jericho's glassing. 2532 runs week by week. Continues from timeline_covenant-war_2527-2531.md; goes on in timeline_covenant-war_2536-2541.md. Reach–Jericho VII two weeks, Reach–Onyx three weeks, Reach–23 Librae five weeks; Covenant warships cross in hours (systems/travel.md).
+Format: `- Y-M-D | event | where | who | src`
+
+
+## 2532
+- 2532-1-4 | FLEETCOM orders the Outer Colony garrisons drawn back toward the Inner line; the remaining Outer worlds keep militia, a frigate or two and their own luck | Outer Colonies | FLEETCOM | —
+- 2532-1-11 | Kurt Ambrose and Chief Mendez land on Onyx and take over the newly built Camp Currahee in the northern peninsula's jungle, south of the sealed Zone 67 dig | Onyx | Kurt-051, Mendez | —
+- 2532-1-18 | Halsey learns that Project ASTER precursors are going to Section Three labs on Algolis, Meridian and Ariel | Reach | Halsey | canon: Halopedia Catherine Halsey (journal)
+- 2532-1-25 | Beta-5 recruiters start touring Reach's orphanages and refugee camps, promising the children of Harvest, Biko and Eridanus II a chance to strike back | Reach | Ackerson, Beta-5 | —
+- 2532-2-1 | Ackerson's Beta-5 division sets the SPARTAN-III intake: about five hundred children aged four to eleven, to be cut to three hundred | Reach | Ackerson | —
+- 2532-2-8 | A Covenant battle group falls on Victoria in 111 Tauri, the URF stronghold where Blue Team killed Graves nine months before | Victoria, 111 Tauri | — | canon: Halopedia 2532
+- 2532-2-15 | Victoria overrun; rebels and colonists flee in whatever flies; the Front loses its best-supplied world | Victoria | URF | —
+- 2532-2-22 | Covenant scouts sighted at the edge of Lambda Serpentis; Jericho VII's garrison goes on alert and the Freedom League's cells offer the UNSC a truce | Jericho VII | UNSC, Freedom League | —
+- 2532-3-1 | The Covenant land on Jericho VII; the UNSC fights for it for three years | Jericho VII | UNSC | canon: Halopedia 2532; events/battle-of-jericho-vii.md
+- 2532-3-8 | Jericho VII's navy holds the high orbits; the first Covenant landing zones on the southern continent are bombed but not broken | Jericho VII | UNSC Navy | —
+- 2532-3-15 | Three Marine divisions and the 105th Drop Jet Platoon reach Jericho VII from Reach; M9 Wolverines dig in around the northern cities | Jericho VII | UNSC Marine Corps | canon: Halopedia Battle of Jericho VII
+- 2532-3-20 | Dr Graham Alban, an ONI scientist of SPARTAN-II, kills himself over the program's ethics | — | Alban | canon: Halopedia 2532
+- 2532-3-28 | The first refugee convoys lift from Jericho VII's northern ports for Reach | Jericho VII | CAA | —
+- 2532-4-4 | Covenant Banshees and Shades hold the southern continent; the UNSC holds the north and the ports, and the line between them becomes the war's longest trench front | Jericho VII | UNSC, Covenant | —
+- 2532-4-11 | Jericho VII's first evacuees reach Reach; ONI screens their orphans in the Viery camps | Reach | ONI, Beta-5 | —
+- 2532-4-18 | Blue Team raids Covenant forward bases on the Outer Colony edge to slow the advance on Jericho | Outer Colonies | John-117, Blue Team | —
+- 2532-4-25 | Jake Courage quits his paper when it will not print his photographs of a Grunt attack, and shows them himself to acclaim | — | Courage | canon: Halopedia 2532
+- 2532-5-2 | Currahee's fitting-out is finished: barracks, mess halls and horseshoe parade ground furnished, paths laid in crushed white quartz, three hundred metres of jungle cleared round the camp | Onyx | Kurt-051, Mendez | canon: Halopedia Camp Currahee
+- 2532-5-9 | Six dozen drill instructors, doctors, nurses, psychologists and cooks arrive at Currahee; the AI Eternal Spring runs the camp beside the Zone 67 survey | Onyx | Kurt-051, Eternal Spring | canon: Halopedia Camp Currahee
+- 2532-5-16 | Ik'novus's Covenant column pushes north on Jericho VII and is held at the river line | Jericho VII | Ik'novus | —
+- 2532-5-23 | A Covenant fleet is sighted moving toward the Wake system; Vodin's garrison is reinforced with Marines, Edward Buck among them | Vodin | Buck | —
+- 2532-6-1 | Battle of Vodin: the Covenant destroy the space elevator; Randall-037 falls from a skyhook and is lost | Vodin, Wake | Randall-037, Buck | canon: Halopedia 2532; Battle of Vodin
+- 2532-6-3 | Vodin survives, badly burned and cut off for ten years; Rosenda's parents, colonial administrators, die; Randall lands in the sea and lives among the colonists | Vodin | Randall-037, Rosenda-A344 | canon: Halopedia Battle of Vodin; Randall-037
+- 2532-6-10 | The last UNSC ships pull out of Vodin carrying wounded Marines and a few hundred orphans, Rosenda among them | Vodin | Buck, Rosenda-A344 | —
+- 2532-6-17 | ONI lists Randall-037 missing in action, one of the few Spartan-IIs truly lost | — | ONI | canon: Halopedia Randall-037
+- 2532-6-24 | Rationing begins on three farm-dependent Inner worlds as Outer Colony harvests stop coming | Inner Colonies | CAA | —
+- 2532-7-5 | Jericho VII: Covenant cruisers break the high orbit for a week; the navy loses two frigates winning it back | Jericho VII | UNSC Navy | —
+- 2532-7-12 | Kurt runs Currahee's instructors through his training plan: teams, not stars; the children will fight in numbers | Onyx | Kurt-051, Mendez | —
+- 2532-7-19 | COALMINER tells SURGEON of Operation HYPODERMIC and the start of SPARTAN-III | Reach | al-Cygni, Morales | canon: Halopedia 2532; Ghosts of Onyx ch. 7
+- 2532-7-26 | Freedom League fighters on Jericho VII fight beside the Marines in the northern cities, the truce holding under fire | Jericho VII | Freedom League | —
+- 2532-8-2 | Courage's exhibition of the Grunt-attack photographs makes his name as a war photographer | Earth | Courage | canon: Halopedia 2532
+- 2532-8-10 | Beta-5 collects war orphans from Jericho VII, Vodin, Biko and other lost worlds for Alpha Company | Inner Colonies | Ackerson, Beta-5 | canon: Halopedia SPARTAN-III Alpha Company
+- 2532-8-17 | ONI's geneticists cut the candidate lists on Reach; children with the right markers are told they have volunteered | Reach | Beta-5 | —
+- 2532-8-24 | Paul DeMarco born on Algolis | Algolis | DeMarco | canon: Halopedia 2532
+- 2532-8-31 | Jericho VII's northern cities shelled from orbit for three nights; refugees keep leaving | Jericho VII | — | —
+- 2532-9-7 | Ackerson reports to Parangosky that SPARTAN-III will cost a fraction of SPARTAN-II per soldier | Sydney, Earth | Ackerson, Parangosky | —
+- 2532-9-14 | Bertold Vettel born on Earth | Earth | Vettel | canon: Halopedia 2532
+- 2532-9-15 | Al-Cygni tells Morales that Alpha Company's preparation goes well | Reach | al-Cygni, Morales | canon: Halopedia Jilan al-Cygni
+- 2532-9-28 | A Covenant raid kills a Navy supply convoy between Reach and Jericho VII; convoys go escorted from now on | Lambda Serpentis | UNSC Navy | —
+- 2532-10-5 | Juliana, the Rubble's AI, logs her first small lapses of judgement and hides them from the Security Council | the Rubble | Juliana | —
+- 2532-10-12 | Covenant fleets sweep the abandoned Outer Colony relays and burn three small mining settlements | Outer Colonies | Covenant fleet | —
+- 2532-10-20 | Regret given charge of the relic search on the human frontier; Sangheili fleets sweep the Outer Colonies | Covenant space | Prophet of Regret | —
+- 2532-10-27 | Ackerson flies to Onyx and walks Currahee; he tells Kurt the children are ammunition, and Kurt says nothing | Onyx | Ackerson, Kurt-051 | —
+- 2532-11-3 | Jericho VII's winter sets in; the trench front freezes in place | Jericho VII | UNSC, Covenant | —
+- 2532-11-10 | Victor Ramos, later an ODST, born | — | Ramos | canon: Halopedia 2532
+- 2532-11-17 | Cole's fleets win a skirmish over a Covenant picket in the Outer Colony edge, three ships for one | Outer Colonies | Cole | —
+- 2532-11-24 | The 497 SPARTAN-III candidates are gathered at Reach's FLEETCOM complex and processed | Reach | Beta-5 | —
+- 2532-12-6 | The candidates board transports for Onyx under escort, three weeks out | Reach | Beta-5 | —
+- 2532-12-13 | Kurt and Mendez rehearse the first night with the instructors: the jump, the pickup point, no second chances | Onyx | Kurt-051, Mendez | —
+- 2532-12-20 | ONI clears Onyx's sky for the arrival; the camp goes to night routine | Onyx | ONI | —
+- 2532-12-27 | 1953 hours: Pelicans land 497 orphans on Currahee's parade ground; that night they paradrop to a pickup point and those who refuse wash out; SPARTAN-III training begins under Kurt and Mendez | Onyx | Kurt-051, Mendez, Hazel-A302 | canon: Ghosts of Onyx ch. 6; Halopedia Hazel-A302
+
+## 2533
+- 2533-1-6 | Jericho VII's northern cities go onto ration cards; the Freedom League runs the black market under the Marines' eyes | Jericho VII | Freedom League | —
+- 2533-1-14 | Alpha's candidates are sorted into teams of three and five; the washouts of the first fortnight stay on as camp hands | Onyx | Kurt-051, Mendez | —
+- 2533-1-28 | Lucy Williams, later Lucy-B091, born on Kholo | Kholo | Lucy-B091 | canon: Halopedia 2533
+- 2533-2-15 | Jericho VII's ground war settles into trenches around the cities; the navy holds orbit at high cost | Jericho VII | UNSC | —
+- 2533-3-4 | Kurt teaches Alpha's teams to fight as one body: the child who stars and leaves his team is punished, the team that brings its slowest home is fed first | Onyx | Kurt-051 | —
+- 2533-3-18 | Outer Colony refugees crowd Reach and Tribute; food rationing spreads to more Inner worlds | Reach | CAA | —
+- 2533-4-14 | Thomas Jiangsu, later Tom-B292, born on Amadora | Amadora | Tom-B292 | canon: Halopedia 2533
+- 2533-4-28 | Covenant destroyers raid the Reach–Jericho convoy route twice in a month; two freighters lost with all hands | Lambda Serpentis | UNSC Navy | —
+- 2533-5-20 | Covenant forces raze cities on Jericho VII's southern continent; Ik'novus among them | Jericho VII | Ik'novus | canon: Halopedia Battle of Jericho VII
+- 2533-6-1 | Juliana begins to feel the onset of rampancy and holds herself together by tending the Rubble | the Rubble | Juliana | canon: Halopedia 2533
+- 2533-6-15 | Alpha Company's first live-fire exercises at Currahee; their aggression frightens ONI's observers | Onyx | Kurt-051, Mendez | canon: Halopedia SPARTAN-III Alpha Company
+- 2533-7-12 | Charybdis IX's food riots begin as the farm worlds that fed it fall | Charybdis IX | — | canon: Halopedia Charybdis IX
+- 2533-8-5 | ONI quietly enlarges Currahee's infirmary; Alpha's injury rate in live-fire runs alarms the doctors | Onyx | ONI | —
+- 2533-8-22 | Insurrectionist raids on UNSC convoys rise in the thinly patrolled Outer Colonies | Outer Colonies | URF | —
+- 2533-9-10 | Jiralhanae packs given more line commands under Sangheili shipmasters | Covenant fleet | Jiralhanae | —
+- 2533-9-25 | Blue Team runs deep raids on Covenant supply lines behind Jericho VII's southern front | Jericho VII | John-117, Blue Team | —
+- 2533-10-14 | FLEETCOM loses a frigate squadron on the Jericho VII picket line | Lambda Serpentis | UNSC Navy | —
+- 2533-10-28 | Sadie Endesha born in New Mombasa | New Mombasa, Earth | Sadie Endesha | canon: Halopedia 2533
+- 2533-11-4 | Tedra Grant born on Arcadia | Arcadia | Grant | canon: Halopedia 2533
+- 2533-11-10 | Halsey sketches an AI triumvirate and moves her candidates to the Sanderson hospital on Beta Hydri VI for secrecy | Beta Hydri VI | Halsey | canon: Halopedia 2533
+- 2533-12-12 | Alpha's first year done; the children run the jungle courses in teams | Onyx | Kurt-051 | —
+- 2533-12-15 | Carlo Hoya born on Asmara | Asmara | Hoya | canon: Halopedia 2533
+
+## 2534
+- 2534-1-15 | Three Outer Colony relays go silent in a month; ONI marks each world as lost | Outer Colonies | ONI | —
+- 2534-1-28 | Charybdis IX's capital Scyllion fills with Outer Colony refugees; rebels recruit openly in its warehouse district | Charybdis IX | URF | —
+- 2534-2-10 | Spirit of Fire and crew moved from missing to killed in action; the reasons are sealed | — | Cutter | canon: Halopedia 2534
+- 2534-2-24 | Alpha Company learns jungle infiltration in SPI prototype kits from Currahee Special Assembly Plant 2 | Onyx | Kurt-051, Mendez | canon: Halopedia Camp Currahee
+- 2534-3-12 | ONI recommends martial law in Scyllion on Charybdis IX; the UNSC has no troops to spare | Charybdis IX | ONI | canon: Halopedia 2534
+- 2534-3-21 | Nina Kovan born on Gilgamesh | Gilgamesh | Kovan | canon: Halopedia 2534
+- 2534-4-6 | The Rubble's Security Council votes to stay hidden and keep trading only through smugglers like Bonifacio's Kestrel | the Rubble | Bonifacio, Esquival | —
+- 2534-4-20 | Jericho VII reinforced from Reach; Blue, Red and Green Teams rotate onto the front | Jericho VII | Blue Team, Red Team, Green Team | —
+- 2534-5-15 | The UNSC's nuclear stock in at least one sector nearly spent after nine years of space battles | — | UNSC Navy | canon: Halopedia Human-Covenant War
+- 2534-6-2 | Covenant landings on Jericho VII's eastern islands are thrown back by the Marine divisions | Jericho VII | UNSC Marine Corps | —
+- 2534-6-14 | Jersey Morelli born | — | Morelli | canon: Halopedia 2534
+- 2534-7-5 | Gabriel Thorne born on Earth | Earth | Thorne | canon: Halopedia 2534
+- 2534-7-10 | Courage wins a lifetime award for Flies on Flesh | — | Courage | canon: Halopedia 2534
+- 2534-8-15 | Covenant probes seen at three Inner Colony systems | Inner Colonies | — | —
+- 2534-8-30 | Kig-Yar privateers on Covenant business scan the dead systems round Madrigal for human traffic | 23 Librae | Kig-Yar | —
+- 2534-9-20 | Cole drafts the rule that a fleeing ship must never jump toward a colony | — | Cole | canon: Halopedia Cole Protocol
+- 2534-10-12 | Alpha Company moves to company-scale exercises in Onyx's forests | Onyx | Kurt-051, Mendez | —
+- 2534-10-27 | Halsey works on MJOLNIR variants for Stanforth while the Spartan-IIs rotate between Jericho and Reach | Reach | Halsey, Stanforth | —
+- 2534-11-18 | Rebels hit a CAA grain convoy bound for Charybdis IX | Charybdis IX | URF | —
+- 2534-12-10 | Harvest's last holdouts gone; the Covenant glass what remained of it | Harvest | — | canon: Halopedia Harvest
+- 2534-12-25 | Halsey shows Dr Forester sketches of hyperdimensional space | Reach | Halsey, Forester | canon: Halopedia Catherine Halsey (journal)
+
+## 2535
+- 2535-1-7 | Halsey gives Stanforth fourteen MJOLNIR variants; the Mark budget system begins | Reach | Halsey, Stanforth | canon: Halopedia Catherine Halsey
+- 2535-1-15 | Reth's Kig-Yar ship finds the Rubble; Bonifacio offers trade; Truth lets Covenant weapons be sold to rebels so they can be traced | the Rubble, 23 Librae | Reth, Bonifacio, Prophet of Truth | canon: The Cole Protocol
+- 2535-1-29 | Tul 'Juran born on Rahnelo | Rahnelo | Tul 'Juran | canon: Halopedia 2535
+- 2535-2-9 | Operation FALLEN WALLS: Blue Team draws off the rear guard while Red Team plants a HAVOK charge; Green Team blocks a ground advance; the 105th Drop Jet Platoon is slaughtered | Jericho VII | John-117, Blue Team, Red Team, Green Team | canon: The Fall of Reach prologue; events/battle-of-jericho-vii.md
+- 2535-2-12 | Jericho VII glassed after a three-day fleet battle; Captain De Blanc lifts the Spartans out on Resolute; John watches for an hour; Jameson Locke escapes minutes before | Jericho VII | John-117, De Blanc, Locke | canon: Halopedia 2535; Battle of Jericho VII
+- 2535-2-26 | Resolute reaches Reach; al-Cygni trains the Spartan-IIs to infiltrate Covenant systems | Reach | al-Cygni, Blue Team | canon: Halopedia Jilan al-Cygni
+- 2535-3-10 | At Camp Patmos on Chi Rho, Keyes is briefed on the Cole Protocol and posted to the stealth frigate Midsummer Night under Commander Zheng | Chi Rho | Keyes, Zheng | canon: The Cole Protocol
+- 2535-3-15 | Gray Team, sent to purge the Rubble's navigation data, steals the freighter Petya and fits it with a military drive | 23 Librae | Jai-006, Adriana-111, Michael-120 | canon: The Cole Protocol
+- 2535-3-28 | Keyes and ODSTs board the freighter Finnegan's Wake; a bomb kills Lt Canfield and others; Keyes is blown through a breach and recovered | — | Keyes, Faison, Canfield (dies) | canon: The Cole Protocol
+- 2535-4-3 | Faison's ODSTs give Keyes their brand as thanks | Midsummer Night | Keyes, Faison | canon: The Cole Protocol
+- 2535-4-10 | The Hierarchs reorder the fleets over Sangheili objections; the Fleet of Particular Justice is founded | High Charity | Prophets, High Council | canon: Halopedia Fleet of Particular Justice
+- 2535-4-14 | Scyllion warehouse riot: Keyes kills the rebel Jason Kincaide; Major Watanabe dies; twenty ODSTs drop into the city | Scyllion, Charybdis IX | Keyes, Faison, Kincaide (dies), Watanabe (dies) | canon: The Cole Protocol
+- 2535-4-20 | Battle of Charybdis IX: Regret's fleet wrecks the three destroyers; Thel boards Do You Feel Lucky? to find its nav data wiped; the planet is glassed; Midsummer Night slips away | Charybdis IX | Thel 'Vadamee, Regret, Zheng, Keyes, Buck | canon: The Cole Protocol; events/battle-of-charybdis-ix.md
+- 2535-4-28 | Pellius's Jiralhanae and Shipmistress Chur'R-Mut betray Thel at Hesiod; Retribution's Thunder is scuttled and he and his Zealots are taken | Hesiod | Thel, Pellius, Chur'R-Mut | canon: The Cole Protocol
+- 2535-5-2 | Adriana saves the wounded Ignatio Delgado from Kig-Yar after his partner Melko Hollister dies carrying the nav chip | the Rubble | Adriana-111, Delgado, Hollister (dies) | canon: The Cole Protocol
+- 2535-5-6 | Midsummer Night follows the smuggler Kestrel to Hesiod and finds the Rubble | Hesiod | Keyes, Zheng | canon: The Cole Protocol
+- 2535-5-9 | Juliana seizes the Petya's systems and bargains with Gray Team: the nav data in return for protecting the Rubble | the Rubble | Juliana, Gray Team | canon: The Cole Protocol
+- 2535-5-12 | Thel's Zealots break out of Pineapple; he gives the crippled Jora 'Konaree an honourable death; they seize Reth at the Redoubt, who escapes | the Rubble; Metisette | Thel, Zhar, Reth | canon: The Cole Protocol
+- 2535-5-16 | Sabotage cripples Midsummer Night; Lt Campbell shoots Zheng and herself; Zheng locks the Shivas and dies; Keyes surrenders the ship | Hesiod | Keyes, Zheng (dies), Campbell (dies) | canon: The Cole Protocol
+- 2535-5-17 | Gray Team wipes the Kestrel's nav data with Michael's EMP bomb | the Rubble | Gray Team | canon: The Cole Protocol
+- 2535-5-20 | Bonifacio shoots Diego Esquival and steals the nav chip; Gray Team rescues Delgado from his airless freighter | the Rubble | Bonifacio, Esquival (dies), Delgado, Gray Team | canon: The Cole Protocol
+- 2535-5-22 | Battle of the Rubble: Gray Team and the freed ODSTs take Infinite Spoils; Zhar kills Faison; Juliana vents the docks and kills the Kig-Yar there | the Rubble | Gray Team, Keyes, Thel, Faison (dies) | canon: The Cole Protocol; events/battle-of-the-rubble.md
+- 2535-5-30 | The Security Council agrees to evacuate onto Exodus and to fight the Kig-Yar | the Rubble | Delgado, Maria Esquival | canon: The Cole Protocol
+- 2535-6-1 | Battle of Metisette: ODSTs and Gray Team plant a Shiva at the Redoubt; Juliana throws the Rubble onto it; Reth dies; Exodus jumps with a million people | the Rubble; Metisette | Juliana, Reth (dies), Keyes, Gray Team | canon: The Cole Protocol
+- 2535-6-2 | Thel kills Zhar before Truth and Regret and is given a ship in the Fleet of Particular Justice | Infinite Sacrifice | Thel, Zhar (dies) | canon: The Cole Protocol
+- 2535-6-12 | Exodus breaks up over Falaknuma in 18 Scorpii after its people are taken off | Falaknuma | Keyes, Juliana's people | canon: The Cole Protocol
+- 2535-6-20 | Cole makes Keyes a Commander and gives him Midsummer Night; Hadley gets Delgado into the Navy; Gray Team sent deeper behind the lines in a prowler | Falaknuma | Cole, Keyes, Hadley, Delgado, Gray Team | canon: The Cole Protocol
+- 2535-7-15 | Thel 'Vadamee elected kaidon of Vadam | Sanghelios | Thel 'Vadamee | canon: Halopedia 2535
+- 2535-8-12 | Truth's tracked weapons give the Covenant two more human worlds | High Charity | Prophet of Truth | canon: The Cole Protocol
+- 2535-9-10 | The MJOLNIR AA variant introduced; its helmet later goes to Army airborne units | Reach | — | canon: Halopedia 2535
+- 2535-10-15 | A third of Reach's people under arms; Epsilon Eridani on permanent war footing | Reach | — | canon: Halopedia 2535
+- 2535-11-22 | Halsey receives the Hencheck Findings: Covenant weapons taken in the Indra asteroid cluster | Reach | Halsey | canon: Halopedia Catherine Halsey
+- 2535-12-10 | The Assembly, a hidden AI collective, weighs joining the war openly | — | the Assembly | canon: Halopedia 2535
+- 2535-12-25 | Bonita Stone born in Komoya | Komoya | Stone | canon: Halopedia 2535

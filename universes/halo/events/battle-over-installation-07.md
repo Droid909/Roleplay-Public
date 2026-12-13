@@ -1,0 +1,8 @@
+# Battle over Installation 07
+type: event | src: canon | last: s0000 | tags: installation-07, zeta-halo, infinity, banished, cortana, the-weapon, john-117, atriox, 2559
+one-line: The Infinity is ambushed at Zeta Halo; Atriox beats the Master Chief; Cortana destroys herself and scatters the ring
+
+date: 2559-12-12 to 2559-12-13 (canon: Halo Infinite)   where: Installation 07 (Ephsu system, then translocated to uncharted space): the Infinity's hangars, the Silent Auditorium, the Gorespike field   who: Captain Thomas Lasky, Commander Sarah Palmer, John-117, Dr. Halsey's Weapon, Fireteam Taurus (Hudson Griffin), Fireteams Shadow (Nina Kovan, Bonita Stone), Intrepid (Tomas Horvath), Windfall; TJ Murphy, Fernando Esparza; Atriox, Escharum, four dreadnoughts; Cortana
+outcome: The Infinity, at 39% crew, falls in four minutes and crash-lands cloaked; survivors scatter over the ring; John-117 is thrown into space; the Weapon locks Cortana down and every Guardian stops; Cortana kills herself, scars Atriox and fractures and moves the ring; Atriox is thought dead; Escharum takes command; the Mortal Reverie becomes the UNSC rally point (12-15).
+structure: Banished dreadnoughts arrive first and fortify. 12-12 ambush on arrival; boarders; engines down; the Weapon deployed; Lasky's lifeboat; Atriox's duel; Griffin's evacuation order; Gorespike fire on escape craft; Taurus lands to kill the cannons. 12-13 Atriox's terms to Cortana; the Auditorium blast and translocation; ring begins to self-repair (12-28).
+refs: Halo Infinite (prologue, audio logs); The Rubicon Protocol; Halo: Still Midnight; Halopedia Battle_over_Installation_07

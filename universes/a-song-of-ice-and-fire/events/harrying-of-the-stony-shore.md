@@ -1,0 +1,9 @@
+# The harrying of the Stony Shore
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, raid, north, stony-shore, ironborn, theon-greyjoy, aeron-greyjoy, dagmer-cleftjaw, benfred-tallhart
+one-line: Theon Greyjoy's eight ships raid the Stony Shore; Benfred Tallhart's Wild Hares ride into his ambush and Benfred is drowned by the Damphair
+
+date: 302-4-16 to 302-4-21 (canon: ACOK Theon III)   where: the Stony Shore, the North's western coast south of Deepwood Motte   who: Theon Greyjoy with eight longships; Aeron Damphair; Dagmer Cleftjaw; Benfred Tallhart and his Wild Hares; the fisherfolk of the coast
+outcome: Fishing villages are burned; Benfred and his Wild Hares die. The raid draws the North's eyes west, and from the Stony Shore Theon plans his stroke at Winterfell (302-5-11) and Dagmer his feint at Torrhen's Square (see raid-on-torrhens-square.md) (canon: ACOK Theon III, IV).
+structure: At Pyke on 302-2-12 Balon laid out his war: Asha to Deepwood Motte, Victarion with the Iron Fleet to Moat Cailin, and Theon, whom he did not trust, with eight ships to harry the Stony Shore. The fleets sailed on 302-4-8, Theon's with his uncle Aeron the Damphair praying at the prow (canon: ACOK Theon III).
+On 302-4-16 Theon's men landed and burned a fishing village. On 302-4-20 Benfred Tallhart, heir of Torrhen's Square, rode down on them with his young Wild Hares without scouts, and rode into Theon's ambush; the Wild Hares were cut down, and Benfred, taken alive, was drowned by Aeron for the Drowned God (canon: ACOK Theon III). On 302-4-21 Theon shot a drunken oarsman, Todric, in a quarrel over loot, and the man had to be finished. Dagmer began to look inland at Torrhen's Square, held for Ser Helman Tallhart by a small garrison while its lord was south with Robb.
+refs: canon: ACOK Theon III, IV; GoT 2.05

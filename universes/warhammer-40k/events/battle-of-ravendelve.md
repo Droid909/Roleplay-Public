@@ -1,0 +1,13 @@
+# Battle of Ravendelve
+type: event | src: canon | last: s0000 | tags: ravendelve, kiavahr, deliverance, raven-guard, corvus-corax, raptors, gene-seed, alpha-legion, omegon, order-of-the-dragon, vincente-sixx, navar-hef, 30007
+one-line: the Alpha Legion and Kiavahr's guild rebels strike the Raven Guard's gene-work at Ravendelve; Omegon steals the gene-craft, and the mutated Raptors save the gene-vault
+
+date: 30007-6-4 to 30007-6-8 (canon: Deliverance Lost)   where: Ravendelve, the Raven Guard's walled training fortress in Kiavahr's rad-wastes, its deep cages and gene-vault; Kiavahr's cities   who: Corvus Corax, Branne Nev, Agapito Nev, Chief Apothecary Vincente Sixx, Magos Nexin Orlandriaz, the Raptors under Navar Hef; Omegon and Alpha Legion infiltrators, one wearing Commander Solaro's face; Kiavahr's guilds and the Order of the Dragon's Imperator Titan Magnus Casei and Warhounds; Legio Vindictus and loyal Skitarii
+outcome: The gene-vault held; Sixx dead; Omegon gone with the Raptor gene-craft; the infiltrators dead; the guild rebels driven across Kiavahr. Corax gives up the accelerated gene-craft and takes the changed Raptors into the Legion's line.
+structure: From the Emperor's sealed vaults beneath the Himalazian peaks Corax had carried out Primarch gene-stock (30007-1-6). At Ravendelve Sixx and Orlandriaz unpicked it: five hundred Raptors were made sound (5-3) and blooded at Cruciax (5-12). But the next cadre of two thousand, Navar Hef among them, received gene-seed an Alpha Legion infiltrator had fouled with daemon-blood (5-20); in the field they fell writhing and rose with claws, fangs and blackened hide (5-29), and were caged in the lowest levels.
+- 30007-6-4: the Magnus Casei shells Ravendelve; four Warhounds escort a guild column against the curtain wall; a Thunderhawk in Raven Guard colours turns its guns on the gatehouse and lets the infiltrators in.
+- 30007-6-5: the infiltrator wearing Solaro's face runs Sixx through; the dying Apothecary frees the caged Raptors with his own key, and they retake the gene-vault from the demolition teams.
+- 30007-6-6: Omegon escapes with the gene-craft; Agapito corners the last infiltrators, who die fighting or by their own hand. Corax has the whole Legion gene-tested and leaves Ravendelve to the Custodians and the Raptors.
+- 30007-6-8: Legio Vindictus and loyal Skitarii join the Raven Guard in driving the rebels from Ravendelve's approaches and across Kiavahr's cities.
+After: Hef is made sergeant of a squad of changed Raptors (6-16). The Alpha Legion hands Horus a false copy of the gene-craft and keeps the true one (30007-9-15).
+refs: Deliverance Lost; places/deliverance.md; people/corvus-corax.md; factions/raven-guard.md

@@ -1,0 +1,11 @@
+# The sack of Astapor
+type: event | src: canon | last: s0000 | tags: event, astapor, slavers-bay, yunkai, cleon-the-butcher, windblown, quentyn-martell, bloody-flux, pale-mare, unsullied
+one-line: Cleon the Butcher dies before Yunkai, the Yunkish host besieges and sacks Astapor, and its survivors carry the bloody flux north to Meereen
+
+date: 304-2-10 to 304-4-6   where: Astapor, the Red City; the road north to Meereen   who: Cleon the Butcher, King of Astapor, and his successors; Yurkhaz zo Yunzak and the Yunkish host; the Windblown under the Tattered Prince, with Quentyn Martell, Gerris Drinkwater and Archibald Yronwood; Daenerys
+outcome: Astapor falls 304-3-19 and its people are killed or driven out; the starving survivors bring the bloody flux, the pale mare, to Meereen's walls; the Yunkish host turns north against Daenerys (ADWD Daenerys IV, V; ADWD The Windblown).
+structure: After Daenerys left Astapor (302) the council she named was overthrown by Cleon, a butcher who made himself king and trained new Unsullied. On 304-2-10 he marched out against Yunkai. On 304-2-18 he was beaten and killed before Yunkai's walls; his men fell back into Astapor, his successors held the walls, and the Yunkish host followed and laid siege to the Red City (ADWD Daenerys III, IV).
+In Volantis the Windblown took on swords for Yunkai's war, among them three Dornishmen calling themselves Frog, Drink and Greenguts: Quentyn Martell and his companions. They sailed 304-3-3 and landed near Astapor 304-3-16 to join the siege (ADWD The Windblown).
+On 304-3-19 Astapor's gates were opened. The Yunkai and their sellswords took the city, killed Cleon's successors and drove out the sick and starving; the Dornishmen rode in the sack and saw the dead heaped in the plazas (ADWD The Windblown).
+aftermath: Word reached Meereen 304-3-22; Daenerys's captains begged her to march, and she would not leave the city to the Harpy. From 304-4-2 thousands of Astapori reached Meereen's walls, many sick with the flux, and she shut the gates against them; on 304-4-6 she rode out to their camp, burned the dead and sent what food and healers she could. The Yunkish host marched north 304-4-18 and laid siege to Meereen 304-5-6, and the flux went into its own lines.
+refs: ADWD Daenerys III, IV, V; ADWD The Windblown

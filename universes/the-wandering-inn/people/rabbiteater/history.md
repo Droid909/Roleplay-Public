@@ -1,0 +1,11 @@
+# Rabbiteater — history
+type: dossier | src: canon | last: s0000 | tags: goblin, redfang, high passes, garen redfang, history
+one-line: Rabbiteater's life in the Redfang tribe before Garen sent him south in 5620-14
+
+Rabbiteater is born into Garen Redfang's tribe, the Redfangs, who ride Carn Wolves and hold the mouth of the High Passes north of Liscor, raiding caravans but not attacking other peoples unprovoked (5.14, 5.50 G; wiki). As a small Goblin he feeds himself by hunting rabbits in the grass, learning to run them down and to move unseen; the name comes from this, and the skill makes him the stealthiest and fastest runner of his band, with the sharpest ears (5.14, 5.15).
+
+He trains as a tracker and is as near to a [Scout] as the Redfangs' young warriors have, but he fights better than he scouts, and Garen promotes him to warrior (5.15). He takes the [Warrior] class and earns [Dangersense] (5.14). Like every Redfang warrior he lives by Garen's code (no warrior forces himself on anyone; Humans are killed or left alone) and by Garen's drills, learned from the Halfseekers when Garen was an adventurer: hard sparring with sheathed blades and blunt arrows, sprints and pushups before dawn (3.19 T, 5.07). Hunting expeditions in the High Passes teach him and his band to move spaced out, each covering a direction, following each other's tracks exactly (5.15).
+
+By 5620-13 he is one of the Redfang elite: all over Level 10 in a combat class, armoured, together with their Hob a match for an unprepared Silver-rank team (3.17 T). On 5620-13-2 Rags beats Garen in the Shield Spider pits, and the Redfangs come under her as Chieftain; Rabbiteater and the others judge her the better Chieftain and believe Garen threw the fight (2.36 G, 3.17 T). The tribes then move north toward Invrisil.
+
+Without Rags's knowledge, Garen picks thirteen male warriors under the Hob Grunter, Rabbiteater among them, and on 5620-14-10 Carn Wolves drop them north of Liscor near where Erin Solstice was last seen, with orders to kill a Human female [Innkeeper] whose name they are not told (3.17 T; 5.58). The band: Grunter, Headscratcher, Badarrow, Numbtongue, Shorthilt, Bugear, Rocksoup, Leftstep, Orangepoo, Bitefly, Patchhelm, Justrust and Rabbiteater (3.18 T, 3.20 T). The story from there is in 5620-14_5620-16.md.

@@ -1,0 +1,13 @@
+# Tiqr — portrait
+type: dossier | src: canon | last: s0000 | tags: chandrar, empire, savanna, beasts, oliphant, nsiia, elephants, garuda, portrait
+one-line: what Tiqr is like: the savanna, its beasts and riders, Oliphant, and the land in war
+
+Tiqr is grass country. The savanna runs out under a hot sky between scattered oases, and the land feeds itself well; there is game, there are herds, and there is water at the waterholes where everything gathers. It is a Human empire with many Garuda among its people, but the first thing any visitor notices is the animals. Soldiers ride zebras in cloth armour; hyenas and lions walk beside the infantry as comrades rather than tools; Grand Elephants, armoured and with ornamented tusks, carry riders in booths and form the heavy core of its armies. The empress travels on one, and greets old friends by embracing them from its back (6.15 K, 6.52 K).
+
+Oliphant, the capital, is built for that partnership. It sprawls in sandstone along one of the region's few rivers, wide rather than tall, and where other cities have stairs it has ramps, so that an elephant can climb to the palace as easily as a courtier. It has few walls. Its throne room is an open ivory hall that beasts may walk into beside their riders, and the empire's business, even a declaration of war, is shouted from the palace ramp (6.52 K, 6.53 K).
+
+The people are loud, proud and loyal. [Beastmasters] stand high; [Druids] of the wild circles are friends of the crown, and their Wildkeeper speaks plainly to the empress. Nsiia herself sets the tone: laughing, bright with feathers and cloth, smelling of the open land, unafraid to say what she thinks in front of kings. Visitors from Illivere or Nerrhavia think Tiqr the poorest of the great southern powers, yet a rich one, and few of them underestimate its elephants twice (6.15 K, 6.52 K).
+
+In war the whole country fights. Mages burn String-soldiers out of the grass; hyena packs and soldiers raid camps together at night under the Laughing Brigade's spell, so that the enemy's sentries laugh until their ears bleed; quail, horses, termites and even pet parrots turn on invaders when the empress calls the wild to riot. It is a land where, as its old king told Flos Reimarch, the children, the animals and the very stones resist. When it can no longer hold, it empties: its young, its herds and its druids walk west to the steppes, and its people go with its army rather than stay to be taken (6.52 K, 6.53 K, 6.54 K).
+
+After 5621-4-15 Oliphant is an occupied city. Nerrhavian Hemp-caste soldiers loot the houses of returning citizens, many are taken as slaves, and the rest are second-class subjects of Nerrhavia's Fallen, while Tiqr's army waits in the Kilalle Steppes (6.54 K).

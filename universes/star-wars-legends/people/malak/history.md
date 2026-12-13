@@ -1,0 +1,36 @@
+# Malak — history
+type: dossier | src: canon | last: s0000 | tags: old-republic, kotor, jedi, sith, revanchists, mandalorian-wars, jedi-civil-war, history
+one-line: Alek's life, dated: the crusade, Flashpoint, the Mandalorian Wars, Darth Malak and the Star Forge
+
+In early 3964 Alek is a big, laughing Knight at Revan's side, scouting a war the Council will not fight. Eight years later he is Dark Lord of the Sith, the man who burned Taris, and he dies on a station built to make him unbeatable.
+
+- -3964-2-3 — beside Revan when the Council refuses war at the Dantooine Enclave (canon: Revan)
+- -3964-2-9 — at the Taris Jedi Tower with the crusader's band, asking its Padawans to come (canon: KotOR comics 0)
+- -3964-2-10 — giving his name only as Squint, hauls Zayne Carrick up from a ledge and tells him he will count for more than he thinks (canon: KotOR comics 0)
+- -3964-3-2 — taken in the Mandalorian ambush on Suurja and shipped to Demagol at Flashpoint Station (canon: Mandalorian Wars)
+- -3964-5-25 — offers himself to Demagol in Jarael's place, and tells her mind to mind that the Mandalorians have not found everything a Jedi can do (canon: KotOR comics 8)
+- -3964-6-6 — freed when Zayne and Rohlan Dyre break Flashpoint; owes Zayne a life (canon: KotOR comics 10)
+- -3964-6-20 — rejoins the crusader, now famous as the Revanchist (canon: Revan)
+- -3964-10-13 — at Omonoth for the absent Revanchist, a guest of Arkoh Adasca (canon: KotOR comics 19)
+- -3964-11-14 — on Cathar with Revan and Ferroh at the mass graves (canon: Revan)
+- -3963-2-7 — aboard the *Moomo Williwaw*, loses a sparring bout to Jarael and courts her (canon: KotOR comics 23)
+- -3963-3-19 — with Shel Jelavan lifts Zayne and Gryph off Jebble's citadel (canon: KotOR comics 28)
+- -3963-3-30 — as "Captain Malak", tells Vrook Lamar and Vandar Tokare Zayne's story in a Coruscant cantina (canon: KotOR comics 31)
+- -3963-4-8 — now calling himself Malak, sent back to the Revanchists with a warning (canon: KotOR comics 35)
+- -3963-6-1 — made a general of the revived Mercy Corps beside Revan (canon: Mandalorian Wars)
+- -3963-9-6 — on Wor Tandell, come to recruit Jarael, nearly throttles "Rohlan" until Telettoh and Ferroh pull him off; leaves when Zayne says he and Jarael have other plans (canon: KotOR comics 42)
+- -3963-11-13 — refuses to help find the missing Zayne (canon: KotOR comics 46)
+- -3963-13-6 — at the Coruscant trial of "Demagol", goads him until he breaks his bonds (canon: KotOR comics 47)
+- 3962–3960 — Revan's second through the war: Duro (-3962-6-1), Lantillies and Vorzyd, Elom; Malachor V (-3960-11-20) (canon: Mandalorian Wars)
+- -3960-14-2 — on Dromund Kaas Vitiate breaks him and Revan and sends them for the Star Forge (canon: Revan)
+- -3959-1-1 — at the Dantooine ruin warns Revan that past the last door there is no return to the Order (canon: KotOR)
+- -3959-2-12 — swears to Revan as apprentice aboard the Forge; at Foerost, -3959-4-3, named his Shadow Hand before the galaxy (canon: Revan; Jedi Civil War)
+- -3958-4-25 — orders Karath to make an example of Telos, burned -3958-5-12 (canon: KotOR)
+- -3957-13-5 — aboard the *Leviathan*, fires on Revan's flagship as Bastila's team boards; becomes Dark Lord, Bandon his apprentice (canon: KotOR)
+- -3957-13-15 — turns the war from conquest to massacre and hunts Bastila (canon: Jedi Civil War)
+- -3957-13-32 — destroys a Republic strike team at the *Darkmoon*'s rendezvous (canon: KotOR: Opportunities 3)
+- -3956-4-10 — the *Endar Spire* falls over Taris; seals the planet (-3956-4-11) and bombards it to ruin (-3956-4-22) (canon: KotOR)
+- -3956-5-22 — hires Calo Nord to take Bastila alive; -3956-7-15 sends Bandon after her (canon: KotOR)
+- -3956-9-20 — bombards the Dantooine Enclave (canon: KotOR)
+- -3956-9-28 — the *Leviathan*: tells Revan who he is; Bastila holds him off and is taken (canon: KotOR)
+- -3956-11-22 — the Star Forge: beaten by Revan, drains eight captive Dantooine Jedi held in electrical prisons to restore himself; Revan frees them one by one; Malak dies regretting (canon: KotOR)

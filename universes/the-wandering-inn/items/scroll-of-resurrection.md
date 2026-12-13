@@ -1,0 +1,5 @@
+# Scroll of Resurrection
+type: item | src: canon | last: s0000 | tags: ailendamus, rhisveri, wyrm, ryoka griffin, teriarch, visophecin, resurrection, scroll, fae, relic
+one-line: Rhisveri's one-use scroll that revives any being
+
+A legendary scroll of divine power, beyond relic-class: used once, it revives any being without flaw, level loss or cost, needing only soul and true name, regardless of body, distance or time; the body returns as it was, and no god can be revived (8.75; 8.82 Pt. 3). Rhisveri Zessoprical took it from his brother, keeping it in a guarded glass case in Ailendamus's palace; Visophecin kept something of it from him (8.56; Interlude – Age and Tales). The dead knew of it by 5621-8-10 (8.43). On 5621-8-15 he showed it to Ryoka Griffin and auctioned it to the fae realm, drawing bidders across realities (8.56; 8.75). On 5621-8-23, afternoon, Ryoka took it and spent it reviving Teriarch, who would have fought for it, to Rhisveri's fury (8.82 Pt. 3; Interlude – Age and Tales).

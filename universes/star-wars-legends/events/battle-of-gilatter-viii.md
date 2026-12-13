@@ -1,0 +1,8 @@
+# Battle of Gilatter VIII
+type: event | src: canon | last: s0000 | tags: second-galactic-civil-war, gilatter-viii, confederation, galactic-alliance, jacen-solo, lumiya, alema-rar, turr-phennir
+one-line: the Alliance ambush of a secret Confederation summit proves a trap; Jacen abandons the family who came to save him and the fleets fight to a draw
+
+date: 40-9-8   where: the resort satellite over Gilatter VIII, and the giant's atmosphere and space   who: Jacen Solo and Lumiya (posing as Ession Freedom Front delegates), the Anakin Solo and Niathal's Galactic Voyager; Supreme Commander Turr Phennir and the Confederation fleet; Luke, Mara, Han, Leia; Alema Rar
+outcome: a draw the Confederation calls a victory; all the principals escape; Jacen's flight leaves his parents and the Skywalkers to fight their way out; Lumiya reveals to Luke she is alive
+structure: Uran Lavint gave the summit's place; Niathal approved an ambush, with Jedi StealthXs scouting and the Anakin Solo hidden in the gas giant. Jacen and Lumiya went in disguised; Jacen's questions about the vote drew notice, and Phennir, chosen long before, appeared by hologram to say the delegates were actors and the gathering a trap. Jacen warned Luke of the mines ahead of the fleet, and the fleets engaged. Han, Leia, Luke and Mara came aboard to rescue Jacen; Lumiya and Alema joined the fight to keep them there. Lumiya dueled Luke, swore she held no hatred and offered her hand, which he took; Leia fought Alema while Han fired. Alema's autopiloted Duracrud smashed through the dome; Lumiya cut a way out with her lightwhip; Jacen went back to his ship; Alema left in an old Conqueror-class assault ship, Lumiya by airspeeder to the Anakin Solo.
+refs: Legacy of the Force: Exile

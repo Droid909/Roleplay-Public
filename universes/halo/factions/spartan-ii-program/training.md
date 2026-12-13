@@ -1,0 +1,29 @@
+# SPARTAN-II program — training
+type: dossier | src: canon | last: s0000 | tags: spartans, spartan-ii, oni, halsey, mendez, deja, reach, training, augmentation, structure
+one-line: who ran the Spartan-IIs and how they were chosen, taken and trained, year by year, 2511 to their first mission in 2525
+
+## Who runs what, 2517–2525
+- **ONI Section Three, Special Projects Division** — owns the program, pays for it, keeps it secret. Vice Admiral Michael Stanforth heard Halsey's proposal in 2510 and carries it up the chain (canon: Halopedia SPARTAN-II program).
+- **Dr Catherine Halsey** — civilian head: genetics, selection, the augmentation design, the children's records; works from the FLEETCOM complex and Camp Hathcock until 2525-6-28, then CASTLE Base. Becomes ONI's chief scientist in 2522.
+- **CPO Franklin Mendez** — chief instructor, born 2492 on Sigma Octanus IV, Insurrection veteran. Owns the children's days: drill, fieldcraft, weapons, discipline. Fair, never cruel for its own sake, never merciful. A small staff of Navy and Marine instructors under him run ranges, mats and courses.
+- **Déjà** (DJA 0552-1) — Halsey's dumb AI, in service from 2510-12-22: the schoolteacher. Projects as a barefoot Greek goddess in a toga with light drifting through her hair, a clay tablet of binary cuneiform in hand; calm, smooth, unemotional voice. Teaches mathematics, science, history, reading, writing, tactics, always as problems to be won (canon: Halopedia Déjà).
+- **Lieutenant (jg) Jacob Keyes** — Halsey's pilot and attaché aboard the courier Han during screening, 2517; read in, unhappy, gone after.
+- **Opposition forces** — Marine and Army units lent for exercises: the Albatross crew of 2519, Tango Company in 2523.
+- **Medical Facility Endurance** — the ONI station in Reach orbit where the 2525 surgeries are done.
+
+## The trainees
+75 children, boys and girls, numbered 001–150 from the candidate list; known to each other by name and number, family names struck out. Among them: James-005, Jai-006, Li-008, Naomi-010, Leon-011, Daisy-023, Robert-025, Riz-028, Joshua-029, Vinh-030, Sam-034, Randall-037, Isaac-039, Douglas-042, Will-043, Anton-044, Kurt-051, Jorge-052, Linda-058, Malcolm-059, Sheila-065, Solomon-069, Arthur-079, Kelly-087, Jerome-092, Grace-093, August-099, Ralph-103, Fred-104, Adriana-111, John-117, Michael-120, Joseph-122, Kai-125, Oscar-129, Alice-130, Vannak-134, Cal-141 (canon: Halopedia SPARTAN-II program). Leaders emerge early: John, Kurt, Jerome, Fred. Jorge, the one Reach-born child, is the biggest of them; Sam the strongest; Kelly the fastest.
+
+## Year by year
+- **2511–2516** — screening: 150 children of the right age and genes found through vaccination-program DNA; funding falls to 75 places; the rest are cut by the toss of a coin.
+- **2517** — 7-21 Halsey and Keyes set out in the Han to see the candidates of Sector 4; 8-17 Eridanus II, where Halsey watches John win King of the Hill and tests him with a coin, which he snatches out of the air. Over the following weeks ONI teams take the 75 from their beds at night, sedate them and leave flash clones; the children cross to Reach in cryo. 9-23 they wake and are conscripted in the FLEETCOM complex's buried amphitheatre; fed, bedded by 2330. 9-24 Mendez wakes them at 0530 with a shock baton for the slow; a hundred of each exercise; a jog to the Naval Academy and Déjà's lesson on Thermopylae; the "playground", a hanging maze with a bell at its top, in teams of three, last team without supper. 9-25 the playground made harder; Déjà's lesson on wolves bringing down a moose. They learn that the only way to win is together (canon: Halopedia SPARTAN-II training).
+- **2518** — field basics: stripping trip-lines, rifle drill, treating a chest wound; stun mines on the obstacle course; paintball snipers firing on them during parade drill. Summer nights chasing fireflies. Some slip into Camp Hathcock to steal food.
+- **2519** — 7-12 the Albatross exercise in the Military Wilderness Training Preserve: dropped alone, each with a shred of map, told there are wolves; they meet, rebuild the map, ambush the "Albatross crew" (Marines playing the part), take the dropship, and Déjà flies it home. Mendez makes John squad leader.
+- **2520** — third year: classical mechanics with Déjà; John cares more for tactics than physics. Survival courses lengthen; live-fire becomes routine.
+- **2521–2522** — off-world training begins: Emerald Cove in 2522-3 (the island week), then the Chiron extreme-conditions facility over Mars in 2524; weapons, demolitions, close combat, small-unit command. The children develop their own hand signals.
+- **2523** — 7-14 war games against Tango Company: the children keep winning; some soldiers beat captured Spartans in "accidents"; the company's CO moves to live rounds.
+- **2524** — the trainees are thirteen: ranked teams, rotating leadership, long field problems in the Highland Mountains.
+- **2525** — 3-9 augmentation aboard Endurance (John under at 1552). 3-25 they wake: 33 fit, 30 dead, 12 crippled and washed out to ONI. 3-30 a funeral. 4-22 an ONI-staged fight aboard Atlas: John kills two ODSTs who jump him. On their first day back at the complex the new Spartans kill three trainers by accident; training moves into the old titanium mines, the trainers in Mark I exoskeletons, the cameras off. Oscar-129 kills himself; Ralph-103 escapes and is later discharged. 9-12 briefed for Watts; John made Petty Officer Third Class. 9-14 Operation TALON. 11-2 the Covenant briefing; Mendez leaves to train the next class and returns John's confiscated quarter.
+
+## Rules of the house
+Rank and obedience before everything; but Mendez teaches right and wrong, honour and respect. Punishment is collective and physical: missed meals, more laps, the baton. No visits, no letters, no word of home. The children are never told their families think them dead.

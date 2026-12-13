@@ -1,0 +1,8 @@
+# Battle of ThonBoka
+type: event | src: canon | last: s0000 | tags: lando, vuffi-raa, rokur-gepta, oswaft, thonboka, klyn-shanga, dark-times
+one-line: Lando and Vuffi Raa side with the space-dwelling Oswaft against Rokur Gepta's blockade of their starcave in 2 BBY; Gepta dies
+
+date: -2-3-5 (canon: Lando Calrissian and the Starcave of ThonBoka)   where: the ThonBoka nebula, the Centrality   who: Lando Calrissian, Vuffi Raa, Lehesu and the Oswaft; Rokur Gepta in the cruiser Wennis and the Imperial and Centrality blockade; Klyn Shanga and his Renatasians; Osuno Whett
+outcome: The blockade broken; Gepta, revealed as a Croke, dies; Whett, unmasked as the Butcher of Renatasia, dies when Shanga rams the Wennis; Vuffi Raa's makers end the fighting and take him home; the Oswaft pay Lando in gems
+structure: Imperial and Centrality ships trail Lehesu home, and five hundred capital ships close the cave mouth from -3-13-25, poisoning the plankton the Oswaft eat. Lando works his way through the picket ship by ship as a cigar trader, breaks for the mouth (-2-2-30) with a canister of metal flakes to fake his death, and teaches the Elders sabacc. In the battle a million Oswaft leave matter decoys and hop through the fleet so the cruisers fire on each other; Lando and Vuffi Raa fight Zero Squadron; Gepta's torpedo kills the Elders. In a duel in vacuum Vuffi Raa's loose arms distract Gepta and Lando shoots him and crushes the Croke inside. Vuffi Raa's makers, The One and the rest, arrive and end it (canon: Lando Calrissian and the Starcave of ThonBoka; Battle_of_ThonBoka).
+refs: Lando Calrissian and the Starcave of ThonBoka; Battle_of_ThonBoka; timeline_dark-times_17-3.md

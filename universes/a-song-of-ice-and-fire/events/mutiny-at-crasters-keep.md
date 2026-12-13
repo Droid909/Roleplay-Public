@@ -1,0 +1,10 @@
+# The mutiny at Craster's Keep
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, crasters-keep, nights-watch, mutiny, mormont, craster, sam, gilly
+one-line: Starving survivors of the Fist kill Craster and Lord Commander Mormont and take Craster's Keep; Sam escapes with Gilly and her newborn son
+
+date: 302-11-15 (ASOS Samwell II; GoT 3.04)   where: Craster's Keep, a mud-and-timber longhall in a clearing in the haunted forest   who: Lord Commander Jeor Mormont, Craster; the mutineers Dirk, Ollo Lophand, Garth of Greenaway, Clubfoot Karl and others; Sam, Grenn, Dolorous Edd; Gilly and her son; Craster's wives
+outcome: Mormont and Craster die; the mutineers hold the keep, hunt Sam and Gilly (302-12-9), and scatter from it before the year's end. Grenn and Edd bring the loyal brothers who got away to Castle Black on 303-2-28 with word of Mormont's death. Sam, Gilly and the boy reach the Black Gate with Coldhands and come through the Nightfort to Castle Black on 303-3-22.
+structure: Mormont's survivors, some forty, reached Craster's Keep on 302-11-5. Craster grudgingly gave them a roof and little food, and Gilly bore a son that night; she and Sam knew Craster gave his sons to the cold gods. Through the next days the brothers starved, and Garth and Ollo muttered that Craster had food hidden (302-11-13) (ASOS Samwell II).
+On 302-11-15 a quarrel over food at Craster's table turned to mutiny. Craster called the brothers thieves and beggars; Dirk pulled his beard back and opened his throat. Mormont ordered the killers held, and Ollo Lophand stabbed him. Clubfoot Karl and the others turned on the house and on Craster's wives. Grenn and Edd were too few to stop it. Sam held the dying Old Bear, who told him to go back to the Wall and tell them, then fled into the snow with Gilly and her son while the mutineers ransacked the keep (ASOS Samwell II).
+From 302-11-17 Sam and Gilly went south through woods she knew, carrying the baby, and hid in a hollow tree from the mutineers' riders on 302-12-9 (ASOS Samwell III).
+refs: ASOS Samwell II, III; GoT 3.04

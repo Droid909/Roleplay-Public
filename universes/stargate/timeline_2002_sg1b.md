@@ -1,0 +1,73 @@
+# Timeline — Stargate, September 2002 – March 2003 (SG-1 season 6, second half)
+type: timeline | src: canon | last: s0000 | tags: stargate, sg-1, 2002, 2003, sgc, anubis, yu, ba'al, nirrti, tok'ra, free jaffa, nid, the committee, prometheus, abydos, kelowna
+
+Anchor: see `timeline.md`. Anubis swallows the fallen lords' domains as Yu holds the rest together; at home the shadow Committee is broken, the great powers are told of the gate, and Prometheus flies; the season ends with Abydos burned and its people ascended. Before: `timeline_2002_sg1a.md`; after: `timeline_2003_sg1a.md`.
+Format: `- Y-M-D | event | where | who | src`
+
+- 2002-9-4 | Simmons's hijackers are held and questioned; their prize was a cache of Goa'uld weapons; Donovan signs a non-disclosure agreement in return for first word when the programme is made public | Washington | Davis, Donovan | —
+- 2002-9-11 | O'Neill takes his week's leave at his Minnesota cabin; Teal'c with him | Minnesota | O'Neill, Teal'c | —
+- 2002-9-14 | Ronon, a Runner near death, is nursed by a forest village under Keturah, who lets his daughter Linor help; Ronon stays too long and after he leaves the Wraith come for him and cull the village, Linor with them; the Wraith give Keturah a device to call them if Ronon returns | Keturah's world | Ronon, Keturah, Linor | A3E04
+- 2002-9-18 | The Tok'ra stay at the Alpha Site and look for new tunnels; Shallan works among them; the rebel Jaffa share the site under Bra'tac | Alpha Site | Malek, Shallan, Bra'tac | —
+- 2002-9-25 | Her'ak takes Khonsu's legions into Anubis's service as his First Prime | Anubis's domain | Her'ak, Anubis | —
+- 2002-10-2 | The Kelownan naquadria brought from Langara feeds Carter's work on a naquadria reactor for Prometheus | Area 51 | Carter, Jonas | —
+- 2002-10-9 | The Russian team joins SG rotation under Lt. Col. Sergei Evanov, as SG-4 | SGC | Evanov, Hammond, Chekov | —
+- 2002-10-16 | The Tok'ra and the Pangarans, weaned from tretonin, study how to make it for Jaffa whose symbiotes fail | Pangar | Jacob, Malek | —
+- 2002-10-23 | Anubis takes the domains of the System Lords who fell before him; Yu and Ba'al hold out | System Lords' space | Anubis, Yu, Ba'al | —
+- 2002-10-30 | Agent Barrett, ordered by the White House to find the shadow group inside the NID, takes Senator Kinsey as an ally | Washington | Barrett, Kinsey | —
+- 2002-11-6 | Jonas, learning Earth's history and Goa'uld dialects at speed, keeps Jackson's office as his own | SGC | Jonas | —
+- 2002-11-13 | Kelowna, Tirania and the Andari Federation fail to make peace; the SGC keeps contact with Kelowna through Jonas | Langara | Jonas, Valis | —
+- 2002-11-21 | Bra'tac and Rya'c recruit Jaffa on the frontier worlds; Rya'c trains under Bra'tac | Alpha Site | Bra'tac, Rya'c | —
+- 2002-11-28 | Thanksgiving; Hammond spends it with his granddaughters | Colorado Springs | Hammond | —
+- 2002-12-5 | Dr Brent Langham, who studies the twelve mimic devices at Area 51, swaps them for dead copies, sells them to the shadow group and stages his death in a car crash; he lives on as David Zwydel | Area 51 | Langham | —
+- 2002-12-13 | Washington agrees that Britain, China and France must be told of the gate before they learn it from others; Kinsey prepares his own bid | Washington | Hammond, Davis, Kinsey | —
+- 2002-12-20 | Prometheus's hull work and Asgard shields are done; Siler's crews fit its systems | Area 51 | Siler, Carter | —
+- 2002-12-25 | Christmas at the SGC; Jonas's first on Earth | SGC | SG-1, Fraiser | —
+- 2003-1-1 | Skaara is betrothed on Abydos | Abydos | Skaara | —
+- 2003-1-6 | Yu begins to draw the System Lords together against Anubis | System Lords' space | Yu | —
+- 2003-1-13 | SG-1 brings an Ancient device back from P9X-391; Jonas sees a great flying insect pass through a wall and Hammond locks the base down | SGC | SG-1, Hammond | S6E13
+- 2003-1-14 | O'Neill leaves to fish; Jonas sees the insect again and is relieved of duty; Teal'c sees one; at Glenwood Market O'Neill shoots at one and alarms the clerk, Vernon Sharpe; base staff start seeing them | SGC, Colorado Springs | Jonas, Teal'c, O'Neill, Sharpe, Fraiser | S6E13
+- 2003-1-15 | Carter and Jonas find the device lets people see creatures of another dimension and passes the sight on by a charge from person to person; taking it home to P9X-391 does not stop it; Colorado Springs is sealed off with a chemical-spill story | SGC, P9X-391, Colorado Springs | Carter, Jonas, Teal'c, Hammond | S6E13
+- 2003-1-16 | Carter and Jonas set the crystals to pass on a cure; Sharpe, a Gulf War veteran who trusts no cover story, flees to the airfield; O'Neill finds him in a hangar, tells him the bugs are aliens and cures him | Colorado Springs | Carter, Jonas, O'Neill, Sharpe | S6E13
+- 2003-1-17 | Senator Kinsey is shot in the chest leaving a building; the camera shows O'Neill walking away; Hammond arrests him; a rifle is found in his cabin's pond | Washington, SGC | Kinsey, O'Neill, Hammond, Davis | S6E14
+- 2003-1-18 | Jonas and Teal'c find all twelve mimic devices at Area 51 replaced with fakes; Agent Barrett meets Carter in Stanton Park and tells her Kinsey was helping him hunt the NID's shadow group | Area 51, Washington | Jonas, Teal'c, Carter, Barrett | S6E14
+- 2003-1-19 | Jonas and Teal'c track the living Langham to his new name and take him; Carter and Barrett trace the rifle; Devlin's house holds only a bomb and they barely escape | Washington, SGC | Jonas, Teal'c, Langham, Carter, Barrett | S6E14
+- 2003-1-20 | Langham names the Committee, businessmen selling off-world technology; Kinsey lies in a coma; Devlin, wearing Davis's face, is caught at the hospital; Carter, wearing Devlin's, walks into the Committee and Barrett arrests it | Washington | Langham, Devlin, Carter, Barrett, Kinsey | S6E14
+- 2003-1-22 | O'Neill, cleared, shakes the recovering Kinsey's hand before the press | Washington | O'Neill, Kinsey | S6E14
+- 2003-1-24 | Maybourne visits O'Neill at home with the address of the world Simmons was after: P5X-777 | Colorado Springs | Maybourne, O'Neill | S6E15
+- 2003-1-25 | SG-1 finds Furling script on P5X-777 and a sealed structure; Maybourne is brought to open it | P5X-777 | SG-1, Maybourne | S6E15
+- 2003-1-26 | Maybourne runs through the Furling portal and O'Neill follows; both land on the moon Maybourne calls a paradise, empty of people; the portal will not reopen | P5X-777, Furling moon | O'Neill, Maybourne, Carter | S6E15
+- 2003-1-30 | O'Neill finds Maybourne eating a plant and growing fearful; Maybourne takes his pistol and runs | Furling moon | O'Neill, Maybourne | S6E15
+- 2003-2-2 | After a week the search is called off over Carter's protest; Dr Lee and the Tok'ra find no one; Teal'c comforts Carter | SGC | Carter, Teal'c, Hammond, Lee | S6E15
+- 2003-2-3 | O'Neill finds Goa'uld skeletons beside the same plant and his hidden weapons gone, and starts to feel its fear | Furling moon | O'Neill | S6E15
+- 2003-2-4 | Carter finds on MALP playback that they were sent to the moon; Maybourne opens fire and O'Neill wounds him, then tends him | SGC, Furling moon | Carter, O'Neill, Maybourne | S6E15
+- 2003-2-5 | A Tok'ra tel'tak brought by Carter lifts both men off the moon; O'Neill asks the Tok'ra to take Maybourne to a quiet world | Furling moon, SGC | O'Neill, Maybourne, Carter | S6E15
+- 2003-2-10 | SG-4 returns early from P3X-367 with Alebran, who says Nirrti is remaking his people with a machine; Alebran dissolves in the infirmary | SGC | Evanov, Alebran, O'Neill, Fraiser | S6E16
+- 2003-2-11 | SG-1 and SG-4 take Nirrti's Jaffa down; inside, the changed people, Wodan with his telekinesis and Eggar who reads minds, guard her as a healer; Nirrti cloaked takes Carter and O'Neill surrenders | P3X-367 | SG-1, Evanov, Wodan, Eggar, Nirrti | S6E16
+- 2003-2-11 | Nirrti runs Carter, then Jonas, through the Ancient resequencer; Jonas's genes, changed by Langara, surprise her | P3X-367 | Nirrti, Carter, Jonas | S6E16
+- 2003-2-12 | Evanov dissolves; Nirrti tries to win Jonas and he refuses; Eggar reads her mind and finds the truth; Wodan kills her Jaffa and breaks her neck; Eggar uses her knowledge to put Carter right and heal Wodan, and the people will destroy the machine | P3X-367 | Nirrti, Evanov, Jonas, Wodan, Eggar, SG-1 | S6E16
+- 2003-2-14 | At the Pentagon, Hammond, Davis and Chekov tell the British, Chinese and French ambassadors of the gate; Kinsey, now holding the NID's leash, blames SG-1 for every danger and asks for control; Thor beams in and backs Hammond; all four powers agree; Kinsey concedes | Pentagon | Hammond, Davis, Chekov, Kinsey, Thor | S6E17
+- 2003-2-17 | On P2X-005, under a dying star, SG-1 finds a crashed ship and three Hebridans who say aliens killed their crew; one alien is killed and the other driven off by a sonic weapon; Tanis Reynard, wounded, goes to the SGC | P2X-005 | SG-1, Corso, Reynard, Pender | S6E18
+- 2003-2-18 | SG-15 under Maj. Pierce reinforces; Carter repairs the Sebrus beside Aden Corso; Jonas reads Hebridan history and kisses Reynard | P2X-005, SGC | Carter, Corso, Jonas, Reynard, Pierce | S6E18
+- 2003-2-19 | Carter finds the Sebrus is a prison transport; Warrick Finn, its Serrakin captain, tells O'Neill and Teal'c the prisoners killed seven of his crew three years ago; Pender knocks Carter down | P2X-005 | Carter, Warrick, O'Neill, Teal'c, Pender | S6E18
+- 2003-2-20 | The prisoners take Jonas hostage and dial the address he let them steal; it is Earth's, and they walk into SGC guns; Warrick takes them home in his repaired ship | P2X-005, SGC | Jonas, Corso, Reynard, Pender, Warrick, SG-1 | S6E18
+- 2003-2-22 | Over a hundred rebel Jaffa leaders meet on Kresh'ta; the System Lords' Jaffa fall on them and cut out their symbiotes; Teal'c and Bra'tac survive and share Teal'c's symbiote between them | Kresh'ta | Teal'c, Bra'tac | S6E19
+- 2003-2-25 | SG-1 finds the dead on Kresh'ta and brings Teal'c and Bra'tac home; the shared symbiote is failing and can heal neither | Kresh'ta, SGC | SG-1, Fraiser, Hammond | S6E19
+- 2003-2-26 | In his mind Teal'c lives a fireman's life with Shauna and his stepfather Brae; Jacob brings tretonin made for Jaffa and Fraiser gives it to both men as the symbiote dies | SGC | Teal'c, Bra'tac, Jacob, Fraiser | S6E19
+- 2003-2-27 | Teal'c wakes; the ascended Jackson tells him the dreams were his mind holding on and this is the real world; Teal'c and Bra'tac now need tretonin every day | SGC | Teal'c, Jackson, Bra'tac | S6E19
+- 2003-3-3 | Prometheus, finished, runs battle drills in Earth orbit under Col. William Ronson and Maj. Erin Gant with SG-1 aboard; it jumps from Vandenberg's go toward P7X-009 | Earth orbit | Ronson, Gant, SG-1 | S6E20
+- 2003-3-3 | A star's gravity wave overloads the reactor buffer; Jonas reads the cartouche for P3X-744, 0.38 light years off; in orbit the naquadria reactor is ejected and explodes, its pulse crippling the ship; missiles rise and are destroyed short of it | Prometheus, Tagrea | Ronson, Gant, SG-1 | S6E20
+- 2003-3-4 | Prometheus lands on Tagrea; Chairman Ashwan's council calls the gate a myth and Commander Kalfas distrusts the crew; Tagrean history runs back only three hundred years | Tagrea | SG-1, Ashwan, Kalfas, Ronson | S6E20
+- 2003-3-5 | Tarek Solamon shows Jonas and Teal'c relics of Heru'ur and a record of where the gate lies; they dig it out in the Wastelands of Anhur and Kalfas takes them prisoner | Tagrea | Jonas, Teal'c, Tarek, Kalfas | S6E20
+- 2003-3-6 | Ashwan stands the batteries down; Prometheus flies to the wastelands; Ashwan talks Kalfas's soldiers down and Kalfas is arrested | Tagrea | Ashwan, Kalfas, SG-1, Ronson | S6E20
+- 2003-3-7 | Parts come through the gate from Earth to mend Prometheus; Earth and Tagrea open relations; SG-1 goes home by gate | Tagrea, SGC | SG-1, Ashwan, Tarek | S6E20
+- 2003-3-10 | SG-1 eats with Ellori's people on P4S-237, who still pay naquadah to Ba'al's underlord Mot; Jonas sees a moment before it happens and collapses | P4S-237 | SG-1, Ellori | S6E21
+- 2003-3-11 | Fraiser finds strange activity, then a tumour, in Jonas's brain; the Tok'ra Sina arrives as he foresaw: Yu has beaten Ba'al and Anubis is displeased | SGC | Jonas, Fraiser, Hammond, Sina | S6E21
+- 2003-3-12 | Jonas's warning keeps Carter home; an accident on base injures her as he saw it; SG-1 and SG-15 go to P4S-237 and Chazen betrays them to Mot, who comes early and takes them | SGC, P4S-237 | Jonas, Carter, Siler, O'Neill, Teal'c, Pierce, Chazen, Mot | S6E21
+- 2003-3-13 | Jonas foresees Jaffa coming through on SG-15's code to blow up the mountain and then sees the ambush at the gate; Natania drugs the guards and frees the teams; Chazen's alarm springs Mot's trap early; Natania shoots Mot dead; one man is wounded; Dr Van Densen removes Jonas's tumour | P4S-237, SGC | Natania, Mot, Chazen, O'Neill, Teal'c, Jonas, Carter, Hammond | S6E21
+- 2003-3-15 | O'Neill takes more men back to P4S-237 to help Ellori's people; Jonas, recovering, muses that changing his vision fulfilled the planet's old prophecy | P4S-237, SGC | O'Neill, Ellori, Jonas, Carter | S6E21
+- 2003-3-20 | Skaara warns the Abydos elders of Anubis; the ascended Jackson tells them they will not fight alone, then tells O'Neill in a stalled lift that Anubis wants the Eye of Ra, one of six keys to a weapon | Abydos, SGC | Skaara, Jackson, O'Neill | S6E22
+- 2003-3-21 | SG-1 goes to Abydos; Anubis's mothership arrives and his Jaffa assault the pyramid; Jackson helps Carter and Jonas find a chamber and a tablet that points to the Lost City of the Ancients; Skaara is mortally wounded; Carter finds the Eye | Abydos | SG-1, Skaara, Jackson, Her'ak | S6E22
+- 2003-3-21 | Yu's fleet arrives; Jackson gets Anubis's word to spare Abydos for the Eye; Skaara dies and ascends with Oma's help; O'Neill gives Her'ak the Eye; Anubis's weapon breaks Yu's fleet, and he turns on Abydos | Abydos orbit | Jackson, Anubis, Yu, O'Neill, Her'ak, Oma Desala | S6E22
+- 2003-3-21 | Jackson strikes at Anubis and Oma takes him away; the weapon fires on the pyramid and O'Neill dives through the gate as Abydos's surface burns | Abydos, SGC | Jackson, Oma Desala, Anubis, O'Neill | S6E22
+- 2003-3-22 | Carter and Harriman dial Abydos again and again until a wormhole forms; SG-1 finds Skaara and his people, who say Oma ascended all of them and that they and the gate are only a semblance; they fade; SG-1 comes home | Abydos, SGC | SG-1, Skaara, Hammond, Harriman | S6E22
+- 2003-3-28 | Anubis, with the Eye, stands above every System Lord; the SGC mourns Abydos and Jonas keeps the Ancient tablet | SGC, System Lords' space | Anubis, Jonas, SG-1 | —

@@ -1,0 +1,10 @@
+# The raising of Lady Stoneheart
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, riverlands, green-fork, brotherhood-without-banners, rhllor, catelyn-stark, lady-stoneheart, beric-dondarrion, thoros-of-myr, red-wedding
+one-line: The Brotherhood without Banners finds Catelyn Stark's body on the Green Fork; Beric Dondarrion gives her his last life, and she rises as Lady Stoneheart
+
+date: 303-3-31 to 303-4-1 (canon: AFFC Brienne VIII; ASOS Epilogue)   where: the bank of the Green Fork downstream of the Twins   who: Beric Dondarrion; Thoros of Myr; Lem Lemoncloak, Harwin, Anguy, Gendry and the Brotherhood; Catelyn Stark (dead); Nymeria and her pack
+outcome: Beric dies for good; Catelyn rises, her throat torn and her face clawed, speaking only in a whisper, and the Brotherhood follows her as Lady Stoneheart. It becomes her hanging court against the Freys and anyone tied to the Red Wedding (canon: AFFC Brienne VIII).
+structure: At the Red Wedding on 303-3-20 Catelyn's throat was cut after she killed a Frey hostage (see red-wedding.md). On 303-3-21 the Freys stripped her body and threw it into the Green Fork in jest (canon: ASOS Arya XII). On 303-3-30 Nymeria's pack dragged it onto the bank; Arya, far away, dreamed she was a wolf pulling a pale drowned woman from the river (canon: ASOS Arya XII).
+On 303-3-31 the Brotherhood, riding along the Green Fork for Frey stragglers, found her among the wolves, eleven days dead. Thoros would not try to bring her back: she was too long dead, and each kiss of life had left less of Beric. Beric, who had died six times, gave her the kiss himself, and on 303-4-1 died of it, his last life spent. Catelyn rose (canon: AFFC Brienne VIII).
+Her first hanging came on 303-4-5: four Freys from the Green Fork road, hanged in their own cloaks. On 303-7-14 she hanged Merrett Frey at Oldstones (see hanging-of-merrett-frey.md) (canon: ASOS Epilogue). In 304 she judged Brienne, and on 305-2-3 Brienne gave her the final death her oath demanded (see final-death-of-lady-stoneheart.md).
+refs: canon: ASOS Arya XII; ASOS Epilogue; AFFC Brienne VIII

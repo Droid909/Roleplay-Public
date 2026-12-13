@@ -1,0 +1,8 @@
+# Edora: the fire rain and the hundred days
+type: event | src: canon | last: s0000 | tags: oneill, edora, carter, laira, meteors, 1999, 2000
+one-line: a 150-year meteor storm buries Edora's gate with O'Neill on the wrong side; he lives three months with Laira's village before Carter burns a way through
+
+date: 1999-11-13 to 2000-2-23   where: Edora (P5C-768): farming village by the gate, fields, the caves; SGC; a closed Air Force housing area in Colorado   who: O'Neill; Laira (later his partner), Garan, Naytha, the elder Paynan; Carter, Jackson, Teal'c; Hammond; Fraiser
+outcome: about two hundred Edorans evacuated to Earth and housed under guard until the gate is open, then sent home (2-23); O'Neill and several dozen ride out the storm in the caves; the village rebuilt; Carter's particle beam opens the buried gate; O'Neill chooses Earth over Laira
+structure: 11-13 trade talks for naquadah; that night's shower brings big stones → 11-14 Carter finds Edora crosses a dense belt every 150 years; evacuation begins → 11-15 O'Neill stays for stragglers; a meteor buries the gate; the caves → 11-16 burnt fields; Paynan blames O'Neill → 11-17 the gate found intact under rock that seals it like an iris; Carter will melt through with a beam, months of work → 11-22 to 12-15 O'Neill digs by hand and gives up; the dead buried, fields replanted, peace with Paynan → 12-26 a scrap telescope; Laira courts him → 2000-1-11 he moves in with her → 2-21 the beam breaks through; the MALP falls back: the gate lies face up → 2-22 Teal'c harpoons through into the air pocket and digs on a few hours' oxygen; Laira hears the radio and O'Neill digs him out → 2-23 the gate cleared; he goes home
+refs: S3E17; timeline_1999_sg1b.md

@@ -1,0 +1,18 @@
+# The Ainur and their involvement
+type: system | src: canon | last: s0000 | tags: valar, maiar, istari, sauron, balrogs, all-ages
+one-line: who the Powers are, how they appear, and how far they act in each age
+
+## How it works
+- The Valar are fourteen: Manwë (Elder King) and Varda (stars); Ulmo (waters, unwed); Aulë (smith) and Yavanna (growing things); Oromë (hunter) and Vána; Mandos (judge) and Vairë; Irmo (dreams) and Estë (rest); Tulkas (strength) and Nessa; Nienna (pity, unwed). The eight Aratar: Manwë, Varda, Ulmo, Yavanna, Aulë, Mandos, Nienna, Oromë. Melkor, mightiest of all, is no longer counted (canon: Silm Valaquenta via tolkiengateway Valar).
+- Maiar: Eönwë (Manwë's herald), Ilmarë, Ossë and Uinen (shore and storm), Melian (queen of Doriath), Arien (Sun), Tilion (Moon), Olórin (Gandalf), Curumo (Saruman), Aiwendil (Radagast), Alatar and Pallando; fallen: Sauron, the Balrogs (canon: tolkiengateway Valar, Wizards).
+- Appearance: the Valar wear bodies like Elves and Men but lit from within, taller than the tallest Elf, able to loom to a terrible height; unclothed they are lights no Elf can look on; Melkor is felt as dread and a dimming of light (canon: NoME via tolkiengateway Valar). A Maia's body can be slain (Gandalf at Zirakzigil; Sauron at Númenor and at the Last Alliance, after which he could not take fair shape again) (canon: Akallabêth; UT "The Istari").
+- By age. Years of the Trees: the Valar war on Melkor, raise Lamps and Trees, break Utumno, bring the Eldar west, and lay the Doom of Mandos on the departing Noldor (canon: Silm). First Age: they stay their hand; Ulmo alone works through Turgon, Finrod and Tuor; Valinor is hidden; Eärendil's plea brings the host of the West to the War of Wrath, FA 545–590 (canon: tolkiengateway Valar, Beleriand). Second Age: the Ban on sailing west; eagle-shaped storm clouds as warning; when Ar-Pharazôn lands in Aman the Valar lay down their guardianship and Eru changes the world, SA 3319 (canon: Akallabêth). Third Age: five Maiar sent TA 1000 in old men's bodies to counsel and kindle, forbidden to match Sauron power for power or to rule; they hunger, tire, age slowly, can die (canon: UT "The Istari" via tolkiengateway Wizards). Gandalf is sent back with greater authority after Zirakzigil, TA 3019 (canon: TT "The White Rider"). No Vala walks Middle-earth after the First Age.
+- Sauron: a Maia of Aulë's people; Annatar in Eregion (SA 1200–1500), Zigûr in Númenor, the Necromancer of Dol Guldur (TA 1050–2941), openly in Barad-dûr from TA 2951; his power is in the One and ends with it (canon: tolkiengateway Rings_of_Power, Nazgûl).
+
+## Rendering
+No Vala speaks on the page unless the source sets the scene in Aman. Their action appears as weather, a sent dream (Ulmo's to Tuor), a thought that comes unbidden, eagles arriving. The narrator never says "the Valar intervened"; a character may guess it aloud. Wizards' power is light, fire, a voice obeyed, a staff that breaks a bridge; no mechanism. The Balrog is shadow and flame, a whip, a mane of fire, its size shifting with the dark. Sauron is never seen whole in the Third Age: an Eye, a will felt through stone or Ring, messengers. Prayer is absent save Gondor's Standing Silence toward the West.
+
+## Tables
+- Istari colours: Saruman white (chief), Gandalf grey, Radagast brown, two sea-blue
+- Istari fates: Saruman slain by Wormtongue in the Shire, 3 Nov TA 3019; Gandalf sails 29 Sep 3021; Radagast stays with birds and beasts; the Blue Wizards east, fate unknown
+- Sauron's bodily deaths: SA 3319 (Downfall), SA 3441 (Gil-galad and Elendil), TA 3019 (the Ring unmade; a shadow blown away)

@@ -1,0 +1,9 @@
+# Timeline — Star Wars Legends: 9 ABY, Thrawn's campaign
+type: timeline | src: canon | last: s0000 | tags: star-wars-legends, new-republic, thrawn, heir-to-the-empire, dark-force-rising, the-last-command, isards-revenge, timeline
+
+Anchor: see timeline.md (years from the Battle of Yavin, 0-3-29; GrS stamps converted by the rule in calendar.json). 9 ABY runs from Fete Week (9-1-1) to Year's End (9-14-3): the Thrawn trilogy chapter by chapter, its Dark Horse adaptations, the West End Games sourcebook stories, the Adventure Journal operations of the year, and X-wing: Isard's Revenge. Its lines are held in the three part files below; 10 ABY is in timeline_new-republic_10.md.
+Format: `- Y-M-D | event | where | who | src`
+
+- 9-1-1 | Fete Week to Month 4 (the quiet months; Saarn 9-3-26; Heir to the Empire: Obroa-skai and the Elomin 9-4-29, Wayland 9-4-32, Bimmisaari 9-5-1, Bpfassh 9-5-4, Nkllon 9-5-6, Myrkr 9-5-13 to 9-5-22, Kashyyyk 9-5-18, Sluis Van 9-5-24; Dark Force Rising opens 9-5-25): see timeline_new-republic_9_1-5.md | — | — | —
+- 9-6-1 | Months 5–6 (Dark Force Rising: New Cov 9-6-8, Honoghr 9-6-10 to 9-6-14, Jomark 9-6-10 to 9-6-17, the Chimaera rescue 9-6-19, Pantolomin 9-6-21, the Katana fleet 9-6-29; the offensive; The Last Command: Ukio 9-7-22, Poderis 9-7-24, the twins born 9-7-25, Trogan 9-7-26, the Palace raid 9-7-28, the siege of Coruscant 9-7-32): see timeline_new-republic_9_6-7.md | — | — | —
+- 9-8-1 | Festival of Life to Year's End (Delta Source found 9-9-3, the Wayland march, Ferrier's death at Hijarna 9-9-8, Mount Tantiss and Bilbringi 9-9-13, Thrawn's death; Isard's Revenge: Commenor, Liinade III 9-9-21, Distna 9-9-28, Ciutric and Isard's death 9-10-8; Sarahwiee, Garos, the Corva sector, Gabredor III; the year's close): see timeline_new-republic_9_8-14.md | — | — | —

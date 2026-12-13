@@ -1,0 +1,10 @@
+# The death of Lady Hornwood
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, north, hornwood, bolton, ramsay-snow, reek, donella-hornwood, rodrik-cassel
+one-line: Ramsay Snow seizes Lady Donella Hornwood, weds her by force and starves her to death in her own tower; Ser Rodrik's men kill his servant Reek in Ramsay's clothes and take Ramsay alive as "Reek"
+
+date: 302-3-6 to 302-4-1 (canon: ACOK Bran IV)   where: the Hornwood, between the Dreadfort and White Harbor   who: Ramsay Snow, the Bastard of Bolton; his servant Reek; Lady Donella Hornwood; Ser Rodrik Cassel with two hundred men of Winterfell
+outcome: Lady Hornwood dies 302-4-1, the last of her house; Reek dies, taken for Ramsay. Ramsay sits in Winterfell's dungeon as "Reek" (from 302-4-3) and is freed by Theon to serve him (see theons-taking-of-winterfell.md). The Hornwood lands are left to be quarrelled over by the Manderlys and the Boltons (canon: ACOK Bran IV, Theon V).
+structure: Lady Hornwood's husband Halys died at the Green Fork and her only son Daryn at the Whispering Wood (301-11-25). On 302-3-6, riding home from Winterfell, she was seized on the road by Ramsay Snow, Roose Bolton's bastard, who married her by force before a village septon, bedded her, and locked her in a tower of her own castle without food (canon: ACOK Bran IV).
+Her steward's ravens reached Winterfell on 302-3-11 with word that the Hornwood villages were burning, and Ser Rodrik rode out with two hundred men. On 302-3-30 his men caught the Bastard's party on the Hornwood's edge. A man in Ramsay's clothes fled and was shot down and his corpse taken for Ramsay; the rider who called himself Reek, the Bastard's servant, was taken alive. The dead man was the true Reek. Ramsay had swapped clothes with him (canon: ACOK Bran IV, Theon V).
+On 302-4-1 Lady Hornwood was found dead in her tower, starved, having gnawed her own fingers. Rodrik brought "Reek" to Winterfell's dungeon on 302-4-3 for Robb's judgment and wrote to Robb on 302-4-25 asking who should have the Hornwood (canon: ACOK Bran IV).
+refs: canon: ACOK Bran IV; ACOK Theon V

@@ -1,0 +1,8 @@
+# Liberation of Coruscant (44 ABY)
+type: event | src: canon | last: s0000 | tags: coruscant, jedi-temple, lost-tribe-of-sith, abeloth, void-jumpers, club-bwuatu, galactic-alliance-marines
+one-line: the Jedi and Club Bwua'tu's marines take Coruscant back from Abeloth and the Lost Tribe over three weeks, while Abeloth wrecks the capital with quakes and magma
+
+date: 44-7-21 to 44-8-5 (canon: Apocalypse)   where: Coruscant, chiefly the Jedi Temple   who: Luke and the Jedi; Nek Bwua'tu and Marine veteran brigades; Void Jumpers; Abeloth (as Rokari Kem, Korelei and the Temple's computer core); Ivaar Workan, Sashal and about five thousand Sith
+outcome: the Lost Tribe on Coruscant destroyed; Abeloth's core avatar killed by Saba; Bazel Warv and many Jedi dead; seven hundred skytowers down, the Galactic Justice Center gone, billions dead from quakes and death clouds; the Jedi blamed and later voted off the planet
+structure: Jedi slip in by twos and threes (44-7-21). On 44-7-27 they order every Sith to surrender or die and strike across the city with Club Bwua'tu's intelligence, killing Workan and nearly a thousand Sith. Dorvan steers Abeloth into massing four thousand Sith in the Temple. The first Jedi wave is ambushed in the water-treatment plant (44-7-30); in the computer core Abeloth takes Ben (44-7-32) and Vestara betrays the Solos in the access tunnel; at noon on 44-7-33 Luke, Jaina and Corran drop the exhaust-port shield and the Void Jumpers pour in. Three hundred escaped Sith spread terror; Abeloth raises magma under Fellowship Plaza (44-8-1 to 44-8-2) and leaves with Ben and Vestara. Saba's pack reaches the core and kills her there on 44-8-5.
+refs: canon: Apocalypse

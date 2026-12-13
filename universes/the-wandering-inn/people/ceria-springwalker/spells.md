@@ -1,0 +1,38 @@
+# Ceria Springwalker — casting, spells and gear
+type: dossier | src: canon | last: s0000 | tags: liscor, horns-of-hammerad, half-elf, cryomancer, wistram, adventurer, spells, ice-magic, gear
+one-line: every spell Ceria is known to use, by when she had it, and her robes, wands, rings, books and relics; how she casts is in skills.md
+
+## How she casts
+- Her method, bone hand, tiers and weaknesses → skills.md. In 5621 she cannot cast linked spells or homing magic, but casts from bone hand and wand at once (6.62 L, 6.65). Her conjured ice lasts about half an hour (6.31).
+
+## Spells
+- Self-taught before Wistram: [Stone Dart], her best spell in 5613, about thirty before resting, a score at once, accurate to fifty feet; [Flame Jet]; [Chameleon] (Wistram Days Pt. 1, Pt. 4).
+- At Wistram: [Ice Shard] / [Ice Dart], about twenty before she had to sit; [Detect Magic], cast with green-glowing fingertips; [Light]; [Translate], which is slow and needs enough text and mana; a tracking spell, an orb with an arrow; [Ice Spike] and [Frost Arrows] (fourteen arrows) in her third year; [Glacial Spear], studied and never mastered. She dropped [Stone Fist] in 5613 but knew it by 5620 (Wistram Days Pt. 2–7; 1.59 H; 2.16; 2.25; 3.07 H; 9.69 H Pt. 1).
+- With Pisces: a cipher illusion message only the two of them can read, sent as fireflies, butterflies or fiery bugs over several miles. She did not know [Message] then; she has finally mastered it by 5621-5-32, and sends it on 5621-15-1 (Wistram Days Pt. 5; 5.39; 5.43; Interlude – A Meeting of [Druids]; 9.69 H Pt. 2).
+- [Fireball], a three-foot orb, only through a wand (Wistram Days Pt. 6; 1.58 H; 2.20).
+- By 5620: [Illumination], one cast, then she needs a mana potion; [Dispel Magic]; [Silence], which she casts nightly by 5621; [Flashfire] and fire from her fingertips; [Numb]; a mana shield over her eyes against charms; water conjured and frozen; [Lesser Resistance to Ice]; [Repair]; [Snow's Warmth]; [Ray of Frost]; [Snowy Blast]; [Icy Floor]; [Icy Grasp]; [Frozen Wind]; a voice-amplifying touch to the throat; palm flame, snowballs, a telekinetic coin trick, and frost-and-lightning sparks for stagecraft (1.35 R; 1.36; 1.48 R; 1.53; 1.54; 2.11; 2.26; 2.32 H; 3.07 H; 3.08 H; 3.25; 5.27).
+- [Ice Wall], Tier 4, learned 5620-16-18 from the burnt Albez spellbook: a wall up to eight feet high, by 5621 four feet thick, vertical or horizontal. Grimalkin trains her from 5621-3-21 by making her freeze boiling bathwater; by 4-23 she casts it fast. On 4-31 she raised an ice fortress, a weak copy of Illphres's spell, and drew cold beyond Illphres's own (4.27 H, 6.18 H, 6.38, 6.39, 6.62 L, 6.66 H). By 5621-5 she shapes it into roofed houses with windows and chimneys, or walls that box in a swarm; by 5621-14 she raises translucent ones (7.20; 7.37; 9.64 BH).
+- [Ice Spikes], fired rapid-fire at fleeing moths, 5621-6-2 (7.37).
+- By 5621-5: keeps her cold aura in check; chills a drink to slush by touch; senses water (7.20; Interlude – A Night in the Inn).
+- A poisoned-snow spell, 5620-16 (4.37 O). [Frost Bloom], 5621-1-8, through a wand (5.13). A spell that coats her arm in ice, 5621-2-16 (5.59).
+- Illphres's ice mask and frost armour, and structured ice such as a dagger frozen from her tears (5.43; 5.44).
+- [Animate Frostmarrow Behemoth], learned 5621-4-31 with Pisces, from his Bone Behemoth and her ice; she can cast it alone only through the circlet (6.65; 8.58 PFH; 9.12).
+- From 5621-7-14: [Battlefield of the Frozen World] and [Summon Lesser Frost Elemental]; later [Summon Frost Elemental], [Conjure Whiteout Blizzard], [Snap Freeze] and [Conjure Tidal Wave]; [Rain of Frozen Tears], only with water mana from someone else or an artifact; [Arcane Deflection]. Through the circlet: [Autocast: Ice Spikes] and [Battlemage's Focus]; she learned four spells in a very short span while wearing it (8.19 H; 8.58 PFH; Heroes of Hraace Pt. 3; 10.73 H; wiki).
+- [Frozen Armor] (or [Ice Armor]) and [Icy Floor] in 5621; [Ice Lance], her old master's spell, cast on 5621-4-31 (6.18 H, 6.64, 6.65).
+- In 5621-9 to 5621-15: [Ice Pillar], which launches a man and breaks his ribs; [Loud Voice]; [Snow Plume]; [Fortress of the Ice Queen]; [Frozen Floor]; [Ice Spikes]; [Icy Spear]; [Frozen Armor] and [Ice Armor]; [Ice Lance] and [Icy Lance]; [Frostskin], a team-wide spell learned by 5621-14-19; [See Invisibility]; [Magic Picture]; [Icy Wind]; [Windblast]; [Frostbolt Swarm]; [Curse of the Frozen Flesh], drawn as a symbol in the air; [Gazelle's Dexterity] (six minutes) and [Speed] (two minutes); [Lion's Strength]; [Burst of Speed]; [Floor of Mud]; [Sleep]; [Floor of Frost]; and a time-keeping wake-up spell. On 5621-15-2 she cast [Rain of Frozen Tears], the Siren of Tides' spell (9.02; 9.07; 9.12; 9.34; 9.49; 9.64 BH; 9.69 H Pt. 1; 9.70 Pt. 2, Pt. 3).
+- Also listed, undated: [Noise], [Lightning Bolt], [Message], [Haste], [Lion's Strength], [Invisibility], [Burst of Speed], [Create Water], [Curse of the Frozen Flesh], [Featherfall], [Floor of Mud], [Fortress of the Ice Queen], [Palace of the Ice Queen], [Frostbolt Swarm], [Frostskin], [Gazelle's Dexterity], [Glitterfrost Gust], [Hawkeye], [Ice Pillar], [Ice Lance Barrage], [Icy Lance], [Icy Wind], [Magic Picture], [Mana Barrier], [Muffle], [Restore Hearing], [See Invisibility], [Shatterspray Ice Spike], [Sleep], [Slick Spell], [Slippery Ice], [Snow Plume], [Spray Wave], [Speed], [Threefold Arcane Barrier], [Windblast]; levitating small objects (wiki).
+
+## Gear
+- Enchanted dark blue robes with glowing gold sigils, bought before 5620 for nearly 120 gold. They keep her dry and warm and turn poison, blades and burns (1.32 R; 1.51; 1.54; 1.58 H; 2.09).
+- Wands: the alabaster stone wand, then a pale white-green wand storing [Ice Spike], worn in an arm holster and snapped 5620-12-16; from 5620-16-8 the Gazereye stone wand (1.26 R; 1.50; 1.59 H; 4.10).
+- The Everfreeze Ice ring, a catalyst, from 5620-16-8 (4.10; 5.44).
+- Books: the burnt Albez spellbook, from 5620-14-10, in which Teriarch marked a spell (3.08 H; 3.30); Illphres's spellbook, drowned at Wistram and recovered by Gazi, who gave it to her months before 5621-14 at Amerys's insistence. It holds no Tier 6 spell; Illphres's notes say she could cast at least one (8.53 FH; 9.64 BH).
+- The Putrid One's circlet, from 5621-8-5 → skills.md (8.19 H).
+- In 5621-9 she wears pale blue Liscorian jeans, a red jacket, a maroon knit sweater and sneaker-like shoes; by 5621-14 she carries a hiking stick. On 5621-14-32 she took sixteen sets of City of Shields clothing, some enchanted, from the Trial of Shields (9.19; 9.69 H Pt. 1, Pt. 2).
+- Later: a Bra of Athleticism; enchanted clothing taken from Lesegoth's trial; the Putrid One's circlet, which can disguise itself and sharpens the wearer's mind while freeing it from morality, and gives other kinds of mana; the Crown of Medain, bound to her (8.53 FH; 8.58 PFH; 9.69 H; 10.11 H; wiki).
+
+## 5621-7-1 to 5621-8-23
+- Her aura reaches about ten feet and freezes water near her; she no longer feels cold. In the desert she cannot draw water from the air, and Creler blood will not take her ice (8.22 HE; 8.36 H).
+- In Savere, 5621-8-10 to 8-13, she learns four spells from Revine, [Shatterspray Ice Spike] in two tries and the Tier 1 [Glitterfrost Gust] among them; [Spray Wave], [Slick Spell: Ice Floor] and skating, [Featherfall], [Ice Armor], ice masks and mirrors. She knows no Tier 5 spell; her [Fireball] is four feet wide (8.36 H; 8.53 FH; 8.58 PFH).
+- The circlet feeds her mana, casts linked spells and illusions through her, and lets her raise a Behemoth alone (8.58 PFH; 8.78 F).
+- Gear: a birch wand; Disabella's pure-silver scrying mirror (8.36 H; 8.58 PFH).

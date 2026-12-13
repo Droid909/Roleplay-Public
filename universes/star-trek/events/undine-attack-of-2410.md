@@ -1,0 +1,8 @@
+# Undine attack of 2410
+type: event | src: canon | last: s0000 | tags: undine, sol-system, earth-spacedock, qonos, armistice, jenolan-dyson-sphere
+one-line: the Undine strike Sol as a feint and Qo'noS in earnest; the allied victory ends the Federation–Klingon war
+
+date: 2410-1-15 to 2410-1-22 (canon: STO: Surface Tension)   where: Jenolan Dyson sphere; Sol system; Qo'noS   who: Tuvok, Va'Kel Shon, Koren, Tiaru Jarok, Jorel Quinn, J'mpok, Aennik Okeg, the impostor Eric Cooper, M'Tara
+outcome: Undine broken at Qo'noS; armistice signed in the Great Hall 2410-1-22; M'Tara's warning in the Great Hall
+structure: Tuvok calls the powers to a summit in the Jenolan sphere (opened 2410-1-15) on a common front against the Undine. In the first session news comes that the Undine are attacking Sol: bioships and a planet killer gut Earth Spacedock and destroy much of Starfleet's reserve; Admiral Quinn survives, and an Undine wearing his face is unmasked. Tuvok turns the impostor Cooper's telepathic probe back on him and learns Sol is a feint. On 2410-1-16 a Federation, Klingon and Republic task force hides in the Praxis debris and joins the Klingon fleet at Qo'noS; Koren leads the attack, Tuvok fires *Voyager*'s last nanite torpedo, and Shon rams the escort *Aquarius* into the planet killer, beamed out at the last moment. Proof that the Undine set the two powers at war in 2405 is laid before the High Council; the armistice is signed on 2410-1-22. During the celebration the Iconian M'Tara appears through a gateway, warns the allies and kills the councillors who threaten her.
+refs: STO: A Step Between Stars; Fluidic Destruction; Surface Tension

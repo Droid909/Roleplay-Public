@@ -1,0 +1,8 @@
+# Death of Sha're
+type: event | src: canon | last: s0000 | tags: jackson, amaunet, sha-re, teal-c, kasuf, harcesis, abydos, 1999
+one-line: SG-1 and SG-3 free Kasuf's enslaved Abydonians on P8X-873; Teal'c kills Amaunet to save Jackson from her hand device, and Sha're dies with her
+
+date: 1999-10-7 to 1999-10-14 (the raid on Abydos 1999-9-3)   where: P8X-873, Amaunet's slave camp and her tent; SGC; Abydos (the burial)   who: Jackson, Teal'c, O'Neill, Carter; SG-3; Sha're/Amaunet; Kasuf and the Abydonian slaves; Amaunet's guards; Dr Robert Rothman; Hammond, Fraiser
+outcome: the Abydonians freed and home; Sha're dead and buried on Abydos by its rite (10-9); Jackson resigns (10-10), then forgives Teal'c and comes back (10-13); her last message, pushed into his mind through the hand device, tells him the Harcesis is on Kheb
+structure: 9-3 Amaunet raids Abydos, takes Kasuf and a band as slaves to P8X-873 and seizes the boy he was hiding (he is hidden on Kheb by Sha're's will, 9-8) → 10-7 SG-1 and SG-3 kill the guards and free the slaves; Kasuf says Amaunet has the boy; Jackson follows her into her tent alone and she pins him with the ribbon device; Teal'c comes in and shoots her dead → 10-8 Jackson wakes remembering nothing and sees her body; he blames himself and Teal'c; he dreams her healed → 10-10 he packs his office and turns Teal'c away; Rothman goes out in his place → 10-13 he sees the dreams are her message; Teal'c explains the Harcesis; Jackson forgives him → 10-14 off-world, in vision, he is back in the tent; Sha're tells him the boy is on Kheb, and he says goodbye as Teal'c fires
+refs: S3E10; timeline_1999_sg1a.md, timeline_1999_sg1b.md

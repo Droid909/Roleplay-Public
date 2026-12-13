@@ -1,0 +1,8 @@
+# Death of Kenth Hamner
+type: event | src: canon | last: s0000 | tags: coruscant, jedi-temple, new-jedi-order, stealthx, errant-venture, galactic-alliance
+one-line: deposed for his secret deal with Bwua'tu, Kenth Hamner tries to stop the StealthX launch and dies falling from a catwalk in his duel with Saba, as the Horns are freed and the Errant Venture draws off the fleet
+
+date: 44-4-27 to 44-4-29 (canon: Vortex)   where: Operations Hangar, Jedi Temple; Detention Center 81; Coruscant orbit   who: Kenth Hamner, Saba, Yantahar Bwua'tu, Vaala Razelle, Han, Leia, Jaina, Zekk, Taryn Zel, Turi Altamik, Booster Terrik, Wynn Dorvan
+outcome: Hamner dead; StealthXs away to Pydyr; Valin and Jysella Horn recovered frozen; Saba made acting Grand Master; Daala held off by the hostages aboard the Venture.
+structure: Booster opened a three-day sabacc tournament on the Errant Venture with a hundred of Coruscant's elite aboard. On the second day the Venture fired on the orbital mirrors and drew the Sixth Fleet. On the ground the Solos, Jaina, Zekk, Taryn Zel and the recovered Knights, dressed as exterminators, blasted into Detention Center 81 and carried the frozen Horns out through the roof. Hamner, confined, stunned his guards, then two more Knights at the hangar, and overheard the Masters' plans. He tried to kill Saba from hiding, then to cut the hangar door controls; she fought without trying to kill him, he ran her through, and she threw him from the catwalk and caught him with the Force. When he hurled his lightsaber at the controls she had to choose; she held the saber, and he fell to his death. The StealthXs launched behind the Venture.
+refs: canon: Vortex

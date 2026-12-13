@@ -1,0 +1,11 @@
+# The hanging of Brienne
+type: event | src: canon | last: s0000 | tags: event, riverlands, brotherhood-without-banners, lady-stoneheart, catelyn-stark, brienne-of-tarth, podrick-payne, hyle-hunt, jaime-lannister, hanging, oathkeeper
+one-line: Lady Stoneheart judges Brienne the Kingslayer's creature and hangs her with Podrick and Hyle Hunt; Brienne cries out and agrees to bring her Jaime
+
+date: 304-11-24 to 304-12-26   where: the Brotherhood's cave in the hills of the Riverlands; a hanging tree on the hill above it   who: Brienne of Tarth; Podrick Payne; Ser Hyle Hunt; Lady Stoneheart (Catelyn Stark raised); Lem Lemoncloak; Jack-Be-Lucky; the Brotherhood without Banners
+outcome: Brienne lives, bound to bring Jaime Lannister to Stoneheart; Podrick and Hyle Hunt are kept as hostages for her return (AFFC Brienne VIII).
+structure: Taken at the crossroads inn on 304-11-20 with Lannister steel and a letter under King Tommen's seal, Brienne was carried fevered and blindfold into the Brotherhood's cave on 304-11-24, where they nursed her to stand trial (AFFC Brienne VIII).
+On 304-12-11, still bandaged, she stood before Lady Stoneheart: Catelyn Stark, grey-fleshed and hooded, her throat open, her croaked words given out by Lem Lemoncloak. Brienne said she sought Sansa for Catelyn's sake and that Jaime had given her the sword for it. Stoneheart answered that she must take the sword and kill the Kingslayer, or hang as a traitor (AFFC Brienne VIII).
+Brienne would not choose. On 304-12-12 the outlaws hanged her, Podrick and Hyle Hunt from one tree. As Podrick kicked and the rope bit, Brienne screamed a word. The ropes were cut. Stoneheart kept Podrick and Hyle as hostages and gave Brienne back Oathkeeper for the trap (AFFC Brienne VIII).
+aftermath: On 304-12-26 Brienne rode out of the hills toward Pennytree, her face wrapped, with Jack-Be-Lucky and two outlaws to watch her. On 305-1-12 she told Jaime she had found Sansa with the Hound and that he must come alone. She brought him to the hills 305-1-30. When Stoneheart had the noose on him at dawn on 305-2-3, Brienne cut his rope, struck off the head of the thing that had been Catelyn, and Jaime killed Lem; the Brotherhood scattered.
+refs: AFFC Brienne VIII

@@ -1,0 +1,8 @@
+# The galactic barrier incident (2265)
+type: event | src: canon | last: s0000 | tags: galactic-barrier, delta-vega, enterprise, esper, mitchell
+one-line: The Enterprise crosses the galactic barrier; Gary Mitchell and Elizabeth Dehner gain godlike power, and Kirk kills Mitchell on Delta Vega
+
+date: 2265-06-10 to 2265-06-18 (TOS 1.03)   where: galactic rim; the galactic barrier; Delta Vega   who: Kirk, Spock, Mitchell, Dehner, Kelso, Piper, Scott, Sulu
+outcome: Nine crew die in the barrier; Kelso, Mitchell and Dehner die on Delta Vega; the ship's engines are rebuilt from the Delta Vega station; Kirk logs Mitchell and Dehner as lost on duty.
+structure: 2265-06-10, the *Valiant*'s recorder found at the rim tells of a crossing, an obsession with ESP and a captain who destroyed his ship. 06-14, the *Enterprise* enters the barrier; flashes and discharges burn out the warp engines and kill nine; Mitchell and Dehner are struck down. 06-15, Mitchell's eyes are silver; he reads the ship's library in hours, moves things with his mind; Spock projects he will be uncontrollable within a month and advises stranding him or killing him. 06-16, the ship reaches Delta Vega; Mitchell is drugged and caged in the automated lithium station while Kelso strips its power packs; Kirk has the valley mined. 06-17, Mitchell kills Kelso, breaks out with Dehner, and makes a garden and a grave in the valley; Kirk follows with a phaser rifle; Dehner, recalled to her humanity, attacks Mitchell and they drain each other; Kirk buries Mitchell under a rockslide; Dehner dies. 06-18, the ship leaves on rebuilt engines.
+refs: TOS 1.03

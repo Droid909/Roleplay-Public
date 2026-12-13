@@ -1,0 +1,8 @@
+# Comet Run Day Battle
+type: event | src: canon | last: s0000 | tags: tatooine, pika-oasis, dannars-claim, tusken-raiders, settlers-call, hanters-gorge, dark-times
+one-line: A'Yark's Tuskens raid Dannar's Claim to seize Annileen Calwell; Orrin Gault's posse traps and kills 48 of them in Hanter's Gorge
+
+date: -19-6-26 (canon: Kenobi)   where: Tatooine, Dannar's Claim at Pika Oasis; Hanter's Gorge (the Tuskens' False Mouth) on the way to the Pillars   who: A'Yark, A'Deen and her raiders; Orrin Gault, Mullen and Veeka Gault, Jabe Calwell, Wyle Ulbreck and the settlers; Annileen and Kallie Calwell; Obi-Wan Kenobi; the Devaronian investors of the Lucky Despot; the Rodian Bohmer; Dr Mell
+outcome: Jervett killed, Bohmer and Zedd Grobbo wounded; 48 Tuskens killed including A'Deen; A'Yark and seven warriors escape; Orrin wins new subscribers; the Devaronians judge the oasis unsafe
+structure: The night of the Comet Run podrace at Mos Espa, settlers and visitors crowd the Claim. A'Yark, believing Annileen an Airshaper, sends her warriors through the doors; Bohmer is stabbed, Jervett killed, Zedd gaffi-stabbed. Orrin and Ulbreck shoot down several; Kenobi defends the store unseen. Annileen hits the Settlers' Call remote and the krayt roar panics the Tuskens. A skyhopper tracks them to Hanter's Gorge; the posse seals the mouth behind them while riders on the escarpment, Jabe and Veeka among them, fire down into men who cannot climb out. Kenobi and Annileen, on a speeder bike on the western rim, are attacked by A'Deen, who is shot from afar. Kenobi lays down the boy's gaderffii before A'Yark, learns she knew Sharad Hett, and talks her last eight out of the gorge.
+refs: Kenobi; Comet_Run_Day_Battle

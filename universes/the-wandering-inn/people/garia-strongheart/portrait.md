@@ -1,0 +1,15 @@
+# Garia Strongheart — portrait
+type: dossier | src: canon | last: s0000 | tags: celum, city-runner, martial-artist, portrait
+one-line: how Garia looks and moves, how she talks, what she does under pressure, and how others see her
+
+Garia is shorter than Ryoka but much sturdier: stocky, broad in the shoulders, with a farm girl's open face and black hair streaked with blue, a mark of her mother's family. She runs in worn leather running shoes under a pack that dwarfs other Runners' loads, hauling ore, sugar and other heavy loads for the Merchant's Guild over miles of road; she can carry thirty or forty kilos and barely feel it. She is one of the slowest Runners around Celum and Wales, with a poor, heavy running posture, and the others call her slowpoke. She cannot tell white from grey, so in snow she loses the road (1.20 R, 1.32 R, 1.39 R, 3.09, wiki).
+
+She talks easily and a lot, cheerfully, and keeps trying to befriend people who give her little back, Ryoka above all; she visits Ryoka every day while her leg is shattered, though Ryoka barely thanks her. She is kind to children and would protect Mrsha against anyone. Praise makes her blush. She is ashamed of her size and of her first class, [Farm Worker], and keeps herself unnoticed at the Guild; wanting to fit in rather than get ahead, she will not let her parents buy her artifacts or anything else. She can read, unlike many Runners, and her parents read too (1.32 R, 1.44 R, 4.11, 4.17).
+
+Her strength is enormous and she would rather not use it. She cracks a thick table one-handed when Persua mocks Ryoka, lifts a grown man aside like a sack, and once punched an adventurer so hard his chainmail dented and he dropped. She dislikes violence, fears crossing Persua, and envies Persua's Skill; she tries to keep the Guild's teamwork whole and is caught awkwardly between Fals, Persua and her loyalty to Ryoka. When Ryoka beats Persua on the Guild floor, it is Garia who pulls her off, her own nose bleeding (1.32 R, 1.39 R, 1.44 R, 1.48 R, 3.04).
+
+She has no talent with sword, spear, bow, hatchet or magic, and is clumsy; her father worries she cannot defend herself on the roads, where bandits have already shot her. Martial arts suit her: she feels silly punching the air at first, then sets her heart on becoming a [Martial Artist] and does it within days (2.15, 4.17, 4.24).
+
+She drinks anyone under the table, eats at the Frenzied Hare because it is cheap and its keeper Agnes likable, and pitches into a common-room brawl beside Erin and Ryoka without hesitation. She is sweet on Fals and invites him home to dinner. She has met few non-Humans and counts them on two hands; she finds Selphids a little creepy. She knows the old faerie lore of iron and horseshoes. By 5621 she is bolder and louder, and male Runners pester her (1.33 R, 2.08, 2.47, 4.17, 6.18 H, wiki).
+
+Ivolethe dismisses her as a large girl with a mouse's courage. Ryoka, who long held her at arm's length, comes to apologise for being a poor friend and to teach her; Wailant thinks Ryoka looks like the girls who bullied Garia when she was small (3.09, 4.12, 4.17, wiki).

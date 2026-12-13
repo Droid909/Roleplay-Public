@@ -1,0 +1,13 @@
+# Roan Fel — portrait
+type: dossier | src: canon | last: s0000 | tags: fel-empire, imperial-knights, bastion, emperor, legacy, portrait
+one-line: what it is like to stand before Roan Fel: presence, voice, habits
+
+Roan Fel carries himself like a man who has spent his whole life being looked at. He is tall and hard in the body, a Knight before he was an Emperor, and he wears the crimson armour of the order over a black bodysuit with the Fel crest on the breastplate, the cloak falling straight from his shoulders. His hair is dark and going grey at the temples, his beard kept close. On one hand he wears a gauntlet of cortosis that has ended at least one Sith's blade; his lightsaber burns silver. In the field, in hiding, he dresses down as easily as a farmer and still looks like the one man in the room the others are waiting on.
+
+He speaks in short, cool sentences and expects them to be obeyed. He does not raise his voice when he can lower it. With the Moffs he is a politician of long practice: he lets them quarrel, keeps each needing him, and gives nothing he has not weighed. With his Knights he is closer, a teacher and a commander who still remembers training beside Treis Sinde, but he punishes disobedience in public and rewards it in the same breath when the reward keeps his authority whole. He apologizes rarely and precisely, when the apology buys more than it costs.
+
+He has a soldier's patience and a ruler's coldness. He will forbid the rescue of his only child to keep his position hidden, have a defecting crew shot to the last spacer, and send their Sith's lightsaber back as a message. He hates the Sith with a personal hatred, for the war they made him fight and the throne they took from him; he thinks the Jedi soft and their Code a weakness, yet will treat with them, and in the end shelter them, because he needs them. He believes in the Empire his grandfather built, an Empire of aid and order rather than conquest, and in his own right to rule it.
+
+Near him there is always a sense of calculation running under the courtesy. He meditates in the Pellaeon Gardens on Bastion and feels an assassin coming before the man arrives. He trusts few, Sinde most, his daughter in a guarded way he does not show; he loved his Hapan wife and lost her to one of his own Knights, and Hapes has blamed him since.
+
+His flaw is pride, and the dread of defeat that hides under it. Each loss to Krayt cuts deeper; after Agamar, Borosk and Taivas he begins to think that nothing is too evil to use against the Sith, first a Sith talisman, then a poison meant to kill a world. At the last he is a cornered man who has stopped listening to anyone, and his own Knights, sworn to strike down an Emperor who falls, do what he trained them for.

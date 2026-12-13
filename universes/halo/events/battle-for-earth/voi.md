@@ -1,0 +1,26 @@
+# Battle for Earth — Voi
+type: dossier | src: canon | last: s0000 | tags: earth, battle-for-earth, kenya, voi, crows-nest, tsavo-highway, portal, ark, dreadnought, flood, arbiter, john-117, shadow-of-intent, forward-unto-dawn, 2552, battle
+one-line: 2552-11-17 hour by hour from the Dreadnought's arrival to the Flood in Voi and the ships through the portal, then the mop-up to 12-3
+
+## The ground
+East Kenya: dense green jungle on the hills near the portal, waterfalls, rivers, a hydroelectric dam; the savanna and the Tsavo Highway running to Voi; Voi itself an industrial town of warehouses, a factory complex, dry lake beds and a hill above them all (canon: Halo 3). Over everything the portal: a vast grey Forerunner structure that opens like a flower. Heat, red dust, the hum of Phantoms, Jiralhanae war-horns.
+Crow's Nest is a UNSC base cut into a hillside near the old New Mombasa, part of it built for a war five centuries back: landing pad, hangar and Pelican bay, operations centre, barracks, motor pool, caves, a service lift down into the rock (canon: Halo 3, Crow's Nest).
+
+## 2552-11-17
+- Before dawn — The Dreadnought comes out of slipspace and settles on the portal. Most of the Home Fleet dies trying to stop it; a great bombardment follows (canon: Halopedia Battle for Earth). The Chief, who rode the Dreadnought in, survives an attempt on Truth and falls through the atmosphere in a debris trail into the jungle (canon: Halopedia; Halo 3).
+- Morning — Johnson, the Arbiter and Marines find him (canon: Halo 3, Sierra 117). Johnson splits the group to dodge a Phantom: he leads Second Squad up a waterfall, the Chief and the Arbiter follow a stream to the river. Bravo Team, left at the landing zone, is wiped out by a Jiralhanae pack; Gunnery Sergeant Reynolds is tortured and survives to join the Chief.
+- Late morning — At the river pickup Banshees destroy two Pelicans; Johnson's Echo 51 crashes on a cliff and a Jiralhanae Chieftain takes him prisoner at the A2 Hydroelectric Facility, a dam held by Unggoy, Kig-Yar snipers and Jiralhanae. The Chief and the Arbiter kill the Chieftain and free him and the surviving Marines; Lieutenant Hocus in Pelican Kilo 023 kills two Phantoms with missiles and lifts everyone to Crow's Nest (canon: Halo 3, Sierra 117).
+- Midday, Crow's Nest — Keyes briefs: clear the anti-air round the portal so Hood's ships can strike. Hood approves by video. Then the Covenant jam the base and cut its power, and Truth's face appears on every screen promising to burn Earth (canon: Halo 3, Crow's Nest).
+- Afternoon — The Jiralhanae assault the base. Keyes orders a bomb in the operations centre; the Chief clears the south hangar for the evacuation, frees Marines from the barracks with the Arbiter, retakes the operations centre and rearms the bomb, then fights off a Yanme'e swarm. As he reaches the service lift the base blows; the lift falls and he blacks out (canon: Halo 3, Crow's Nest). Reynolds runs the barracks defence; PFC Chips Dubbo in the hangar.
+- Late afternoon — Tsavo Highway: the Chief comes to in the tunnels, reaches the surface, joins Marines at a roadblock and drives a Warthog column down the highway toward Voi through Jiralhanae camps and Wraiths (canon: Halo 3, Tsavo Highway).
+- Evening, the Storm — In Voi the Chief, the Arbiter and Marines clear one Anti-Air Wraith at the first lake bed, two at the second, fight through the factory with armed factory workers, kill a Scarab, and destroy the Mantis AA gun on the hill (canon: Halo 3, The Storm). Johnson directs the ground fight; Keyes relays from the air. Hood leads Longswords and three frigates from Forward Unto Dawn; their MAC rounds do not scratch the Dreadnought. The portal opens like a starfish and throws out a beam and shockwave; the Dreadnought rises into a blue sphere and Truth's fleet follows it through (canon: Halo 3).
+- Night, Floodgate — The Flood-held Indulgence of Conviction falls on Voi and the infection spreads through the town. Rtas 'Vadumee's Sangheili land to fight it. They tell the Chief Cortana is on the wreck; he finds a recorded message: the Gravemind is bringing High Charity, and the answer lies beyond the portal (canon: Halo 3, Floodgate). Hood doubts it; the Chief does not.
+- Late night — Forward Unto Dawn under Keyes, with the Chief, the Arbiter and Johnson aboard, and the Shadow of Intent go through the portal (canon: Halo 3). The Fleet of Retribution glasses Voi and part of Africa round it to burn out the Flood (canon: Halopedia Battle for Earth).
+
+## After the portal
+- 11-18 — Jiralhanae attack UNSC Crassus at sea (canon: Halopedia).
+- 11-18 to 12-2 — Covenant forces stranded on Earth are hunted down city by city.
+- 12-3 — Operation MARSH FLASH clears the last Covenant force from Arizona; the Battle for Earth ends (canon: Halopedia Battle for Earth).
+- 12-11 — At the Ark, Truth dies and the replacement Installation 04 fires; Keyes and Johnson are dead, the Chief adrift in Forward Unto Dawn's stern (canon: Halo 3).
+- 2553-1 — Rebuilding begins in Sydney (canon: Halopedia).
+- 2553-3-3 — On a hill above the portal at Voi, Hood holds the memorial for the war's dead with the Arbiter and the Marines; he will not forgive the Arbiter but thanks him for standing by the Chief, and the Sangheili go home (canon: Halo 3 epilogue).

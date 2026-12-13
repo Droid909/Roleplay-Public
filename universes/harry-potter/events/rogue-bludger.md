@@ -1,0 +1,8 @@
+# The rogue Bludger, November 1992
+type: event | src: canon | last: s0000 | tags: year-two, quidditch, dobby, lockhart, colin-creevey, chamber-of-secrets
+one-line: a Bludger bewitched by Dobby hunts Harry through the match and breaks his arm; Lockhart vanishes its bones; that night Colin Creevey is petrified
+
+date: 1992-11-7, Saturday, into the small hours of 1992-11-8 (canon: CoS 10)   where: the Quidditch pitch; the hospital wing   who: Harry Potter, the Gryffindor team (Oliver Wood, Fred and George Weasley), Draco Malfoy (new Slytherin Seeker on Nimbus 2001s bought by his father), Gilderoy Lockhart, Madam Pomfrey, Dobby, Colin Creevey, Albus Dumbledore, Minerva McGonagall
+outcome: Gryffindor win 150–60; Harry learns from Dobby that the Chamber has been opened before; Colin is the first student petrified.
+structure: One Bludger ignores everyone but Harry, and the twins spend the match guarding him while Slytherin pull ahead. Wood calls a time-out and Harry insists on facing it alone. Dodging, he sees the Snitch beside Draco's ear, dives, and as he catches it the Bludger smashes his right arm. Lockhart, before anyone can stop him, tries a mending charm and removes every bone from the arm. Madam Pomfrey regrows them overnight with Skele-Gro, a night of pain. In the dark Dobby appears: he sealed the barrier and set the Bludger, hoping a hurt Harry would be sent home; he lets slip that the Chamber has been opened before, and vanishes. Soon after, Dumbledore and McGonagall carry in Colin, found petrified on the stairs on his way to bring Harry grapes, his camera's film melted. Dumbledore tells McGonagall the Chamber is open again (canon: CoS 10).
+refs: CoS 10; people dobby, colin-creevey; events chamber-of-secrets-reopened; timeline_1992-93

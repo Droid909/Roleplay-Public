@@ -1,0 +1,23 @@
+# Starships and space combat — ship classes of the Clone Wars (22–19 BBY)
+type: dossier | src: canon | last: s0000 | tags: ships, clone-wars, republic, separatist, fighters, capital-ships
+one-line: Republic and Separatist hulls of the Clone Wars, one play-ready line each: role, size, crew, guns, drive, look, sound, who flies it
+
+All stats Legends, cross-checked against Jedipedia and the Clone Wars series; hyperdrive class: lower is faster (canon: fandom per-class pages/Legends; Jedipedia Venator-Klasse). Imperial and Rebel hulls: `ship-classes-imperial.md`, `ship-classes-rebel-new-republic.md`.
+
+## Republic capital ships and landers
+- **Venator-class Star Destroyer** (Kuat Drive Yards, 59 million credits). The Republic's workhorse carrier-destroyer from 21 BBY: 1,137 m, 7,400 crew, 2,000 troops, 420 fighters plus gunships and walkers; eight heavy dual turbolaser turrets, two medium, 52 point-defence guns, torpedo tubes; hyperdrive class 1; can land. A grey-and-red dagger with two bridge towers (one for the fighter command). Hangars roar at launch; the hull thrums low. Flown by clone crews under Jedi generals: Kenobi's *Negotiator*, Skywalker's *Resolute*. Imperial "attack cruiser" until phased out (canon: fandom Venator-class/Legends; Jedipedia).
+- **Acclamator-class assault ship** (Rothana, 29 million). The Geonosis-era trooper carrier, 22 BBY: 752 m, 700 crew, 16,000 troops, twelve quad turbolaser turrets, class 0.6; lands on its belly. A blunt wedge in white and red; clanking launch bays, gunships spilling out (canon: fandom Acclamator-class/Legends).
+- **LAAT/i gunship** ("larty", Rothana, 85,000). 17.7 m, two clone pilots, thirty troopers, laser cannons and missile launchers, side door guns; repulsorlift, atmosphere only, carried by capital ships. White, red or grey, the whine of repulsors, doors open on the drop zone (canon: fandom LAAT/i; TCW).
+- **ARC-170 starfighter** (Incom and Subpro, 180,000). 12.7 m; pilot, rear gunner and astromech; wing lasers, a rear laser, proton torpedoes; hyperdrive class 1.5 on board; four S-foils that fold open. Long-range strike and recon, a fixture of clone squadrons (canon: fandom ARC-170; TCW).
+- **V-19 Torrent / V-wing** (Slayn and Korpil / Alpha-3 Nimbus). 6–8 m; one pilot, two lasers and concussion missiles; no hyperdrive of its own, a booster ring or carrier; folding wings give a vertical take-off. The Torrent flew at Geonosis; the V-wing is the late-war cheap interceptor and an early Imperial fighter (canon: fandom V-19, V-wing/Legends).
+- **Delta-7 Aethersprite and Eta-2 Actis Jedi interceptors** (Kuat Systems). The Jedi starfighters: dart-shaped, a single pilot and an astromech socket, twin laser cannons; Delta-7 (8 m, 180,000) jumps with a booster ring and was flown to Geonosis; the Eta-2 (5.5 m, 290,000) carries its own class 1 drive and flies in 19 BBY. A thin whine, a nose like a spear; flown by Jedi, never clones (canon: fandom Delta-7, Eta-2).
+
+## Separatist hulls
+- **Munificent-class star frigate** (Hoersch-Kessel, 57 million). The Banking Clan's frigate: 825 m, about 200 droid crew, two huge turbolaser cannons, 38 point-defence guns, class 1; skeletal, with four sensor arms in a cross. Slow and silent, nearly empty inside (canon: fandom Munificent-class/Legends).
+- **Lucrehulk-class battleship** (Hoersch-Kessel). The Trade Federation's converted freighters: 3,170 m ring with a central sphere, 150–350 crew, over 100,000 droids, 50 landing craft, class 2; the core can land. Droid Control Ships carry the transmitter that deactivates the army (canon: fandom Lucrehulk-class/Legends; Ep I).
+- **Providence-class carrier/destroyer** (Rendili, 125 million). The hammerhead dreadnought of the war's second half: 1,088 m, tens of thousands of crew and troops, class 1.5; flagship of General Grievous, the *Invisible Hand* (canon: fandom Providence-class; Ep III).
+- **Vulture droid** (Haor Chall, 40,000). 7 m; a droid brain, twin blasters and missiles; folds on legs to walk; flies in swarms thousands strong, a whiny warble. Carries buzz droids in some squadrons (canon: fandom Vulture-class; Ep III).
+- **Droid tri-fighter** (Colla Designs). 5.4 m; three-pronged, one heavy laser cannon; fast, clumsy against turns; a shrieking approach, carries buzz droids; dogfights hunt-and-kill. Cheap (20,000–40,000) (canon: fandom Droid tri-fighter/Legends; Ep III).
+
+## Minor lines
+- **Nantex-class fighter** (Geonosian): beetle-shaped hive fighters over Geonosis and Muunilinst (canon: fandom V-19/Legends). **Consular-class cruiser** (the red pre-war diplomat and Jedi ship, *Radiant VII*) (canon: Ep I).

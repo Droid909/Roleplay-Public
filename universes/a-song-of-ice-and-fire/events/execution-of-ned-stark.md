@@ -1,0 +1,11 @@
+# The execution of Eddard Stark
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, kings-landing, great-sept-of-baelor, stark, joffrey, ilyn-payne, ice, war-of-the-five-kings
+one-line: Ned confesses to treason before the Great Sept of Baelor to save his daughters, and Joffrey has him beheaded anyway
+
+date: 301-11-28 (canon: AGOT Arya V, AGOT Sansa VI)   where: the steps of the Great Sept of Baelor, King's Landing   who: Ned Stark; Joffrey, Cersei, Sansa, the High Septon, Varys, Janos Slynt and the gold cloaks, Ilyn Payne; in the crowd Arya, Yoren of the Night's Watch, and Barristan Selmy in a hedge knight's guise
+outcome: Ned dies by his own sword, Ice; his head goes on a spike above the Red Keep's walls beside his household's, Septa Mordane's among them. Any peace with Robb is ended; the North and the Riverlands go to war in earnest. Yoren takes Arya north as "Arry"; Sansa stays Joffrey's hostage.
+structure: Ned had lain in a black cell since his arrest (301-8-15), his broken leg festering. On 301-11-27 Varys came to him: if he confessed at Baelor's Sept the next day and named Joffrey trueborn king, he would be let to take the black, and Sansa would be safe (canon: AGOT Eddard XV).
+On 301-11-28 he was brought before the sept and a great crowd. He confessed to treason and named Joffrey king. The High Septon and Varys asked mercy; Cersei kept silent; Sansa had begged for her father before the court. Joffrey said his mother's softness was a woman's and ordered Ned's head. Janos Slynt's men threw Ned down on the steps and Ilyn Payne beheaded him with Ice (canon: AGOT Sansa VI).
+Arya had come to the square and climbed the plinth of Baelor's statue. Yoren, who had come to the city for recruits, found her there by chance, held her face so she did not see the blow, then dragged her clear, cut her hair, named her Arry and set her among his recruits for the Wall (canon: AGOT Arya V).
+On 301-11-29 Joffrey made Sansa look at her father's head on the walls; when she said Robb would give her his, Meryn Trant beat her at the king's word. Word reached Riverrun on 301-11-30, and Catelyn grieved alone in the godswood (canon: AGOT Sansa VI, AGOT Catelyn XI).
+refs: canon: AGOT Eddard XV; AGOT Arya V; AGOT Sansa VI; AGOT Catelyn XI

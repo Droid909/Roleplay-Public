@@ -1,0 +1,65 @@
+{
+  "name": "Terran Standard reckoning (the Imperial calendar: Terran years, each divided by the Administratum into 1,000 fractions)",
+  "months": [
+    {
+      "name": "January",
+      "days": 31
+    },
+    {
+      "name": "February",
+      "days": 28
+    },
+    {
+      "name": "March",
+      "days": 31
+    },
+    {
+      "name": "April",
+      "days": 30
+    },
+    {
+      "name": "May",
+      "days": 31
+    },
+    {
+      "name": "June",
+      "days": 30
+    },
+    {
+      "name": "July",
+      "days": 31
+    },
+    {
+      "name": "August",
+      "days": 31
+    },
+    {
+      "name": "September",
+      "days": 30
+    },
+    {
+      "name": "October",
+      "days": 31
+    },
+    {
+      "name": "November",
+      "days": 30
+    },
+    {
+      "name": "December",
+      "days": 31
+    }
+  ],
+  "seasons": [],
+  "weekdays": [],
+  "times_of_day": [
+    "dawn",
+    "morning",
+    "midday",
+    "afternoon",
+    "evening",
+    "night"
+  ],
+  "format": "{day} {month} {year}",
+  "epoch_note": "Years are absolute Terran years: Y = (millennium - 1) x 1000 + year-in-millennium, so 005.M31 is 30005, 999.M41 is 40999 and 000.M42 is 41000. Terran Standard year of 365 days, no leap days. Scene headers are the ledger date with the year in Imperial form (1 February 005.M31). The in-world written form is the Imperial date: check number, year fraction (001-000: day of year x 1000 / 365, rounded up), year-in-millennium, millennium, e.g. 1 February 30005 -> 0.087.005.M31. Month names are the Administratum's Terran ledger months, kept on Terra and in fleet logs; most worlds keep their own local days and seasons, recorded in their place entries."
+}

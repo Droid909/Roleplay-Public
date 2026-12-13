@@ -1,0 +1,9 @@
+# The march on the Great Sept
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, kings-landing, great-sept-of-baelor, tyrell, faith-militant, high-sparrow, tommen, margaery, jaime, mace-tyrell
+one-line: The Tyrell host marches to the Great Sept to stop Margaery's walk of atonement and finds King Tommen joined to the Faith; Jaime loses his white cloak
+
+date: 301-12-28 (canon: GoT 6.06)   where: the steps and plaza of the Great Sept of Baelor   who: Mace Tyrell and the Tyrell host, Olenna Tyrell, Jaime Lannister and the Lannister soldiers; the High Sparrow and the Faith Militant; Tommen and his Kingsguard, wearing the seven-pointed star; Margaery
+outcome: There is no fight and no walk; the crown and the Faith are one; Tommen strips Jaime of the Kingsguard and sends him to the Riverlands to retake Riverrun; Cersei keeps Jaime from killing the Sparrow, trusting the Mountain to win her trial; Olenna's plan has failed (canon: GoT 6.06).
+structure: On 301-12-12 Cersei learned through Tommen that the High Sparrow meant Margaery to walk naked through the city as Cersei had. She brought it to Kevan, Olenna and Jaime, and they agreed to bring the Tyrell host into the city to free Margaery and Loras while Kevan's Lannister men stood aside; Olenna sent for the host quartered down the Roseroad (canon: GoT 6.04).
+On 301-12-28 Mace rode at the head of the Tyrell army through the streets to the Sept, Jaime and Olenna with him, while Lannister soldiers held the plaza. The High Sparrow came out on the steps, Margaery beside him in plain clothes, and announced that there would be no atonement, for she had brought another to the Faith: Tommen walked down the steps to stand with him, his Kingsguard wearing the Faith's star, and proclaimed a union of crown and Faith. Mace and Jaime had no one to fight. Tommen took Jaime's white cloak that day (canon: GoT 6.06).
+refs: canon: GoT 6.04, 6.06

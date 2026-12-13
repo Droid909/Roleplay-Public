@@ -1,0 +1,10 @@
+# The attempt on Bran's life
+type: event | src: canon | last: s0000 | tags: a-song-of-ice-and-fire, event, assassination, winterfell, north, bran-stark, catelyn-stark, summer, valyrian-steel, joffrey
+one-line: While Bran lies senseless after his fall, a hired knife with a Valyrian steel dagger comes to kill him; Catelyn fights him barehanded and Summer tears out his throat
+
+date: 301-6-8 (canon: AGOT Catelyn III)   where: Bran's chamber, Winterfell   who: Catelyn Stark, Bran (senseless), Summer; a hired knife; Robb, Theon, Maester Luwin, Ser Rodrik Cassel afterward
+outcome: The knife dies; Catelyn's hands are cut to the bone. She goes south in secret with the dagger to warn Ned, which leads to her seizure of Tyrion (see seizure-of-tyrion-lannister.md).
+structure: Bran had lain senseless since his fall from the broken tower on 301-4-19 (see brans-fall.md), and Catelyn had not left his bedside. On 301-6-8 a fire broke out in the library tower and the castle ran to it. A man came into Bran's room with a dagger of Valyrian steel with a dragonbone hilt, surprised to find anyone there. Catelyn caught the blade with her bare hands; he cut her to the bone and had her down when Bran's direwolf Summer came through the door and tore out his throat (canon: AGOT Catelyn III).
+On 301-6-9 Catelyn climbed the broken tower, found a long golden hair caught in the stone, and told Robb, Theon, Luwin and Ser Rodrik that the Lannisters had now tried twice to kill her son. The knife had been a common man with silver hidden in the stables, and the blade too fine for him. She sailed from White Harbor with Ser Rodrik on 301-6-10 to carry the dagger to Ned (canon: AGOT Catelyn III).
+In King's Landing Littlefinger claimed the dagger as his own, lost to Tyrion on a wager (301-6-27), and Tyrion later told Catelyn it was a lie (301-7-18) (canon: AGOT Catelyn IV, Tyrion IV). The knife was Joffrey's: he had heard his father say it would be a mercy to kill the boy, and he paid the man with a dagger taken from Robert's armoury (canon: ASOS Tyrion VIII).
+refs: canon: AGOT Catelyn III, IV; AGOT Tyrion IV; ASOS Tyrion VIII; GoT 1.02

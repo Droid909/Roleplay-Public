@@ -1,0 +1,31 @@
+# Zevara Sunderscale — relationships
+type: dossier | src: canon | last: s0000 | tags: liscor, watch, council, drakes, relationships
+one-line: Zevara's Watch, her love, her prisoner and Erin's inn: how each tie began and how it changed, by date
+
+## The Watch
+- Relc Grasstongue — her Senior Guardsman, the best fighter she has and her greatest irritation. He calls her "Captain Z". She held him back from Skinner (5620-12-16), forbade him the Ruins (12-18) and fought beside him against Gazi. On 5621-2-26 he refused her order to push Numbtongue back; by 4-14 she had barred him from diplomatic missions; on 4-21 she berated him for wavering before Montressa. On 5621-5-14 she berates him in public; after Bearclaw's gang shreds his face on 5-27 she orders the gang hunted; on 5-31, for the Golden Triangle, she strips his Liscor rank and sends him to Cellidel, then reinstates him for the riot night (1.07, 1.28 A, 1.60, 2.02, 2.04, 6.02, 6.52 K, 6.58; 7.00; Interlude – The Gecko of Illusions; 7.30; 7.31; wiki).
+- Klbkch — Senior Guardsman and the Free Hive's Prognugator, later Revalantor. She met him knowing the old stories and watched him closely, and respects his double role; after his death on 5620-11-24 and return she is protective of him. He negotiated Soldiers with her on 14-14, knows she reports on the Hive to the Walled Cities and asks her to tell them the Hive keeps faith, napped beside her on the walls on 5621-1-7 and relayed the Queen's words under a truth item on 2-3. On 2-26 she let him put more Antinium in the Watch; on 3-15 they struck the Hive's election bargain. She trusts him, but bets he will disobey once. On 5621-5-21 he lays down his badge for a week or two of leave, and she offers him awkward sympathy (1.28 A, 1.30, 2.02, 3.21 L, 5.12, 5.33 B, 6.02, 6.29, 6.30, 6.49; Mating Rituals Pt.2; 7.16 L).
+- Yellow Splatters — Painted Soldier who applies for Klbkch's post on 5621-5-27; she takes him on provisionally and by 6-22 he leads the Watch's Worker-Soldier squad (Interlude – The Gecko of Illusions; 7.56).
+- Jeiss — the only one in the Watch better with a sword than she is. On 5621-3-17 he questioned her backing of Krshia for the Watch and pledged it behind her; next day he became Lism's candidate, and from 4-10 he sits on the Council, where he insisted her budget pass. She still beats him in a demonstration on 5621-5-21 (1.28 A, 6.30, 6.49; 7.16 L).
+- Beilmark — Senior Guardswoman; sits on the Council from 4-10; reports to her and takes rookies on patrol (6.49, 6.62 L).
+- The rest of the Watch — she keeps her distance on purpose but drinks with them at the Furry Wing and brings the night shift hot drinks. Guardsman Tells fetched her from the 3-17 rally with a code (1.28 A, 2.42, 5.03, 6.30).
+- Tkrn — kept watch while guards tortured Calruz, then turned to guard Mrsha. She kept him in the Watch, demoted and nearly unpaid for a month, after Krshia appealed; the rest, Ulkel among them, she dismissed (Interlude – Two Rats, 6.61 L).
+- Bearclaw — Gnoll gang boss who killed two of her Senior Guards and ambushed Relc; a thousand-gold bounty from 5621-5-31 (7.16 L; 7.30).
+- Eresc — the Watch Captain before her, whom she reported to the Council and replaced (Interlude – Senior Guardsman Relc; wiki).
+
+## Love
+- Olesm Swifttail — she loves him in secret and after Gazi's blade (5620-12-18) resolved to tell him. She competed with Ceria for him (13-32), was glad of him on the walls (5621-1-6), asked him for a drink (2-11) and had an awkward working date (2-14). From 5621-1-7 he is the city's [Strategist] and her partner in command; together they took the door and held the adventurers on 2-17. On 3-17 they parted coldly over the Antinium deal, and he went over to his uncle Lism; she is still half drawn to him. They briefed the new Council together on 4-11 (2.05, 2.31, 5.07, 5.12, 5.49, 5.52, 5.60, 6.30, 6.49).
+- Ceria Springwalker — her rival over Olesm. In 5621-3 and 4 she visits Zevara's office twice a week on Calruz's behalf; on 4-21 she testified under a truth spell for Pisces (2.31, 5.52, 6.32, 6.59; wiki).
+
+## Prisoner
+- Calruz — the Minotaur held for the Raskghar crimes. She likes him, eats or drinks with him most days at lunch, and tests whether something in the dungeon drove him. She blocked his execution in 5621-4, freed him to fight the Crelers on 4-31, and on 4-32, believing him innocent but unable to pardon him, sentenced him to hard labour and duty unto death. She treats him herself, plays chess with his rats, believes his dishonour was not his alone, refuses him an honourable death, takes his advice on holding the Raskghar, and drinks with him on 5621-6-28 (6.32, Interlude – Two Rats, 6.49, 6.62 L, 6.65, 6.67; 7.26; 7.47 K; 7.48 K; 7.52; 7.62).
+
+## 5621-7 to 5621-8
+- Lyonette du Marquin — by 5621-7 a friend who paid off her confiscated goods a few coins a week to keep their talks going; on 7-3 Zevara returns them, knows from Chaldion she is a princess of Calanfer and keeps it to herself, and sees her off to Oteslia (8.00).
+- Relc Grasstongue — she sent him to Cellidel as a favour to Terigrals after the scam, approved his transfer (7-6), recalled him, and let him stay when he declined; her letter of 8-3 tells him to ask the Gnolls, and on 8-21 she takes his plea for Cellidel's Gnolls to the Council. She meets him at the gate on 8-16 with praise and a debrief. She is proud of him and now writes to him regularly, as Embria does (Interlude – Senior Guardsman Relc; 8.34 R; 8.60).
+- Embria — they compare Relc's letters (7-27); Embria makes personal appeals to her over him, and recalls many rude awakenings from her (Interlude – Senior Guardsman Relc; 8.34 R; Interlude – Hectval (Pt. 3)).
+- Calruz of Hammerad — she ruled him neither guilty nor innocent and set him trials; on Olesm's word she sent him to the front on 8-3 (Interlude – Hectval (Pt. 1)).
+- Olesm Swifttail — leads Liscor's army against Hectval; on 7-4 she sends him to safety first during the Antinium alarm, and his one-line request for Calruz comes to her (8.01; Interlude – Hectval (Pt. 1)).
+- Klbkch — returns on 8-16 in a new body as the Slayer, reminding her she may request his termination; she is left unsure of him (8.60).
+
+Erin Solstice and her inn, the Council, the city's powers, the Drake cities and Wistram → city-and-powers.md.

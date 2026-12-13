@@ -1,0 +1,8 @@
+# The Shire made a Free Land
+type: event | src: canon | last: s0000 | tags: fourth-age, shire, edict, northern-sceptre, mayor, free-fair, druadan-forest
+one-line: King Elessar's edict closes the Shire to Men and makes it a Free Land under the Northern Sceptre, the year Sam is first Mayor
+
+date: FoA 6-9-1 (TY)   where: Michel Delving, the Shire; proclaimed at the Brandywine Bridge and Sarn Ford   who: King Elessar (by his herald), Samwise Gamgee, Will Whitfoot, Peregrin Took, Diamond of Long Cleeve, Paladin II, Saradoc Brandybuck
+outcome: Men may not enter the Shire; the Shire governs itself under its own Thain, Master and Mayor, owing the King only fealty; the same year the Drúadan Forest is given to Ghân-buri-Ghân's folk on the same terms (canon: TY; RotK "The Steward and the King").
+structure: Will Whitfoot, grown too stout for office after his months in the Lockholes, resigns at the Free Fair; Sam is elected Mayor by acclaim on loëndë at Michel Delving under the Party-tree of the Fair, the first Gamgee in the office. A herald of the North-kingdom, a Dúnadan of Annúminas with two Rangers, comes to the Brandywine Bridge on the same day and reads the edict at the Bridge gate; it is carried in by the Mayor's Post to every Farthing and nailed at the Town Hole and the Great Smials. Rangers keep the borders from outside; Bree's folk may trade at the Bridge and Sarn Ford but not pass. The edict is read again at the Fair each seventh year. Pippin weds Diamond at Long Cleeve the same summer and Merry Gardner is born at Bag End, so the year is remembered in the Shire as the year of the three good tidings.
+refs: canon: App. B (Tale of Years 1427); RotK "The Steward and the King"; timeline_FoA.md

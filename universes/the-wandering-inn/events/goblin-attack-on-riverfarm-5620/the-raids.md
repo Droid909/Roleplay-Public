@@ -1,0 +1,12 @@
+# Goblin attack on Riverfarm — the week of raids
+type: dossier | src: canon | last: s0000 | tags: izril, riverfarm, windrest, unseen-empire, laken, durene, gamel, prost, wiskeria, beniar, windfrozen-riders, celestial-trackers, sacra, tremborag, goblins, battle, raids, spy, mossbear
+one-line: Windrest's fall, the refugees, the first raids, the poisoned arrow and the unmasking of Odveig, 5620-16-1 to 16-12 (Laken's Days 57 to 68)
+
+Tremborag's raiding bands are hitting villages from Windrest to Mafalt, and the countryside says a Great Chieftain has risen for the Goblin Lord (4.20 E, 4.21 E). Riverfarm, digging out from the winter's burial, is guarded by Beniar's Windfrozen Riders and the Celestial Trackers, about twenty adventurers, two of them Odveig and the [Witch] Wiskeria (4.20 E, 4.22 E).
+
+- 16-3 — a Mossbear charges the village; Durene wrestles it and Laken orders it home. That night about sixty Goblins raid Windrest, fourteen miles east, kill a dozen and take two young women (4.20 E).
+- 16-4 to 16-5 — Helm brings Windrest's people to Riverfarm, doubling it; Laken commissions a marker pole from Jelov and reaches [Emperor] Level 10 (4.20 E, 4.21 E).
+- 16-6 to 16-9 — a rat purge by land-sense; Frostwing's first flight; militia training; caravan survivors arrive; Laken senses an intruder in the cottage; on 16-9 he parleys with the Mossbear and reaches [Beast Tamer] Level 7 (4.21 E).
+- 16-10, just past midnight — Beniar returns with a poisoned arrow; his rider Fabiel is dead; a Goblin horn sounds three times. Laken orders palisades, sentries, escorts and a refuge for children and elders; Wiskeria's paste of roots, dried bugs and an egg neutralises the poison (4.21 E, 4.22 E).
+- 16-11 — Beniar, healed, is kept home to train villagers with pitchforks and shovels, Gamel with a nail-studded club; a Tracker scout reports two Hobs and at least thirty Goblins 500 metres south-east and the sortie finds only covered tracks. That night Laken senses a Goblin at Prost's window; Durene's arm is slashed and she breaks its neck one-handed; fire arrows strike the barn (4.22 E).
+- 16-12 — Goblins shower a [Hunter]'s post with arrows; Rehanna of Windrest says publicly that Laken does nothing, prompted by someone with adventurers' drink; Durene, a Level 9 [Paladin] with [Quick Strike], knocks Beniar down in training. That night Laken senses Mossbear fur in Wiskeria's pouch and accuses her; she paralyses him with [Paralyzing Touch]; Odveig taps Durene down, knocks out Wiskeria, names herself Sacra, Magnolia's spy, and rides away (4.22 E).

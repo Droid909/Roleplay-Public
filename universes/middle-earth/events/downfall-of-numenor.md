@@ -1,0 +1,8 @@
+# Downfall of Númenor
+type: event | src: canon | last: s0000 | tags: second-age, numenor, akallabeth, faithful, aman
+one-line: Ar-Pharazôn breaks the Ban and lands in Aman; Númenor sinks, the world is made round, and Elendil's nine ships ride the wave east
+
+date: SA 3319-7-21 to 3319-14-15 (canon: App. B 3319; days: timeline_SA.md)   where: Rómenna; Belegaer; Aman by Túna; Númenor   who: Ar-Pharazôn, Tar-Míriel, Sauron; Elendil, Isildur, Anárion, the Faithful
+outcome: The Armament and its host buried under falling hills; Númenor drowned; Sauron's fair body destroyed and his spirit fled to Mordor; Elendil's ships carry seven palantíri, Narsil, the seedling of Nimloth and the Ring of Barahir to Middle-earth; Arnor and Gondor founded 3320
+structure: Amandil has sailed west (3316) and not returned; eagle-clouds (3317) and lightning on the Temple (3318) are ignored. On Lótessë 21, 3319 the Armament sails west so thick the sea seems dark, and Elendil's nine ships, Faithful aboard, hold off the east coast as Amandil bade. After thirty-nine days Pharazôn lands at Aman and camps by Túna. On Loëndë the Valar lay down the world's government: a chasm opens, the fleet is drawn down, the host buried; Númenor tilts and sinks, Míriel climbing toward the Hallow as the wave takes her; Sauron in the Temple is drowned in body. A great wind drives Elendil's ships east on mountainous seas; his four come to Lindon (Narquelië 15), Isildur's three and Anárion's two into Anduin. Field: Rómenna's last months are secret loading by night under the King's spies; aboard, the Faithful see the island go under in the dark behind them and are carried for weeks without steering.
+refs: App. B; Silm "Akallabêth"; Silm "Of the Rings of Power"

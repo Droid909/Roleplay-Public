@@ -1,0 +1,8 @@
+# The neural parasite plague of Deneva
+type: event | src: canon | last: s0000 | tags: deneva, neural-parasites, plague, ingraham-b, kirk-family
+one-line: Flying neural parasites, spreading world to world, take a million colonists on Deneva; Kirk's brother dies and ultraviolet light from satellites ends them
+
+date: 2266-07-20 to 2267-03-20 (TOS 1.29)   where: Deneva; before it Levinius V, Theta Cygni XII, Ingraham B   who: Kirk, Spock, McCoy, Scott, Chapel, Sam Kirk, Aurelan Kirk, Peter Kirk
+outcome: Sam and Aurelan Kirk dead; Spock briefly blinded; the parasites on Deneva destroyed by a ring of 210 ultraviolet satellites; the million colonists freed.
+structure: The parasites, cells of one great organism, spread in a straight line across this part of the galaxy, from Levinius V to Theta Cygni XII to Ingraham B, whose civilization fell by 2265. In July 2266 a ship of driven Ingraham B crew brought them to Deneva. Each sting leaves a strand that grows through the victim's nerves and rules by pain, forcing the hosts to build ships to carry the parasites on. Denevans went silent; one flew his ship into the sun and cried that he was free. 2267-03-18, the *Enterprise*'s landing party found the capital empty but for attacking men; Sam Kirk dead; Aurelan died aboard. Spock was stung and fought the pain. Nothing killed the creatures until Kirk thought of the sun: 2267-03-20, a test of intense light freed Spock but blinded him; then the lab showed ultraviolet alone was lethal. Satellites burning at that band ringed the planet and the parasites fell and died. Spock's inner eyelid had spared his sight.
+refs: TOS 1.29

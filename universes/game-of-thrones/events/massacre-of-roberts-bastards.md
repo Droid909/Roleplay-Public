@@ -1,0 +1,9 @@
+# The massacre of Robert's bastards
+type: event | src: canon | last: s0000 | tags: game-of-thrones, event, kings-landing, gold-cloaks, janos-slynt, joffrey, bastards, barra, gendry
+one-line: On Joffrey's order Janos Slynt's Gold Cloaks hunt down and kill King Robert's bastard children across King's Landing, the infant Barra among them
+
+date: 299-1-8 (canon: GoT 2.01)   where: King's Landing: the brothels of the Street of Silk, Flea Bottom, the Street of Steel   who: Janos Slynt and the City Watch; Joffrey (who gave the order); Ros, Mhaegen and Barra; Tobho Mott; Gendry (sought)
+outcome: Every bastard the Watch could find in the city dies; Tobho Mott tells them Gendry left with the Night's Watch, and Gold Cloaks ride after Yoren's column (299-1-15) (canon: GoT 2.01). On 299-2-4 Tyrion, acting Hand, gets Slynt to own the killings, ships him to the Wall and gives the Watch to Bronn; Cersei learns from Tyrion that it was Joffrey's order (canon: GoT 2.02).
+structure: Joffrey's claim rested on his being Robert's son; Ned had died for saying otherwise, and Stannis's letters were spreading the charge. On 299-1-6 Cersei slapped Joffrey when he taunted her with his father's whores; two days later he had the Watch remove the proof (canon: GoT 2.01).
+The Gold Cloaks went through the city in a single day. In Littlefinger's brothel they took the infant Barra from her mother Mhaegen and killed her before Ros, who had been minding her; elsewhere they killed a boy in a bathhouse, children in the streets and alleys, and every child of the black Baratheon look their informers named. At Tobho Mott's forge they asked after the apprentice with the bull's-head helm. The city saw it done and did not forget it; Ros left Littlefinger's service in her mind if not in fact, and the hatred for the crown fed the bread riot of 299-6-8 (canon: GoT 2.02, 2.06).
+refs: canon: GoT 2.01, 2.02, 2.06

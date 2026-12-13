@@ -1,0 +1,151 @@
+# Timeline — Game of Thrones: Aegon the Unlikely, the broken betrothals (237–239 AC)
+type: timeline | src: canon | last: s0000 | tags: game-of-thrones, blackfyre, aegon-v, duncan-the-tall, jenny-of-oldstones, storms-end, reforms, timeline
+Anchor: see timeline.md (years AC, Y-M-D). Covers 237-1 to 239-12: Aegon V's laws for the smallfolk and the lords who fight them, the five betrothals of 237, Bittersteel's death (237), Prince Duncan and Jenny of Oldstones (239), the Laughing Storm's rising and his fight with Ser Duncan the Tall (239), Bloodraven made Lord Commander. 237 is week by week. Every moon has at least two dated events besides the State lines, most weeks one; State lines at moons 1, 4, 7 and 10. The era opens in timeline_blackfyre.md (196); shared ground in systems/targaryen-age.md.
+Before: timeline_late-blackfyre_232-236.md (232 to 236). After: timeline_late-blackfyre_240-245.md (240 to 245).
+Sides: the crown (Aegon V, his Kingsguard under Ser Duncan the Tall, the smallfolk who love him) against the great lords who guard their old rights; the Blackfyre exiles and the Golden Company across the Narrow Sea against both.
+Seasons: summer 236-7 to 241-6.
+Travel used here: King's Landing to Storm's End 10 days for a lord's party, 3 by sea; King's Landing to Riverrun 18 days; Riverrun to Oldstones 5 days; King's Landing to Summerhall 13 days; King's Landing to Highgarden 18 days; King's Landing to Castle Black some 40 days by the kingsroad; Tyrosh to Storm's End 4 days by sea.
+Format: `- Y-M-D | event | where | who | src`
+
+## 237 AC: the king's betrothals
+- 237-1-1 | State, King's Landing: King Aegon V, 36, fourth year of his reign, rules from the Red Keep with Queen Betha Blackwood beside him; Ser Duncan the Tall commands his Kingsguard; the realm still talks of Wendwater Bridge, where Duncan broke Daemon III Blackfyre the year before; the king's council is split between his reforms and the lords who hate them | the Red Keep | Aegon V, Betha, Dunk | TWOIAF: Aegon V
+- 237-1-1 | State, the realm: summer's first year, warm and dry; the Riverlands and Reach sown well; the Stormlands under Lord Lyonel Baratheon, the Laughing Storm, are loyal and proud; the West under its Lannister lord is rich and idle; the North and the Vale keep to themselves; Dorne at peace under its prince | the realm | Lyonel Baratheon | —
+- 237-1-1 | State, the Wall and across the sea: Bloodraven and Maester Aemon at Castle Black since 233, the one a black brother, the other its maester; the Golden Company, leaderless since Daemon III fell, takes contracts in the Disputed Lands; Blackfyre widows and children live on Tyroshi charity | Castle Black; Essos | Bloodraven, Aemon | —
+- 237-1-6 | The king sits in judgment in the throne room on the last of the Wendwater rebels: three hedge knights hanged, two landed knights pardoned on the payment of their lands' rents for a year | the Red Keep | Aegon V | —
+- 237-1-13 | Ser Duncan the Tall takes the Kingsguard out to the yard at dawn and drills them at the quintain himself, as he does every week the court is in the city | the Red Keep | Dunk | —
+- 237-1-20 | The king's ordinance on forced labour is read in the Great Sept's square: a lord can take no more than a set number of days' work a year from his smallfolk, and must feed them on those days | King's Landing | Aegon V | TWOIAF: Aegon V
+- 237-1-27 | Lords of the Crownlands petition the council to delay the ordinance until after the harvest; the king grants a delay of one moon and no more | the Red Keep | Aegon V | —
+- 237-2-3 | Prince Duncan, the king's eldest son, 15, Prince of Dragonstone, returns to court from a tour of Dragonstone's holdings; the court calls him the Prince of Dragonflies for his light step and lighter heart | the Red Keep | Duncan the Small | —
+- 237-2-8 | Lady Selmy is brought to bed at Harvest Hall in the Marches of a son, Barristan | Harvest Hall | Barristan Selmy | TWOIAF
+- 237-2-10 | Aegon V and his council resolve to bind the great houses to the crown by marrying his five children into them | the Red Keep | Aegon V, Betha | TWOIAF: Aegon V
+- 237-2-17 | A raven to Storm's End offers Prince Duncan for Lord Lyonel Baratheon's daughter | the Red Keep; Storm's End | Aegon V, Lyonel Baratheon | TWOIAF
+- 237-2-24 | Ravens go to Riverrun for Celia Tully, to be wed to Prince Jaehaerys, and to Highgarden for Luthor Tyrell, heir to Highgarden, to be wed to Princess Shaera | the Red Keep | Aegon V | TWOIAF
+- 237-3-3 | Lord Lyonel answers in his own hand: he laughs aloud in his hall when the raven is read and drinks to the match with his knights; his daughter is to be queen | Storm's End | Lyonel Baratheon | —
+- 237-3-10 | A raven to the Arbor offers Prince Daeron for Olenna Redwyne, a child of three at the Arbor, to be wed when she is grown | the Red Keep; the Arbor | Aegon V | —
+- 237-3-17 | Princess Rhaelle, the youngest, is held back for a Lannister or a Martell; the council argues it for a week | the Red Keep | Aegon V, Betha | —
+- 237-3-24 | Riverrun accepts the Tully match; Highgarden accepts the Tyrell match with a demand for Shaera's dowry in gold | Riverrun; Highgarden | Aegon V | —
+- 237-3-31 | Prince Jaehaerys, 12, and Princess Shaera, 11, inseparable since the nursery, are found hiding together in the godswood after the betrothals are read; the queen has their chambers moved to opposite towers | the Red Keep | Jaehaerys, Shaera, Betha | —
+- 237-4-1 | State, King's Landing: the betrothals proclaimed by heralds; the lords of the council content for once; the forced-labour ordinance comes into force in the crownlands and the smallfolk cheer the king in the streets | King's Landing | Aegon V | —
+- 237-4-1 | State, the realm: summer; the Reach's wheat high; Lord Lyonel loud for the crown in the Stormlands; the river lords grumble at the ordinance but obey; the Westerlands quiet; the North dry and fair | the realm | Lyonel Baratheon | —
+- 237-4-7 | Lord Lyonel's daughter rides to King's Landing with forty Baratheon knights for her formal betrothal | the kingsroad | Lyonel Baratheon | —
+- 237-4-17 | The betrothal of Prince Duncan and the Baratheon girl is sworn in the throne room; Lyonel and Ser Duncan the Tall, who fought side by side at Ashford in 209, drink together late into the night | the Red Keep | Duncan the Small, Lyonel Baratheon, Dunk | —
+- 237-4-24 | Prince Duncan shows his betrothed the city with courtesy and little warmth; he spends his evenings with singers in the Street of Silk | King's Landing | Duncan the Small | —
+- 237-5-1 | The Baratheon party sails home from the royal docks; Lyonel leaves his daughter's portrait with the prince | King's Landing | Lyonel Baratheon | —
+- 237-5-15 | The king rides out to the Kingswood with Ser Duncan to hear smallfolk complaints in the villages himself, as he did as a squire | the Kingswood | Aegon V, Dunk | —
+- 237-5-22 | At a village by the Wendwater the king finds a lord's bailiff taking a tenth of the seed corn; he dismisses the bailiff and fines the lord | the Kingswood | Aegon V | —
+- 237-5-29 | The king returns to the city; three crownlands lords complain to the council that the king judges their bailiffs over their heads | the Red Keep | Aegon V | —
+- 237-6-5 | The king's second ordinance: smallfolk can bring a grievance against their lord before a king's justice riding circuit | King's Landing | Aegon V | TWOIAF: Aegon V
+- 237-6-12 | The great lords' answer: Highgarden and Casterly Rock send letters of protest; several river lords hold back their taxes | Highgarden; Casterly Rock; the Riverlands | — | —
+- 237-6-19 | Aegon V names six justices to ride circuit, two of them hedge knights he knew on the road | the Red Keep | Aegon V | —
+- 237-6-26 | Midsummer tourney in King's Landing; Prince Duncan rides well and loses gracefully in the third round; Ser Duncan the Tall does not ride | King's Landing | Duncan the Small, Dunk | —
+- 237-7-1 | State, King's Landing: the city hot and stinking; the court thin as lords go home for the harvest; the king works the council late; the queen keeps Jaehaerys and Shaera apart | King's Landing | Aegon V, Betha | —
+- 237-7-1 | State, the realm: harvest begins early in the Reach and the Riverlands; the justices ride out on their first circuits; lords in the Westerlands turn them from their gates with courtesy and nothing else; the Wall quiet in summer | the realm | — | —
+- 237-7-1 | State, across the sea: the Golden Company fights for Myr against Tyrosh in the Disputed Lands; among the Blackfyre boys in its camps is Maelys, 6, grandson of both Daemon Blackfyre and Bittersteel | the Disputed Lands | Maelys | —
+- 237-7-8 | A justice is turned back at the gates of a river lord's castle; the king writes to Lord Tully at Riverrun to correct his bannerman | the Riverlands | Aegon V | —
+- 237-7-15 | Lord Tully makes the river lord admit the justice; the lord pays a fine and pays it in old coppers by the cartload, to insult | the Riverlands | — | —
+- 237-7-22 | Bloodraven leads a ranging of forty men beyond the Wall into the Haunted Forest and returns with wildling captives and word of free folk gathering on the Milkwater | beyond the Wall | Bloodraven | —
+- 237-7-29 | Maester Aemon writes to his brother the king of the Watch's want of men; Aegon V sends him a hundred convicts from the city's cells | Castle Black; King's Landing | Aemon, Aegon V | —
+- 237-8-5 | Prince Daeron, 9, is sent to the Arbor for a summer to meet his promised bride; he spends it on the docks among the ships' boys | the Arbor | Daeron | —
+- 237-8-12 | Highgarden sends Luthor Tyrell to court to be fostered among the king's knights before his marriage | the Red Keep | Luthor Tyrell | —
+- 237-8-19 | Luthor Tyrell, a big hearty youth, sits beside Princess Shaera at the welcome feast; she speaks to him once | the Red Keep | Luthor Tyrell, Shaera | —
+- 237-8-26 | Harvest festival in King's Landing; the king feeds the poor of Flea Bottom from the royal granaries, as he does every harvest of his reign | King's Landing | Aegon V | —
+- 237-9-2 | The Kingsguard lose Ser Fennel Pyle to a fall at the quintain; Ser Duncan names a marcher knight in his place | the Red Keep | Dunk | —
+- 237-9-9 | Lord Lyonel Baratheon begins to rebuild a tower of Storm's End for his daughter's household when she is queen | Storm's End | Lyonel Baratheon | —
+- 237-9-16 | Bittersteel, sixty-five, dies of a flux in the Golden Company's camp in Myr; the company boils his head clean, dips the skull in gold and carries it before it, and elects a Lysene sellsword captain-general | Myr | Bittersteel | TWOIAF: The Golden Company
+- 237-9-23 | The king's circuit justices report back: thirty lords fined, two knights stripped of their lands for hanging tenants without trial | the Red Keep | Aegon V | —
+- 237-9-30 | A dozen great lords meet at Highgarden under the cover of a hunt and agree to refuse the king's next ordinance in one voice | Highgarden | — | —
+- 237-10-1 | State, King's Landing: autumn rains early; the council hears of the Highgarden meeting from a Tyrell steward who likes the king; Aegon V shelves his third ordinance, a tax on lords' forest preserves | the Red Keep | Aegon V | TWOIAF: Aegon V
+- 237-10-1 | State, the realm: a good harvest in; the great lords sullen and united; the smallfolk call the king Egg in the alehouses and mean it kindly; the Stormlands loyal; ice already in Castle Black's water barrels | the realm | — | —
+- 237-10-7 | Aegon V receives the lords' envoys in the small council chamber and gives way on the forest tax, keeping the justices | the Red Keep | Aegon V | —
+- 237-10-14 | Prince Duncan rides north with a small party to hunt in the Riverlands | the kingsroad | Duncan the Small | —
+- 237-10-21 | Lord Lannister's brother brings Casterly Rock's taxes to the crown in full, with a note that the West keeps its own justice | the Red Keep | — | —
+- 237-10-28 | Bloodraven's ravens bring the king word of Blackfyre agents buying ships in Tyrosh; the king doubles the watch on Driftmark's fleet | the Red Keep | Aegon V | —
+- 237-11-4 | Prince Duncan returns from the Riverlands with two stags and no news; he is restless at court | the Red Keep | Duncan the Small | —
+- 237-11-11 | Queen Betha's name day; she dines with the smallfolk of the Blackwood lands who have come to court on petitions | the Red Keep | Betha | —
+- 237-11-18 | Jaehaerys and Shaera are caught writing to one another in cipher; the king forbids it and is ignored | the Red Keep | Jaehaerys, Shaera | —
+- 237-11-25 | A trial by combat in the Red Keep's yard: a river knight accused of rape by a miller's daughter demands it; Ser Duncan the Tall, named the girl's champion by the king, kills him in four blows | the Red Keep | Dunk | —
+- 237-12-2 | The first winter storms close the Bay of Crabs; the Watch's convict ship comes in to Eastwatch late | Eastwatch | — | —
+- 237-12-9 | The Wendwater bridgehead rebuilt in stone by the king's order, with a plaque to the men who held it | Wendwater Bridge | Aegon V | —
+- 237-12-16 | Lord Lyonel sends his daughter's household to court ahead of the wedding, set for 239 when she is sixteen | King's Landing | Lyonel Baratheon | —
+- 237-12-23 | The king and queen keep the year's end at the Red Keep with all five children, the last time all are at court together for two years | the Red Keep | Aegon V, Betha, Duncan the Small, Jaehaerys, Shaera, Daeron, Rhaelle | —
+
+## 238 AC
+- 238-1-1 | State, King's Landing: Aegon V in his fifth year; the circuit justices ride again; the betrothals stand; Prince Duncan bored and wandering | King's Landing | Aegon V, Duncan the Small | —
+- 238-1-1 | State, the realm: a long summer still; Reach and Westerlands lords drag their feet on the king's justice; Lyonel Baratheon loyal; the Riverlands tense where justices have fined lords | the realm | Lyonel Baratheon | —
+- 238-1-8 | Aegon V's council sets a new circuit for the justices; two lords refuse them their halls | the Red Keep | Aegon V | —
+- 238-1-15 | The king grants the Watch the lands of two knights stripped by his justices, to feed the Wall | the Red Keep | Aegon V | —
+- 238-1-29 | Ser Duncan the Tall rides to Castle Black with the king's letters and sees Bloodraven for the first time since Whitewalls | Castle Black | Dunk, Bloodraven | —
+- 238-2-10 | Prince Duncan rides out to tour the Riverlands for the king, hearing grievances on his father's behalf | the Riverlands | Duncan the Small | —
+- 238-2-24 | Bloodraven shows Ser Duncan the Wall from its top and says nothing for an hour | Castle Black | Bloodraven, Dunk | —
+- 238-3-12 | Luthor Tyrell goes home to Highgarden for his father's illness; Shaera does not see him off | the Red Keep | Luthor Tyrell, Shaera | —
+- 238-3-26 | Ser Duncan rides south from Castle Black; Maester Aemon sends a letter for the king | the Kingsroad | Dunk, Aemon | —
+- 238-4-1 | State, the realm: spring weather in summer; the Mander floods its banks; the Golden Company crosses to Volantis on a new contract; Bloodraven's rangers count wildling bands on the Milkwater | the realm; Volantis; beyond the Wall | Bloodraven | —
+- 238-4-6 | Lord Tyrell recovers at Highgarden; Luthor does not go back to court | Highgarden | Luthor Tyrell | —
+- 238-4-20 | The Golden Company signs with Volantis against Lys, its first contract of size since Wendwater | Volantis | — | —
+- 238-4-27 | Prince Duncan comes home from the Riverlands with a cartload of complaints | the Red Keep | Duncan the Small | —
+- 238-5-6 | Ser Duncan the Tall comes back to King's Landing from the Wall | King's Landing | Dunk | —
+- 238-5-14 | A riot in Lannisport over grain prices; the Lannister lord hangs nine and blames the crown's ordinances for unsettling the smallfolk | Lannisport | — | —
+- 238-5-27 | Aegon V keeps his name day in the Kingswood, sleeping under a tree as a hedge knight's squire | the Kingswood | Aegon V, Dunk | —
+- 238-6-8 | Prince Duncan returns to court with a list of grievances against river lords and a taste for the road | the Red Keep | Duncan the Small | —
+- 238-6-24 | The Golden Company's new captain-general takes Volantene pay; Maelys, seven, rides in the baggage | Volantis | Maelys | —
+- 238-7-1 | State, the realm: harvest; justices' fines fill the treasury; lords of the Reach petition for their repeal; the Stormlands make ready for the Baratheon wedding next year | the realm | — | —
+- 238-7-8 | Lyonel Baratheon's daughter, fifteen, goes to court to wait for her wedding | the Red Keep | Lyonel Baratheon | —
+- 238-7-19 | A tourney at Riverrun for Celia Tully's name day; Prince Jaehaerys does not attend, pleading fever | Riverrun | Jaehaerys | —
+- 238-7-29 | Prince Duncan dances with Lyonel's daughter at a feast and talks of the Riverlands all night | the Red Keep | Duncan the Small | —
+- 238-8-5 | Aegon V names two more justices; the Lannisters refuse to have one in the West | the Red Keep | Aegon V | —
+- 238-8-22 | Aegon V pardons a hedge knight who killed a lord's bailiff in defence of a smallfolk woman, against his council's advice | the Red Keep | Aegon V | —
+- 238-8-26 | Prince Jaehaerys, thirteen, and Shaera, twelve, run off for a night to the Kingswood; the Kingsguard find them | the Kingswood | Jaehaerys, Shaera | —
+- 238-9-8 | Ser Duncan the Tall gives Prince Daeron, ten, a squire's lessons in the Red Keep yard before he goes to Oldtown | the Red Keep | Dunk, Daeron | —
+- 238-9-16 | Daeron, 10, goes to Oldtown to be a page in the Hightower household | Oldtown | Daeron | —
+- 238-10-1 | State, the realm: a warm autumn in a summer year; the Golden Company bleeding Lys's sellswords on the Rhoyne; the Wall short of men by four hundred | the realm | — | —
+- 238-10-8 | Queen Betha's name day; she asks the king for nothing but his company | the Red Keep | Betha | —
+- 238-10-25 | Ser Duncan the Tall rides the kingsroad north to Harrenhal on the king's business, a hedge knight's road he knows | Harrenhal | Dunk | —
+- 238-11-5 | Bloodraven's rangers find a free folk camp on the Milkwater emptied of people | beyond the Wall | Bloodraven | —
+- 238-11-12 | The king's council quarrels over a new ordinance freeing smallfolk to leave a lord's land after a year's notice; it is set aside | the Red Keep | Aegon V | —
+- 238-11-26 | Prince Duncan rides out to hunt; the king asks him to stay and he goes | the Red Keep | Duncan the Small | —
+- 238-12-6 | Prince Duncan rides out again for the Riverlands, ostensibly to hunt | the kingsroad | Duncan the Small | —
+- 238-12-20 | Aegon V keeps the year's end without his eldest son | the Red Keep | Aegon V | —
+
+## 239 AC: Jenny of Oldstones and the Laughing Storm
+- 239-1-1 | State, the realm: the Baratheon wedding fixed for the sixth moon; Lyonel's daughter at court; Prince Duncan in the Riverlands; summer still | the realm | Duncan the Small, Lyonel Baratheon | —
+- 239-1-6 | Prince Duncan rides north on the Kingsroad to the Blue Fork | the Riverlands | Duncan the Small | —
+- 239-1-18 | Prince Duncan, hunting near the Blue Fork, comes on the ruins of Oldstones and meets Jenny, a wild, barefoot girl of the villages who says she is the last of the old river kings | Oldstones | Duncan the Small, Jenny | TWOIAF: Duncan Targaryen
+- 239-1-27 | The king writes to his son to come home; Duncan writes back that he has found something he will keep | the Red Keep | Aegon V, Duncan the Small | —
+- 239-2-1 | Duncan lingers at Oldstones; he dances with Jenny in the broken hall at night while her friend, a dwarf woman of the woods, watches | Oldstones | Duncan the Small, Jenny, the Ghost of High Heart | —
+- 239-2-8 | Jenny's friend, the dwarf woman of High Heart, tells Duncan he will be happy and short of years | Oldstones | Duncan the Small, Jenny, the Ghost of High Heart | —
+- 239-2-20 | Prince Duncan weds Jenny of Oldstones before a septon of a riverside village and a few smallfolk | the Riverlands | Duncan the Small, Jenny | TWOIAF: Duncan Targaryen
+- 239-3-4 | Duncan and Jenny ride south from the Riverlands on the Kingsroad | the Kingsroad | Duncan the Small, Jenny | —
+- 239-3-15 | Duncan brings Jenny to the Red Keep; the king and queen, aghast, demand the marriage be set aside; Duncan refuses | the Red Keep | Duncan the Small, Jenny, Aegon V, Betha | TWOIAF
+- 239-3-20 | The king's council tells Duncan the marriage is void; the High Septon is not so sure | the Red Keep | Duncan the Small | —
+- 239-3-28 | Before the council Duncan renounces his claim to the Iron Throne rather than give up Jenny; Prince Jaehaerys, 14, is named heir and Prince of Dragonstone | the Red Keep | Duncan the Small, Jaehaerys, Aegon V | TWOIAF
+- 239-4-1 | State, the realm: the court in uproar; the Baratheon girl sent home; Lyonel's knights brawl with Targaryen men on the kingsroad; Highgarden and Riverrun watch to see what the king's word is worth | the realm | Lyonel Baratheon | —
+- 239-4-4 | Lyonel's daughter goes home to Storm's End, insulted | Storm's End | Lyonel Baratheon | —
+- 239-4-12 | Lord Lyonel Baratheon renounces his fealty and has himself crowned Storm King in the hall of Storm's End | Storm's End | Lyonel Baratheon | TWOIAF: Lyonel Baratheon
+- 239-4-20 | Aegon V sends Ser Duncan to Storm's End with a peace offer; Lyonel sends him back laughing | Storm's End | Dunk, Lyonel Baratheon | —
+- 239-4-25 | Storm lords split: most stand with Lyonel; Harvest Hall, Blackhaven and some Marcher houses hold for the crown; Baratheon riders burn a royal tollhouse on the kingsroad | the Stormlands | Lyonel Baratheon | —
+- 239-5-3 | The king's levies muster at King's Landing | King's Landing | Aegon V | —
+- 239-5-10 | The king marches from King's Landing with the royal host and the Kingsguard under Ser Duncan the Tall | the kingsroad | Aegon V, Dunk | TWOIAF
+- 239-5-21 | A sharp fight at the Wendwater fords; Baratheon horse are thrown back | the Kingswood | Dunk | —
+- 239-5-28 | The royal host crosses the Wendwater; the Kingswood villages give it bread | the Kingswood | Aegon V | —
+- 239-6-1 | The royal host lays siege to Storm's End | Storm's End | Aegon V, Dunk | —
+- 239-6-8 | Storm lords loyal to Lyonel shut themselves in their castles; the royal host does not chase them | the Stormlands | — | —
+- 239-6-15 | Lyonel offers to settle it by single combat; Ser Duncan the Tall takes up the challenge for the king | Storm's End | Lyonel Baratheon, Dunk | TWOIAF
+- 239-6-16 | Ser Duncan the Tall and the Laughing Storm fight from dawn through the night and into the next morning below the walls until Lyonel yields; the two old friends embrace | Storm's End | Dunk, Lyonel Baratheon | TWOIAF: Lyonel Baratheon
+- 239-6-20 | Peace terms: Lyonel kneels and is restored as Lord of Storm's End; Princess Rhaelle, 10, is promised to his heir Ormund and goes to Storm's End as Lyonel's cupbearer and companion to his lady wife | Storm's End | Aegon V, Lyonel Baratheon, Rhaelle, Ormund Baratheon | TWOIAF
+- 239-6-28 | Ormund Baratheon, fourteen, meets Rhaelle at Storm's End's gate and gives her his own pony | Storm's End | Ormund Baratheon, Rhaelle | —
+- 239-7-1 | State, the realm: the Stormlands at peace and humbled; the royal host home; Duncan and Jenny at court, scorned by lords and beloved by singers; Riverrun and Highgarden sullen | the realm | Duncan the Small, Jenny | —
+- 239-7-5 | Rhaelle, ten, is left at Storm's End; she does not weep | Storm's End | Rhaelle | —
+- 239-7-18 | Bloodraven is chosen Lord Commander of the Night's Watch at Castle Black | Castle Black | Bloodraven, Aemon | —
+- 239-7-29 | The royal host comes home; Ser Duncan the Tall's bruises take a moon to fade | King's Landing | Dunk | —
+- 239-8-9 | Jenny brings her woods-witch friend, the dwarf woman, to court; the lords mock and the queen is uneasy | the Red Keep | Jenny, the Ghost of High Heart, Betha | TWOIAF
+- 239-8-23 | Jenny's singers fill Maegor's Holdfast; the lords leave a feast when she sings | the Red Keep | Jenny | —
+- 239-9-4 | The Tullys ask the king for proof that Jaehaerys will keep his Tully match now he is heir | Riverrun | — | —
+- 239-9-18 | Prince Jaehaerys is named Prince of Dragonstone in the throne room; he is thin and coughs | the Red Keep | Jaehaerys | —
+- 239-10-1 | State, the realm: late-summer rains in the Stormlands; Lyonel loyal and quiet; Rhaelle at Storm's End; the Golden Company back in Lysene pay | the realm | Rhaelle, Lyonel Baratheon | —
+- 239-10-8 | Aegon V's council orders Duncan's household halved; Duncan laughs | the Red Keep | Duncan the Small | —
+- 239-10-23 | Prince Duncan and Jenny take apartments in Maegor's Holdfast; Duncan's household is cut by half | the Red Keep | Duncan the Small, Jenny | —
+- 239-10-29 | Bloodraven, Lord Commander, sends rangers to the Frostfangs | Castle Black | Bloodraven | —
+- 239-11-14 | A winter tourney in King's Landing; Ser Duncan the Tall breaks twenty lances and wins it | King's Landing | Dunk | —
+- 239-11-28 | Maester Aemon writes to the king that the Watch loves and fears its new Lord Commander in equal parts | Castle Black | Aemon, Bloodraven, Aegon V | —
+- 239-12-5 | The king writes to Riverrun and Highgarden that the betrothals of Jaehaerys and Shaera stand | the Red Keep | Aegon V | —
+- 239-12-20 | Aegon V keeps the year's end; Duncan and Jenny dance at the high table | the Red Keep | Aegon V, Duncan the Small, Jenny | —

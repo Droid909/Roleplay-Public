@@ -1,0 +1,8 @@
+# The battle of Juna and the death of Cronus (2001)
+type: event | src: canon | last: s0000 | tags: cronus, juna, androids, harlan, darian, 2001
+one-line: SG-1's android doubles, fighting Cronus on Juna, are taken; SG-1 joins its doubles, and the androids kill Cronus and give their lives to win his ha'tak
+
+date: 2001-2-15 to 2001-2-18   where: Juna: the villages, Cronus's pyramid; Cronus's ha'tak in orbit; SGC; the b'tac'nesh world   who: the android SG-1 (made by Harlan in 1997); O'Neill, Carter, Teal'c; Harlan; Darian and the villagers; Cronus; his First Prime Sindar; the Goa'uld Ja'din; Col. Dixon's SG-13 (on Cronus's b'tac'nesh hunt, 2-15)
+outcome: Cronus killed by the android Teal'c for their father Ronac; Sindar and Ja'din dead; all four androids dead; SG-1 takes Cronus's ha'tak, the ship it flies to Vorash (vorash-supernova-2001.md)
+structure: 2-15 Cronus is hunting b'tac'nesh; SG-1 and SG-13 fight his Jaffa on the ruined b'tac'nesh world → 2-16 on Juna the androids are taken by Cronus's Jaffa and the villagers they freed; Darian, betrayed, will not believe them; the android O'Neill escapes → 2-17 Cronus has Darian shoot the android Jackson; he takes the android Carter and Teal'c to his ship; Harlan begs SG-1's help; O'Neill, Carter and Teal'c join the android O'Neill after a near fistfight; aboard the ship the android Carter's reactivation code blows the android Jackson apart and kills Ja'din → 2-18 the pyramid raid: Darian kills Sindar with a crossbow; the android O'Neill is mortally hit; aboard the ship the android Teal'c kills Cronus and dies; the android Carter takes the controls through a force field and dies; the android O'Neill dies with O'Neill beside him
+refs: S4E21; Aftermath (tie-in); timeline_2000_sg1b.md

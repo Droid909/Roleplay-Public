@@ -1,0 +1,8 @@
+# The coming of Old Night
+type: event | src: canon | last: s0000 | tags: old-night, age-of-strife, sol, terra, mars, luna, federation, the-shroud, warp-storms
+one-line: the year the warp storms close over Sol, the Federation dies on Terra, Mars severs itself and Luna's gene-wrights take the moon
+
+date: 24112-1-1 to 24112-12-29 (canon: Age of Strife)   where: Sol: Terra (Concordia, the Ring, Tolva, Merica, Nordafrik, the Himalazia), Mars, Luna, Phobos; Arcadys   who: Hesper Varn, Oduya Kest, Ostara Vel, Kaun Draxe, Seren Kaul, Heliosa-1, Vaurel Belisarius, Yuen Sabra, Malcador, Neoth (the Emperor), Joss Haldane, Ines Terrawatt, Ithrandel Vaeth
+outcome: no ship enters or leaves Sol from 24112-12-8; the Federation's council dissolved; Terra split between the Ring Protectorate, the Merica Directorate and the Terrawatt Clan; Mars closed and turning priesthood; Luna the Selenar's; Arcadys silent; the Sigillite vaults sealing
+structure: Four threads run through the year. The storm: the Shroud closes the Proxima lane (3-3), the Sirius lane (6-9) and finally Sol itself (12-8), while Arcadys falls silent (10-6). The psykers: Tolva's Choir resists registration, sings, and burns its city (7-14) → tolva-burning.md; the Purity Law follows. Mars: requisition refused, the Levy, the Embargo, Kest's blockade, Draxe's woken Man of Iron, the Phobos Engagement (10-13), the First Forge War and the Red Severance (12-22). Terra's power: the Lunar Ascendants bought (3-10), the Arcadys STC won by the Sigillites (5-12), Varn murdered (11-10), Kest Protector (11-17), the grid seized (11-24). Behind it all Neoth walks Tolva and the vaults, and Malcador, warned, begins the Great Sealing (9-22).
+refs: timeline_old-night_24112-24115.md

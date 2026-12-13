@@ -1,0 +1,37 @@
+# Saliss Oliwing — history
+type: dossier | src: canon | last: s0000 | tags: pallass, drakes, alchemist, named adventurer, turnscale, eyes of pallass, nerrhavia's fallen, antinium wars, history
+one-line: Saliss of Lights' life before 5621-5-14: family, Chaldion's pupil, the Nerrhavian years and Onieva, the First Antinium War and Wrymvr, the Named years and the Great Discovery
+
+## Pallass and Chaldion
+- 5572-3-4 — born in Pallass, Chaldion Oliwing's grandson; Chaldion remembers the day. He grows up there (7.51; 9.65). His parents were soldiers: his father died in one of the Walled Cities' wars and his mother soon after; he inherited their house, full of Oliwing heirlooms. The family counts as a Walled Family only because Chaldion became Grand Strategist (9.54 C). He loses an uncle in battles with Humans (7.59).
+- Chaldion teaches him personally, as his student and heir, in strategy, fighting and the Eyes of Pallass, in the years before he goes abroad; he keeps the Skill [Battle Simulations] from it. Chaldion teaches the whole family to fight (Interlude – Saliss the Adventurer; Interlude – Adventurers Pt. 3; 9.29; 9.32). The Drake Mirn is already his friend before he leaves (Interlude – Saliss the Adventurer). He once wanted to be a [Performer] (7.02).
+
+## Nerrhavia's Fallen, about the 5590s
+- He goes to study [Alchemy] mostly in Nerrhavia's Fallen, where a Drake is judged by his clothes, not his scales, and alchemists duel in the streets. He comes to call Chandrar his second home and keeps its String People oaths, by stitches and smiles. A picture of him waving among a Nerrhavian guild's [Alchemists] hangs in his house. There he hears that a great [Alchemist] must find one new, true thing (Interlude – Chocolate Alchemy; 7.17 S; Interlude – Saliss the Adventurer; 9.28; 9.54 C).
+- As an apprentice he meets Tottenval, the King's Gardener, a gentle man who never killed anyone and only grew food for Flos's armies (Interlude – Saliss the Adventurer).
+- His apprenticeship to a master goes badly, something he later says he has lived through himself (Interlude – Lifting Ants).
+- As a young Nerrhavian [Alchemist] he halts a monster attack on a town, kills a Sandworm nest alone for his first name, survives being swallowed and acid burns over about eighty percent of his body, and in his first year kills more Gold-rank monsters than a Gold team (Interlude – Saliss the Adventurer).
+- He comes home a seasoned [Alchemist] and solo Gold-rank with a potion and the name Onieva, and with a resolution never to take an apprentice or fall in love (7.17 S; Interlude – Saliss the Adventurer).
+
+## The First Antinium War, 5600–5601
+- He returns to Izril just before the war, among its best solo Gold-ranks. Mivifa of Oteslia has known him since his return (Interlude – Saliss the Adventurer).
+- 5600-6-10 — three months into the war, with Pallass and Chaldion under siege, he finds an unknown giant Antinium, Wrymvr, wiping out Drake settlements far behind the lines. Explosives, lightning, acid and freezing fail; its acid shreds one arm through [Resistance: Acid], and it sees through invisibility. He shares a Jar of Air with the village's one survivor, a little Drake girl hiding her eyes, sends a [Message], escapes and is picked up by Pegasi. The girl becomes General Shirka, whom he sees again in later years (Interlude – Saliss the Adventurer). In 5621 he tells Erin it was an Armored Crawler, a lie he admits to himself (Interlude – Saliss the Adventurer).
+- His burned lungs survive, and his research becomes the basis of later cures for Flying Antinium and Wrymvr toxins, too late for the Courier Mihaela Godfrey (Interlude – Saliss the Adventurer).
+- About 5600-8 — he destroys an Antinium army while Pallass is locked under siege; he becomes Saliss of Lights and reaches Named rank, and gains his Level 40 capstone in the war (Interlude – Saliss the Adventurer; 10.47 S). About this time, as a young adventurer with a potion, he makes the first desperate last stand of his life, with a speech he later laughs at (7.59). In his view Chaldion called on all Drakes to stand together then, as the cities did in the Naga Incursions, whenever it served the Walled Cities (9.33).
+
+## Named years, 5601–5621
+- Klbkch's file on him lists sporadic adventuring since, mostly jobs for the Walled Cities, from raids on the Hives to dangerous monsters: the missions no army can do, erasing Creler nests and worse. He has killed more monsters and people than most can imagine, for a city he does not love (Interlude – Saliss the Adventurer; 9.32). Later he duels Wrymvr alone three times, once with a concoction made to kill him; the Turnscale rebellions; his bargain with Chaldion (Interlude – Saliss the Architect; Interlude – Adventurers Pt. 3). He kills many Antinium in unspoken border fights and outside their Hives, and he destroys a Creler lair and an Adult Creler alone to save a town (7.17 S; 7.26).
+- He fights beside armies only twice. In one yearly Bloodfields clash Tyrion Veltras's side withdraws after eighteen minutes; afterwards Pallass keeps him out of the Bloodfields for fear he would turn its skirmishes into real war (9.32; 7.59). In Pallass's dispute with Manus he finds high ground and brings down acid rain; the City of War loses over eight thousand dead, with few wounded or captured, before it sues for peace. Mirn serves in that war and later resigns his commission. Since then no one drafts him (9.32; 9.54 C).
+- He starts an [Alchemists]' war in Pallass that spreads to all six Walled Cities; Xif blames him for their ban on orgasm potions, whose ingredients ran short (Interlude – The Hangover After; Mating Rituals Pt.2).
+- Burgled often, he builds a fake house on the 9th floor over his real shop (Interlude – Chocolate Alchemy).
+- He becomes one of perhaps four [Alchemists] alive who can make Potions of Youth, and may be the only one to have rediscovered Reverse Aging. He spends most of his earnings dosing Chaldion's pies, first a year's reversal per potion, later two (7.17 S; 9.32; 9.54 C). He sells Mivifa Potions of Youth at a discount (Interlude – Saliss the Adventurer).
+- He hears Zel Shivertail saved more white-furred Gnoll children of Mrsha's tribe and placed them with tribes and Drake cities; he asks once and never learns where (Interlude – Saliss the Adventurer).
+- As Onieva he moves in Pallass's high society and the Turnscale community; Zel Shivertail, who visits Pallass often, meets Onieva a few times and, she suspects, sees through her (7.17 S; 7.38).
+- He reaches Level 50 with his Great Discovery, the Potion of Reverse Time (Reverse Aging), which turns a body back two years; it costs a fortune, and he has brewed it every two years since (9.54 C; 9.32).
+- 5619-12 — he turns the Gnoll [Alchemist] Xif bald with a botched tonic (9.28).
+- By 5621 he is arrested every week or two for walking naked, sometimes on purpose, since a cell helps him focus; Erin sees one such arrest in a Pallass bar before they meet (6.10; 7.02; 7.04).
+
+## Onieva
+- He has always been Onieva; for decades he has lived as Saliss and let her out only in rare moments. His older transformation formulas cost so much he could barely afford them (9.32). Mirn, a friend of old, knows, and is the only one who knows his full class (9.32; wiki).
+- He hides Onieva even from the Eyes of Pallass and High Command; Chaldion knows of her but thinks of her as someone else (9.32; 9.33).
+- Summer 5621: the old half-Elf Demsleth tells him what he had wished to hear decades before (9.32).

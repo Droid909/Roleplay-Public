@@ -1,0 +1,9 @@
+# Face-Eater Moth attack — the walls and the watching world
+type: dossier | src: canon | last: s0000 | tags: izril, liscor, the-wandering-inn, free-hive, liscor-dungeon, face-eater-moths, erin, zevara, olesm, pisces, silver-swords, halfseekers, wistram, battle, walled-cities, feor, relz, noass, griffon-hunt, krshia
+one-line: Liscor's walls and rooftops, the Walled Cities' emergency session and Wistram's first worldwide broadcast, 5621-1-6
+
+- Early afternoon — [Dangersense] pulls Zevara out of the Council to the walls; alarm horns, wall command scrolls, and the Antinium summoned (5.07, 5.08).
+- Afternoon — Zevara breathes fire; Olesm fires command scrolls and brings down a giant; Ilvriss drives one off; Griffon Hunt arrive and Halrac kills a giant with explosive arrows; Krshia's Gnoll archers shoot from the rooftops; Selys forces adventurers out of the Guild to fight; Hawk kicks moths across rooftops; Relc fights; many Drakes and Gnolls on the walls fall. Pawn's Painted Soldiers surface late in the afternoon (5.08, 5.12).
+- Afternoon — the six Walled Cities open an emergency [Message] session: Salazsar reports through Ilvriss; Fissival invites Wistram, and Fissival and Oteslia vote yes, Zeres reluctantly, Salazsar permits; Zeres's strategists judge the city lost; Manus says only a miracle can help; Pallass sends a company to evacuate and hold the walls (5.08).
+- Afternoon — Wistram, led by Archmage Feor and a second Archmage, amplifies the Pallassian [Scrying] to every receiver in the world, its first worldwide relay, with Relz and Noass commentating; it offers to teleport in an Archmage if Liscor holds a day. Niers, Magnolia, Tyrion and Flos are among the watchers (5.08; Interlude – Flos).
+- Evening — Feor recognises Pisces, Ceria and Falene among the defenders and orders an offer for Erin's door, with recent graduates to be sent if she will not sell. Tekshia declares Liscor's dungeon Gold-rank; Zevara faints (5.08).

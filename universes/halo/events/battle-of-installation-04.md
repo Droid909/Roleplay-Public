@@ -1,0 +1,8 @@
+# Battle of Installation 04
+type: event | src: canon | last: s0000 | tags: installation-04, halo, flood, pillar-of-autumn, 343-guilty-spark, 2552
+one-line: The Pillar of Autumn's survivors fight the Covenant and the Flood on Halo; John-117 destroys the ring
+
+date: 2552-9-19 to 2552-9-22 (canon: Halo: Combat Evolved; The Flood)   where: Installation 04 (Alpha Halo) orbiting the gas giant Threshold in the Soell system: crash site, Alpha Base, the Silent Cartographer's island, the Control Room, the swamp facility, the Library, the Truth and Reconciliation, the Autumn's wreck   who: John-117, Cortana, Captain Jacob Keyes (dies), Major Antonio Silva (dies), Johnson, Lieutenant McKay (dies), Haverson, Polaski, Jenkins, ODSTs and Marines; 343 Guilty Spark; Thel 'Vadamee and the Fleet of Particular Justice; the Flood
+outcome: Halo destroyed by the Autumn's reactors; the Flood contained; Keyes and most of the Autumn's crew dead; a handful escape and seize Ascendant Justice; Thel 'Vadamee disgraced.
+structure: 9-19 — the Autumn is attacked on arrival, John-117 leaves with Cortana, the ship lands on the ring; Keyes captured and rescued from the Truth and Reconciliation. 9-20 — the Cartographer gives the Control Room; Keyes's raid on a supposed weapons cache frees the Flood; John-117 finds them. 9-21 — Guilty Spark takes John-117 to the Library for the Index; Cortana stops the firing; the generators are destroyed. 9-22 — John-117 takes Keyes's neural implant from the Flood-held cruiser; McKay destroys it rather than let Silva fly the Flood out; the Chief destabilises the Autumn's engines and escapes by Longsword.
+refs: Halo: Combat Evolved; Halo: The Flood; Halopedia Battle_of_Installation_04

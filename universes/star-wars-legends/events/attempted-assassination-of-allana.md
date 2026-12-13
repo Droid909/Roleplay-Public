@@ -1,0 +1,8 @@
+# Attempted assassination of Allana
+type: event | src: canon | last: s0000 | tags: hapes, fountain-palace, gorog, allana-solo, jacen-solo, tenel-ka, ta-a-chume, ben-skywalker, endor
+one-line: Gorog assassins hired by Ta'a Chume try to kill Tenel Ka's newborn; Jacen saves her and leaves Ta'a Chume in a coma
+
+date: 36-5-27   where: Tenel Ka's private rooms in the Fountain Palace, Hapes   who: Jacen Solo, Ben Skywalker (11), Tenel Ka, the week-old Allana (born 36-5-20), the nanny droid DD-11A; Gorog assassin bugs; Ta'a Chume
+outcome: the assassins killed; Allana's father kept secret; Ta'a Chume comatose; Ben's memory rewritten; the child named Allana by her parents 36-5-28
+structure: Tenel Ka called Jacen in secret; he brought Ben, pulled off a camping trip on Endor. Holding his daughter, Jacen felt danger peak; DD-11A, a Tendrando YVH 1 made over as nanny, warned of insects. Ben, once fed a Gorog on the Jade Shadow, knew them and saw they were after the baby; Jacen choked him unconscious before he could fight the droid, cloaked them all with a Fallanassi technique, and cut a hole for DD-11A to draw the swarm off; he and Tenel Ka killed the rest. Only a Queen Mother knew the escape tunnel the bugs used. Ta'a Chume admitted the Gorog had come to her angry at Qoribu and she had paid them in navigation technology to kill the Chume'da, not Tenel Ka. Jacen poured the Force into her mind and left her comatose, then wiped Ben's memory, giving him Endor's Moon Falls instead. Jacen then camped with Ben on Endor and reached Ossus 36-6-12 (canon: The Unseen Queen).
+refs: The Unseen Queen; fandom Attempted_assassination_of_Allana_Solo, DD-11A
