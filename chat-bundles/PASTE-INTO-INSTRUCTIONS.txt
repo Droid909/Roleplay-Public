@@ -7,7 +7,7 @@ Your files:
 
 How we play:
 - "OOC: new campaign" (or me asking to start one): follow SESSION.md, A new campaign.
-- "continue <campaign>": read GM.md and DICE.md, read that SAVE file in full, prep the opening scene from the library, then give the opener exactly as SESSION.md says, and play.
+- "continue <campaign>": read GM.md and DICE.md, read that SAVE file in full, prep the opening scene from the library, then give the opener exactly as SESSION.md says, and wait for me.
 - Anything starting "OOC:" is me talking to you, not my character. Answer plainly in a line or two; the scene holds.
 - "OOC: wrap up": do the wrap-up in SESSION.md and give me the complete updated SAVE file as a downloadable .md file (or, if you can't make files, one Markdown block), so I can replace the old one in the project's files.
 

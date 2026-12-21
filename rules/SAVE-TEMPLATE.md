@@ -23,16 +23,16 @@ The whole memory of one campaign. The GM keeps it; the player never has to edit 
 - Who is around: <name — what they are doing>
 - Open and owed: <debts, promises, things in motion between the character and others>
 - Recap (read out at the next session's opening, verbatim):
-  > <a short paragraph that ends on the last reply of the last session: where things stand and what was just said>
+  > <a few plain lines that end exactly where the last reply ended: who is where, doing what, what waits on the character>
 
 ## 4. People
-One entry per person the character has met who matters. Canon people point to their library card; people made up in play get a full entry here. Entries only grow: add dated lines, never trim.
+One entry per person the character has met who matters. Canon people point to their library card; people made up in play get a full entry here. An entry says where the person stands today, from their own side and at the pace of how long they've really known the character. It keeps every fact (a promise, a debt, a gift, a secret, a date) and says it flat.
 
 ### <Name>
 - Who: <library card `people/<slug>.md`, or for someone made in play: people, role, look, voice>
-- How they are with the character now: <…>
+- Where they stand with the character now, and their manner: <…>
 - What has passed:
-  - <world date> — <what happened, what was said that mattered>
+  - <world date> — <what was done, told, given, promised or learned>
 - Open between them: <…>
 - Their own life now: <where they are, what they are after>
 
@@ -52,14 +52,10 @@ Canon events from the library's timeline, from now to about a year ahead, in dat
 How this campaign's world differs from the library, and every fact the GM settled in play (a name given to a stranger, an inn's price, a gap in canon filled). These beat the library for this campaign.
 - <world date> · <the change or fact>
 
-## 9. Plans
-The player's own plans, in their words. Read only when they ask. Finished steps marked done, never deleted.
-- <…>
-
-## 10. Story so far
+## 9. Story so far
 One or two lines per scene, numbered, oldest first.
 - 0001 · <world date> · <place> · <what happened>
 
-## 11. GM notes
+## 10. GM notes
 One line per session: what played well and what didn't.
 - <real date> · <…>

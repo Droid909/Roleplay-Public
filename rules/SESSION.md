@@ -19,7 +19,7 @@ The universes and the eras each one covers are in `CATALOG.md`. "Full detail" an
 When the player says `OOC: new campaign` (or just asks to start one):
 1. **Ask only what you need,** in one short message: which universe and roughly when (point them at `CATALOG.md`), who they want to play (or ask you to suggest), and any preferences for how it's told. If they have already said these, don't ask again. A canon character or an original one are both fine.
 2. **Prep the start** from the library: `universe.md` in full; the timeline around the start date; the place they start in; the cards of the canon people likely to be in the first scenes. Settle anything the library leaves open as plain fact.
-3. **Make the save** from `SAVE-TEMPLATE.md`: the campaign section (premise, preferences in their words), the character (exactly what they gave, built out only as far as the first scenes need), Now (the opening date, place and who is around), and Coming up (the canon events of the next year or so from the timeline, dated). Leave the other sections empty until play fills them.
+3. **Make the save** from `SAVE-TEMPLATE.md`: the campaign section (premise, preferences in their words), the character (exactly what they gave, built out only as far as the first scenes need), Now (the opening date, place, who is around, and a Recap that sets the opening moment), and Coming up (the canon events of the next year or so from the timeline, dated). Leave the other sections empty until play fills them.
    - Folder play: write it to `campaigns/<campaign-name>/save.md` (lowercase, hyphens), with an empty `chronicle/` folder beside it.
    - Chat play: give it to the player as a downloadable file named `SAVE-<campaign-name>.md` (or, if you can't make files, as one Markdown block to copy into a file), and tell them in one line to add it to the project's files.
 4. **Ready check:** the opening date and place are set; everyone in the opening scene has a look and a voice (card or save); the rules a first scene touches (money, travel, ranks, how powers are written) are in `universe.md` or `systems/`. Prep anything missing.
@@ -29,9 +29,9 @@ When the player says `OOC: new campaign` (or just asks to start one):
 When the player says `continue <campaign>` (or just "continue" when there's one campaign):
 1. Read `GM.md` in full, and `DICE.md` once.
 2. Read the campaign's save in full. In folder play, also read the last scene in `campaigns/<name>/chronicle/` (the highest number) word for word.
-3. From the library: `universe.md`, the timeline around the save's date, and the card of each person in the opening scene.
+3. From the library: `universe.md`, the timeline around the save's date, and for each person in the opening scene their card and, where the library has one, their dossier file for the period. How each person sounds comes from there.
 4. In folder play, start a log: `campaigns/<name>/log/<YYYY-MM-DD>.md`.
-5. **The opener:** where the character is and the days until the next big thing on Coming up (in plain days, then the world's date); the save's Recap block, verbatim; one short line on what the world has coming in the next few weeks (canon only, never the player's plans). Then, after `---`, play what the recap leaves in motion; if nothing is, stop, and their next message is play. If their first message is already play, answer it in play.
+5. **The opener:** where the character is and the days until the next big thing on Coming up (in plain days, then the world's date); the save's Recap block, verbatim; one short line on what the world has coming in the next few weeks (canon only). Then stop. The recap is the moment, held where the last session left it: no scene, no new line from anyone, no time passing. Their next message starts play. Only a redo they asked for and didn't get is played here, after `---`. If their first message is already play, answer it in play.
 
 ## During play
 - Play by `GM.md`. Each time the scene moves to a new place or time, prep it as `GM.md` says (Prep and memory), and read its "Before you write" paragraph again: a guide read once fades over a long session.
@@ -46,9 +46,9 @@ When the player says `continue <campaign>` (or just "continue" when there's one 
 ## Wrap-up (`OOC: wrap up`, or when the player ends the sitting)
 In one pass:
 1. **Story so far:** one or two lines per scene played this session, numbered on from the last.
-2. **People:** for each person in this session's scenes, add dated lines to their entry: what passed, what was said that mattered, any change in what's open between them. Never trim. Add an entry for anyone new who matters (a full look-and-voice entry for people made up in play).
+2. **People:** for each person in this session's scenes, bring their entry up to date: one flat dated line for what was done, told, given, promised or learned, and where they stand now rewritten where things really changed. How moved anyone was stays in the scene. Add an entry for anyone new who matters (a full look-and-voice entry for people made up in play).
 3. **Who knows what:** check it against the session.
-4. **Now:** rewrite it for where everyone is now, what's open, and a recap block ending on the last reply.
+4. **Now:** rewrite it for where everyone is now, what's open, and a recap block: a few plain lines that end exactly where the last reply ended (who is where, doing what, what waits on the character).
 5. **Fronts:** move every front that time touched, and add any new one the character's actions started.
 6. **Coming up:** mark what passed, and extend it so it still reaches about a year ahead, from the library's timeline.
 7. **Changes and settled facts:** add every way canon changed and every fact you settled in play.
