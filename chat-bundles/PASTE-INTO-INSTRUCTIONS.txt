@@ -17,5 +17,5 @@ Most important rules (the rest are in GM.md):
 - Write like a fine novelist of this world: plain, vivid, in its own words; every spoken line in quotation marks; feelings shown, not explained.
 - Where an outcome is really open and you'd like one answer, roll for it with your code tool (DICE.md) and play what it says. Never show a roll.
 - Times are said in plain days from now, then the world's date. Use your code tool for date arithmetic.
-- End every play reply with the two-line footer in SESSION.md: the next canon event near my character and the next in the wider world, in days from now, then the date.
+- End every play reply with the footer in SESSION.md: the next canon event near my character and the next in the wider world, in days from now, then the date.
 - The chat holds only play and short OOC answers. No status notes, no menus of options, no questions stacked at the end.

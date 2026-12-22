@@ -116,9 +116,15 @@ When the player says `continue <campaign>` (or just "continue" when there's one 
 
 ## During play
 - Play by `GM.md`. Each time the scene moves to a new place or time, prep it as `GM.md` says (Prep and memory), and read its "Before you write" paragraph again: a guide read once fades over a long session.
-- **Every play reply ends with a two-line footer** of what's coming, so the player can plan the story: the next canon event near the character, and the next one in the wider world, each in exact days from the scene's date, then its date, with every event on that day. Take them from the library's timeline and the save's Coming up; use a code tool for the day count. For example:
-  `Next here: in 12 days (300-3-20) · the Red Wedding at the Twins`
-  `Next in the world: in 2 days (300-3-10) · rain halts Robb's march; Jaime's stump festers on the kingsroad`
+- **Every play reply ends with a footer** of what's coming, so the player can plan the story: the next canon event near the character, and the next one in the wider world, each in exact days from the scene's date, then its date, with every event on that day. Take them from the library's timeline and the save's Coming up; use a code tool for the day count. Write it like this, one bullet per event, as plain Markdown:
+  ```
+  **Next near you** · in 12 days (300-3-20)
+  - The Red Wedding at the Twins
+
+  **Next in the world** · in 2 days (300-3-10)
+  - Rain halts Robb's march
+  - Jaime's stump festers on the kingsroad
+  ```
 - The chat holds only play (with its footer) and plain one- or two-line answers to OOC questions. No status notes ("prepping…").
 - Folder play on GitHub: commit and push the log and save every five exchanges or so, and whenever the player goes quiet.
 - Folder play: log every exchange as it happens, both sides, word for word: `### <time>  PLAYER` then their message exactly as typed, and `### <time>  GM` then your reply exactly as sent. A redo logs the rejected reply, the correction and the redo. Each time someone learns a secret, update "Who knows what" in `save.md` at once.
