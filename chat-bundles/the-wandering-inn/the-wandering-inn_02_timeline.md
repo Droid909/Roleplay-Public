@@ -4152,13 +4152,13 @@ Format: `- time | event | where | who | src`
 - evening | Ivolethe agrees to guide Ryoka through the blizzard; the young faeries join, all glowing; Ryoka runs west with a bag of food and presents; Laken gives Durene her first present | outside Invrisil's Runner's Guild | Ryoka, Ivolethe, Laken, Durene, Gamel | canon: 3.41
 
 ### 5620-14-24 (Zenze)
-- night, about eight hours in | Faeries pelt Ryoka and impersonate Ivolethe; a Frost Golem rises and chases them; Ryoka calls it Frosty | wilderness west of Invrisil | Ryoka, Ivolethe | canon: 3.41
+- night, about eight hours in | Running through the blizzard for Riverfarm, Ryoka is pelted and misled by faeries posing as Ivolethe, then chased by a Frost Golem that rises out of the ground, which she names Frosty | wilderness west of Invrisil | Ryoka, Ivolethe | canon: 3.41
 - day | Wistram's council begins to debate how to gather the Earthers: it weighs waiving the entry fee and rejects it as a Revivalist notion, waits for those already contacted to come on their own, and plans balanced search teams of mages for every continent; the Archmages agree the otherworlders belong to Wistram as a whole | Wistram | Feor, Nailihuaile, council | canon: Blackmage
-- day | Erin collects Secret Santa gifts; mistletoe and cherry stems; Pisces most kissed; Octavia's matches; Mrsha sells matches in Celum; Relc and Klbkch play Santa and catch two Drake burglars; Xrn hunts Klbkch | the Wandering Inn; Celum; Liscor | Erin, Mrsha, Octavia, Relc, Klbkch, Xrn, Selys | canon: 3.41
-- day | Flos's army marches on Germina, Trey with it | Chandrar | Flos, Trey, Teresa, Orthenon, Mars, Gazi | 4.06 KM
-- day | Laken stranded in Invrisil by the blizzard | Invrisil | Laken, Durene, Gamel | 3.41
-- late night | Ryoka reaches Riverfarm's barn with the bag of holding; presents for the children; Anabelle's doll; the faeries light the roof | Riverfarm | Ryoka, Prost, Anabelle, Ivolethe | canon: 3.41
-- minutes before midnight | Erin sings Silent Night; Lyonette and Mrsha fall asleep | the Wandering Inn | Erin, Lyonette, Mrsha | canon: 3.41
+- day | Christmas Eve at the inn: Erin collects the guests' Secret Santa gifts, and the mistletoe she hangs starts a day-long kissing game that Pisces wins; Mrsha sells Octavia's new matches in Celum; in Liscor Relc and Klbkch go door to door dressed as Santa and catch two Drake burglars, while Xrn hunts for Klbkch | the Wandering Inn; Celum; Liscor | Erin, Mrsha, Octavia, Relc, Klbkch, Xrn, Selys | canon: 3.41
+- day | Flos's army marches on Germina, the day after he declared war, with Trey in its ranks | Chandrar | Flos, Trey, Teresa, Orthenon, Mars, Gazi | 4.06 KM
+- day | The blizzard strands Laken in Invrisil, so his supplies for Riverfarm go with Ryoka alone | Invrisil | Laken, Durene, Gamel | 3.41
+- late night | Ryoka reaches Riverfarm's barn with Laken's bag of holding and hands out his food and Christmas presents to the snowed-in villagers, a doll for the bereaved Anabelle among them, while the faeries light up the roof in colours | Riverfarm | Ryoka, Prost, Anabelle, Ivolethe | canon: 3.41
+- minutes before midnight | With the inn closed for the night, Erin sings Silent Night until Lyonette and Mrsha fall asleep | the Wandering Inn | Erin, Lyonette, Mrsha | canon: 3.41
 
 
 ===== FILE: timeline/5620-14/w4.md =====
@@ -4182,10 +4182,10 @@ Format: `- time | event | where | who | src`
 - all week | The Free Hive fights dungeon monsters through trapped tunnels; the delegation stays at Liscor; Garry sells Garry's Antinium Edibles by a Hive entrance | Free Hive; Liscor | Klbkch, Xrn, Tersk, Pivr, Garry | canon: 4.40 L; wiki Garry
 - all week | Goblins killed on sight across Izril; Tremborag rules Dwarfhalls Rest; the Goblin Lord's army winters south and south-east of Liscor under Az'kerash's direction; the six Redfang survivors hide in the wilds between Esthelm and Liscor; Rags's Flooded Waters tribe in the north prepares to march south | Izril | Tremborag, Reiss, Az'kerash, Headscratcher, Rags | canon: 3.31 G, 4.16, 4.33
 - all week | Venitra and Ijvani wander lost in the north; Calruz rules the Raskghar in Liscor's dungeon; Griffon Hunt and the Halfseekers delve the dungeon from the Wandering Inn | northern Izril; Liscor's dungeon | Venitra, Ijvani, Calruz, Griffon Hunt, Halfseekers | canon: 3.22 L; wiki
-- before dawn to noon | Erin cooks for the party; Ryoka's note says she is on an emergency delivery | the Wandering Inn | Erin, Lyonette | canon: 3.42
+- before dawn to noon | Erin cooks all morning for the Christmas party, knowing from Ryoka's note that Ryoka is away on an emergency delivery and won't come | the Wandering Inn | Erin, Lyonette | canon: 3.42
 - day | Ryoka at Riverfarm | Riverfarm | Ryoka | 3.41
-- noon to evening | Christmas at the inn; Xrn questions Klbkch about Ksmvr; a room of Go tables, where Pawn and Belgrade take on all comers and win; Griffon Hunt and the Halfseekers begin to wonder where Erin comes from | the Wandering Inn | Erin, Relc, Selys, Krshia, Brunkr, Octavia, Pawn, Belgrade, Klbkch, Xrn, Ceria, Pisces, Yvlon, Ksmvr, Griffon Hunt, Halfseekers, Hawk | canon: 3.42
-- evening | Zel and Ilvriss argue at Liscor's gates | Liscor's gates | Zel, Ilvriss | canon: 3.42
+- noon to evening | The Christmas party fills the inn with guests from Liscor and Celum: Pawn and Belgrade beat all comers at Go, Xrn questions Klbkch about exiling Ksmvr, and Griffon Hunt and the Halfseekers begin to wonder where Erin comes from | the Wandering Inn | Erin, Relc, Selys, Krshia, Brunkr, Octavia, Pawn, Belgrade, Klbkch, Xrn, Ceria, Pisces, Yvlon, Ksmvr, Griffon Hunt, Halfseekers, Hawk | canon: 3.42
+- evening | At Liscor's gates Ilvriss refuses to sit down with Antinium and Humans, and Zel snaps at him and walks to Erin's party without him | Liscor's gates | Zel, Ilvriss | canon: 3.42
 - evening | Erin breaks down at Home for the Holidays and runs out; Pisces follows invisibly; Relc tells how he found Erin; Xrn stops a clash between Zel and Klbkch and tells Zel it was Wrymvr who killed Sserys; Zel walks out; presents are exchanged | the Wandering Inn | Erin, Relc, Klbkch, Zel, Xrn, Pisces | canon: 3.42
 - late night | Typhenous sends a priority [Message] to Lord Tyrion Veltras, seen by Pisces; Erin weeps alone; Lyonette swears an oath; Erin sleeps by the dead fire | the Wandering Inn | Typhenous, Pisces, Erin, Lyonette | canon: 3.42
 
@@ -4221,8 +4221,8 @@ Format: `- time | event | where | who | src`
 - morning | Winter Solstice: Ryoka wakes at Riverfarm; Yesel gives her a scarf likely meant for her dead boy | Riverfarm | Ryoka, Prost, Yesel, Anabelle, Ivolethe | canon: Interlude – Winter Solstice
 - day | The inn's guests spend the day away in Liscor, leaving Erin alone at the inn | Liscor | Ceria, Pisces, Yvlon, Ksmvr, Griffon Hunt, Halfseekers, Lyonette, Mrsha | canon: 3.42, Interlude – Winter Solstice
 - day | Laken in Invrisil | Invrisil | Laken | 3.41
-- day to dusk | Ivolethe warns of the Solstice's rules; they circle one fallen tree; Ryoka builds a fire as dark falls fast | road out of Riverfarm; an unknown forest | Ryoka, Ivolethe | canon: Interlude – Winter Solstice
-- dusk to night | Erin wakes in the empty inn; three visitors offer gifts for her soul; she tries the rope and blows the horn, then returns all three; they leave a white-silver coin | the Wandering Inn | Erin, Tamaroth | canon: Interlude – Winter Solstice
+- day to dusk | On the road out of Riverfarm Ivolethe warns Ryoka of the Solstice's rules; they find themselves circling the same fallen tree, and Ryoka builds a fire as the dark falls fast | road out of Riverfarm; an unknown forest | Ryoka, Ivolethe | canon: Interlude – Winter Solstice
+- dusk to night | Erin wakes in the empty inn to three visitors who offer her gifts for her soul; she tries the rope and blows the horn, then gives all three gifts back, and they leave her a white-silver coin | the Wandering Inn | Erin, Tamaroth | canon: Interlude – Winter Solstice
 - night | Three dead figures come to Ryoka's fire; Ivolethe is blown away; the third gives Ryoka her two lost fingers; she runs into the dark with a torch | a forest between Riverfarm and Invrisil | Ryoka | canon: Interlude – Winter Solstice
 
 
