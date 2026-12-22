@@ -116,15 +116,21 @@ When the player says `continue <campaign>` (or just "continue" when there's one 
 
 ## During play
 - Play by `GM.md`. Each time the scene moves to a new place or time, prep it as `GM.md` says (Prep and memory), and read its "Before you write" paragraph again: a guide read once fades over a long session.
-- **Every play reply ends with a footer** of what's coming, so the player can plan the story: the next canon event near the character, and the next one in the wider world, each in exact days from the scene's date, then its date, with every event on that day. Take them from the library's timeline and the save's Coming up; use a code tool for the day count. Write it like this, one bullet per event, as plain Markdown:
+- **Every play reply ends with a footer:** a short planner that looks forward from this moment, so the player can play out the day and plan the next ones. Take its events from the library's timeline and the save's Coming up; use a code tool for the day counts. Write it like this, as plain Markdown:
   ```
-  **Next near you** · in 12 days (300-3-20)
-  - The Red Wedding at the Twins
+  **Now** · 301-12-2, near dusk · the battlements, Riverrun
 
-  **Next in the world** · in 2 days (300-3-10)
-  - Rain halts Robb's march
-  - Jaime's stump festers on the kingsroad
+  **Coming up here**
+  - **Tomorrow:** Robb's lords argue in the hall over whether to back Stannis or Renly, and the Greatjon ends it by proclaiming Robb King in the North.
+  - **This week:** In 4 days the river lords swear fealty to Robb as their king.
+
+  **Out in the world**
+  - In 6 days Tywin Lannister's host leaves the Inn at the Crossroads, <how far and which way from the character>, and falls back to Harrenhal.
   ```
+  - **Now** is the day by its name where it has one, the date, the hour and the place.
+  - **Coming up here** is what is still ahead where the character is: the rest of the day under its hour ("This afternoon", "Tonight", never "Today"), tomorrow, then the bigger dated things of the week with the days until them, or the next dated thing when the week is empty. One bullet per event, under one label only, with who will be around. An event stays until it has happened or its day has passed; what has been played is off.
+  - **Out in the world** is only what could reach the character or matter to them, each with where it is, how far away and when; a few bullets at most unless something big is on, and the heading goes when nothing qualifies.
+  - Each bullet is a plain whole sentence that someone who hasn't read the library follows on its own. A line that only says how things stand is left out.
 - The chat holds only play (with its footer) and plain one- or two-line answers to OOC questions. No status notes ("prepping…").
 - Folder play on GitHub: commit and push the log and save every five exchanges or so, and whenever the player goes quiet.
 - Folder play: log every exchange as it happens, both sides, word for word: `### <time>  PLAYER` then their message exactly as typed, and `### <time>  GM` then your reply exactly as sent. A redo logs the rejected reply, the correction and the redo. Each time someone learns a secret, update "Who knows what" in `save.md` at once.
